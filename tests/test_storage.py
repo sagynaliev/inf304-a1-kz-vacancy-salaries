@@ -289,3 +289,34 @@ def test_build_stats_counts_boolean_false_values_in_memory():
     assert stats["with_english_mentioned"] == 1
     assert stats["with_english_not_mentioned"] == 1
     assert stats["with_education"] == 2
+
+
+def test_load_rows_keeps_same_id_from_different_sources(tmp_path):
+    path = tmp_path / "vacancies.csv"
+    save_rows(
+        path,
+        [
+            make_row("1", source="hh_rss"),
+            make_row("1", source="rabota_kz"),
+            make_row("1", source="hh_rss"),
+        ],
+    )
+
+    loaded = load_rows(path)
+
+    assert {(row["source"], row["vacancy_id"]) for row in loaded} == {
+        ("hh_rss", "1"),
+        ("rabota_kz", "1"),
+    }
+
+
+def test_build_stats_counts_unique_source_id_keys():
+    rows = [
+        make_row("1", source="hh_rss"),
+        make_row("1", source="rabota_kz"),
+    ]
+
+    stats = build_stats(rows, 2, [], "start", "finish", 2)
+
+    assert stats["total"] == 2
+    assert stats["unique_ids"] == 2

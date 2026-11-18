@@ -11,10 +11,9 @@
   "with_english_mentioned": 2,
   "with_english_not_mentioned": 0,
   "education_counts": {
-    "специальное / профильное": 1,
+    "высшее": 3,
     "среднее специальное / послесреднее": 1,
-    "высшее": 2,
-    "не требуется": 3
+    "не обязательно / не требуется": 3
   },
   "english_level_counts": {
     "свободный": 1
@@ -23,7 +22,7 @@
   "top_cities": [
     {
       "city": "Алматы",
-      "count": 23
+      "count": 22
     },
     {
       "city": "Астана",
@@ -31,7 +30,7 @@
     },
     {
       "city": "Павлодар",
-      "count": 5
+      "count": 6
     },
     {
       "city": "Караганда",
@@ -63,14 +62,14 @@
     }
   ],
   "currencies": {
-    "KZT": 44,
-    "USD": 1
+    "USD": 1,
+    "KZT": 44
   },
   "experience_counts": {
-    "От 3 до 6 лет": 12,
-    "От 1 до 3 лет": 14,
-    "Не имеет значения": 20,
+    "От 1 до 3 лет": 15,
+    "Не имеет значения": 21,
     "Нет опыта": 3,
+    "От 3 до 6 лет": 10,
     "Более 6 лет": 1
   },
   "salary_gross_counts": {
@@ -87,8 +86,8 @@
   "collected_this_run": 50,
   "error_count": 0,
   "errors": [],
-  "started_at": "2026-11-18T08:04:18+00:00",
-  "finished_at": "2026-11-18T08:06:09+00:00",
+  "started_at": "2026-11-18T08:26:35+00:00",
+  "finished_at": "2026-11-18T08:26:42+00:00",
   "source": "rabota_kz",
   "sitemap_url": "https://rabota.kz/sitemap/job.xml",
   "area": "KZ",
@@ -98,5 +97,5 @@
   "per_page": null,
   "max_pages": null,
   "sitemap_candidates": 7459,
-  "skipped_inactive": 0
+  "skipped_inactive": 2
 }

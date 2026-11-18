@@ -7,6 +7,11 @@
   "without_description": 50,
   "with_description_snippet": 50,
   "without_description_snippet": 0,
+  "with_education": 0,
+  "with_english_mentioned": 0,
+  "with_english_not_mentioned": 0,
+  "education_counts": {},
+  "english_level_counts": {},
   "city_count": 12,
   "top_cities": [
     {
@@ -84,7 +89,6 @@
   "errors": [],
   "started_at": "2026-11-18T07:33:47+00:00",
   "finished_at": "2026-11-18T07:34:06+00:00",
-  "source": "hh_rss",
   "area": 40,
   "queries": [
     "python",
@@ -105,6 +109,6 @@
   ],
   "per_page": 20,
   "max_pages": 1,
-  "items_per_query": 20,
+  "source": "hh_rss",
   "rss_url": "https://hh.kz/search/vacancy/rss"
 }

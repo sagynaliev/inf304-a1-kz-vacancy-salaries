@@ -6,7 +6,7 @@ import os
 import re
 from collections import Counter
 from pathlib import Path
-from typing import Any, Dict, Iterable, List, Optional, Sequence, Set
+from typing import Any, Dict, Iterable, List, Optional, Sequence, Set, Tuple
 
 CSV_FIELDS = [
     "vacancy_id",
@@ -91,6 +91,13 @@ def _atomic_write_json(path: Path, payload: Any) -> None:
     _atomic_write_text(path, text)
 
 
+def row_key(row: Dict[str, Any]) -> Tuple[str, str]:
+    return (
+        str(row.get("source") or "").strip(),
+        str(row.get("vacancy_id") or "").strip(),
+    )
+
+
 def load_rows(csv_path: Path) -> List[Dict[str, Any]]:
     if not csv_path.exists():
         return []
@@ -107,14 +114,14 @@ def load_rows(csv_path: Path) -> List[Dict[str, Any]]:
             )
 
         rows: List[Dict[str, Any]] = []
-        seen: Set[str] = set()
+        seen: Set[Tuple[str, str]] = set()
         for raw_row in reader:
             row = {field: raw_row.get(field, "") for field in CSV_FIELDS}
-            vacancy_id = str(row.get("vacancy_id") or "").strip()
-            if not vacancy_id or vacancy_id in seen:
+            key = row_key(row)
+            if not key[1] or key in seen:
                 continue
-            row["vacancy_id"] = vacancy_id
-            seen.add(vacancy_id)
+            row["vacancy_id"] = key[1]
+            seen.add(key)
             rows.append(row)
 
     return rows
@@ -249,8 +256,7 @@ def build_stats(
     collected_this_run: int,
     context: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
-    ids = {str(row.get("vacancy_id") or "").strip() for row in rows}
-    ids.discard("")
+    ids = {row_key(row) for row in rows if row_key(row)[1]}
 
     cities = Counter()
     currencies = Counter()

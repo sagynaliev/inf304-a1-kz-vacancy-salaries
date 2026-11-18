@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80%20%D0%90%D0%97%D0%A1/6aeacf0971804f1a9126bf5a",
+  "fetched_at": "2026-11-18T08:22:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZWFjZjA5NzE4MDRmMWE5MTI2YmY1YQ==",
+    "cabinetId": "5d723d7601d4a6000f0368f7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-04T06:22:01.300Z",
+    "position": "Оператор-кассир АЗС",
+    "status": "approved",
+    "salary": {
+      "from": 170000,
+      "to": 175000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d723d7701d4a6000f0368f9",
+      "displayedName": null,
+      "name": "A.R.S. - Ойл",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5d723d7601d4a6000f0368f7",
+      "id": "Q29tcGFueTo1ZDcyM2Q3NzAxZDRhNjAwMGYwMzY4Zjk=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Ответственность",
+      "Внимательность к деталям",
+      "Работа с наличными"
+    ],
+    "_id": "6aeacf0971804f1a9126bf5a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f0j2s\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6aj3\",\"text\":\"Старшего оператора-кассира на АЗС\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":33,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bb8c\",\"text\":\"Зарплата 23 000 т смена.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a56jo\",\"text\":\"Что нужно будет делать: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"},{\"offset\":0,\"length\":23,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdt4q\",\"text\":\"Работа на кассе (расчет, продажа топлива и сопутствующих товаров).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"ITALIC\"},{\"offset\":8,\"length\":58,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9049k\",\"text\":\"Контролировать работу смены АЗС.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l37n\",\"text\":\"Вести отчетность и работать с документацией.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":44,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"206ej\",\"text\":\"Что мы ждем от вас: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"ITALIC\"},{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gkjs\",\"text\":\"Опыт работы на кассе или в сфере обслуживания будет преимуществом (но если вы быстро учитесь — всему научим!).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":110,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6u2a9\",\"text\":\"Ответственность, честность и внимательность к деталям.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":54,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7m7ep\",\"text\":\"Наши условия: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"},{\"offset\":0,\"length\":13,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6o45s\",\"text\":\"График работы: сутки через трое (удобно планировать личные дела и отдыхать).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"},{\"offset\":0,\"length\":76,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ns0a\",\"text\":\" \\n \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZWFjZjA5NzE4MDRmMWE5MTI2YmY1YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aeacf0971804f1a9126bf5a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aeacf0971804f1a9126bf5a",
+          "position": "Оператор-кассир АЗС",
+          "id": "Sm9iOjZhZWFjZjA5NzE4MDRmMWE5MTI2YmY1YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d723d7701d4a6000f0368f9",
+    "description": " \nСтаршего оператора-кассира на АЗС\nЗарплата 23 000 т смена.\nЧто нужно будет делать: \nРабота на кассе (расчет, продажа топлива и сопутствующих товаров).\nКонтролировать работу смены АЗС.\nВести отчетность и работать с документацией.\nЧто мы ждем от вас: \nОпыт работы на кассе или в сфере обслуживания будет преимуществом (но если вы быстро учитесь — всему научим!).\nОтветственность, честность и внимательность к деталям.\nНаши условия: \nГрафик работы: сутки через трое (удобно планировать личные дела и отдыхать).\n \n ",
+    "createdAt": "2026-11-04T06:22:01.281Z",
+    "stats": {
+      "views": 37,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор-кассир АЗС",
+    "description": " \nСтаршего оператора-кассира на АЗС\nЗарплата 23 000 т смена.\nЧто нужно будет делать: \nРабота на кассе (расчет, продажа топлива и сопутствующих товаров).\nКонтролировать работу смены АЗС.\nВести отчетность и работать с документацией.\nЧто мы ждем от вас: \nОпыт работы на кассе или в сфере обслуживания будет преимуществом (но если вы быстро учитесь — всему научим!).\nОтветственность, честность и внимательность к деталям.\nНаши условия: \nГрафик работы: сутки через трое (удобно планировать личные дела и отдыхать).\n \n ",
+    "datePosted": "2026-11-04",
+    "validThrough": "2026-12-04T06:22:01+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "A.R.S. - Ойл",
+      "sameAs": "https://rabota.kz/company/5d723d7701d4a6000f0368f9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 175000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

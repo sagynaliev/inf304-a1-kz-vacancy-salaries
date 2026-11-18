@@ -80,6 +80,7 @@ def make_json_ld(
     city: str = "Алматы",
     employer: str = "Test Company",
     date_posted: str = "2026-11-17",
+    valid_through: str = None,
 ):
     payload = {
         "@context": "http://schema.org",
@@ -100,6 +101,8 @@ def make_json_ld(
     }
     if salary is not None:
         payload["baseSalary"] = salary
+    if valid_through is not None:
+        payload["validThrough"] = valid_through
     return payload
 
 
@@ -274,6 +277,7 @@ def test_parse_job_page_uses_json_ld_salary_fallback():
             "currency": "USD",
             "value": {"minValue": 1000, "maxValue": 2000},
         },
+        valid_through="2026-12-31T00:00:00Z",
     )
 
     row, _, _ = parse_job_page(page_html(job, json_ld), job_url(vid), FIXED_NOW)
@@ -312,6 +316,16 @@ def test_job_is_active():
         now,
     ) is False
     assert job_is_active({"jobVisibility": "draft"}, now) is False
+    assert job_is_active(
+        {"jobVisibility": "published"},
+        now,
+        {"validThrough": "2026-11-17T00:00:00Z"},
+    ) is False
+    assert job_is_active(
+        {"jobVisibility": "published"},
+        now,
+        {"validThrough": "2026-11-19T00:00:00Z"},
+    ) is True
 
 
 def test_collector_saves_limit_csv_raw_and_stats(tmp_path):
@@ -569,3 +583,48 @@ def test_parse_job_page_falls_back_to_json_ld_when_ssr_is_broken():
     assert parsed_ld["title"] == "JSON-LD Job"
     assert row["title"] == "JSON-LD Job"
     assert row["description"] == "Описание"
+
+
+def test_collector_skips_vacancy_with_expired_valid_through(tmp_path):
+    expired_id = vacancy_id(1)
+    active_id = vacancy_id(2)
+    expired_url = job_url(expired_id)
+    active_url = job_url(active_id)
+    client = FakeRabotaClient(
+        make_sitemap(
+            [
+                (expired_url, "2026-11-18T10:00:00.000Z"),
+                (active_url, "2026-11-17T10:00:00.000Z"),
+            ]
+        ),
+        {
+            page_path(expired_url): page_html(
+                make_job(expired_id),
+                make_json_ld(
+                    expired_id, valid_through="2026-11-17T00:00:00Z"
+                ),
+            ),
+            page_path(active_url): page_html(
+                make_job(active_id),
+                make_json_ld(
+                    active_id, valid_through="2026-11-19T00:00:00Z"
+                ),
+            ),
+        },
+    )
+
+    stats = run_rabota(client, tmp_path, limit=1)
+
+    assert stats["total"] == 1
+    assert stats["skipped_inactive"] == 1
+    assert load_collected_ids(csv_path(tmp_path)) == {active_id}
+
+
+def test_employment_ids_are_mapped_to_readable_labels():
+    vid = vacancy_id(16)
+    job = make_job(vid, employment=["intern", "freelance", "watch"])
+    json_ld = make_json_ld(vid)
+
+    row, _, _ = parse_job_page(page_html(job, json_ld), job_url(vid), FIXED_NOW)
+
+    assert row["employment"] == "Стажировка; Фриланс; Вахта"

@@ -43,7 +43,10 @@ EMPLOYMENT_LABELS = {
     "remote": "Удалённая работа",
     "shift": "Сменная работа",
     "project": "Проектная работа",
+    "intern": "Стажировка",
     "internship": "Стажировка",
+    "freelance": "Фриланс",
+    "watch": "Вахта",
     "volunteer": "Волонтёрство",
 }
 
@@ -389,12 +392,19 @@ def parse_job_page(
     return row, job, json_ld
 
 
-def job_is_active(job: Dict[str, Any], now_dt: datetime) -> bool:
+def job_is_active(
+    job: Dict[str, Any],
+    now_dt: datetime,
+    json_ld: Optional[Dict[str, Any]] = None,
+) -> bool:
     visibility = _clean_text(job.get("jobVisibility"))
     if visibility and visibility != "published":
         return False
     expired_at = _parse_iso_datetime(job.get("expiredAt"))
     if expired_at is not None and expired_at < now_dt:
+        return False
+    valid_through = _parse_iso_datetime((json_ld or {}).get("validThrough"))
+    if valid_through is not None and valid_through < now_dt:
         return False
     return True
 
@@ -575,7 +585,7 @@ def collect_rabota_kz(
             cached = _load_raw_vacancy(paths["vacancies"], vacancy_id)
             if cached is not None:
                 job, json_ld = cached
-                if not job_is_active(job, now_dt):
+                if not job_is_active(job, now_dt, json_ld):
                     skipped_inactive += 1
                     continue
                 try:
@@ -668,7 +678,7 @@ def collect_rabota_kz(
                     ) from exc
                 continue
 
-            if not job_is_active(job, now_dt):
+            if not job_is_active(job, now_dt, json_ld):
                 skipped_inactive += 1
                 logger.info("  skipped inactive vacancy %s", vacancy_id)
                 continue
