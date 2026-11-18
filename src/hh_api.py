@@ -46,6 +46,7 @@ class HHClient:
         user_agent: str,
         base_url: str = API_BASE_URL,
         access_token: Optional[str] = None,
+        service_name: str = "HeadHunter API",
         session: Optional[requests.Session] = None,
         timeout: float = 30.0,
         max_attempts: int = 5,
@@ -59,6 +60,7 @@ class HHClient:
             raise ValueError("user_agent must not be empty")
 
         self.base_url = base_url.rstrip("/")
+        self.service_name = service_name
         self.timeout = timeout
         self.max_attempts = max(1, int(max_attempts))
         self.backoff_base = max(1.0, float(backoff_base))
@@ -76,7 +78,7 @@ class HHClient:
         return {
             "User-Agent": user_agent,
             "HH-User-Agent": user_agent,
-            "Accept": "application/json",
+            "Accept": "application/json, text/html;q=0.9, */*;q=0.8",
         }
 
     def _request_headers(self) -> Dict[str, str]:
@@ -151,13 +153,20 @@ class HHClient:
     ) -> str:
         types = self._error_types(payload)
         request_id = self._request_id(payload)
-        parts = ["HTTP {} from HH API".format(response.status_code)]
+        parts = [
+            "HTTP {} from {}".format(response.status_code, self.service_name)
+        ]
         if "oauth" in types:
             parts.append(
                 "access token is invalid, expired, or revoked; update HH_ACCESS_TOKEN"
             )
-        else:
+        elif self.service_name == "HeadHunter API":
             parts.append(AUTH_HINT)
+        else:
+            parts.append(
+                "access denied by the source; the collector does not bypass "
+                "restrictions"
+            )
         if request_id:
             parts.append("request_id={}".format(request_id))
         return ". ".join(parts)
@@ -215,7 +224,8 @@ class HHClient:
 
             if status == 404:
                 raise HHNotFoundError(
-                    "HH API returned 404 for {} (request_id={})".format(
+                    "{} returned 404 for {} (request_id={})".format(
+                        self.service_name,
                         path, self._request_id(payload)
                     )
                 )
@@ -223,8 +233,8 @@ class HHClient:
             if status == 403:
                 if self._error_types(payload) & {"captcha", "captcha_required"}:
                     raise HHCaptchaError(
-                        "HH API requested CAPTCHA for {}. The collector does not "
-                        "solve or bypass CAPTCHA.".format(path)
+                        "{} requested CAPTCHA for {}. The collector does not "
+                        "solve or bypass CAPTCHA.".format(self.service_name, path)
                     )
                 raise HHAuthError(self._auth_error_message(response, payload))
 
@@ -270,7 +280,9 @@ class HHClient:
         payload = self._safe_json(response)
         if not isinstance(payload, dict):
             raise HHApiError(
-                "HH API returned HTTP 200 with non-JSON body for {}".format(path)
+                "{} returned HTTP 200 with non-JSON body for {}".format(
+                    self.service_name, path
+                )
             )
         return payload
 
@@ -281,7 +293,9 @@ class HHClient:
         text = getattr(response, "text", None)
         if text is None:
             raise HHApiError(
-                "HH API returned HTTP 200 without a text body for {}".format(path)
+                "{} returned HTTP 200 without a text body for {}".format(
+                    self.service_name, path
+                )
             )
         return str(text)
 

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6af5604141a74d0789f7bc85",
+  "fetched_at": "2026-11-18T08:05:16+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhZjU2MDQxNDFhNzRkMDc4OWY3YmM4NQ==",
+    "cabinetId": "670e4c877ed30e05f193d2df",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-12T06:44:17.309Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "670e4d52d9be890bcd93fabd",
+      "displayedName": "ТОО «Ирбис 2016»",
+      "name": "ТОО «Ирбис 2016»",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-10-16T06:22:23.167Z",
+      "cabinetId": "670e4c877ed30e05f193d2df",
+      "id": "Q29tcGFueTo2NzBlNGQ1MmQ5YmU4OTBiY2Q5M2ZhYmQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Работа с первичными документами ",
+      "ЭСФ",
+      "1С"
+    ],
+    "_id": "6af5604141a74d0789f7bc85",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3i0a8\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8lv63\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4k5n\",\"text\":\"Реализации, поступления, возвраты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ssu9\",\"text\":\"Работа с кассой, разноска Kaspi Pay;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"39ctd\",\"text\":\"ЭСФ;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9hr1u\",\"text\":\"Работа с первичной документацией, счета на оплату, акты сверок;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d64av\",\"text\":\"Ведение архива первичных документов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"46gdb\",\"text\":\"Перемещения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpes4\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nkjv\",\"text\":\"Опыт работы в 1С 8.2, 1С УТП;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"85f4i\",\"text\":\"Опыт работы в торговых компаниях будет приветствоваться;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8ah5\",\"text\":\"Ответственность, пунктуальность, доброжелательность, коммуникабельность, желание и умение работать в режиме многозадачности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"399fb\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p7ct\",\"text\":\"График работы 5/2, 07:00-16:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4643\",\"text\":\"Зарплата обсуждается по итогам собеседования с главным бухгалтером.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7al6b\",\"text\":\"Скидку 10% на продукцию компании для сотрудников.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41b4s\",\"text\":\"Дружный коллектив и лояльное руководство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjU2MDQxNDFhNzRkMDc4OWY3YmM4NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af5604141a74d0789f7bc85",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af5604141a74d0789f7bc85",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhZjU2MDQxNDFhNzRkMDc4OWY3YmM4NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "670e4d52d9be890bcd93fabd",
+    "description": " \nОбязанности:\nРеализации, поступления, возвраты;\nРабота с кассой, разноска Kaspi Pay;\nЭСФ;\nРабота с первичной документацией, счета на оплату, акты сверок;\nВедение архива первичных документов;\nПеремещения.\nТребования:\nОпыт работы в 1С 8.2, 1С УТП;\nОпыт работы в торговых компаниях будет приветствоваться;\nОтветственность, пунктуальность, доброжелательность, коммуникабельность, желание и умение работать в режиме многозадачности.\nУсловия:\nГрафик работы 5/2, 07:00-16:00;\nЗарплата обсуждается по итогам собеседования с главным бухгалтером.\nСкидку 10% на продукцию компании для сотрудников.\nДружный коллектив и лояльное руководство.",
+    "createdAt": "2026-11-12T06:44:17.299Z",
+    "stats": {
+      "views": 23,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": " \nОбязанности:\nРеализации, поступления, возвраты;\nРабота с кассой, разноска Kaspi Pay;\nЭСФ;\nРабота с первичной документацией, счета на оплату, акты сверок;\nВедение архива первичных документов;\nПеремещения.\nТребования:\nОпыт работы в 1С 8.2, 1С УТП;\nОпыт работы в торговых компаниях будет приветствоваться;\nОтветственность, пунктуальность, доброжелательность, коммуникабельность, желание и умение работать в режиме многозадачности.\nУсловия:\nГрафик работы 5/2, 07:00-16:00;\nЗарплата обсуждается по итогам собеседования с главным бухгалтером.\nСкидку 10% на продукцию компании для сотрудников.\nДружный коллектив и лояльное руководство.",
+    "datePosted": "2026-11-12",
+    "validThrough": "2026-12-12T06:44:17+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «Ирбис 2016»",
+      "sameAs": "https://rabota.kz/company/670e4d52d9be890bcd93fabd"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

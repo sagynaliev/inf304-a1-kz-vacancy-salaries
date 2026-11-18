@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%9F%D0%B5%D0%BA%D0%B0%D1%80%D1%8C-%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%82%D0%B5%D1%80/6af1496c13e0c31ac1a2a8a6",
+  "fetched_at": "2026-11-18T08:05:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZjE0OTZjMTNlMGMzMWFjMWEyYThhNg==",
+    "cabinetId": "6af14672fb4b0e17d955c324",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-09T04:17:48.365Z",
+    "position": "Пекарь-кондитер",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6af1487afb4b0e17d955c62b",
+      "displayedName": "Gingerbox",
+      "name": "Хен Е.В",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-11-09T04:58:16.417Z",
+      "cabinetId": "6af14672fb4b0e17d955c324",
+      "id": "Q29tcGFueTo2YWYxNDg3YWZiNGIwZTE3ZDk1NWM2MmI=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Аккуратность и мобильность",
+      "Умение работать с тестом",
+      "Ответственности и честность"
+    ],
+    "_id": "6af1496c13e0c31ac1a2a8a6",
+    "jobVisibility": "published",
+    "descriptionRaw": "Караганда. Требуется пекарь на формовое печенье. Женщина 22-50 лет. \nМожно без опыта работы, обучение с нуля. Главное любовь работы с текстом, освоение нового, аккуратность, чистоплотность и мобильность.\nГрафик работы с 9 до 18.00, 5/2\nЗп 200000тг/месяц. + Премии и бонусы\nЗп на испытательный срок 150000тг",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjE0OTZjMTNlMGMzMWFjMWEyYThhNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af1496c13e0c31ac1a2a8a6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af1496c13e0c31ac1a2a8a6",
+          "position": "Пекарь-кондитер",
+          "id": "Sm9iOjZhZjE0OTZjMTNlMGMzMWFjMWEyYThhNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6af1487afb4b0e17d955c62b",
+    "description": "Караганда. Требуется пекарь на формовое печенье. Женщина 22-50 лет. \nМожно без опыта работы, обучение с нуля. Главное любовь работы с текстом, освоение нового, аккуратность, чистоплотность и мобильность.\nГрафик работы с 9 до 18.00, 5/2\nЗп 200000тг/месяц. + Премии и бонусы\nЗп на испытательный срок 150000тг",
+    "createdAt": "2026-11-09T04:17:48.364Z",
+    "stats": {
+      "views": 19,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Пекарь-кондитер",
+    "description": "Караганда. Требуется пекарь на формовое печенье. Женщина 22-50 лет. \nМожно без опыта работы, обучение с нуля. Главное любовь работы с текстом, освоение нового, аккуратность, чистоплотность и мобильность.\nГрафик работы с 9 до 18.00, 5/2\nЗп 200000тг/месяц. + Премии и бонусы\nЗп на испытательный срок 150000тг",
+    "datePosted": "2026-11-09",
+    "validThrough": "2026-12-09T04:17:48+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Gingerbox",
+      "sameAs": "https://rabota.kz/company/6af1487afb4b0e17d955c62b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

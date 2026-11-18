@@ -1,0 +1,102 @@
+{
+  "total": 50,
+  "unique_ids": 50,
+  "with_salary": 45,
+  "without_salary": 5,
+  "with_description": 50,
+  "without_description": 0,
+  "with_description_snippet": 0,
+  "without_description_snippet": 50,
+  "with_education": 7,
+  "with_english_mentioned": 2,
+  "with_english_not_mentioned": 0,
+  "education_counts": {
+    "специальное / профильное": 1,
+    "среднее специальное / послесреднее": 1,
+    "высшее": 2,
+    "не требуется": 3
+  },
+  "english_level_counts": {
+    "свободный": 1
+  },
+  "city_count": 12,
+  "top_cities": [
+    {
+      "city": "Алматы",
+      "count": 23
+    },
+    {
+      "city": "Астана",
+      "count": 9
+    },
+    {
+      "city": "Павлодар",
+      "count": 5
+    },
+    {
+      "city": "Караганда",
+      "count": 3
+    },
+    {
+      "city": "Усть-Каменогорск",
+      "count": 2
+    },
+    {
+      "city": "Шымкент",
+      "count": 2
+    },
+    {
+      "city": "Актобе",
+      "count": 1
+    },
+    {
+      "city": "Уральск",
+      "count": 1
+    },
+    {
+      "city": "Атырау",
+      "count": 1
+    },
+    {
+      "city": "Кокшетау",
+      "count": 1
+    }
+  ],
+  "currencies": {
+    "KZT": 44,
+    "USD": 1
+  },
+  "experience_counts": {
+    "От 3 до 6 лет": 12,
+    "От 1 до 3 лет": 14,
+    "Не имеет значения": 20,
+    "Нет опыта": 3,
+    "Более 6 лет": 1
+  },
+  "salary_gross_counts": {
+    "unknown": 50
+  },
+  "source_counts": {
+    "rabota_kz_sitemap": 50
+  },
+  "data_source_counts": {
+    "rabota_kz": 50
+  },
+  "target": 50,
+  "target_reached": true,
+  "collected_this_run": 50,
+  "error_count": 0,
+  "errors": [],
+  "started_at": "2026-11-18T08:04:18+00:00",
+  "finished_at": "2026-11-18T08:06:09+00:00",
+  "source": "rabota_kz",
+  "sitemap_url": "https://rabota.kz/sitemap/job.xml",
+  "area": "KZ",
+  "queries": [
+    "rabota_kz_sitemap"
+  ],
+  "per_page": null,
+  "max_pages": null,
+  "sitemap_candidates": 7459,
+  "skipped_inactive": 0
+}

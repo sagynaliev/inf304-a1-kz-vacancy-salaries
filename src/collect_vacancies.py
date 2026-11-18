@@ -21,6 +21,7 @@ from hh_api import (
     fetch_application_token,
 )
 from hh_rss import RSS_BASE_URL, collect_rss_vacancies
+from rabota_kz import RABOTA_BASE_URL, collect_rabota_kz
 from storage import (
     build_stats,
     ensure_data_dirs,
@@ -137,6 +138,11 @@ def extract_vacancy(
         "created_at": _clean_text(vacancy.get("created_at")),
         "description": _clean_text(vacancy.get("description")),
         "description_snippet": None,
+        "education_level": None,
+        "education_evidence": None,
+        "english_mentioned": None,
+        "english_level": None,
+        "english_evidence": None,
         "url": _clean_text(vacancy.get("alternate_url"))
         or _clean_text(vacancy.get("url")),
         "source_query": source_query,
@@ -467,16 +473,17 @@ def build_logging(level: str) -> None:
 def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
-            "Collect Kazakhstan vacancy data from the official HeadHunter API."
+            "Collect Kazakhstan vacancy data from HeadHunter API/RSS or rabota.kz."
         )
     )
     parser.add_argument(
         "--source",
-        choices=["api", "rss"],
+        choices=["api", "rss", "rabota_kz"],
         default="api",
         help=(
             "api = official HeadHunter API (requires a token); "
-            "rss = official hh.kz RSS fallback for a pilot without a token"
+            "rss = official hh.kz RSS fallback; "
+            "rabota_kz = public rabota.kz sitemap and vacancy pages"
         ),
     )
     parser.add_argument(
@@ -539,8 +546,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if not user_agent:
         user_agent = DEFAULT_USER_AGENT
         LOGGER.warning(
-            "HH_USER_AGENT is not set. HeadHunter expects an application name "
-            "and a contact email in the User-Agent header."
+            "HH_USER_AGENT is not set. Set an application name and a contact "
+            "email in the User-Agent header."
         )
 
     client: Optional[HHClient] = None
@@ -558,6 +565,21 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 area=args.area,
                 per_page=args.per_page,
                 max_pages=args.max_pages,
+                data_dir=args.data_dir,
+            )
+        elif args.source == "rabota_kz":
+            LOGGER.info(
+                "Using the public rabota.kz sitemap and vacancy pages; "
+                "full descriptions are available, rows are marked source=rabota_kz."
+            )
+            client = HHClient(
+                user_agent=user_agent,
+                base_url=RABOTA_BASE_URL,
+                service_name="rabota.kz",
+            )
+            stats = collect_rabota_kz(
+                client=client,
+                limit=args.limit,
                 data_dir=args.data_dir,
             )
         else:
@@ -594,14 +616,18 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         LOGGER.error("CAPTCHA required: %s", exc)
         return 2
     except HHAuthError as exc:
-        LOGGER.error("Authorization failed: %s", exc)
-        LOGGER.error(
-            "Set HH_ACCESS_TOKEN or HH_CLIENT_ID/HH_CLIENT_SECRET. "
-            "See README.md, section 'Доступ к API'."
-        )
+        LOGGER.error("Access denied: %s", exc)
+        if args.source == "api":
+            LOGGER.error(
+                "Set HH_ACCESS_TOKEN or HH_CLIENT_ID/HH_CLIENT_SECRET. "
+                "See README.md, section 'API HeadHunter'."
+            )
         return 2
     except HHNetworkError as exc:
         LOGGER.error("Network or server error: %s", exc)
+        return 3
+    except HHApiError as exc:
+        LOGGER.error("Source error: %s", exc)
         return 3
     except KeyboardInterrupt:
         LOGGER.warning("Collection interrupted. Collected data is saved.")

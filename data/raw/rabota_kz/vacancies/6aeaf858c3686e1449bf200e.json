@@ -1,0 +1,109 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%20%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D0%BA/6aeaf858c3686e1449bf200e",
+  "fetched_at": "2026-11-18T08:05:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZWFmODU4YzM2ODZlMTQ0OWJmMjAwZQ==",
+    "cabinetId": "6aeac325595dc510417748c9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-06T05:31:25.373Z",
+    "position": "Инженер-проектировщик (энергетик)",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aeac4b8595dc51041774ada",
+      "displayedName": "Павлодарэнергопроект",
+      "name": "Павлодарэнергопроект",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-04T07:26:08.194Z",
+      "cabinetId": "6aeac325595dc510417748c9",
+      "id": "Q29tcGFueTo2YWVhYzRiODU5NWRjNTEwNDE3NzRhZGE=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "project"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Ответственность",
+      "Умение работать самостоятельно и в команде"
+    ],
+    "_id": "6aeaf858c3686e1449bf200e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bicmk\",\"text\":\" Разрабатывает проектную и рабочую документацию для систем электроснабжения, освещения, теплоснабжения или смежных энергетических объектов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6e1au\",\"text\":\" Разработка чертежей, схем и планов для объектов промышленного назначения \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5gvpb\",\"text\":\" Изучение технического задания, сбор исходных данных, технических условий (ТУ) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ad1r\",\"text\":\" Режим работы 5/2, с 8 до 17 часов, с перерывом на обед с 13 до 14 часов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZWFmODU4YzM2ODZlMTQ0OWJmMjAwZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aeaf858c3686e1449bf200e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aeaf858c3686e1449bf200e",
+          "position": "Инженер-проектировщик (энергетик)",
+          "id": "Sm9iOjZhZWFmODU4YzM2ODZlMTQ0OWJmMjAwZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aeac4b8595dc51041774ada",
+    "description": " Разрабатывает проектную и рабочую документацию для систем электроснабжения, освещения, теплоснабжения или смежных энергетических объектов \n Разработка чертежей, схем и планов для объектов промышленного назначения \n Изучение технического задания, сбор исходных данных, технических условий (ТУ) \n Режим работы 5/2, с 8 до 17 часов, с перерывом на обед с 13 до 14 часов",
+    "createdAt": "2026-11-04T09:18:16.173Z",
+    "stats": {
+      "views": 54,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер-проектировщик (энергетик)",
+    "description": " Разрабатывает проектную и рабочую документацию для систем электроснабжения, освещения, теплоснабжения или смежных энергетических объектов \n Разработка чертежей, схем и планов для объектов промышленного назначения \n Изучение технического задания, сбор исходных данных, технических условий (ТУ) \n Режим работы 5/2, с 8 до 17 часов, с перерывом на обед с 13 до 14 часов",
+    "datePosted": "2026-11-04",
+    "validThrough": "2026-12-04T09:18:16+00:00",
+    "employmentType": [
+      "full",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Павлодарэнергопроект",
+      "sameAs": "https://rabota.kz/company/6aeac4b8595dc51041774ada"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

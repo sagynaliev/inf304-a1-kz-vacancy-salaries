@@ -31,6 +31,11 @@ CSV_FIELDS = [
     "created_at",
     "description",
     "description_snippet",
+    "education_level",
+    "education_evidence",
+    "english_mentioned",
+    "english_level",
+    "english_evidence",
     "url",
     "source_query",
     "collected_at",
@@ -147,6 +152,16 @@ def _safe_vacancy_filename(vacancy_id: str) -> str:
     return cleaned or "unknown"
 
 
+def save_raw_text_file(path: Path, text: str) -> Path:
+    _atomic_write_text(Path(path), text)
+    return Path(path)
+
+
+def save_raw_json_file(path: Path, payload: Any) -> Path:
+    _atomic_write_json(Path(path), payload)
+    return Path(path)
+
+
 def save_raw_search(
     search_dir: Path, query_index: int, page: int, payload: Dict[str, Any]
 ) -> Path:
@@ -243,9 +258,14 @@ def build_stats(
     sources = Counter()
     data_sources = Counter()
     gross_values = Counter()
+    education_counts = Counter()
+    english_level_counts = Counter()
     with_salary = 0
     with_description = 0
     with_description_snippet = 0
+    with_education = 0
+    english_mentioned = 0
+    english_not_mentioned = 0
 
     for row in rows:
         city = str(row.get("city") or "").strip()
@@ -268,7 +288,8 @@ def build_stats(
         if data_source:
             data_sources[data_source] += 1
 
-        gross = str(row.get("salary_gross") or "").strip().lower()
+        gross_value = row.get("salary_gross")
+        gross = "" if gross_value is None else str(gross_value).strip().lower()
         if gross in {"true", "false"}:
             gross_values[gross] += 1
         else:
@@ -283,6 +304,22 @@ def build_stats(
         if _has_text(row.get("description_snippet")):
             with_description_snippet += 1
 
+        education = str(row.get("education_level") or "").strip()
+        if education:
+            with_education += 1
+            education_counts[education] += 1
+
+        english_value = row.get("english_mentioned")
+        english = "" if english_value is None else str(english_value).strip().lower()
+        if english == "true":
+            english_mentioned += 1
+        elif english == "false":
+            english_not_mentioned += 1
+
+        english_level = str(row.get("english_level") or "").strip()
+        if english_level:
+            english_level_counts[english_level] += 1
+
     stats: Dict[str, Any] = {
         "total": len(rows),
         "unique_ids": len(ids),
@@ -292,6 +329,11 @@ def build_stats(
         "without_description": len(rows) - with_description,
         "with_description_snippet": with_description_snippet,
         "without_description_snippet": len(rows) - with_description_snippet,
+        "with_education": with_education,
+        "with_english_mentioned": english_mentioned,
+        "with_english_not_mentioned": english_not_mentioned,
+        "education_counts": dict(education_counts),
+        "english_level_counts": dict(english_level_counts),
         "city_count": len(cities),
         "top_cities": [
             {"city": city, "count": count}

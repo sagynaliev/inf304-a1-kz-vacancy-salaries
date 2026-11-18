@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9F%D0%BB%D0%B8%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA/6afcbe798090090d95f2e481",
+  "fetched_at": "2026-11-18T08:04:33+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZmNiZTc5ODA5MDA5MGQ5NWYyZTQ4MQ==",
+    "cabinetId": "6afcbadd0e9d310111e2df4f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-17T21:51:10.757Z",
+    "position": "Плиточник",
+    "status": "changed",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6afcbc422ac9d014e527b2d4",
+      "displayedName": "Canadian company",
+      "name": "Canadian Company",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6afcbadd0e9d310111e2df4f",
+      "id": "Q29tcGFueTo2YWZjYmM0MjJhYzlkMDE0ZTUyN2IyZDQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6afcbe798090090d95f2e481",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"b56p\",\"text\":\"JOB OPPORTUNITIES IN CANADA \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fid6\",\"text\":\"Canadian companies are currently looking for skilled and experienced workers: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5ftj\",\"text\":\"window installers, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2eskt\",\"text\":\"tile installers, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"670fk\",\"text\":\"farm labours. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fbal\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aubg3\",\"text\":\"We welcome qualified candidates from different professional backgrounds who are interested in employment opportunities in Canada.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egqh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fveb5\",\"text\":\"Interested in working in Canada?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"calah\",\"text\":\"Contact us directly via WhatsApp +1-604-537-6132 for more information about available positions and application requirements.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bs93a\",\"text\":\"Languages: English & Russian\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aftr5\",\"text\":\"Contact: Larysa Leytsus \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4u6f6\",\"text\":\"Licensed Canadian Immigration Consultant\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2egpl\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZmNiZTc5ODA5MDA5MGQ5NWYyZTQ4MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6afcbe798090090d95f2e481",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6afcbe798090090d95f2e481",
+          "position": "Плиточник",
+          "id": "Sm9iOjZhZmNiZTc5ODA5MDA5MGQ5NWYyZTQ4MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6afcbc422ac9d014e527b2d4",
+    "description": "JOB OPPORTUNITIES IN CANADA \nCanadian companies are currently looking for skilled and experienced workers: \nwindow installers, \ntile installers, \nfarm labours. \n\nWe welcome qualified candidates from different professional backgrounds who are interested in employment opportunities in Canada.\n\nInterested in working in Canada?\nContact us directly via WhatsApp +1-604-537-6132 for more information about available positions and application requirements.\nLanguages: English & Russian\nContact: Larysa Leytsus \nLicensed Canadian Immigration Consultant\n",
+    "createdAt": "2026-11-17T20:52:09.806Z",
+    "stats": {
+      "views": 13,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Плиточник",
+    "description": "JOB OPPORTUNITIES IN CANADA \nCanadian companies are currently looking for skilled and experienced workers: \nwindow installers, \ntile installers, \nfarm labours. \n\nWe welcome qualified candidates from different professional backgrounds who are interested in employment opportunities in Canada.\n\nInterested in working in Canada?\nContact us directly via WhatsApp +1-604-537-6132 for more information about available positions and application requirements.\nLanguages: English & Russian\nContact: Larysa Leytsus \nLicensed Canadian Immigration Consultant\n",
+    "datePosted": "2026-11-17",
+    "validThrough": "2026-12-17T20:52:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Canadian company",
+      "sameAs": "https://rabota.kz/company/6afcbc422ac9d014e527b2d4"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

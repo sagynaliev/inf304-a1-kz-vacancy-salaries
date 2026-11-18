@@ -256,3 +256,36 @@ def test_build_stats_handles_reloaded_string_values():
     assert stats["source_counts"] == {"python": 1}
     assert stats["salary_gross_counts"]["false"] == 1
     assert stats["salary_gross_counts"]["unknown"] == 1
+
+
+def test_build_stats_counts_boolean_false_values_in_memory():
+    rows = [
+        {
+            "vacancy_id": "1",
+            "salary_from": 100000,
+            "salary_to": "",
+            "salary_gross": False,
+            "english_mentioned": False,
+            "description": "text",
+            "education_level": "высшее",
+            "city": "Алматы",
+        },
+        {
+            "vacancy_id": "2",
+            "salary_from": 200000,
+            "salary_to": "",
+            "salary_gross": True,
+            "english_mentioned": True,
+            "description": "text",
+            "education_level": "среднее",
+            "city": "Астана",
+        },
+    ]
+
+    stats = build_stats(rows, 2, [], "start", "finish", 2)
+
+    assert stats["salary_gross_counts"]["false"] == 1
+    assert stats["salary_gross_counts"]["true"] == 1
+    assert stats["with_english_mentioned"] == 1
+    assert stats["with_english_not_mentioned"] == 1
+    assert stats["with_education"] == 2

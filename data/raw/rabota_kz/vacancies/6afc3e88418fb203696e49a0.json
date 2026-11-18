@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80/6afc3e88418fb203696e49a0",
+  "fetched_at": "2026-11-18T08:04:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZmMzZTg4NDE4ZmIyMDM2OTZlNDlhMA==",
+    "cabinetId": "6afc3c5ef114c614556d15cd",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-17T11:46:16.067Z",
+    "position": "Кассир",
+    "status": "new",
+    "salary": {
+      "from": 220000,
+      "to": 220000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6afc3cf79a409b0011bd80bc",
+      "displayedName": "Product-Mix",
+      "name": "Product-Mix",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6afc3c5ef114c614556d15cd",
+      "id": "Q29tcGFueTo2YWZjM2NmNzlhNDA5YjAwMTFiZDgwYmM=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Ответственность",
+      "Внимательность",
+      "Дружелюбие к покупателям"
+    ],
+    "_id": "6afc3e88418fb203696e49a0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1pleb\",\"text\":\" В супермаркет продовольственных/непродовольственных товаров требуется кассир. Опыт работы в 1с обязателен. График работы 2/2. Обязанности: обслуживание покупателей, обеспечивать выставленность товара на кассовой зоне. Резюме отправлять на ватсапп 8 705 524 61 30 или на эл. адрес central.supermarket@mail.ru \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZmMzZTg4NDE4ZmIyMDM2OTZlNDlhMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6afc3e88418fb203696e49a0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6afc3e88418fb203696e49a0",
+          "position": "Кассир",
+          "id": "Sm9iOjZhZmMzZTg4NDE4ZmIyMDM2OTZlNDlhMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6afc3cf79a409b0011bd80bc",
+    "description": " В супермаркет продовольственных/непродовольственных товаров требуется кассир. Опыт работы в 1с обязателен. График работы 2/2. Обязанности: обслуживание покупателей, обеспечивать выставленность товара на кассовой зоне. Резюме отправлять на ватсапп 8 705 524 61 30 или на эл. адрес central.supermarket@mail.ru ",
+    "createdAt": "2026-11-17T11:46:16.065Z",
+    "stats": {
+      "views": 6,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир",
+    "description": " В супермаркет продовольственных/непродовольственных товаров требуется кассир. Опыт работы в 1с обязателен. График работы 2/2. Обязанности: обслуживание покупателей, обеспечивать выставленность товара на кассовой зоне. Резюме отправлять на ватсапп 8 705 524 61 30 или на эл. адрес central.supermarket@mail.ru ",
+    "datePosted": "2026-11-17",
+    "validThrough": "2026-12-17T11:46:16+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Product-Mix",
+      "sameAs": "https://rabota.kz/company/6afc3cf79a409b0011bd80bc"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

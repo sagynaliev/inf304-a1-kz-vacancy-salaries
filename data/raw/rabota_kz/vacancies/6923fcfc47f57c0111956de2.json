@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6923fcfc47f57c0111956de2",
+  "fetched_at": "2026-11-18T08:04:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5MjNmY2ZjNDdmNTdjMDExMTk1NmRlMg==",
+    "cabinetId": "67514ee80be3ae08f19e44da",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-18T07:11:00.758Z",
+    "position": "Бухгалтер",
+    "status": "changed",
+    "salary": {
+      "from": 300000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "675150986cd7b905a91922ef",
+      "displayedName": "ТОО \"ТОП ПРОДУКТ\"",
+      "name": "\"ТОП ПРОДУКТ\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-12-05T11:23:59.815Z",
+      "cabinetId": "67514ee80be3ae08f19e44da",
+      "id": "Q29tcGFueTo2NzUxNTA5ODZjZDdiOTA1YTkxOTIyZWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Аккуратность",
+      "Исполнительность",
+      "Знание  1С 8.2 | 8.3 и УТП "
+    ],
+    "_id": "6923fcfc47f57c0111956de2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"all4r\",\"text\":\"Выполняемые обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4q2cf\",\"text\":\" ИМПОРТ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mipr\",\"text\":\"БАНК\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqgh2\",\"text\":\"ПОСТАВЩИКИ \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ie5v\",\"text\":\"КАССА\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3uq48\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3dapd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gebe\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a5jm5\",\"text\":\"· Специальное бухгалтерское образование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gs01\",\"text\":\"· Работа в 1С 8.2-8.3 реализация, УТП \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"374u2\",\"text\":\"· Желателен опыт работы в торговле в сфере FMCG\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g5j2\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cijl8\",\"text\":\"· Официальное трудоустройство по ТК Р. К\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eduko\",\"text\":\"· График работы 5/2, с 8:00 до 17:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0n15\",\"text\":\"· 1 раз в месяц в субботу рабочий день (предоставляется отгул)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5MjNmY2ZjNDdmNTdjMDExMTk1NmRlMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6923fcfc47f57c0111956de2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6923fcfc47f57c0111956de2",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5MjNmY2ZjNDdmNTdjMDExMTk1NmRlMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "675150986cd7b905a91922ef",
+    "description": "Выполняемые обязанности: \n ИМПОРТ\nБАНК\nПОСТАВЩИКИ \nКАССА\n\n\nТребования:\n· Специальное бухгалтерское образование\n· Работа в 1С 8.2-8.3 реализация, УТП \n· Желателен опыт работы в торговле в сфере FMCG\nУсловия:\n· Официальное трудоустройство по ТК Р. К\n· График работы 5/2, с 8:00 до 17:00\n· 1 раз в месяц в субботу рабочий день (предоставляется отгул)",
+    "createdAt": "2025-11-24T06:36:44.817Z",
+    "stats": {
+      "views": 274,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Выполняемые обязанности: \n ИМПОРТ\nБАНК\nПОСТАВЩИКИ \nКАССА\n\n\nТребования:\n· Специальное бухгалтерское образование\n· Работа в 1С 8.2-8.3 реализация, УТП \n· Желателен опыт работы в торговле в сфере FMCG\nУсловия:\n· Официальное трудоустройство по ТК Р. К\n· График работы 5/2, с 8:00 до 17:00\n· 1 раз в месяц в субботу рабочий день (предоставляется отгул)",
+    "datePosted": "2025-11-24",
+    "validThrough": "2025-12-24T06:36:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ТОП ПРОДУКТ\"",
+      "sameAs": "https://rabota.kz/company/675150986cd7b905a91922ef"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

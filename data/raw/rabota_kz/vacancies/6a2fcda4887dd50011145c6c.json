@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%B1%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a2fcda4887dd50011145c6c",
+  "fetched_at": "2026-11-18T08:04:29+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMmZjZGE0ODg3ZGQ1MDAxMTE0NWM2Yw==",
+    "cabinetId": "67514ee80be3ae08f19e44da",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-18T07:12:23.793Z",
+    "position": "Главный бухгалтер",
+    "status": "changed",
+    "salary": {
+      "from": 500000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "675150986cd7b905a91922ef",
+      "displayedName": "ТОО \"ТОП ПРОДУКТ\"",
+      "name": "\"ТОП ПРОДУКТ\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-12-05T11:23:59.815Z",
+      "cabinetId": "67514ee80be3ae08f19e44da",
+      "id": "Q29tcGFueTo2NzUxNTA5ODZjZDdiOTA1YTkxOTIyZWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание бухучета 8,3 и утп ",
+      "Управление отделом бухгалтерии",
+      "Порядочность "
+    ],
+    "_id": "6a2fcda4887dd50011145c6c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2tno0\",\"text\":\"Наша компания занимается дистрибьюцией продуктов питания из России (импорт) и на сегодня у нас открылась вакансия главного бухгалтера\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8eq4r\",\"text\":\"Основные обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9skr\",\"text\":\"Ведение и контроль бухгалтерского учета ( в подчинении 2 бухгалтера ), обеспечение полного и своевременного учета всех операций в т. ч начисление ЗП, удержание налогов, сдача всех видов отчетностей;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8q20j\",\"text\":\"Уверенный пользователь 1С 8.2, 1С 8.3, утп, ИС ЭСФ, СОНО, Кабинет налогоплательщика;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35nb5\",\"text\":\"Сдача налоговой отчетности, контроль и взаимодействие с налоговыми проверяющими органами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmZjZGE0ODg3ZGQ1MDAxMTE0NWM2Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2fcda4887dd50011145c6c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2fcda4887dd50011145c6c",
+          "position": "Главный бухгалтер",
+          "id": "Sm9iOjZhMmZjZGE0ODg3ZGQ1MDAxMTE0NWM2Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "675150986cd7b905a91922ef",
+    "description": "Наша компания занимается дистрибьюцией продуктов питания из России (импорт) и на сегодня у нас открылась вакансия главного бухгалтера\nОсновные обязанности:\nВедение и контроль бухгалтерского учета ( в подчинении 2 бухгалтера ), обеспечение полного и своевременного учета всех операций в т. ч начисление ЗП, удержание налогов, сдача всех видов отчетностей;\nУверенный пользователь 1С 8.2, 1С 8.3, утп, ИС ЭСФ, СОНО, Кабинет налогоплательщика;\nСдача налоговой отчетности, контроль и взаимодействие с налоговыми проверяющими органами;",
+    "createdAt": "2026-06-15T10:02:12.854Z",
+    "stats": {
+      "views": 65,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Главный бухгалтер",
+    "description": "Наша компания занимается дистрибьюцией продуктов питания из России (импорт) и на сегодня у нас открылась вакансия главного бухгалтера\nОсновные обязанности:\nВедение и контроль бухгалтерского учета ( в подчинении 2 бухгалтера ), обеспечение полного и своевременного учета всех операций в т. ч начисление ЗП, удержание налогов, сдача всех видов отчетностей;\nУверенный пользователь 1С 8.2, 1С 8.3, утп, ИС ЭСФ, СОНО, Кабинет налогоплательщика;\nСдача налоговой отчетности, контроль и взаимодействие с налоговыми проверяющими органами;",
+    "datePosted": "2026-06-15",
+    "validThrough": "2026-07-15T10:02:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ТОП ПРОДУКТ\"",
+      "sameAs": "https://rabota.kz/company/675150986cd7b905a91922ef"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}
