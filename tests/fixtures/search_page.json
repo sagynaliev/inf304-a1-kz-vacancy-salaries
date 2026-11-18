@@ -1,0 +1,51 @@
+{
+  "found": 2,
+  "pages": 1,
+  "per_page": 100,
+  "page": 0,
+  "items": [
+    {
+      "id": "139601482",
+      "name": "Senior Data Scientist",
+      "area": {
+        "id": "160",
+        "name": "Алматы"
+      },
+      "salary": {
+        "from": 900000,
+        "to": 1300000,
+        "currency": "KZT",
+        "gross": true
+      },
+      "experience": {
+        "id": "between3And6",
+        "name": "От 3 до 6 лет"
+      },
+      "employer": {
+        "id": "123",
+        "name": "Тестовая компания"
+      },
+      "published_at": "2026-11-18T09:00:00+0300",
+      "alternate_url": "https://hh.kz/vacancy/139601482"
+    },
+    {
+      "id": "139601160",
+      "name": "Middle Data Analyst",
+      "area": {
+        "id": "159",
+        "name": "Астана"
+      },
+      "salary": null,
+      "experience": {
+        "id": "between1And3",
+        "name": "От 1 до 3 лет"
+      },
+      "employer": {
+        "id": "456",
+        "name": "Другая компания"
+      },
+      "published_at": "2026-11-18T08:00:00+0300",
+      "alternate_url": "https://hh.kz/vacancy/139601160"
+    }
+  ]
+}
