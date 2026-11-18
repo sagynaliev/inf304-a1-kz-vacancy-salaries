@@ -1,8 +1,8 @@
 {
   "source": "hh_rss",
   "area": 40,
-  "per_page": 100,
-  "max_pages": 20,
+  "per_page": 20,
+  "max_pages": 1,
   "search_field": "name",
   "order_by": "publication_time",
   "queries": [

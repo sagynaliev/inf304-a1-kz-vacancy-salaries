@@ -103,7 +103,8 @@
     "преподаватель английского",
     "HR"
   ],
-  "per_page": 100,
-  "max_pages": 20,
+  "per_page": 20,
+  "max_pages": 1,
+  "items_per_query": 20,
   "rss_url": "https://hh.kz/search/vacancy/rss"
 }

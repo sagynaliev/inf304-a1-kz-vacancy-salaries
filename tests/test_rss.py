@@ -242,6 +242,8 @@ def test_rss_saves_raw_xml_and_metadata(tmp_path):
     assert meta["source"] == "hh_rss"
     assert meta["area"] == 40
     assert meta["queries"] == ["python"]
+    assert meta["per_page"] == 20
+    assert meta["max_pages"] == 1
 
 
 def test_rss_resume_skips_existing_ids(tmp_path):

@@ -262,13 +262,19 @@ def collect_rss_vacancies(
         "source": "hh_rss",
         "area": area,
         "queries": query_list,
-        "per_page": per_page,
-        "max_pages": max_pages,
+        "per_page": RSS_ITEMS_PER_QUERY,
+        "max_pages": 1,
+        "items_per_query": RSS_ITEMS_PER_QUERY,
         "rss_url": RSS_BASE_URL + RSS_PATH,
     }
 
     save_queries_meta(
-        paths["rss"], query_list, area, per_page, max_pages, source="hh_rss"
+        paths["rss"],
+        query_list,
+        area,
+        RSS_ITEMS_PER_QUERY,
+        1,
+        source="hh_rss",
     )
 
     logger.info(
