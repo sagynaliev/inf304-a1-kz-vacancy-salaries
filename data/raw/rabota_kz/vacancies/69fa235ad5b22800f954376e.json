@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Office%20Manager/69fa235ad5b22800f954376e",
+  "fetched_at": "2026-11-21T12:01:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjY5ZmEyMzVhZDViMjI4MDBmOTU0Mzc2ZQ==",
+    "cabinetId": "69f60f7e1e6f4000114917aa",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-05T17:05:30.977Z",
+    "position": "Office Manager",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69fa21343b65050011f1898c",
+      "displayedName": null,
+      "name": "TSIH New Energy Corporation",
+      "orgType": 27,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69f60f7e1e6f4000114917aa",
+      "id": "Q29tcGFueTo2OWZhMjEzNDNiNjUwNTAwMTFmMTg5OGM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Strong organizations skills",
+      "Professional manner ",
+      "Multi-Task-Talented"
+    ],
+    "_id": "69fa235ad5b22800f954376e",
+    "jobVisibility": "published",
+    "descriptionRaw": "Office Manager\nLocation: Nurly Tau Business Center, Almaty, Kazakhstan\nAl-Farabi Ave 19, Block 1B, Office 604\nEmployment Type: Full-time, immediate start\n\nAbout the Role\n\nWe are looking for a highly organized and professional Office Manager to join our team in Almaty immediately. This role is based in a dynamic international environment and requires someone who can ensure the smooth day-to-day running of the office while supporting the team with confidence and professionalism.\n\nWhat We Offer\n\nA dynamic international working environment.\n\nVery friendly and supportive colleagues.\n\nA competitive salary.\n\nLong-term career перспективa and stability.\n\nKey Responsibilities\n\nOversee the daily administrative operations of the office.\n\nEnsure the office is well organized, efficient, and professional at all times.\n\nCoordinate internal communication and support smooth collaboration across teams.\n\nManage office supplies, correspondence, and general office administration.\n\nSupport meetings, scheduling, travel arrangements, and other organizational tasks.\n\nHandle multiple tasks simultaneously while maintaining accuracy and attention to detail.\n\nAct as a reliable point of contact for employees, visitors, and external partners.\n\nMaintain a high standard of professionalism in all interactions and office-related matters.\n\nYour Profile\n\nExcellent command of the English language, both spoken and written.\n\nStrong organizational skills and excellent attention to detail.\n\nHighly team-oriented with a positive and cooperative attitude.\n\nAble to multitask effectively in a busy environment.\n\nOutstanding professional presence and communication skills.\n\nReliable, proactive, and able to work independently when needed.\n\nPrevious experience in office administration, office management, or a similar role is an advantage.\n\nWhy Join Us\n\nThis is a great opportunity for someone who wants to grow within an international company that values professionalism, teamwork, and long-term commitment. You will become part of a positive workplace where your contribution will be recognized and appreciated.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZmEyMzVhZDViMjI4MDBmOTU0Mzc2ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69fa235ad5b22800f954376e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69fa235ad5b22800f954376e",
+          "position": "Office Manager",
+          "id": "Sm9iOjY5ZmEyMzVhZDViMjI4MDBmOTU0Mzc2ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69fa21343b65050011f1898c",
+    "description": "Office Manager\nLocation: Nurly Tau Business Center, Almaty, Kazakhstan\nAl-Farabi Ave 19, Block 1B, Office 604\nEmployment Type: Full-time, immediate start\n\nAbout the Role\n\nWe are looking for a highly organized and professional Office Manager to join our team in Almaty immediately. This role is based in a dynamic international environment and requires someone who can ensure the smooth day-to-day running of the office while supporting the team with confidence and professionalism.\n\nWhat We Offer\n\nA dynamic international working environment.\n\nVery friendly and supportive colleagues.\n\nA competitive salary.\n\nLong-term career перспективa and stability.\n\nKey Responsibilities\n\nOversee the daily administrative operations of the office.\n\nEnsure the office is well organized, efficient, and professional at all times.\n\nCoordinate internal communication and support smooth collaboration across teams.\n\nManage office supplies, correspondence, and general office administration.\n\nSupport meetings, scheduling, travel arrangements, and other organizational tasks.\n\nHandle multiple tasks simultaneously while maintaining accuracy and attention to detail.\n\nAct as a reliable point of contact for employees, visitors, and external partners.\n\nMaintain a high standard of professionalism in all interactions and office-related matters.\n\nYour Profile\n\nExcellent command of the English language, both spoken and written.\n\nStrong organizational skills and excellent attention to detail.\n\nHighly team-oriented with a positive and cooperative attitude.\n\nAble to multitask effectively in a busy environment.\n\nOutstanding professional presence and communication skills.\n\nReliable, proactive, and able to work independently when needed.\n\nPrevious experience in office administration, office management, or a similar role is an advantage.\n\nWhy Join Us\n\nThis is a great opportunity for someone who wants to grow within an international company that values professionalism, teamwork, and long-term commitment. You will become part of a positive workplace where your contribution will be recognized and appreciated.",
+    "createdAt": "2026-05-05T17:05:30.976Z",
+    "stats": {
+      "views": 83,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Office Manager",
+    "description": "Office Manager\nLocation: Nurly Tau Business Center, Almaty, Kazakhstan\nAl-Farabi Ave 19, Block 1B, Office 604\nEmployment Type: Full-time, immediate start\n\nAbout the Role\n\nWe are looking for a highly organized and professional Office Manager to join our team in Almaty immediately. This role is based in a dynamic international environment and requires someone who can ensure the smooth day-to-day running of the office while supporting the team with confidence and professionalism.\n\nWhat We Offer\n\nA dynamic international working environment.\n\nVery friendly and supportive colleagues.\n\nA competitive salary.\n\nLong-term career перспективa and stability.\n\nKey Responsibilities\n\nOversee the daily administrative operations of the office.\n\nEnsure the office is well organized, efficient, and professional at all times.\n\nCoordinate internal communication and support smooth collaboration across teams.\n\nManage office supplies, correspondence, and general office administration.\n\nSupport meetings, scheduling, travel arrangements, and other organizational tasks.\n\nHandle multiple tasks simultaneously while maintaining accuracy and attention to detail.\n\nAct as a reliable point of contact for employees, visitors, and external partners.\n\nMaintain a high standard of professionalism in all interactions and office-related matters.\n\nYour Profile\n\nExcellent command of the English language, both spoken and written.\n\nStrong organizational skills and excellent attention to detail.\n\nHighly team-oriented with a positive and cooperative attitude.\n\nAble to multitask effectively in a busy environment.\n\nOutstanding professional presence and communication skills.\n\nReliable, proactive, and able to work independently when needed.\n\nPrevious experience in office administration, office management, or a similar role is an advantage.\n\nWhy Join Us\n\nThis is a great opportunity for someone who wants to grow within an international company that values professionalism, teamwork, and long-term commitment. You will become part of a positive workplace where your contribution will be recognized and appreciated.",
+    "datePosted": "2026-05-05",
+    "validThrough": "2026-06-05T17:05:30+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TSIH New Energy Corporation",
+      "sameAs": "https://rabota.kz/company/69fa21343b65050011f1898c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

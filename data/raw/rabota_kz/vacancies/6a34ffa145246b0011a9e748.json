@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D0%BB%D0%B4%D1%8B%D0%BA%D0%BE%D1%80%D0%B3%D0%B0%D0%BD/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a34ffa145246b0011a9e748",
+  "fetched_at": "2026-11-21T11:56:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMzRmZmExNDUyNDZiMDAxMWE5ZTc0OA==",
+    "cabinetId": "6a34fbda672e5f0011a64903",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-19T08:36:49.475Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a34fcb45c088c008165f907",
+      "displayedName": "ТОО «BARS TECHNOLODGIES»",
+      "name": "«BARS TECHNOLODGIES»",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-19T12:33:35.116Z",
+      "cabinetId": "6a34fbda672e5f0011a64903",
+      "id": "Q29tcGFueTo2YTM0ZmNiNDVjMDg4YzAwODE2NWY5MDc=",
+      "location": {
+        "name": "Талдыкорган"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Талдыкорган"
+    },
+    "skills": [
+      "Знание ПДД",
+      "Опыт вождения на грузовых машинах класса N3",
+      "Правила эксплуатации грузовых машин"
+    ],
+    "_id": "6a34ffa145246b0011a9e748",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7ogbe\",\"text\":\"Требуются водители с правами категории B, C, BE, CE и опытом вождения на грузовых автомобилях класса N3 от 1 года. Стабильная заработная плата, дружный коллектив!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2mjdf\",\"text\":\"От вас требуется:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b579p\",\"text\":\"- желание работать, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fn8iu\",\"text\":\"- знание ПДД,\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7qlc\",\"text\":\"- знание правил эксплуатации грузового автомобиля.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzRmZmExNDUyNDZiMDAxMWE5ZTc0OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a34ffa145246b0011a9e748",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a34ffa145246b0011a9e748",
+          "position": "Водитель",
+          "id": "Sm9iOjZhMzRmZmExNDUyNDZiMDAxMWE5ZTc0OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a34fcb45c088c008165f907",
+    "description": "Требуются водители с правами категории B, C, BE, CE и опытом вождения на грузовых автомобилях класса N3 от 1 года. Стабильная заработная плата, дружный коллектив!\nОт вас требуется:\n- желание работать, \n- знание ПДД,\n- знание правил эксплуатации грузового автомобиля.",
+    "createdAt": "2026-06-19T08:36:49.473Z",
+    "stats": {
+      "views": 106,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Требуются водители с правами категории B, C, BE, CE и опытом вождения на грузовых автомобилях класса N3 от 1 года. Стабильная заработная плата, дружный коллектив!\nОт вас требуется:\n- желание работать, \n- знание ПДД,\n- знание правил эксплуатации грузового автомобиля.",
+    "datePosted": "2026-06-19",
+    "validThrough": "2026-07-19T08:36:49+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «BARS TECHNOLODGIES»",
+      "sameAs": "https://rabota.kz/company/6a34fcb45c088c008165f907"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Талдыкорган"
+      }
+    }
+  }
+}

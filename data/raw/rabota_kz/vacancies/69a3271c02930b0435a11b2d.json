@@ -1,0 +1,109 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D0%B0/69a3271c02930b0435a11b2d",
+  "fetched_at": "2026-11-21T12:07:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YTMyNzFjMDI5MzBiMDQzNWExMWIyZA==",
+    "cabinetId": "69a325702c7bdc0825e169ac",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-28T17:34:20.284Z",
+    "position": "Администратор магазина",
+    "status": "approved",
+    "salary": {
+      "from": 390000,
+      "to": 540000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a325f73363ed005d7d64c0",
+      "displayedName": "Элеком",
+      "name": "Элеком",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-02T16:34:09.629Z",
+      "cabinetId": "69a325702c7bdc0825e169ac",
+      "id": "Q29tcGFueTo2OWEzMjVmNzMzNjNlZDAwNWQ3ZDY0YzA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "freelance"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Уверенное использование пк",
+      "Грамотная речь"
+    ],
+    "_id": "69a3271c02930b0435a11b2d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"am3n4\",\"text\":\"Ищем менеджера по работе с ключевыми клиентами в олх удаленно\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3c49a\",\"text\":\"Обязательно предоставим всё нужное для комфортной работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"18ac7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47a0m\",\"text\":\"Оплата ежедневная\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"686um\",\"text\":\"Для работы достаточно телефона\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"669q3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5n33o\",\"text\":\"Возможно без опыта работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"covfb\",\"text\":\"Рассматриваем всех. Ожидайте ответа.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTMyNzFjMDI5MzBiMDQzNWExMWIyZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a3271c02930b0435a11b2d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a3271c02930b0435a11b2d",
+          "position": "Администратор магазина",
+          "id": "Sm9iOjY5YTMyNzFjMDI5MzBiMDQzNWExMWIyZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a325f73363ed005d7d64c0",
+    "description": "Ищем менеджера по работе с ключевыми клиентами в олх удаленно\nОбязательно предоставим всё нужное для комфортной работы\n\nОплата ежедневная\nДля работы достаточно телефона\n\nВозможно без опыта работы.\nРассматриваем всех. Ожидайте ответа.",
+    "createdAt": "2026-02-28T17:34:20.281Z",
+    "stats": {
+      "views": 642,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор магазина",
+    "description": "Ищем менеджера по работе с ключевыми клиентами в олх удаленно\nОбязательно предоставим всё нужное для комфортной работы\n\nОплата ежедневная\nДля работы достаточно телефона\n\nВозможно без опыта работы.\nРассматриваем всех. Ожидайте ответа.",
+    "datePosted": "2026-02-28",
+    "validThrough": "2026-03-28T17:34:20+00:00",
+    "employmentType": [
+      "remote",
+      "freelance"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Элеком",
+      "sameAs": "https://rabota.kz/company/69a325f73363ed005d7d64c0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 540000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

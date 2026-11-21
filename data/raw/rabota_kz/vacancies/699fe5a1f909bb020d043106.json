@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BE%D1%82%20%D0%B8%20%D1%82%D0%B1/699fe5a1f909bb020d043106",
+  "fetched_at": "2026-11-21T12:07:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5OWZlNWExZjkwOWJiMDIwZDA0MzEwNg==",
+    "cabinetId": "699fd8c7a80415023dd6c818",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-26T07:38:25.843Z",
+    "position": "Инженер по от и тб",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699fdfc788629e0231d8449b",
+      "displayedName": null,
+      "name": "\"Vincor kz\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-26T12:58:31.217Z",
+      "cabinetId": "699fd8c7a80415023dd6c818",
+      "id": "Q29tcGFueTo2OTlmZGZjNzg4NjI5ZTAyMzFkODQ0OWI=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Контроль соблюдения персоналом требований ОТ",
+      "Проведение инструктажей сотрудников компании",
+      "Разработка необходимых документов по ОТ, ПБ"
+    ],
+    "_id": "699fe5a1f909bb020d043106",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3binl\",\"text\":\"Основные обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"48rsa\",\"text\":\"· Организация системы охраны труда на объекте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"abeji\",\"text\":\"· Контроль соблюдения требований ОТ, ПБ и промышленной безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5omv5\",\"text\":\"· Проведение вводного и первичного инструктажей\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6g89\",\"text\":\"· Ведение журналов инструктажей\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvn5h\",\"text\":\"· Подготовка приказов о допуске работников к работам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8hl3h\",\"text\":\"· Контроль наличия удостоверений, разрядов, медосмотров и допусков\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2sir\",\"text\":\"· Организация обучения по охране труда и промышленной безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ao3gv\",\"text\":\"· Контроль обучения по работам на высоте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bms8\",\"text\":\"· Разработка и согласование ППР в части требований ОТ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62oje\",\"text\":\"· Взаимодействие со службой охраны труда Заказчика\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qneg\",\"text\":\"· Подготовка отчетности и документации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52jmb\",\"text\":\"· Контроль обеспечения работников СИЗ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cv12n\",\"text\":\"· Участие в расследовании несчастных случаев\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlut2\",\"text\":\"· Подготовка предприятия к аудитам и проверкам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3btpk\",\"text\":\"Требования к кандидату:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbl6s\",\"text\":\"· Образование:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ghol\",\"text\":\"· Высшее техническое или средне-специальное образование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdor7\",\"text\":\"· Дополнительное обучение по охране труда (обязательно)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahpnt\",\"text\":\"· Обязательные документы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f37qk\",\"text\":\"· Удостоверение / сертификат по охране труда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3j8hr\",\"text\":\"· Протокол проверки знаний по ОТ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tpq3\",\"text\":\"· Обучение по промышленной безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m9if\",\"text\":\"· Желательно — удостоверение по работам на высоте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bql9d\",\"text\":\"· Желательно — обучение по пожарной безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"28kd2\",\"text\":\"Опыт:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4a9hd\",\"text\":\"· Опыт работы от 3 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"sman\",\"text\":\"· Желательно — опыт работы на промышленных объектах\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"89cuc\",\"text\":\"· Желательно — опыт взаимодействия с крупными предприятиями (ERG, Казахмыс, Kazzinc и др.)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj1bn\",\"text\":\"· Опыт прохождения аудитов по промышленной безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dnej5\",\"text\":\"· Знания законодательства:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8042v\",\"text\":\"· Трудовой кодекс РК\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"723r8\",\"text\":\"· Закон РК «О гражданской защите»\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6j77r\",\"text\":\"· Нормативные акты по охране труда и промышленной безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15u1o\",\"text\":\"· Порядок расследования несчастных случаев\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9c840\",\"text\":\"· Требования по допуску подрядчиков на промышленные объекты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5b3pg\",\"text\":\"Личные качества:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"44he\",\"text\":\"· Ответственность и принципиальность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6lgh2\",\"text\":\"· Умение работать с производственным персоналом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ds9k\",\"text\":\"· Способность организовать дисциплину на объекте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ej0mc\",\"text\":\"· Внимательность к документам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ek37o\",\"text\":\"· Готовность работать в условиях промышленной площадки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tu24\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cp4vc\",\"text\":\"· Официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff1vo\",\"text\":\"· Работа на промышленном объекте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5aia\",\"text\":\"· Полная занятость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbcvk\",\"text\":\"· Заработная плата обсуждается по итогам собеседования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hlu3\",\"text\":\"· Участие в долгосрочных проектах компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2s5t\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OWZlNWExZjkwOWJiMDIwZDA0MzEwNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699fe5a1f909bb020d043106",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699fe5a1f909bb020d043106",
+          "position": "Инженер по от и тб",
+          "id": "Sm9iOjY5OWZlNWExZjkwOWJiMDIwZDA0MzEwNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699fdfc788629e0231d8449b",
+    "description": "Основные обязанности:\n· Организация системы охраны труда на объекте\n· Контроль соблюдения требований ОТ, ПБ и промышленной безопасности\n· Проведение вводного и первичного инструктажей\n· Ведение журналов инструктажей\n· Подготовка приказов о допуске работников к работам\n· Контроль наличия удостоверений, разрядов, медосмотров и допусков\n· Организация обучения по охране труда и промышленной безопасности\n· Контроль обучения по работам на высоте\n· Разработка и согласование ППР в части требований ОТ\n· Взаимодействие со службой охраны труда Заказчика\n· Подготовка отчетности и документации\n· Контроль обеспечения работников СИЗ\n· Участие в расследовании несчастных случаев\n· Подготовка предприятия к аудитам и проверкам\nТребования к кандидату:\n· Образование:\n· Высшее техническое или средне-специальное образование\n· Дополнительное обучение по охране труда (обязательно)\n· Обязательные документы:\n· Удостоверение / сертификат по охране труда\n· Протокол проверки знаний по ОТ\n· Обучение по промышленной безопасности\n· Желательно — удостоверение по работам на высоте\n· Желательно — обучение по пожарной безопасности\nОпыт:\n· Опыт работы от 3 лет\n· Желательно — опыт работы на промышленных объектах\n· Желательно — опыт взаимодействия с крупными предприятиями (ERG, Казахмыс, Kazzinc и др.)\n· Опыт прохождения аудитов по промышленной безопасности\n· Знания законодательства:\n· Трудовой кодекс РК\n· Закон РК «О гражданской защите»\n· Нормативные акты по охране труда и промышленной безопасности\n· Порядок расследования несчастных случаев\n· Требования по допуску подрядчиков на промышленные объекты\nЛичные качества:\n· Ответственность и принципиальность\n· Умение работать с производственным персоналом\n· Способность организовать дисциплину на объекте\n· Внимательность к документам\n· Готовность работать в условиях промышленной площадки\nУсловия работы:\n· Официальное трудоустройство\n· Работа на промышленном объекте\n· Полная занятость\n· Заработная плата обсуждается по итогам собеседования\n· Участие в долгосрочных проектах компании\n",
+    "createdAt": "2026-02-26T06:18:09.466Z",
+    "stats": {
+      "views": 188,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер по от и тб",
+    "description": "Основные обязанности:\n· Организация системы охраны труда на объекте\n· Контроль соблюдения требований ОТ, ПБ и промышленной безопасности\n· Проведение вводного и первичного инструктажей\n· Ведение журналов инструктажей\n· Подготовка приказов о допуске работников к работам\n· Контроль наличия удостоверений, разрядов, медосмотров и допусков\n· Организация обучения по охране труда и промышленной безопасности\n· Контроль обучения по работам на высоте\n· Разработка и согласование ППР в части требований ОТ\n· Взаимодействие со службой охраны труда Заказчика\n· Подготовка отчетности и документации\n· Контроль обеспечения работников СИЗ\n· Участие в расследовании несчастных случаев\n· Подготовка предприятия к аудитам и проверкам\nТребования к кандидату:\n· Образование:\n· Высшее техническое или средне-специальное образование\n· Дополнительное обучение по охране труда (обязательно)\n· Обязательные документы:\n· Удостоверение / сертификат по охране труда\n· Протокол проверки знаний по ОТ\n· Обучение по промышленной безопасности\n· Желательно — удостоверение по работам на высоте\n· Желательно — обучение по пожарной безопасности\nОпыт:\n· Опыт работы от 3 лет\n· Желательно — опыт работы на промышленных объектах\n· Желательно — опыт взаимодействия с крупными предприятиями (ERG, Казахмыс, Kazzinc и др.)\n· Опыт прохождения аудитов по промышленной безопасности\n· Знания законодательства:\n· Трудовой кодекс РК\n· Закон РК «О гражданской защите»\n· Нормативные акты по охране труда и промышленной безопасности\n· Порядок расследования несчастных случаев\n· Требования по допуску подрядчиков на промышленные объекты\nЛичные качества:\n· Ответственность и принципиальность\n· Умение работать с производственным персоналом\n· Способность организовать дисциплину на объекте\n· Внимательность к документам\n· Готовность работать в условиях промышленной площадки\nУсловия работы:\n· Официальное трудоустройство\n· Работа на промышленном объекте\n· Полная занятость\n· Заработная плата обсуждается по итогам собеседования\n· Участие в долгосрочных проектах компании\n",
+    "datePosted": "2026-02-26",
+    "validThrough": "2026-03-26T06:18:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "\"Vincor kz\"",
+      "sameAs": "https://rabota.kz/company/699fdfc788629e0231d8449b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

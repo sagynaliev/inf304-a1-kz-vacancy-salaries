@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C%20%D0%BF%D0%BE%20%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83/6a8d51033ef474005d2b38ab",
+  "fetched_at": "2026-11-21T11:49:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOGQ1MTAzM2VmNDc0MDA1ZDJiMzhhYg==",
+    "cabinetId": "6a8980a41476380045ec54bf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-25T08:23:31.524Z",
+    "position": "Слесарь по металлу",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8984e5cb275d00ed9060aa",
+      "displayedName": "Stal PRO",
+      "name": "Сталь Про Прогресс",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-24T09:56:05.350Z",
+      "cabinetId": "6a8980a41476380045ec54bf",
+      "id": "Q29tcGFueTo2YTg5ODRlNWNiMjc1ZDAwZWQ5MDYwYWE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт работы с металлом"
+    ],
+    "_id": "6a8d51033ef474005d2b38ab",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2dr9j\",\"text\":\"Собственное производство в с. Жармухамбет Ельтайский сельский округ. Современное оборудование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f3o24\",\"text\":\"Требуются взрослые люди с серьезными намерениями работать, учиться, расти профессионально.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGQ1MTAzM2VmNDc0MDA1ZDJiMzhhYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8d51033ef474005d2b38ab",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8d51033ef474005d2b38ab",
+          "position": "Слесарь по металлу",
+          "id": "Sm9iOjZhOGQ1MTAzM2VmNDc0MDA1ZDJiMzhhYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8984e5cb275d00ed9060aa",
+    "description": "Собственное производство в с. Жармухамбет Ельтайский сельский округ. Современное оборудование\nТребуются взрослые люди с серьезными намерениями работать, учиться, расти профессионально.",
+    "createdAt": "2026-08-25T08:23:31.522Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь по металлу",
+    "description": "Собственное производство в с. Жармухамбет Ельтайский сельский округ. Современное оборудование\nТребуются взрослые люди с серьезными намерениями работать, учиться, расти профессионально.",
+    "datePosted": "2026-08-25",
+    "validThrough": "2026-09-25T08:23:31+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Stal PRO",
+      "sameAs": "https://rabota.kz/company/6a8984e5cb275d00ed9060aa"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

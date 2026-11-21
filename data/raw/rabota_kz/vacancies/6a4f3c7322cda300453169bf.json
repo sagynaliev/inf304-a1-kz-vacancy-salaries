@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA%20%D1%81%D0%BB%D0%B0%D0%B1%D0%BE%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D0%92%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%2C%20%D0%A1%D0%9A%D0%A3%D0%94%2C%20%D0%9E%D0%9F%D0%A1/6a4f3c7322cda300453169bf",
+  "fetched_at": "2026-11-21T11:54:33+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNGYzYzczMjJjZGEzMDA0NTMxNjliZg==",
+    "cabinetId": "6a4f3a7b8246bd0141966641",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-09T06:15:15.842Z",
+    "position": "Монтажник слаботочных систем (Видеонаблюдение, СКУД, ОПС)",
+    "status": "approved",
+    "salary": {
+      "from": 325000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a4f3b7bc5e00300a5ace292",
+      "displayedName": "VIZAR",
+      "name": "VIZAR",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a4f3a7b8246bd0141966641",
+      "id": "Q29tcGFueTo2YTRmM2I3YmM1ZTAwMzAwYTVhY2UyOTI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Пусконаладка систем видеонаблюдения и СКУД",
+      "Базовые знаниями сетевых технологий",
+      "Опыт монтажа охранно-пожарной сигнализации"
+    ],
+    "_id": "6a4f3c7322cda300453169bf",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cjg5s\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ten9\",\"text\":\"Компания VIZAR приглашает в команду опытного монтажника слаботочных систем. Если вы умеете качественно выполнять монтаж, цените стабильную работу и хотите работать в надежной компании без простоев - будем рады познакомиться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"anthf\",\"text\":\"Что мы предлагаем\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4u4f\",\"text\":\"Официальное трудоустройство по ТК РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8jii\",\"text\":\"График работы: понедельник-пятница, с 09:00 до 18:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":15,\"length\":37,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bg0b6\",\"text\":\"Работа на объектах по Усть-Каменогорску и Восточно-Казахстанской области;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsdmj\",\"text\":\"Полная загрузка объектами без сезонных простоев;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpnu\",\"text\":\"Своевременная выплата заработной платы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dojp4\",\"text\":\"Предоставление спецодежды и необходимого инструмента;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9qjs4\",\"text\":\"Работа в дружной команде профессионалов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d71e\",\"text\":\"Чем предстоит заниматься\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"78qa1\",\"text\":\"Монтаж, подключение и пусконаладка слаботочных систем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"admdr\",\"text\":\"систем видеонаблюдения;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ac2ve\",\"text\":\"систем контроля и управления доступом (СКУД);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cpbo\",\"text\":\"охранно-пожарной сигнализации (ОПС);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ef2b\",\"text\":\"других слаботочных систем.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dg4r5\",\"text\":\"В обязанности также входит:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kmt1\",\"text\":\"прокладка кабельных трасс;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ab91\",\"text\":\"установка и подключение оборудования;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pif0\",\"text\":\"настройка оборудования;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuke1\",\"text\":\"проведение пусконаладочных работ;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aiim6\",\"text\":\"сдача выполненных работ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atllh\",\"text\":\"Наши ожидания\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cu169\",\"text\":\"Мы ищем специалиста, который:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e638v\",\"text\":\"имеет опыт монтажа и пусконаладки систем видеонаблюдения и СКУД;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bk913\",\"text\":\"умеет работать с ручным и электроинструментом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8eqai\",\"text\":\"обладает базовыми знаниями сетевых технологий;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5i1jn\",\"text\":\"имеет базовые знания электроники;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"asrn7\",\"text\":\"ответственно относится к работе, аккуратен и внимателен к деталям;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"915ts\",\"text\":\"умеет работать самостоятельно и в команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ee6vp\",\"text\":\"Будет преимуществом:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"47t9o\",\"text\":\"опыт монтажа охранно-пожарной сигнализации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekap0\",\"text\":\"опыт настройки сетевого оборудования и IP-видеонаблюдения. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bcpt5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNGYzYzczMjJjZGEzMDA0NTMxNjliZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4f3c7322cda300453169bf",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4f3c7322cda300453169bf",
+          "position": "Монтажник слаботочных систем (Видеонаблюдение, СКУД, ОПС)",
+          "id": "Sm9iOjZhNGYzYzczMjJjZGEzMDA0NTMxNjliZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a4f3b7bc5e00300a5ace292",
+    "description": " \nКомпания VIZAR приглашает в команду опытного монтажника слаботочных систем. Если вы умеете качественно выполнять монтаж, цените стабильную работу и хотите работать в надежной компании без простоев - будем рады познакомиться.\nЧто мы предлагаем\nОфициальное трудоустройство по ТК РК;\nГрафик работы: понедельник-пятница, с 09:00 до 18:00;\nРабота на объектах по Усть-Каменогорску и Восточно-Казахстанской области;\nПолная загрузка объектами без сезонных простоев;\nСвоевременная выплата заработной платы;\nПредоставление спецодежды и необходимого инструмента;\nРабота в дружной команде профессионалов.\nЧем предстоит заниматься\nМонтаж, подключение и пусконаладка слаботочных систем:\nсистем видеонаблюдения;\nсистем контроля и управления доступом (СКУД);\nохранно-пожарной сигнализации (ОПС);\nдругих слаботочных систем.\nВ обязанности также входит:\nпрокладка кабельных трасс;\nустановка и подключение оборудования;\nнастройка оборудования;\nпроведение пусконаладочных работ;\nсдача выполненных работ.\nНаши ожидания\nМы ищем специалиста, который:\nимеет опыт монтажа и пусконаладки систем видеонаблюдения и СКУД;\nумеет работать с ручным и электроинструментом;\nобладает базовыми знаниями сетевых технологий;\nимеет базовые знания электроники;\nответственно относится к работе, аккуратен и внимателен к деталям;\nумеет работать самостоятельно и в команде.\nБудет преимуществом:\nопыт монтажа охранно-пожарной сигнализации;\nопыт настройки сетевого оборудования и IP-видеонаблюдения. \n",
+    "createdAt": "2026-07-09T06:15:15.825Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Монтажник слаботочных систем (Видеонаблюдение, СКУД, ОПС)",
+    "description": " \nКомпания VIZAR приглашает в команду опытного монтажника слаботочных систем. Если вы умеете качественно выполнять монтаж, цените стабильную работу и хотите работать в надежной компании без простоев - будем рады познакомиться.\nЧто мы предлагаем\nОфициальное трудоустройство по ТК РК;\nГрафик работы: понедельник-пятница, с 09:00 до 18:00;\nРабота на объектах по Усть-Каменогорску и Восточно-Казахстанской области;\nПолная загрузка объектами без сезонных простоев;\nСвоевременная выплата заработной платы;\nПредоставление спецодежды и необходимого инструмента;\nРабота в дружной команде профессионалов.\nЧем предстоит заниматься\nМонтаж, подключение и пусконаладка слаботочных систем:\nсистем видеонаблюдения;\nсистем контроля и управления доступом (СКУД);\nохранно-пожарной сигнализации (ОПС);\nдругих слаботочных систем.\nВ обязанности также входит:\nпрокладка кабельных трасс;\nустановка и подключение оборудования;\nнастройка оборудования;\nпроведение пусконаладочных работ;\nсдача выполненных работ.\nНаши ожидания\nМы ищем специалиста, который:\nимеет опыт монтажа и пусконаладки систем видеонаблюдения и СКУД;\nумеет работать с ручным и электроинструментом;\nобладает базовыми знаниями сетевых технологий;\nимеет базовые знания электроники;\nответственно относится к работе, аккуратен и внимателен к деталям;\nумеет работать самостоятельно и в команде.\nБудет преимуществом:\nопыт монтажа охранно-пожарной сигнализации;\nопыт настройки сетевого оборудования и IP-видеонаблюдения. \n",
+    "datePosted": "2026-07-09",
+    "validThrough": "2026-08-09T06:15:15+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "VIZAR",
+      "sameAs": "https://rabota.kz/company/6a4f3b7bc5e00300a5ace292"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D1%87%D0%B0%D1%82%D0%B0%20%D0%A3%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE/6a2c2b3cdd405a00123674b2",
+  "fetched_at": "2026-11-21T11:57:23+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMmMyYjNjZGQ0MDVhMDAxMjM2NzRiMg==",
+    "cabinetId": "6a2198c08c9cc10011986e94",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-12T15:52:28.037Z",
+    "position": "Администратор чата (Удаленно)",
+    "status": "approved",
+    "salary": {
+      "from": 950,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2199a6129c080021859f58",
+      "displayedName": "ТОО \"FIRST MOTOR GROUP\"",
+      "name": "Шамгонов Нурлан",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-05T09:16:32.655Z",
+      "cabinetId": "6a2198c08c9cc10011986e94",
+      "id": "Q29tcGFueTo2YTIxOTlhNjEyOWMwODAwMjE4NTlmNTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грамотная письменная речь",
+      "Консультирование клиентов в чатах",
+      "Деловая переписка и этикет"
+    ],
+    "_id": "6a2c2b3cdd405a00123674b2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9drd3\",\"text\":\"ТОО «FIRST MOTOR GROUP» — казахстанская компания, работающая в сфере оптовой торговли автомобилями и легкими автотранспортными средствами для B2B-партнеров.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5thcj\",\"text\":\"Это вакансия, с которой удобно начинать, поскольку здесь: конкретные задачи, понятный результат и никаких требований к предыдущему опыту.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"euncd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ek710\",\"text\":\"Условия, которые мы создали:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7egl9\",\"text\":\"Полностью удаленный формат — работайте удобно;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5gsdk\",\"text\":\"Заработная плата от 950$;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":20,\"length\":4,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8b94j\",\"text\":\"Четкие задачи и понятная обратная связь от команды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ud33\",\"text\":\"Пространство для собственных идей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c09d1\",\"text\":\"Инструменты и процессы объясним. Нужно только желание научиться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":64,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"auqkm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"auhm\",\"text\":\"Что важно для этой роли:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvh10\",\"text\":\"Грамотная письменная речь (умейте четко формулировать мысли);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33rg2\",\"text\":\"Базовое понимание того, как работает онлайн-коммуникация с клиентами и партнерами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fa24\",\"text\":\"Готовность разбираться в новых инструментах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"93p6r\",\"text\":\"Внимательность к деталям — в оптовой торговле автомобилями важна точность в данных, условиях и документах.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1isf5\",\"text\":\"Присылать длинное резюме не нужно — достаточно короткого отклика, чтобы мы могли связаться с вами и начать сотрудничество.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":122,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmMyYjNjZGQ0MDVhMDAxMjM2NzRiMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2c2b3cdd405a00123674b2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2c2b3cdd405a00123674b2",
+          "position": "Администратор чата (Удаленно)",
+          "id": "Sm9iOjZhMmMyYjNjZGQ0MDVhMDAxMjM2NzRiMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2199a6129c080021859f58",
+    "description": "ТОО «FIRST MOTOR GROUP» — казахстанская компания, работающая в сфере оптовой торговли автомобилями и легкими автотранспортными средствами для B2B-партнеров.\nЭто вакансия, с которой удобно начинать, поскольку здесь: конкретные задачи, понятный результат и никаких требований к предыдущему опыту.\n\nУсловия, которые мы создали:\nПолностью удаленный формат — работайте удобно;\nЗаработная плата от 950$;\nЧеткие задачи и понятная обратная связь от команды;\nПространство для собственных идей.\nИнструменты и процессы объясним. Нужно только желание научиться.\n\nЧто важно для этой роли:\nГрамотная письменная речь (умейте четко формулировать мысли);\nБазовое понимание того, как работает онлайн-коммуникация с клиентами и партнерами;\nГотовность разбираться в новых инструментах;\nВнимательность к деталям — в оптовой торговле автомобилями важна точность в данных, условиях и документах.\nПрисылать длинное резюме не нужно — достаточно короткого отклика, чтобы мы могли связаться с вами и начать сотрудничество.",
+    "createdAt": "2026-06-12T15:52:28.029Z",
+    "stats": {
+      "views": 1264,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор чата (Удаленно)",
+    "description": "ТОО «FIRST MOTOR GROUP» — казахстанская компания, работающая в сфере оптовой торговли автомобилями и легкими автотранспортными средствами для B2B-партнеров.\nЭто вакансия, с которой удобно начинать, поскольку здесь: конкретные задачи, понятный результат и никаких требований к предыдущему опыту.\n\nУсловия, которые мы создали:\nПолностью удаленный формат — работайте удобно;\nЗаработная плата от 950$;\nЧеткие задачи и понятная обратная связь от команды;\nПространство для собственных идей.\nИнструменты и процессы объясним. Нужно только желание научиться.\n\nЧто важно для этой роли:\nГрамотная письменная речь (умейте четко формулировать мысли);\nБазовое понимание того, как работает онлайн-коммуникация с клиентами и партнерами;\nГотовность разбираться в новых инструментах;\nВнимательность к деталям — в оптовой торговле автомобилями важна точность в данных, условиях и документах.\nПрисылать длинное резюме не нужно — достаточно короткого отклика, чтобы мы могли связаться с вами и начать сотрудничество.",
+    "datePosted": "2026-06-12",
+    "validThrough": "2026-07-12T15:52:28+00:00",
+    "employmentType": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"FIRST MOTOR GROUP\"",
+      "sameAs": "https://rabota.kz/company/6a2199a6129c080021859f58"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 950
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/695b72f373bf060039343d3f",
+  "fetched_at": "2026-11-21T12:13:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NWI3MmYzNzNiZjA2MDAzOTM0M2QzZg==",
+    "cabinetId": "695a82db92d976008df570a8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-05T08:15:02.319Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "695b717521291f0135bd0208",
+      "displayedName": "De Labo ",
+      "name": "Предприниматель",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-01-05T11:31:02.145Z",
+      "cabinetId": "695a82db92d976008df570a8",
+      "id": "Q29tcGFueTo2OTViNzE3NTIxMjkxZjAxMzViZDAyMDg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Активные продажи и работа с клиентами ",
+      "Высокая обучаемость и развитие навыков",
+      "Ведение клиентской базы и планов продаж"
+    ],
+    "_id": "695b72f373bf060039343d3f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5tb47\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a5jgg\",\"text\":\"Вакансия: Менеджер по продажам\\n Компания: Парфюмерный дом DE LABO\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"},{\"offset\":32,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d9atg\",\"text\":\"DE LABO — современный парфюмерный дом, работающий на рынке более 5 лет и активно развивающийся в онлайн-направлении. Компания быстро растёт и расширяет команду.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nmsc\",\"text\":\"Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32vk1\",\"text\":\"Консультирование клиентов и продажи\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cebar\",\"text\":\"Презентация парфюмерной продукции\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"elh2s\",\"text\":\"Работа с входящими заявками\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"alpnf\",\"text\":\"Ведение клиентской базы\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pd0e\",\"text\":\"Выполнение планов продаж\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1ipq\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5q4dn\",\"text\":\"Опыт в продажах приветствуется\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"goet\",\"text\":\"Высокая обучаемость\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1v3bc\",\"text\":\"Грамотная речь\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"460bm\",\"text\":\"Ориентация на результат\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7omb0\",\"text\":\"Ответственность\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8oltb\",\"text\":\"Условия:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7ddg\",\"text\":\"Обучение продукту и продажам\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bqes\",\"text\":\"Оклад + бонусы от продаж\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9k5h6\",\"text\":\"Возможность карьерного роста\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5s2i5\",\"text\":\"Работа в быстрорастущей компании\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bneso\",\"text\":\"Дружная команда\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NWI3MmYzNzNiZjA2MDAzOTM0M2QzZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "695b72f373bf060039343d3f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "695b72f373bf060039343d3f",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5NWI3MmYzNzNiZjA2MDAzOTM0M2QzZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "695b717521291f0135bd0208",
+    "description": " \nВакансия: Менеджер по продажам\n Компания: Парфюмерный дом DE LABO\nDE LABO — современный парфюмерный дом, работающий на рынке более 5 лет и активно развивающийся в онлайн-направлении. Компания быстро растёт и расширяет команду.\nОбязанности:\nКонсультирование клиентов и продажи\n \nПрезентация парфюмерной продукции\n \nРабота с входящими заявками\n \nВедение клиентской базы\n \nВыполнение планов продаж\n \nТребования:\nОпыт в продажах приветствуется\n \nВысокая обучаемость\n \nГрамотная речь\n \nОриентация на результат\n \nОтветственность\n \nУсловия:\nОбучение продукту и продажам\n \nОклад + бонусы от продаж\n \nВозможность карьерного роста\n \nРабота в быстрорастущей компании\n \nДружная команда",
+    "createdAt": "2026-01-05T08:14:43.350Z",
+    "stats": {
+      "views": 86,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": " \nВакансия: Менеджер по продажам\n Компания: Парфюмерный дом DE LABO\nDE LABO — современный парфюмерный дом, работающий на рынке более 5 лет и активно развивающийся в онлайн-направлении. Компания быстро растёт и расширяет команду.\nОбязанности:\nКонсультирование клиентов и продажи\n \nПрезентация парфюмерной продукции\n \nРабота с входящими заявками\n \nВедение клиентской базы\n \nВыполнение планов продаж\n \nТребования:\nОпыт в продажах приветствуется\n \nВысокая обучаемость\n \nГрамотная речь\n \nОриентация на результат\n \nОтветственность\n \nУсловия:\nОбучение продукту и продажам\n \nОклад + бонусы от продаж\n \nВозможность карьерного роста\n \nРабота в быстрорастущей компании\n \nДружная команда",
+    "datePosted": "2026-01-05",
+    "validThrough": "2026-02-05T08:14:43+00:00",
+    "employmentType": [
+      "partial",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "De Labo ",
+      "sameAs": "https://rabota.kz/company/695b717521291f0135bd0208"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

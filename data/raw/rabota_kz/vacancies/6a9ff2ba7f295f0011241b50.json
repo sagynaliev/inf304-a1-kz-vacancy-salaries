@@ -1,0 +1,103 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%91%D0%B0%D1%80%D0%B8%D1%81%D1%82%D0%B0/6a9ff2ba7f295f0011241b50",
+  "fetched_at": "2026-11-21T11:47:23+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOWZmMmJhN2YyOTVmMDAxMTI0MWI1MA==",
+    "cabinetId": "6a9ff00c186f6100bd1452a9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-08T11:34:18.276Z",
+    "position": "Бариста",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9ff15173878c00758a903a",
+      "displayedName": "ИП ABAI",
+      "name": "ABAI",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-09-08T12:12:00.093Z",
+      "cabinetId": "6a9ff00c186f6100bd1452a9",
+      "id": "Q29tcGFueTo2YTlmZjE1MTczODc4YzAwNzU4YTkwM2E=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "piecework"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Хочу найти бариста компаньона"
+    ],
+    "_id": "6a9ff2ba7f295f0011241b50",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"67spv\",\"text\":\" Ищу бариста-компаньона для совместного открытия и развития кофейного бизнеса в Караганде. Нужен не наёмный сотрудник, а заинтересованный партнёр, готовый вместе развивать проект, участвовать в работе и разделять ответственность и прибыль. Желательно с опытом работы бариста и пониманием кофейного бизнеса. Подробности обсудим при личной встрече. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWZmMmJhN2YyOTVmMDAxMTI0MWI1MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9ff2ba7f295f0011241b50",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9ff2ba7f295f0011241b50",
+          "position": "Бариста",
+          "id": "Sm9iOjZhOWZmMmJhN2YyOTVmMDAxMTI0MWI1MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9ff15173878c00758a903a",
+    "description": " Ищу бариста-компаньона для совместного открытия и развития кофейного бизнеса в Караганде. Нужен не наёмный сотрудник, а заинтересованный партнёр, готовый вместе развивать проект, участвовать в работе и разделять ответственность и прибыль. Желательно с опытом работы бариста и пониманием кофейного бизнеса. Подробности обсудим при личной встрече. ",
+    "createdAt": "2026-09-08T11:34:18.274Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бариста",
+    "description": " Ищу бариста-компаньона для совместного открытия и развития кофейного бизнеса в Караганде. Нужен не наёмный сотрудник, а заинтересованный партнёр, готовый вместе развивать проект, участвовать в работе и разделять ответственность и прибыль. Желательно с опытом работы бариста и пониманием кофейного бизнеса. Подробности обсудим при личной встрече. ",
+    "datePosted": "2026-09-08",
+    "validThrough": "2026-10-08T11:34:18+00:00",
+    "employmentType": [
+      "full",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП ABAI",
+      "sameAs": "https://rabota.kz/company/6a9ff15173878c00758a903a"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

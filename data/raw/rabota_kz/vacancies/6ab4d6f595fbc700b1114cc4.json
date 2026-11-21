@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8/6ab4d6f595fbc700b1114cc4",
+  "fetched_at": "2026-11-21T11:45:14+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYjRkNmY1OTVmYmM3MDBiMTExNGNjNA==",
+    "cabinetId": "6ab4d4f5c8fa260099cf8e21",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-24T07:53:25.506Z",
+    "position": "Специалист по документации",
+    "status": "approved",
+    "salary": {
+      "from": 390000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab4d6664b38b00099775552",
+      "displayedName": "ИП \"Астана-М\"",
+      "name": "\"Астана-М\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ab4d4f5c8fa260099cf8e21",
+      "id": "Q29tcGFueTo2YWI0ZDY2NjRiMzhiMDAwOTk3NzU1NTI=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ведение технической документации",
+      "Оформление заказ-нарядов",
+      "Работа с Word, Exce"
+    ],
+    "_id": "6ab4d6f595fbc700b1114cc4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8oja2\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqonn\",\"text\":\"Оформление заказ-нарядов на ТО и ремонт автомобилей \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ri3k\",\"text\":\"Ведение технической документации \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2thu3\",\"text\":\"Знание устройства и технического обслуживания автомобилей \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7gg45\",\"text\":\"Работа с Word, Excel \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jfdt\",\"text\":\"Составление перечня работ и запасных частей \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvmk0\",\"text\":\"Анализ и сравнение цен на запасные части \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"slr6\",\"text\":\"Работа с заявками на техническое обслуживание \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bvmm\",\"text\":\"Ведение учета выполненных работ \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"17te\",\"text\":\"Работа с электронными документами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjRkNmY1OTVmYmM3MDBiMTExNGNjNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab4d6f595fbc700b1114cc4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab4d6f595fbc700b1114cc4",
+          "position": "Специалист по документации",
+          "id": "Sm9iOjZhYjRkNmY1OTVmYmM3MDBiMTExNGNjNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab4d6664b38b00099775552",
+    "description": " \nОформление заказ-нарядов на ТО и ремонт автомобилей \nВедение технической документации \nЗнание устройства и технического обслуживания автомобилей \nРабота с Word, Excel \nСоставление перечня работ и запасных частей \nАнализ и сравнение цен на запасные части \nРабота с заявками на техническое обслуживание \nВедение учета выполненных работ \nРабота с электронными документами",
+    "createdAt": "2026-09-24T07:53:25.504Z",
+    "stats": {
+      "views": 134,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по документации",
+    "description": " \nОформление заказ-нарядов на ТО и ремонт автомобилей \nВедение технической документации \nЗнание устройства и технического обслуживания автомобилей \nРабота с Word, Excel \nСоставление перечня работ и запасных частей \nАнализ и сравнение цен на запасные части \nРабота с заявками на техническое обслуживание \nВедение учета выполненных работ \nРабота с электронными документами",
+    "datePosted": "2026-09-24",
+    "validThrough": "2026-10-24T07:53:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП \"Астана-М\"",
+      "sameAs": "https://rabota.kz/company/6ab4d6664b38b00099775552"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

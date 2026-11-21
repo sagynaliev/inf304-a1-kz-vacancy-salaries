@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/69982ffaf3b00e0039484a71",
+  "fetched_at": "2026-11-21T12:07:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OTgyZmZhZjNiMDBlMDAzOTQ4NGE3MQ==",
+    "cabinetId": "6996ead37661ad0075e91003",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-20T09:57:14.496Z",
+    "position": "Инженер-проектировщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6996ed5f6b076c0045f1496e",
+      "displayedName": "ТОО Nasa Corporation ",
+      "name": "Nasa Corporation",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-19T12:28:13.821Z",
+      "cabinetId": "6996ead37661ad0075e91003",
+      "id": "Q29tcGFueTo2OTk2ZWQ1ZjZiMDc2YzAwNDVmMTQ5NmU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Опыт разработки пд/рп",
+      "Знание СНК по авто дорогам",
+      "Владение Civil 3D"
+    ],
+    "_id": "69982ffaf3b00e0039484a71",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"53hdt\",\"text\":\"Требуется инженер проектировщик авто дорог\\nОпыт работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTgyZmZhZjNiMDBlMDAzOTQ4NGE3MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69982ffaf3b00e0039484a71",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69982ffaf3b00e0039484a71",
+          "position": "Инженер-проектировщик",
+          "id": "Sm9iOjY5OTgyZmZhZjNiMDBlMDAzOTQ4NGE3MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6996ed5f6b076c0045f1496e",
+    "description": "Требуется инженер проектировщик авто дорог\nОпыт работы",
+    "createdAt": "2026-02-20T09:57:14.495Z",
+    "stats": {
+      "views": 120,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер-проектировщик",
+    "description": "Требуется инженер проектировщик авто дорог\nОпыт работы",
+    "datePosted": "2026-02-20",
+    "validThrough": "2026-03-20T09:57:14+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Nasa Corporation ",
+      "sameAs": "https://rabota.kz/company/6996ed5f6b076c0045f1496e"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

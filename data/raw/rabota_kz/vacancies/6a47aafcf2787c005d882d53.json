@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA/6a47aafcf2787c005d882d53",
+  "fetched_at": "2026-11-21T11:54:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNDdhYWZjZjI3ODdjMDA1ZDg4MmQ1Mw==",
+    "cabinetId": "6a47aa00f2787c005d882cb8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-03T12:28:44.175Z",
+    "position": "Охранник",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a47aabdeb5c5c0045cdecc9",
+      "displayedName": "ТОО «Арыстан»",
+      "name": "Арыстан",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a47aa00f2787c005d882cb8",
+      "id": "Q29tcGFueTo2YTQ3YWFiZGViNWM1YzAwNDVjZGVjYzk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a47aafcf2787c005d882d53",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f771n\",\"text\":\"Требуется охранник\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2517\",\"text\":\"В организацию требуется охранник.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t2u4\",\"text\":\"Обязанности:\\n- обеспечение безопасности объекта;\\n- контроль пропускного режима;\\n- обход территории;\\n- поддержание порядка на объекте.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"oenf\",\"text\":\"Требования:\\n- ответственность и дисциплинированность;\\n- отсутствие вредных привычек приветствуется;\\n- опыт работы желателен, но не обязателен.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bnhf\",\"text\":\"Условия:\\n- сменный график работы;\\n- своевременная выплата заработной платы;\\n- официальное трудоустройство (при необходимости).\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"21h1l\",\"text\":\"По всем вопросам обращаться по телефону.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDdhYWZjZjI3ODdjMDA1ZDg4MmQ1Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a47aafcf2787c005d882d53",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a47aafcf2787c005d882d53",
+          "position": "Охранник",
+          "id": "Sm9iOjZhNDdhYWZjZjI3ODdjMDA1ZDg4MmQ1Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a47aabdeb5c5c0045cdecc9",
+    "description": "Требуется охранник\n\nВ организацию требуется охранник.\n\nОбязанности:\n- обеспечение безопасности объекта;\n- контроль пропускного режима;\n- обход территории;\n- поддержание порядка на объекте.\n\nТребования:\n- ответственность и дисциплинированность;\n- отсутствие вредных привычек приветствуется;\n- опыт работы желателен, но не обязателен.\n\nУсловия:\n- сменный график работы;\n- своевременная выплата заработной платы;\n- официальное трудоустройство (при необходимости).\n\nПо всем вопросам обращаться по телефону.",
+    "createdAt": "2026-07-03T12:28:44.175Z",
+    "stats": {
+      "views": 156,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Охранник",
+    "description": "Требуется охранник\n\nВ организацию требуется охранник.\n\nОбязанности:\n- обеспечение безопасности объекта;\n- контроль пропускного режима;\n- обход территории;\n- поддержание порядка на объекте.\n\nТребования:\n- ответственность и дисциплинированность;\n- отсутствие вредных привычек приветствуется;\n- опыт работы желателен, но не обязателен.\n\nУсловия:\n- сменный график работы;\n- своевременная выплата заработной платы;\n- официальное трудоустройство (при необходимости).\n\nПо всем вопросам обращаться по телефону.",
+    "datePosted": "2026-07-03",
+    "validThrough": "2026-08-03T12:28:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «Арыстан»",
+      "sameAs": "https://rabota.kz/company/6a47aabdeb5c5c0045cdecc9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

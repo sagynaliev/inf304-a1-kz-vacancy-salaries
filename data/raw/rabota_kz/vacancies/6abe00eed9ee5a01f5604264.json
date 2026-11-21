@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D0%B8%20%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC/6abe00eed9ee5a01f5604264",
+  "fetched_at": "2026-11-21T11:44:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYmUwMGVlZDllZTVhMDFmNTYwNDI2NA==",
+    "cabinetId": "6abdffbfff6a0701e9ef0843",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-01T06:42:54.559Z",
+    "position": "Менеджер по планированию и поставкам",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abe0070d0cc1701e928dbd7",
+      "displayedName": "Selena CA-Селена ЦА",
+      "name": "Selena CA-Селена ЦА",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-01T09:56:31.080Z",
+      "cabinetId": "6abdffbfff6a0701e9ef0843",
+      "id": "Q29tcGFueTo2YWJlMDA3MGQwY2MxNzAxZTkyOGRiZDc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Организация S&OP процесса",
+      "Аналитика",
+      "Раьота с поставщиками"
+    ],
+    "_id": "6abe00eed9ee5a01f5604264",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"17ebc\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d5l2e\",\"text\":\"Организация S&OP процесса, аналитика прогноза продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epfhf\",\"text\":\"Прогнозирование спроса и основанное на нем планирование закупки товаров;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"qc8f\",\"text\":\"Взаимодействие с поставщиками и контроль сроков поставки товаров на склады компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3idek\",\"text\":\"Опыт работы с внешними контрагентами, заключение договоров, сопровождение бухгалтерских документов (в том числе международных);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahhu0\",\"text\":\"Контроль динамики выполнения прогнозов продаж, уровня запасов и обеспечение доступности товаров на складах Компании по принципу OTIF;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bd025\",\"text\":\"Уверенный пользователь 1С, Excel;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tjgf\",\"text\":\"Аналитический склад ума, способность решать задачи в сжатые сроки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j37o\",\"text\":\"АНГЛИЙСКИЙ минимум В2\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmUwMGVlZDllZTVhMDFmNTYwNDI2NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abe00eed9ee5a01f5604264",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abe00eed9ee5a01f5604264",
+          "position": "Менеджер по планированию и поставкам",
+          "id": "Sm9iOjZhYmUwMGVlZDllZTVhMDFmNTYwNDI2NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abe0070d0cc1701e928dbd7",
+    "description": " \nОрганизация S&OP процесса, аналитика прогноза продаж;\nПрогнозирование спроса и основанное на нем планирование закупки товаров;\nВзаимодействие с поставщиками и контроль сроков поставки товаров на склады компании;\nОпыт работы с внешними контрагентами, заключение договоров, сопровождение бухгалтерских документов (в том числе международных);\nКонтроль динамики выполнения прогнозов продаж, уровня запасов и обеспечение доступности товаров на складах Компании по принципу OTIF;\nУверенный пользователь 1С, Excel;\nАналитический склад ума, способность решать задачи в сжатые сроки\nАНГЛИЙСКИЙ минимум В2",
+    "createdAt": "2026-10-01T06:42:54.555Z",
+    "stats": {
+      "views": 84,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по планированию и поставкам",
+    "description": " \nОрганизация S&OP процесса, аналитика прогноза продаж;\nПрогнозирование спроса и основанное на нем планирование закупки товаров;\nВзаимодействие с поставщиками и контроль сроков поставки товаров на склады компании;\nОпыт работы с внешними контрагентами, заключение договоров, сопровождение бухгалтерских документов (в том числе международных);\nКонтроль динамики выполнения прогнозов продаж, уровня запасов и обеспечение доступности товаров на складах Компании по принципу OTIF;\nУверенный пользователь 1С, Excel;\nАналитический склад ума, способность решать задачи в сжатые сроки\nАНГЛИЙСКИЙ минимум В2",
+    "datePosted": "2026-10-01",
+    "validThrough": "2026-11-01T06:42:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Selena CA-Селена ЦА",
+      "sameAs": "https://rabota.kz/company/6abe0070d0cc1701e928dbd7"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

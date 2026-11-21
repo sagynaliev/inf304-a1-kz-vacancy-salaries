@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a4dbadae432700039e8116f",
+  "fetched_at": "2026-11-21T11:54:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNGRiYWRhZTQzMjcwMDAzOWU4MTE2Zg==",
+    "cabinetId": "68a6e1d8618ef30069ff56d3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-08T02:50:02.815Z",
+    "position": "Комплектовщик",
+    "status": "approved",
+    "salary": {
+      "from": 600000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a4dba6a332b42002ddd6c68",
+      "displayedName": "МДО",
+      "name": "Мдо",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68a6e1d8618ef30069ff56d3",
+      "id": "Q29tcGFueTo2YTRkYmE2YTMzMmI0MjAwMmRkZDZjNjg=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [],
+    "_id": "6a4dbadae432700039e8116f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2f7se\",\"text\":\"В производственную компанию требуется комплектовщик.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"25enl\",\"text\":\"Обязанности:\\n• Комплектация продукции по накладным. \\n• Упаковка и подготовка товара к отправке. \\n• Соблюдение порядка на рабочем месте. \\n• Выполнение производственных задач.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3i10d\",\"text\":\"Требования: \\n• Ответственность. \\n• Исполнительность.\\n• Опыт работы приветствуется, но не обязателен.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ej8pf\",\"text\":\"Условия: \\n• Официальное трудоустройство. \\n• Сменный график работы. Своевременная выплата заработной платы.\\n• Обучение на рабочем месте. \\n• Дружный коллектив.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNGRiYWRhZTQzMjcwMDAzOWU4MTE2Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4dbadae432700039e8116f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4dbadae432700039e8116f",
+          "position": "Комплектовщик",
+          "id": "Sm9iOjZhNGRiYWRhZTQzMjcwMDAzOWU4MTE2Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a4dba6a332b42002ddd6c68",
+    "description": "В производственную компанию требуется комплектовщик.\n\nОбязанности:\n• Комплектация продукции по накладным. \n• Упаковка и подготовка товара к отправке. \n• Соблюдение порядка на рабочем месте. \n• Выполнение производственных задач.\n\nТребования: \n• Ответственность. \n• Исполнительность.\n• Опыт работы приветствуется, но не обязателен.\n\nУсловия: \n• Официальное трудоустройство. \n• Сменный график работы. Своевременная выплата заработной платы.\n• Обучение на рабочем месте. \n• Дружный коллектив.",
+    "createdAt": "2026-07-08T02:50:02.815Z",
+    "stats": {
+      "views": 261,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Комплектовщик",
+    "description": "В производственную компанию требуется комплектовщик.\n\nОбязанности:\n• Комплектация продукции по накладным. \n• Упаковка и подготовка товара к отправке. \n• Соблюдение порядка на рабочем месте. \n• Выполнение производственных задач.\n\nТребования: \n• Ответственность. \n• Исполнительность.\n• Опыт работы приветствуется, но не обязателен.\n\nУсловия: \n• Официальное трудоустройство. \n• Сменный график работы. Своевременная выплата заработной платы.\n• Обучение на рабочем месте. \n• Дружный коллектив.",
+    "datePosted": "2026-07-08",
+    "validThrough": "2026-08-08T02:50:02+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "МДО",
+      "sameAs": "https://rabota.kz/company/6a4dba6a332b42002ddd6c68"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

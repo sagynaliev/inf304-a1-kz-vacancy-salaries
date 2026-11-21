@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/6a6b04f962387e0069a8aaee",
+  "fetched_at": "2026-11-21T11:52:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNmIwNGY5NjIzODdlMDA2OWE4YWFlZQ==",
+    "cabinetId": "6a6af3d867fed9001144298c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-30T08:02:01.819Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a6b0408d318d4003925fe86",
+      "displayedName": "ТОО «FitDala Group»",
+      "name": "Fit Dala",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-30T11:47:27.182Z",
+      "cabinetId": "6a6af3d867fed9001144298c",
+      "id": "Q29tcGFueTo2YTZiMDQwOGQzMThkNDAwMzkyNWZlODY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Чистоплотность",
+      "Пунктуальность"
+    ],
+    "_id": "6a6b04f962387e0069a8aaee",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7v5s3\",\"text\":\"Нужен сотрудник для мытья посуды и уборки помещения один раз в день\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNmIwNGY5NjIzODdlMDA2OWE4YWFlZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a6b04f962387e0069a8aaee",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a6b04f962387e0069a8aaee",
+          "position": "Уборщица",
+          "id": "Sm9iOjZhNmIwNGY5NjIzODdlMDA2OWE4YWFlZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a6b0408d318d4003925fe86",
+    "description": "Нужен сотрудник для мытья посуды и уборки помещения один раз в день",
+    "createdAt": "2026-07-30T08:02:01.818Z",
+    "stats": {
+      "views": 163,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "Нужен сотрудник для мытья посуды и уборки помещения один раз в день",
+    "datePosted": "2026-07-30",
+    "validThrough": "2026-08-30T08:02:01+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «FitDala Group»",
+      "sameAs": "https://rabota.kz/company/6a6b0408d318d4003925fe86"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

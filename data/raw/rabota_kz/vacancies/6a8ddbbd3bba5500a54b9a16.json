@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A3%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a8ddbbd3bba5500a54b9a16",
+  "fetched_at": "2026-11-21T11:49:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhOGRkYmJkM2JiYTU1MDBhNTRiOWExNg==",
+    "cabinetId": "6a8dd9ccbe040200113bd484",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-25T18:15:25.932Z",
+    "position": "Упаковщик",
+    "status": "approved",
+    "salary": {
+      "from": 450000,
+      "to": 550000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8ddac0839f6a00edddd13d",
+      "displayedName": null,
+      "name": "МДО",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a8dd9ccbe040200113bd484",
+      "id": "Q29tcGFueTo2YThkZGFjMDgzOWY2YTAwZWRkZGQxM2Q=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность ",
+      "Исполнительность",
+      "Желание работать "
+    ],
+    "_id": "6a8ddbbd3bba5500a54b9a16",
+    "jobVisibility": "published",
+    "descriptionRaw": "* Упаковка готовой продукции согласно установленным требованиям.\n* Фасовка и сортировка продукции.\n* Проверка количества и внешнего вида продукции перед упаковкой.\n* Комплектация товаров.\n* Наклейка этикеток и маркировка упаковок.\n* Подготовка продукции к хранению и транспортировке.\n* Соблюдение порядка и чистоты на рабочем месте.\n* Соблюдение требований безопасности и санитарных норм.\n* Бережное обращение с продукцией и упаковочными материалами.\n* Выполнение поручений руководителя, связанных с рабочим процессом.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGRkYmJkM2JiYTU1MDBhNTRiOWExNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8ddbbd3bba5500a54b9a16",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8ddbbd3bba5500a54b9a16",
+          "position": "Упаковщик",
+          "id": "Sm9iOjZhOGRkYmJkM2JiYTU1MDBhNTRiOWExNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8ddac0839f6a00edddd13d",
+    "description": "* Упаковка готовой продукции согласно установленным требованиям.\n* Фасовка и сортировка продукции.\n* Проверка количества и внешнего вида продукции перед упаковкой.\n* Комплектация товаров.\n* Наклейка этикеток и маркировка упаковок.\n* Подготовка продукции к хранению и транспортировке.\n* Соблюдение порядка и чистоты на рабочем месте.\n* Соблюдение требований безопасности и санитарных норм.\n* Бережное обращение с продукцией и упаковочными материалами.\n* Выполнение поручений руководителя, связанных с рабочим процессом.",
+    "createdAt": "2026-08-25T18:15:25.931Z",
+    "stats": {
+      "views": 479,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Упаковщик",
+    "description": "* Упаковка готовой продукции согласно установленным требованиям.\n* Фасовка и сортировка продукции.\n* Проверка количества и внешнего вида продукции перед упаковкой.\n* Комплектация товаров.\n* Наклейка этикеток и маркировка упаковок.\n* Подготовка продукции к хранению и транспортировке.\n* Соблюдение порядка и чистоты на рабочем месте.\n* Соблюдение требований безопасности и санитарных норм.\n* Бережное обращение с продукцией и упаковочными материалами.\n* Выполнение поручений руководителя, связанных с рабочим процессом.",
+    "datePosted": "2026-08-25",
+    "validThrough": "2026-09-25T18:15:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "МДО",
+      "sameAs": "https://rabota.kz/company/6a8ddac0839f6a00edddd13d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 550000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

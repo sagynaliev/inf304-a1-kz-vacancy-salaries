@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5%20%D1%81%20%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8/6a91941460695a0011838c49",
+  "fetched_at": "2026-11-21T11:48:32+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTE5NDE0NjA2OTVhMDAxMTgzOGM0OQ==",
+    "cabinetId": "6a918feb4d5fa70011838961",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-28T13:58:44.774Z",
+    "position": "Менеджер по работе с клиентами",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a919128e7338900117a1d97",
+      "displayedName": "Logoplus.kz",
+      "name": "Logoplus.kz",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-31T11:46:58.609Z",
+      "cabinetId": "6a918feb4d5fa70011838961",
+      "id": "Q29tcGFueTo2YTkxOTEyOGU3MzM4OTAwMTE3YTFkOTc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Внимательность. ",
+      "Доводить дело до конца",
+      "Многозадачность"
+    ],
+    "_id": "6a91941460695a0011838c49",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bu6o7\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dc4t\",\"text\":\"LOGOPLUS.KZ — компания по брендированию упаковки. Мы наносим логотипы и фирменную символику на пакеты, коробки, ленты, наклейки и другую продукцию.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6is3\",\"text\":\"В связи с расширением команды ищем менеджера по работе с клиентами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":35,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o8go\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egsc1\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahkdf\",\"text\":\"Что нужно делать:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"28s26\",\"text\":\"Принимать входящие обращения от клиентов в WhatsApp и других каналах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1eth\",\"text\":\"Консультировать клиентов по продукции, срокам и возможностям изготовления;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"290eb\",\"text\":\"Уточнять детали заказа и помогать клиенту выбрать подходящий вариант;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m3eo\",\"text\":\"Рассчитывать стоимость и выставлять счет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ouhk\",\"text\":\"Контролировать поступление оплаты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f5aej\",\"text\":\"Передавать заказ в производство и следить за его статусом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3th86\",\"text\":\"Контролировать выполнение заказа от момента обращения до его готовности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"570o2\",\"text\":\"Информировать клиента о готовности заказа и организовывать выдачу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekit6\",\"text\":\"Работать в CRM и своевременно фиксировать всю информацию по заказу.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2de0\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4j22v\",\"text\":\"Что для нас важно:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ao9g2\",\"text\":\"Опыт работы с клиентами и умение грамотно вести деловую переписку;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"abjfa\",\"text\":\"Свободное и грамотное владение русским и казахским языками;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":12,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuodg\",\"text\":\"Внимательность к деталям — в нашей работе важны размеры, цвета, количество, макеты и другие нюансы заказа;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qpa9\",\"text\":\"Ответственность и привычка доводить начатое дело до конца;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":27,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"96ng1\",\"text\":\"Умение работать в режиме многозадачности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a08p0\",\"text\":\"Быстрая реакция на обращения клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5a6vi\",\"text\":\"Вежливость, корректность и умение находить общий язык с разными людьми;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fiqhp\",\"text\":\"Умение самостоятельно контролировать свои задачи и не ждать постоянных напоминаний.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"qr1c\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33p8h\",\"text\":\"Кого мы ищем\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"97j47\",\"text\":\"Нам нужен человек, который понимает: его задача — не просто ответить клиенту, а полностью провести его заказ до результата.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":37,\"length\":86,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fu6uk\",\"text\":\"Если вы внимательны, быстро работаете, умеете общаться с людьми и ответственно относитесь к своим задачам — будем рады познакомиться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"df3ok\",\"text\":\"Опыт работы в продажах, клиентском сервисе или CRM будет преимуществом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":71,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"agnob\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTE5NDE0NjA2OTVhMDAxMTgzOGM0OQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a91941460695a0011838c49",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a91941460695a0011838c49",
+          "position": "Менеджер по работе с клиентами",
+          "id": "Sm9iOjZhOTE5NDE0NjA2OTVhMDAxMTgzOGM0OQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a919128e7338900117a1d97",
+    "description": " \nLOGOPLUS.KZ — компания по брендированию упаковки. Мы наносим логотипы и фирменную символику на пакеты, коробки, ленты, наклейки и другую продукцию.\nВ связи с расширением команды ищем менеджера по работе с клиентами.\n\n \nЧто нужно делать:\nПринимать входящие обращения от клиентов в WhatsApp и других каналах;\nКонсультировать клиентов по продукции, срокам и возможностям изготовления;\nУточнять детали заказа и помогать клиенту выбрать подходящий вариант;\nРассчитывать стоимость и выставлять счет;\nКонтролировать поступление оплаты;\nПередавать заказ в производство и следить за его статусом;\nКонтролировать выполнение заказа от момента обращения до его готовности;\nИнформировать клиента о готовности заказа и организовывать выдачу;\nРаботать в CRM и своевременно фиксировать всю информацию по заказу.\n \nЧто для нас важно:\nОпыт работы с клиентами и умение грамотно вести деловую переписку;\nСвободное и грамотное владение русским и казахским языками;\nВнимательность к деталям — в нашей работе важны размеры, цвета, количество, макеты и другие нюансы заказа;\nОтветственность и привычка доводить начатое дело до конца;\nУмение работать в режиме многозадачности;\nБыстрая реакция на обращения клиентов;\nВежливость, корректность и умение находить общий язык с разными людьми;\nУмение самостоятельно контролировать свои задачи и не ждать постоянных напоминаний.\n \nКого мы ищем\nНам нужен человек, который понимает: его задача — не просто ответить клиенту, а полностью провести его заказ до результата.\nЕсли вы внимательны, быстро работаете, умеете общаться с людьми и ответственно относитесь к своим задачам — будем рады познакомиться.\nОпыт работы в продажах, клиентском сервисе или CRM будет преимуществом.\n",
+    "createdAt": "2026-08-28T13:58:44.757Z",
+    "stats": {
+      "views": 155,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по работе с клиентами",
+    "description": " \nLOGOPLUS.KZ — компания по брендированию упаковки. Мы наносим логотипы и фирменную символику на пакеты, коробки, ленты, наклейки и другую продукцию.\nВ связи с расширением команды ищем менеджера по работе с клиентами.\n\n \nЧто нужно делать:\nПринимать входящие обращения от клиентов в WhatsApp и других каналах;\nКонсультировать клиентов по продукции, срокам и возможностям изготовления;\nУточнять детали заказа и помогать клиенту выбрать подходящий вариант;\nРассчитывать стоимость и выставлять счет;\nКонтролировать поступление оплаты;\nПередавать заказ в производство и следить за его статусом;\nКонтролировать выполнение заказа от момента обращения до его готовности;\nИнформировать клиента о готовности заказа и организовывать выдачу;\nРаботать в CRM и своевременно фиксировать всю информацию по заказу.\n \nЧто для нас важно:\nОпыт работы с клиентами и умение грамотно вести деловую переписку;\nСвободное и грамотное владение русским и казахским языками;\nВнимательность к деталям — в нашей работе важны размеры, цвета, количество, макеты и другие нюансы заказа;\nОтветственность и привычка доводить начатое дело до конца;\nУмение работать в режиме многозадачности;\nБыстрая реакция на обращения клиентов;\nВежливость, корректность и умение находить общий язык с разными людьми;\nУмение самостоятельно контролировать свои задачи и не ждать постоянных напоминаний.\n \nКого мы ищем\nНам нужен человек, который понимает: его задача — не просто ответить клиенту, а полностью провести его заказ до результата.\nЕсли вы внимательны, быстро работаете, умеете общаться с людьми и ответственно относитесь к своим задачам — будем рады познакомиться.\nОпыт работы в продажах, клиентском сервисе или CRM будет преимуществом.\n",
+    "datePosted": "2026-08-28",
+    "validThrough": "2026-09-28T13:58:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Logoplus.kz",
+      "sameAs": "https://rabota.kz/company/6a919128e7338900117a1d97"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

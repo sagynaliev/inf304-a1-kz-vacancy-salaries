@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B0/6a1535d5dfb1e20021bb3ded",
+  "fetched_at": "2026-11-21T11:59:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMTUzNWQ1ZGZiMWUyMDAyMWJiM2RlZA==",
+    "cabinetId": "5c7796bccfd0b9000f5d802c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-26T05:55:45.898Z",
+    "position": "Мастер производства",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5c779f3a784270000f28cf4d",
+      "displayedName": "",
+      "name": "Промкомплект-тупик №159",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2019-02-28T09:35:57.258Z",
+      "cabinetId": "5c7796bccfd0b9000f5d802c",
+      "id": "Q29tcGFueTo1Yzc3OWYzYTc4NDI3MDAwMGYyOGNmNGQ=",
+      "location": null
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание работы производственных участков",
+      "Умение работать в команде",
+      "Ответственность"
+    ],
+    "_id": "6a1535d5dfb1e20021bb3ded",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6nv1a\",\"text\":\"На производственную базу требуется мастер участка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"crvuc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8r63v\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"mlv4\",\"text\":\"Организация бесперебойной работы на производственных участках\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"17u66\",\"text\":\"Работа с людьми\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dioh3\",\"text\":\"Соблюдение техники безопасности на участках\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3g4ms\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dqaf\",\"text\":\"Требования к кандидату:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r6rf\",\"text\":\"Знание механики, техники\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81ght\",\"text\":\"Ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1njp\",\"text\":\"Требовательность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7qb3\",\"text\":\"Умение ладить с людьми\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTUzNWQ1ZGZiMWUyMDAyMWJiM2RlZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a1535d5dfb1e20021bb3ded",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a1535d5dfb1e20021bb3ded",
+          "position": "Мастер производства",
+          "id": "Sm9iOjZhMTUzNWQ1ZGZiMWUyMDAyMWJiM2RlZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5c779f3a784270000f28cf4d",
+    "description": "На производственную базу требуется мастер участка\n\nОбязанности:\nОрганизация бесперебойной работы на производственных участках\nРабота с людьми\nСоблюдение техники безопасности на участках\n\nТребования к кандидату:\nЗнание механики, техники\nОтветственность\nТребовательность\nУмение ладить с людьми",
+    "createdAt": "2026-05-26T05:55:33.255Z",
+    "stats": {
+      "views": 124,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Мастер производства",
+    "description": "На производственную базу требуется мастер участка\n\nОбязанности:\nОрганизация бесперебойной работы на производственных участках\nРабота с людьми\nСоблюдение техники безопасности на участках\n\nТребования к кандидату:\nЗнание механики, техники\nОтветственность\nТребовательность\nУмение ладить с людьми",
+    "datePosted": "2026-05-26",
+    "validThrough": "2026-06-26T05:55:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Промкомплект-тупик №159",
+      "sameAs": "https://rabota.kz/company/5c779f3a784270000f28cf4d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

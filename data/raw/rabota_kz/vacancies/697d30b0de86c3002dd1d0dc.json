@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D0%B0%D1%80%D0%B8%D1%81%D1%82%D0%B0%2C%20%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80/697d30b0de86c3002dd1d0dc",
+  "fetched_at": "2026-11-21T12:09:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5N2QzMGIwZGU4NmMzMDAyZGQxZDBkYw==",
+    "cabinetId": "697d2b56d078ef0021bfc4ab",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-30T22:29:59.316Z",
+    "position": "Бариста, кассир",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "697d2e266a5a030011edc167",
+      "displayedName": "WeDrink",
+      "name": "Gulgul",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "697d2b56d078ef0021bfc4ab",
+      "id": "Q29tcGFueTo2OTdkMmUyNjZhNWEwMzAwMTFlZGMxNjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Активность, грамотная речь, пунктуальность",
+      "Позитивное и внимательное отношение к людям",
+      "Умение работать в команде"
+    ],
+    "_id": "697d30b0de86c3002dd1d0dc",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1j8tj\",\"text\":\"Приготовление напитков и десертов по рецептам компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"96lg8\",\"text\":\"Принимать заказы от клиентов и проводить расчеты через кассу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3099p\",\"text\":\"Обеспечивать высокий уровень сервиса и решать вопросы посетителей.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"577g7\",\"text\":\"Поддерживать чистоту оборудования и рабочей зоны.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ibkm\",\"text\":\"Контролировать наличие ингредиентов и сообщать о необходимости пополнения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ne8a\",\"text\":\"Вести учет продаж и отчетность по сменам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lrgu\",\"text\":\"Соблюдать санитарные нормы и стандарты безопасности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa1v1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qbo3\",\"text\":\"Наши пожелания:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ru0b\",\"text\":\"С улыбкой встречать клиентов, активность, грамотная речь, аккуратность, опрятный внешний вид, пунктуальность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3e8b2\",\"text\":\"Позитивное и внимательное отношение к людям, вежливость, умение работать в команде и создавать дружелюбную атмосферу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"als1r\",\"text\":\"Опыт работы: не обязателен (обучаем)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9772u\",\"text\":\"Владение казахским и русским языками, (разговорный уровень).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4u42i\",\"text\":\"Соблюдение исполнительской и финансовой дисциплины в работе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rkia\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49vrc\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kiak\",\"text\":\"Формат занятости: полный день.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ro45\",\"text\":\"График: сменный 2/2 с 10:00 до 22:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6fbu\",\"text\":\"Зарплата: 12000-15000 тг в день (выплаты два раза в месяц, в перспективе повышение заработной платы). \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2e57a\",\"text\":\"Город: Казахстан, ААлматысалатыА\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5N2QzMGIwZGU4NmMzMDAyZGQxZDBkYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "697d30b0de86c3002dd1d0dc",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "697d30b0de86c3002dd1d0dc",
+          "position": "Бариста, кассир",
+          "id": "Sm9iOjY5N2QzMGIwZGU4NmMzMDAyZGQxZDBkYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "697d2e266a5a030011edc167",
+    "description": "Приготовление напитков и десертов по рецептам компании.\nПринимать заказы от клиентов и проводить расчеты через кассу.\nОбеспечивать высокий уровень сервиса и решать вопросы посетителей.\nПоддерживать чистоту оборудования и рабочей зоны.\nКонтролировать наличие ингредиентов и сообщать о необходимости пополнения.\nВести учет продаж и отчетность по сменам.\nСоблюдать санитарные нормы и стандарты безопасности.\n\nНаши пожелания:\nС улыбкой встречать клиентов, активность, грамотная речь, аккуратность, опрятный внешний вид, пунктуальность.\nПозитивное и внимательное отношение к людям, вежливость, умение работать в команде и создавать дружелюбную атмосферу.\nОпыт работы: не обязателен (обучаем)\nВладение казахским и русским языками, (разговорный уровень).\nСоблюдение исполнительской и финансовой дисциплины в работе.\n\nУсловия работы:\nФормат занятости: полный день.\nГрафик: сменный 2/2 с 10:00 до 22:00\nЗарплата: 12000-15000 тг в день (выплаты два раза в месяц, в перспективе повышение заработной платы). \nГород: Казахстан, ААлматысалатыА",
+    "createdAt": "2026-01-30T22:29:04.265Z",
+    "stats": {
+      "views": 565,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бариста, кассир",
+    "description": "Приготовление напитков и десертов по рецептам компании.\nПринимать заказы от клиентов и проводить расчеты через кассу.\nОбеспечивать высокий уровень сервиса и решать вопросы посетителей.\nПоддерживать чистоту оборудования и рабочей зоны.\nКонтролировать наличие ингредиентов и сообщать о необходимости пополнения.\nВести учет продаж и отчетность по сменам.\nСоблюдать санитарные нормы и стандарты безопасности.\n\nНаши пожелания:\nС улыбкой встречать клиентов, активность, грамотная речь, аккуратность, опрятный внешний вид, пунктуальность.\nПозитивное и внимательное отношение к людям, вежливость, умение работать в команде и создавать дружелюбную атмосферу.\nОпыт работы: не обязателен (обучаем)\nВладение казахским и русским языками, (разговорный уровень).\nСоблюдение исполнительской и финансовой дисциплины в работе.\n\nУсловия работы:\nФормат занятости: полный день.\nГрафик: сменный 2/2 с 10:00 до 22:00\nЗарплата: 12000-15000 тг в день (выплаты два раза в месяц, в перспективе повышение заработной платы). \nГород: Казахстан, ААлматысалатыА",
+    "datePosted": "2026-01-30",
+    "validThrough": "2026-02-28T22:29:04+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "WeDrink",
+      "sameAs": "https://rabota.kz/company/697d2e266a5a030011edc167"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

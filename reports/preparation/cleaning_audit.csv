@@ -1,0 +1,9 @@
+step,rows_before,rows_after,rows_removed,rows_updated
+Trim required text fields,1100,1100,0,0
+Remove rows missing required fields,1100,1084,16,0
+Remove repeated source and vacancy IDs,1084,1084,0,0
+Check snapshot and exclude explicitly foreign jobs,1084,1078,6,1078
+Remove exact same-source reposts with employer,1078,1076,2,0
+Validate and normalize publication date to UTC,1076,1076,0,1076
+Clear invalid or reversed salary amounts,1076,1076,0,2
+"Append region, official wage and disclosure flag",1076,1076,0,1076

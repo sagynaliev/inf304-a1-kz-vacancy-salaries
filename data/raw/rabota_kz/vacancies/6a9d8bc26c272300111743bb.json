@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80%20Linux%20%D0%BD%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B5%D0%B6%D1%83%D1%80%D1%81%D1%82%D0%B2%D0%B0/6a9d8bc26c272300111743bb",
+  "fetched_at": "2026-11-21T11:46:32+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOWQ4YmMyNmMyNzIzMDAxMTE3NDNiYg==",
+    "cabinetId": "6a9d7a910190ca00452fa21a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-14T09:06:57.586Z",
+    "position": "Системный администратор Linux (ночные дежурства)",
+    "status": "approved",
+    "salary": {
+      "from": 700000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9d7cd5db13cc0159c1af73",
+      "displayedName": "Codelabs",
+      "name": "Codelabs",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-07T11:44:36.204Z",
+      "cabinetId": "6a9d7a910190ca00452fa21a",
+      "id": "Q29tcGFueTo2YTlkN2NkNWRiMTNjYzAxNTljMWFmNzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Linux, MySQL/MariaDB, кластер Galera",
+      "Nginx, PostgreSQL/Patroni, Docker",
+      "Диагностика инцидентов, on-call дежурство"
+    ],
+    "_id": "6a9d8bc26c272300111743bb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cj71q\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqptd\",\"text\":\"О роли\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bcr8\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9s22h\",\"text\":\"Ищем дежурного системного администратора на ночные смены для эксплуатации высоконагруженной онлайн-игровой платформы (игровой портал, сеть касс, спортивный беттинг, платёжные шлюзы). Инфраструктура — несколько десятков Linux-серверов: кластеры баз данных, кэш и брокеры сообщений, веб-прокси, контейнерные стеки. Платформа работает и приносит деньги круглосуточно, поэтому ночью нужен человек, который быстро заметит проблему, поставит диагноз и вернёт сервис в строй либо грамотно эскалирует профильному инженеру.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":44,\"length\":12,\"style\":\"BOLD\"},{\"offset\":402,\"length\":65,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8tke8\",\"text\":\"Это роль эксплуатации и дежурства (не разработки и не проектирования с нуля): важнее всего надёжная реакция на инциденты, дисциплина в действиях и аккуратная фиксация того, что было сделано.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dnk51\",\"text\":\"Формат: удалённо + периодически офис (Алматы) для совещаний. График: ночные смены. Оформление: штат. Оплата: 700 000.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4q83t\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24s85\",\"text\":\"Чем предстоит заниматься\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9ve2\",\"text\":\"Ночное дежурство: следить за мониторингом (Zabbix и др.), принимать алерты, вести первичную диагностику и восстановление сервисов по рунбукам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"212u9\",\"text\":\"Базы данных — основная часть работы:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8lgf1\",\"text\":\"MySQL/MariaDB, в т. ч. кластер Galera: диагностика «база не отвечает/тормозит», возврат выпавшей ноды в кластер, понимание разницы IST/SST и рисков донора, чтение статуса репликации, реакция на flow-control и рост очереди.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":30,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcet8\",\"text\":\"PostgreSQL под Patroni: проверка состояния кластера (patronictl), контролируемый и аварийный failover, что делать и чего категорически НЕ делать при недоступности Leader.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"},{\"offset\":53,\"length\":10,\"style\":\"CODE\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7aej\",\"text\":\"Веб-слой: nginx (и балансировщики) — разбор 502/504, проверка и перезапуск, конфиги reverse-proxy, продление/замена TLS-сертификатов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"29ib7\",\"text\":\"Прочие сервисы по рунбукам: Redis, RabbitMQ, ClickHouse, Centrifugo, контейнерные стеки (Docker/Compose) — рестарт, диагностика, чтение логов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ev3m4\",\"text\":\"Базовая эксплуатация ОС: systemd, диски и место, нагрузка, сеть, файрвол, ротация логов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4hvne\",\"text\":\"Дисциплина инцидента: действовать по чек-листу, не делать необратимого «на удачу», вовремя эскалировать, когда проблема за рамками дежурного.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ljs9\",\"text\":\"Фиксация работы: каждое действие и инцидент — записью в трекере (Redmine). Никаких правок «на словах»: что сделал, почему и с каким результатом — должно быть видно сменщику и команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"52ipd\",\"text\":\"Требования (обязательно)\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkv73\",\"text\":\"Уверенная эксплуатация Linux (RHEL/AlmaLinux и Debian/Ubuntu): systemd, сеть, файрвол (firewalld/iptables/nftables), диагностика по логам, работа с дисками и ресурсами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cl13\",\"text\":\"Практический опыт эксплуатации СУБД: MySQL/MariaDB обязательно, понимание репликации и кластеризации (Galera или аналог); умение поднять «легшую» базу и вернуть ноду в кластер. Базовый PostgreSQL.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":37,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3k9p3\",\"text\":\"nginx: reverse-proxy, TLS, разбор ошибок 5xx, безопасный перезапуск.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dv0bi\",\"text\":\"Опыт дежурств/on-call и готовность работать ночью; спокойствие и системность под инцидентом, работа по чётким чек-листам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":24,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ef632\",\"text\":\"SSH/bash на уровне уверенного пользователя; умение читать и точно выполнять рунбуки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8ac3\",\"text\":\"Аккуратность в документировании: фиксировать действия в трекере, а не держать «в голове».\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2uihb\",\"text\":\"Русский язык; готовность периодически бывать в офисе в Алматы на совещаниях.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t2o3\",\"text\":\"Будет плюсом\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3l0rd\",\"text\":\"Patroni/etcd, глубже PostgreSQL; ClickHouse, RabbitMQ, Redis, Centrifugo.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkvit\",\"text\":\"Docker/Compose; мониторинг и observability (Zabbix/Grafana/Prometheus/логи).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5jddr\",\"text\":\"Основы безопасности эксплуатации: харднинг (SELinux, конфигурация sshd, файрвол), умение распознать признаки компрометации (посторонний процесс/порт, новый ключ в authorized_keys, необъяснимый исходящий трафик) и правильно среагировать.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"},{\"offset\":163,\"length\":15,\"style\":\"CODE\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4j4ns\",\"text\":\"Скриптинг (bash/python), автоматизация (Ansible).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7aipq\",\"text\":\"Понимание высоконагруженных платежных/игровых систем и того, что такое «денежный тракт».\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"clqsh\",\"text\":\"Условия\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ekco\",\"text\":\"Ночные смены.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"edrpm\",\"text\":\"Удалённо, с периодическим присутствием в офисе (Алматы) на совещаниях.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8rkns\",\"text\":\"Оформление: штат; оплата: 700 000 тенге.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWQ4YmMyNmMyNzIzMDAxMTE3NDNiYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9d8bc26c272300111743bb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9d8bc26c272300111743bb",
+          "position": "Системный администратор Linux (ночные дежурства)",
+          "id": "Sm9iOjZhOWQ4YmMyNmMyNzIzMDAxMTE3NDNiYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9d7cd5db13cc0159c1af73",
+    "description": " \nО роли\n\nИщем дежурного системного администратора на ночные смены для эксплуатации высоконагруженной онлайн-игровой платформы (игровой портал, сеть касс, спортивный беттинг, платёжные шлюзы). Инфраструктура — несколько десятков Linux-серверов: кластеры баз данных, кэш и брокеры сообщений, веб-прокси, контейнерные стеки. Платформа работает и приносит деньги круглосуточно, поэтому ночью нужен человек, который быстро заметит проблему, поставит диагноз и вернёт сервис в строй либо грамотно эскалирует профильному инженеру.\nЭто роль эксплуатации и дежурства (не разработки и не проектирования с нуля): важнее всего надёжная реакция на инциденты, дисциплина в действиях и аккуратная фиксация того, что было сделано.\nФормат: удалённо + периодически офис (Алматы) для совещаний. График: ночные смены. Оформление: штат. Оплата: 700 000.\n\nЧем предстоит заниматься\nНочное дежурство: следить за мониторингом (Zabbix и др.), принимать алерты, вести первичную диагностику и восстановление сервисов по рунбукам.\nБазы данных — основная часть работы:\nMySQL/MariaDB, в т. ч. кластер Galera: диагностика «база не отвечает/тормозит», возврат выпавшей ноды в кластер, понимание разницы IST/SST и рисков донора, чтение статуса репликации, реакция на flow-control и рост очереди.\nPostgreSQL под Patroni: проверка состояния кластера (patronictl), контролируемый и аварийный failover, что делать и чего категорически НЕ делать при недоступности Leader.\nВеб-слой: nginx (и балансировщики) — разбор 502/504, проверка и перезапуск, конфиги reverse-proxy, продление/замена TLS-сертификатов.\nПрочие сервисы по рунбукам: Redis, RabbitMQ, ClickHouse, Centrifugo, контейнерные стеки (Docker/Compose) — рестарт, диагностика, чтение логов.\nБазовая эксплуатация ОС: systemd, диски и место, нагрузка, сеть, файрвол, ротация логов.\nДисциплина инцидента: действовать по чек-листу, не делать необратимого «на удачу», вовремя эскалировать, когда проблема за рамками дежурного.\nФиксация работы: каждое действие и инцидент — записью в трекере (Redmine). Никаких правок «на словах»: что сделал, почему и с каким результатом — должно быть видно сменщику и команде.\nТребования (обязательно)\nУверенная эксплуатация Linux (RHEL/AlmaLinux и Debian/Ubuntu): systemd, сеть, файрвол (firewalld/iptables/nftables), диагностика по логам, работа с дисками и ресурсами.\nПрактический опыт эксплуатации СУБД: MySQL/MariaDB обязательно, понимание репликации и кластеризации (Galera или аналог); умение поднять «легшую» базу и вернуть ноду в кластер. Базовый PostgreSQL.\nnginx: reverse-proxy, TLS, разбор ошибок 5xx, безопасный перезапуск.\nОпыт дежурств/on-call и готовность работать ночью; спокойствие и системность под инцидентом, работа по чётким чек-листам.\nSSH/bash на уровне уверенного пользователя; умение читать и точно выполнять рунбуки.\nАккуратность в документировании: фиксировать действия в трекере, а не держать «в голове».\nРусский язык; готовность периодически бывать в офисе в Алматы на совещаниях.\nБудет плюсом\nPatroni/etcd, глубже PostgreSQL; ClickHouse, RabbitMQ, Redis, Centrifugo.\nDocker/Compose; мониторинг и observability (Zabbix/Grafana/Prometheus/логи).\nОсновы безопасности эксплуатации: харднинг (SELinux, конфигурация sshd, файрвол), умение распознать признаки компрометации (посторонний процесс/порт, новый ключ в authorized_keys, необъяснимый исходящий трафик) и правильно среагировать.\nСкриптинг (bash/python), автоматизация (Ansible).\nПонимание высоконагруженных платежных/игровых систем и того, что такое «денежный тракт».\nУсловия\nНочные смены.\nУдалённо, с периодическим присутствием в офисе (Алматы) на совещаниях.\nОформление: штат; оплата: 700 000 тенге.",
+    "createdAt": "2026-09-06T15:50:26.860Z",
+    "stats": {
+      "views": 326,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Системный администратор Linux (ночные дежурства)",
+    "description": " \nО роли\n\nИщем дежурного системного администратора на ночные смены для эксплуатации высоконагруженной онлайн-игровой платформы (игровой портал, сеть касс, спортивный беттинг, платёжные шлюзы). Инфраструктура — несколько десятков Linux-серверов: кластеры баз данных, кэш и брокеры сообщений, веб-прокси, контейнерные стеки. Платформа работает и приносит деньги круглосуточно, поэтому ночью нужен человек, который быстро заметит проблему, поставит диагноз и вернёт сервис в строй либо грамотно эскалирует профильному инженеру.\nЭто роль эксплуатации и дежурства (не разработки и не проектирования с нуля): важнее всего надёжная реакция на инциденты, дисциплина в действиях и аккуратная фиксация того, что было сделано.\nФормат: удалённо + периодически офис (Алматы) для совещаний. График: ночные смены. Оформление: штат. Оплата: 700 000.\n\nЧем предстоит заниматься\nНочное дежурство: следить за мониторингом (Zabbix и др.), принимать алерты, вести первичную диагностику и восстановление сервисов по рунбукам.\nБазы данных — основная часть работы:\nMySQL/MariaDB, в т. ч. кластер Galera: диагностика «база не отвечает/тормозит», возврат выпавшей ноды в кластер, понимание разницы IST/SST и рисков донора, чтение статуса репликации, реакция на flow-control и рост очереди.\nPostgreSQL под Patroni: проверка состояния кластера (patronictl), контролируемый и аварийный failover, что делать и чего категорически НЕ делать при недоступности Leader.\nВеб-слой: nginx (и балансировщики) — разбор 502/504, проверка и перезапуск, конфиги reverse-proxy, продление/замена TLS-сертификатов.\nПрочие сервисы по рунбукам: Redis, RabbitMQ, ClickHouse, Centrifugo, контейнерные стеки (Docker/Compose) — рестарт, диагностика, чтение логов.\nБазовая эксплуатация ОС: systemd, диски и место, нагрузка, сеть, файрвол, ротация логов.\nДисциплина инцидента: действовать по чек-листу, не делать необратимого «на удачу», вовремя эскалировать, когда проблема за рамками дежурного.\nФиксация работы: каждое действие и инцидент — записью в трекере (Redmine). Никаких правок «на словах»: что сделал, почему и с каким результатом — должно быть видно сменщику и команде.\nТребования (обязательно)\nУверенная эксплуатация Linux (RHEL/AlmaLinux и Debian/Ubuntu): systemd, сеть, файрвол (firewalld/iptables/nftables), диагностика по логам, работа с дисками и ресурсами.\nПрактический опыт эксплуатации СУБД: MySQL/MariaDB обязательно, понимание репликации и кластеризации (Galera или аналог); умение поднять «легшую» базу и вернуть ноду в кластер. Базовый PostgreSQL.\nnginx: reverse-proxy, TLS, разбор ошибок 5xx, безопасный перезапуск.\nОпыт дежурств/on-call и готовность работать ночью; спокойствие и системность под инцидентом, работа по чётким чек-листам.\nSSH/bash на уровне уверенного пользователя; умение читать и точно выполнять рунбуки.\nАккуратность в документировании: фиксировать действия в трекере, а не держать «в голове».\nРусский язык; готовность периодически бывать в офисе в Алматы на совещаниях.\nБудет плюсом\nPatroni/etcd, глубже PostgreSQL; ClickHouse, RabbitMQ, Redis, Centrifugo.\nDocker/Compose; мониторинг и observability (Zabbix/Grafana/Prometheus/логи).\nОсновы безопасности эксплуатации: харднинг (SELinux, конфигурация sshd, файрвол), умение распознать признаки компрометации (посторонний процесс/порт, новый ключ в authorized_keys, необъяснимый исходящий трафик) и правильно среагировать.\nСкриптинг (bash/python), автоматизация (Ansible).\nПонимание высоконагруженных платежных/игровых систем и того, что такое «денежный тракт».\nУсловия\nНочные смены.\nУдалённо, с периодическим присутствием в офисе (Алматы) на совещаниях.\nОформление: штат; оплата: 700 000 тенге.",
+    "datePosted": "2026-09-06",
+    "validThrough": "2026-10-06T15:50:26+00:00",
+    "employmentType": [
+      "full",
+      "shift",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Codelabs",
+      "sameAs": "https://rabota.kz/company/6a9d7cd5db13cc0159c1af73"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

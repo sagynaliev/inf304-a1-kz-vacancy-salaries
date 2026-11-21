@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80/69faa5e55faa9b005dad5648",
+  "fetched_at": "2026-11-21T12:01:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZmFhNWU1NWZhYTliMDA1ZGFkNTY0OA==",
+    "cabinetId": "69faa2f65faa9b005dad54a9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-06T02:22:29.644Z",
+    "position": "Механизатор",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69faa5395faa9b005dad5618",
+      "displayedName": null,
+      "name": "Concreteworks",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69faa2f65faa9b005dad54a9",
+      "id": "Q29tcGFueTo2OWZhYTUzOTVmYWE5YjAwNWRhZDU2MTg=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [],
+    "_id": "69faa5e55faa9b005dad5648",
+    "jobVisibility": "published",
+    "descriptionRaw": "Работа механизатором ресайклера",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZmFhNWU1NWZhYTliMDA1ZGFkNTY0OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69faa5e55faa9b005dad5648",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69faa5e55faa9b005dad5648",
+          "position": "Механизатор",
+          "id": "Sm9iOjY5ZmFhNWU1NWZhYTliMDA1ZGFkNTY0OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69faa5395faa9b005dad5618",
+    "description": "Работа механизатором ресайклера",
+    "createdAt": "2026-05-06T02:22:29.643Z",
+    "stats": {
+      "views": 80,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Механизатор",
+    "description": "Работа механизатором ресайклера",
+    "datePosted": "2026-05-06",
+    "validThrough": "2026-06-06T02:22:29+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Concreteworks",
+      "sameAs": "https://rabota.kz/company/69faa5395faa9b005dad5618"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

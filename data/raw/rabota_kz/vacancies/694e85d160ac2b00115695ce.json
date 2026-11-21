@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/694e85d160ac2b00115695ce",
+  "fetched_at": "2026-11-21T12:14:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NGU4NWQxNjBhYzJiMDAxMTU2OTVjZQ==",
+    "cabinetId": "5ca4e05fd59589000f890ea9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-26T12:55:45.882Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5ca4e0f4d59589000f890f65",
+      "displayedName": "",
+      "name": "Music room",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2019-04-04T06:21:07.117Z",
+      "cabinetId": "5ca4e05fd59589000f890ea9",
+      "id": "Q29tcGFueTo1Y2E0ZTBmNGQ1OTU4OTAwMGY4OTBmNjU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "694e85d160ac2b00115695ce",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"76bkh\",\"text\":\"Требования к соискателю:\\n1. наличие образования,\\n2. навыки активных продаж приветствуются,\\n3. владение компьютерной техникой,\\n4. обработка входящих звонков и заказов, упаковка заказов, работа по складу приход товара (погрузка, разгрузка)\\n5. приветствуется владение навыками игры на каком-либо\\nмузыкальном инструменте, преимущественно гитаре.\\n6. Личностные качества: четкая и грамотная речь,\\nответственный, пунктуальный, добросовестный,\\nорганизованный, коммуникабельный, трудолюбивый.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"},{\"offset\":28,\"length\":5,\"style\":\"ITALIC\"},{\"offset\":345,\"length\":4,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3jvn\",\"text\":\"Проводим обучение около 2 месяцев в виду специфики своего бизнеса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6icp6\",\"text\":\"Условия работы на этапе собеседования.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NGU4NWQxNjBhYzJiMDAxMTU2OTVjZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "694e85d160ac2b00115695ce",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "694e85d160ac2b00115695ce",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5NGU4NWQxNjBhYzJiMDAxMTU2OTVjZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5ca4e0f4d59589000f890f65",
+    "description": "Требования к соискателю:\n1. наличие образования,\n2. навыки активных продаж приветствуются,\n3. владение компьютерной техникой,\n4. обработка входящих звонков и заказов, упаковка заказов, работа по складу приход товара (погрузка, разгрузка)\n5. приветствуется владение навыками игры на каком-либо\nмузыкальном инструменте, преимущественно гитаре.\n6. Личностные качества: четкая и грамотная речь,\nответственный, пунктуальный, добросовестный,\nорганизованный, коммуникабельный, трудолюбивый.\nПроводим обучение около 2 месяцев в виду специфики своего бизнеса.\nУсловия работы на этапе собеседования.",
+    "createdAt": "2025-12-26T12:55:45.878Z",
+    "stats": {
+      "views": 124,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Требования к соискателю:\n1. наличие образования,\n2. навыки активных продаж приветствуются,\n3. владение компьютерной техникой,\n4. обработка входящих звонков и заказов, упаковка заказов, работа по складу приход товара (погрузка, разгрузка)\n5. приветствуется владение навыками игры на каком-либо\nмузыкальном инструменте, преимущественно гитаре.\n6. Личностные качества: четкая и грамотная речь,\nответственный, пунктуальный, добросовестный,\nорганизованный, коммуникабельный, трудолюбивый.\nПроводим обучение около 2 месяцев в виду специфики своего бизнеса.\nУсловия работы на этапе собеседования.",
+    "datePosted": "2025-12-26",
+    "validThrough": "2026-01-26T12:55:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Music room",
+      "sameAs": "https://rabota.kz/company/5ca4e0f4d59589000f890f65"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

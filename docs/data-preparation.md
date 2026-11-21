@@ -39,9 +39,12 @@ python prepare_vacancies.py
 python -m pytest -q
 ```
 
-The preparation command reads the saved CSV and page snapshots locally. To
-collect more public rabota.kz advertisements, use the same rate-limited
-collector with the explicit archival option:
+The preparation command reads the [saved archive CSV](../data/processed/rabota_kz_archive.csv)
+and the JSON snapshots under `data/raw/rabota_kz/vacancies/`. The [saved sitemap](../data/raw/rabota_kz/sitemap/archive_jobs.xml)
+and [collection log summary](../data/processed/rabota_kz_archive_stats.json)
+record the inputs and run metadata. Aibek's original pilot CSV and reports
+remain available at their original paths. To collect more public rabota.kz
+advertisements, use the same rate-limited collector with the archival option:
 
 ```bash
 python src/collect_vacancies.py --source rabota_kz --include-inactive --limit 1100
@@ -57,7 +60,8 @@ and may overrepresent some cities, periods and occupations.
 
 1. Trim required text, remove incomplete records and deduplicate source IDs.
 2. Check that each remaining ID has its saved JSON snapshot. Exclude ads
-   explicitly identified as foreign through the structured country or pilot review.
+   explicitly identified as foreign through the structured country or
+   [manual review of workplace evidence](../data/regional/reviewed_foreign_ads.csv).
 3. Remove exact reposts from the same source when title, employer, city and
    full description match. Keep distinct descriptions.
 4. Normalize publication times to UTC and clear invalid amounts. The salary
@@ -75,3 +79,24 @@ The [data dictionary](data-dictionary.md) describes each output field. The
 affected at every step. The [unmatched city table](../reports/preparation/unmatched_cities.csv)
 lists the labels requiring review. The separate hh.kz disclosure plot is
 documented in [Regional salary integration](regional-wages.md).
+
+## Verified result
+
+The archive contains **1,100 distinct advertisements** and one saved source
+JSON per ID. One unavailable page returned 404 and was skipped during
+collection. Cleaning retained **1,076 rows**. The pipeline removed 16 rows
+without descriptions, six with evidence of work abroad and two exact
+same-source reposts. Two retained rows had invalid pay amounts cleared.
+**1,075 rows matched the wage benchmark across 19 regions.** One row with the
+ambiguous label Аксай is listed in the unmatched report.
+
+The [cleaned dataset](../reports/preparation/rabota_kz_clean_with_wages.csv)
+contains 959 numeric salary disclosures. Of the 1,076 ads, 1,004 were
+published in 2026. Publication dates range from 25 August 2018 to
+20 November 2026. The source indicated 79 were active when fetched and
+997 were inactive. For analysis restricted to 2026 publications, filter
+`published_at` to the 2026 calendar year. For analysis of activity at capture
+time, filter `active_at_fetch` separately.
+
+All 139 tests pass. Two local runs from the same snapshot produce identical
+cleaned CSV, audit and unmatched-city output.

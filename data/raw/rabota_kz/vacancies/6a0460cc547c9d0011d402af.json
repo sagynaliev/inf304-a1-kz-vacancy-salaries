@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%9E%D1%84%D0%B8%D1%81-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6a0460cc547c9d0011d402af",
+  "fetched_at": "2026-11-21T12:00:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDQ2MGNjNTQ3YzlkMDAxMWQ0MDJhZg==",
+    "cabinetId": "6a045e186112bf0011c65fd7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-14T07:44:34.906Z",
+    "position": "Офис-менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 240000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a04606ec75612002d9966bb",
+      "displayedName": "\"El Energy\"",
+      "name": "АЗИМОВ",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a045e186112bf0011c65fd7",
+      "id": "Q29tcGFueTo2YTA0NjA2ZWM3NTYxMjAwMmQ5OTY2YmI=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Делопроизводство"
+    ],
+    "_id": "6a0460cc547c9d0011d402af",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"c0vhd\",\"text\":\"Знание программ Microsoft Office (Word, Excel) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3khfu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42nm8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDQ2MGNjNTQ3YzlkMDAxMWQ0MDJhZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0460cc547c9d0011d402af",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0460cc547c9d0011d402af",
+          "position": "Офис-менеджер",
+          "id": "Sm9iOjZhMDQ2MGNjNTQ3YzlkMDAxMWQ0MDJhZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a04606ec75612002d9966bb",
+    "description": "Знание программ Microsoft Office (Word, Excel) \n\n",
+    "createdAt": "2026-05-13T11:30:20.936Z",
+    "stats": {
+      "views": 181,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Офис-менеджер",
+    "description": "Знание программ Microsoft Office (Word, Excel) \n\n",
+    "datePosted": "2026-05-13",
+    "validThrough": "2026-06-13T11:30:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "\"El Energy\"",
+      "sameAs": "https://rabota.kz/company/6a04606ec75612002d9966bb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

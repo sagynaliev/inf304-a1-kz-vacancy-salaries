@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%97%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D1%89%D0%B8%D0%BA/6a4a0c74c0b52e001160c66b",
+  "fetched_at": "2026-11-21T11:54:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNGEwYzc0YzBiNTJlMDAxMTYwYzY2Yg==",
+    "cabinetId": "6a4a0b99b660b8010573729d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-05T07:49:22.682Z",
+    "position": "Заправщик",
+    "status": "approved",
+    "salary": {
+      "from": 220000,
+      "to": 220000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a4a0c2dc0b52e001160c643",
+      "displayedName": null,
+      "name": "Asia Motors",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a4a0b99b660b8010573729d",
+      "id": "Q29tcGFueTo2YTRhMGMyZGMwYjUyZTAwMTE2MGM2NDM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a4a0c74c0b52e001160c66b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"aeva3\",\"text\":\"Предлагаем Вам рассмотреть вакансию Оператор-заправщик АЗС.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"60kc5\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dan9r\",\"text\":\"Заработная плата: 220 000 тенге\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adaqc\",\"text\":\"График работы: 14/14\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4783g\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3dl6o\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqicp\",\"text\":\"* Заправка автотранспорта;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akc4q\",\"text\":\"* Подключение и отключение заправочного оборудования;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m771\",\"text\":\"* Соблюдение стандартов безопасности и производственных инструкций.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35inj\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8ld2\",\"text\":\"Если вакансия Вас заинтересовала, будем рады ответить на Ваши вопросы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jad8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7ad7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"291d6\",\"text\":\"Место работы: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsf0f\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a3hql\",\"text\":\"1. Поселок Ащыбулак, Первомайская промзона 278/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNGEwYzc0YzBiNTJlMDAxMTYwYzY2Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4a0c74c0b52e001160c66b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4a0c74c0b52e001160c66b",
+          "position": "Заправщик",
+          "id": "Sm9iOjZhNGEwYzc0YzBiNTJlMDAxMTYwYzY2Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a4a0c2dc0b52e001160c643",
+    "description": "Предлагаем Вам рассмотреть вакансию Оператор-заправщик АЗС.\n \nЗаработная плата: 220 000 тенге\nГрафик работы: 14/14\n \nОбязанности:\n* Заправка автотранспорта;\n* Подключение и отключение заправочного оборудования;\n* Соблюдение стандартов безопасности и производственных инструкций.\n \nЕсли вакансия Вас заинтересовала, будем рады ответить на Ваши вопросы.\n\n\nМесто работы: \n\n1. Поселок Ащыбулак, Первомайская промзона 278/2",
+    "createdAt": "2026-07-05T07:49:08.073Z",
+    "stats": {
+      "views": 107,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Заправщик",
+    "description": "Предлагаем Вам рассмотреть вакансию Оператор-заправщик АЗС.\n \nЗаработная плата: 220 000 тенге\nГрафик работы: 14/14\n \nОбязанности:\n* Заправка автотранспорта;\n* Подключение и отключение заправочного оборудования;\n* Соблюдение стандартов безопасности и производственных инструкций.\n \nЕсли вакансия Вас заинтересовала, будем рады ответить на Ваши вопросы.\n\n\nМесто работы: \n\n1. Поселок Ащыбулак, Первомайская промзона 278/2",
+    "datePosted": "2026-07-05",
+    "validThrough": "2026-08-05T07:49:08+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Asia Motors",
+      "sameAs": "https://rabota.kz/company/6a4a0c2dc0b52e001160c643"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

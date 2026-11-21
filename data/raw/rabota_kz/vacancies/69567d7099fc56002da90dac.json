@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80-%D0%BA%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80/69567d7099fc56002da90dac",
+  "fetched_at": "2026-11-21T12:14:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NTY3ZDcwOTlmYzU2MDAyZGE5MGRhYw==",
+    "cabinetId": "69567c19c78d99002d043a64",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-01T13:58:08.607Z",
+    "position": "Бухгалтер-калькулятор",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69567c82a48a2e00f9c04e35",
+      "displayedName": "Мөлдір су",
+      "name": "Мөлдір су",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69567c19c78d99002d043a64",
+      "id": "Q29tcGFueTo2OTU2N2M4MmE0OGEyZTAwZjljMDRlMzU=",
+      "location": {
+        "name": "Семей"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Семей"
+    },
+    "skills": [
+      " уверенное знание программы iiko",
+      " внимательность, ответственность",
+      "Рабочее время: с 10:00 до 17:00"
+    ],
+    "_id": "69567d7099fc56002da90dac",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d09ct\",\"text\":\"— уверенное знание программы iiko\\n— опыт работы бухгалтером-калькулятором\\n— внимательность, ответственность, умение работать с цифрами\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33b70\",\"text\":\"Условия:\\n— заработная плата: 400 000 тг\\n— график работы: 6/1\\n— рабочее время: с 10:00 до 17:00\\n— стабильная выплата заработной платы\\n— работа в дружном коллективе\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ji29\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NTY3ZDcwOTlmYzU2MDAyZGE5MGRhYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69567d7099fc56002da90dac",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69567d7099fc56002da90dac",
+          "position": "Бухгалтер-калькулятор",
+          "id": "Sm9iOjY5NTY3ZDcwOTlmYzU2MDAyZGE5MGRhYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69567c82a48a2e00f9c04e35",
+    "description": "— уверенное знание программы iiko\n— опыт работы бухгалтером-калькулятором\n— внимательность, ответственность, умение работать с цифрами\n\nУсловия:\n— заработная плата: 400 000 тг\n— график работы: 6/1\n— рабочее время: с 10:00 до 17:00\n— стабильная выплата заработной платы\n— работа в дружном коллективе\n\n",
+    "createdAt": "2026-01-01T13:58:08.606Z",
+    "stats": {
+      "views": 119,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер-калькулятор",
+    "description": "— уверенное знание программы iiko\n— опыт работы бухгалтером-калькулятором\n— внимательность, ответственность, умение работать с цифрами\n\nУсловия:\n— заработная плата: 400 000 тг\n— график работы: 6/1\n— рабочее время: с 10:00 до 17:00\n— стабильная выплата заработной платы\n— работа в дружном коллективе\n\n",
+    "datePosted": "2026-01-01",
+    "validThrough": "2026-02-01T13:58:08+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Мөлдір су",
+      "sameAs": "https://rabota.kz/company/69567c82a48a2e00f9c04e35"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Семей"
+      }
+    }
+  }
+}

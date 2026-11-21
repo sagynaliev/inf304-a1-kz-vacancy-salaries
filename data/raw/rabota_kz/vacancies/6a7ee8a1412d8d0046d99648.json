@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D0%B5%D0%BC%D0%BE%D0%BD%D0%B0%D0%B8%D1%85%D0%B0/%D0%91%D1%83%D1%80%D0%B8%D0%BB%D1%8C%D1%89%D0%B8%D0%BA%20%D1%88%D0%BF%D1%83%D1%80%D0%BE%D0%B2%20%D0%92%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D1%86%D0%B2%D0%B5%D1%82%D0%BC%D0%B5%D1%82/6a7ee8a1412d8d0046d99648",
+  "fetched_at": "2026-11-21T11:50:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhN2VlOGExNDEyZDhkMDA0NmQ5OTY0OA==",
+    "cabinetId": "6a7ee79b3ff43b002d65f3b3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-14T10:06:25.793Z",
+    "position": "Бурильщик шпуров (Востокцветмет)",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7ee83f6ac32e002d6e776a",
+      "displayedName": "Kaz Minerals",
+      "name": "Kaz Minerals",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-14T12:31:36.406Z",
+      "cabinetId": "6a7ee79b3ff43b002d65f3b3",
+      "id": "Q29tcGFueTo2YTdlZTgzZjZhYzMyZTAwMmQ2ZTc3NmE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Шемонаиха"
+    },
+    "skills": [
+      "Бурение шпуров",
+      "Управление СБУ, Мономатик",
+      "Бурение на шахте"
+    ],
+    "_id": "6a7ee8a1412d8d0046d99648",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"aq0vc\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"46gou\",\"text\":\"Обуривание забоев и разбуривание камер по паспорту БВР и маркшейдерским указаниям на СБУ (Monomatic).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"erg59\",\"text\":\"Замена бурового инструмента, РВД и тросов податчика, проведение ЕТО и мойка оборудования.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"asf82\",\"text\":\"Оборка заколов кровли и бортов выработки, установка временной крепи, орошение горной массы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49boo\",\"text\":\"Заполнение бортовых журналов, путевых листов и чек-листов безопасности (SLAM).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfpf2\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5jjg2\",\"text\":\"Наличие квалификационного удостоверения «Бурильщик шпуров» или «Машинист БУ» 5–6 разряда.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"799or\",\"text\":\"Наличие Единой книжки взрывника (ЕКВ).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ftio\",\"text\":\"Вторая группа допуска по электробезопасности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8nf3\",\"text\":\"Опыт подземных горных работ (ПГР) на самоходных буровых установках.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dvsmu\",\"text\":\"Знание паспортов БВР, устройства и навык мелкого ремонта СБУ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1gb9n\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"65m02\",\"text\":\"Локация: Артемьевская шахта, г. Шемонаиха (ВКО).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"863ou\",\"text\":\"Участки: БВР, добычной.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gfq1\",\"text\":\"Графики: Вахта 15/15.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"16k2t\",\"text\":\"Пакет: Официальное трудоустройство по ТК РК, стабильная зарплата, проживание/доставка, спецодежда (СИЗ).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2VlOGExNDEyZDhkMDA0NmQ5OTY0OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7ee8a1412d8d0046d99648",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7ee8a1412d8d0046d99648",
+          "position": "Бурильщик шпуров (Востокцветмет)",
+          "id": "Sm9iOjZhN2VlOGExNDEyZDhkMDA0NmQ5OTY0OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7ee83f6ac32e002d6e776a",
+    "description": "Обязанности:\nОбуривание забоев и разбуривание камер по паспорту БВР и маркшейдерским указаниям на СБУ (Monomatic).\nЗамена бурового инструмента, РВД и тросов податчика, проведение ЕТО и мойка оборудования.\nОборка заколов кровли и бортов выработки, установка временной крепи, орошение горной массы.\nЗаполнение бортовых журналов, путевых листов и чек-листов безопасности (SLAM).\nТребования:\nНаличие квалификационного удостоверения «Бурильщик шпуров» или «Машинист БУ» 5–6 разряда.\nНаличие Единой книжки взрывника (ЕКВ).\nВторая группа допуска по электробезопасности.\nОпыт подземных горных работ (ПГР) на самоходных буровых установках.\nЗнание паспортов БВР, устройства и навык мелкого ремонта СБУ.\nУсловия\nЛокация: Артемьевская шахта, г. Шемонаиха (ВКО).\nУчастки: БВР, добычной.\nГрафики: Вахта 15/15.\nПакет: Официальное трудоустройство по ТК РК, стабильная зарплата, проживание/доставка, спецодежда (СИЗ).",
+    "createdAt": "2026-08-14T10:06:25.684Z",
+    "stats": {
+      "views": 94,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бурильщик шпуров (Востокцветмет)",
+    "description": "Обязанности:\nОбуривание забоев и разбуривание камер по паспорту БВР и маркшейдерским указаниям на СБУ (Monomatic).\nЗамена бурового инструмента, РВД и тросов податчика, проведение ЕТО и мойка оборудования.\nОборка заколов кровли и бортов выработки, установка временной крепи, орошение горной массы.\nЗаполнение бортовых журналов, путевых листов и чек-листов безопасности (SLAM).\nТребования:\nНаличие квалификационного удостоверения «Бурильщик шпуров» или «Машинист БУ» 5–6 разряда.\nНаличие Единой книжки взрывника (ЕКВ).\nВторая группа допуска по электробезопасности.\nОпыт подземных горных работ (ПГР) на самоходных буровых установках.\nЗнание паспортов БВР, устройства и навык мелкого ремонта СБУ.\nУсловия\nЛокация: Артемьевская шахта, г. Шемонаиха (ВКО).\nУчастки: БВР, добычной.\nГрафики: Вахта 15/15.\nПакет: Официальное трудоустройство по ТК РК, стабильная зарплата, проживание/доставка, спецодежда (СИЗ).",
+    "datePosted": "2026-08-14",
+    "validThrough": "2026-09-14T10:06:25+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Kaz Minerals",
+      "sameAs": "https://rabota.kz/company/6a7ee83f6ac32e002d6e776a"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шемонаиха"
+      }
+    }
+  }
+}

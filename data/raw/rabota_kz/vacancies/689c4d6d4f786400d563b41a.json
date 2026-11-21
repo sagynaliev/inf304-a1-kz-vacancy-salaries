@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%20%D0%BD%D0%B0%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BC%D0%BD%D1%8F/689c4d6d4f786400d563b41a",
+  "fetched_at": "2026-11-21T12:08:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY4OWM0ZDZkNGY3ODY0MDBkNTYzYjQxYQ==",
+    "cabinetId": "5ef22b039f1812000ffd0b36",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-19T08:45:46.034Z",
+    "position": "Специалист по обработке натурального камня",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5ef22d039f1812000ffd0ec6",
+      "displayedName": "",
+      "name": "Изумрудный Город",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5ef22b039f1812000ffd0b36",
+      "id": "Q29tcGFueTo1ZWYyMmQwMzlmMTgxMjAwMGZmZDBlYzY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Выносливость",
+      "Опыт работы с камнем",
+      "Ответственность"
+    ],
+    "_id": "689c4d6d4f786400d563b41a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"daeos\",\"text\":\"В цех по обработке натурального камня требуются рабочие/распиловщики с опытом и без. \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1btc8\",\"text\":\"З/П договорная.\\nПолный рабочий день. 8:00-17:00, 5/2\\nАдрес: пос. Коксай, ул. Арай, 119/1\\nВсе вопросы по тел. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ll1n\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhh0u\",\"text\":\"Обязанности:\\nРабота за станком\\nРабота с натуральным камнем (распил камня, термообжиг, фаска, полировка)\\nесли нет опыта, обучим. Требования: выносливость, пунктуальность, ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4OWM0ZDZkNGY3ODY0MDBkNTYzYjQxYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "689c4d6d4f786400d563b41a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "689c4d6d4f786400d563b41a",
+          "position": "Специалист по обработке натурального камня",
+          "id": "Sm9iOjY4OWM0ZDZkNGY3ODY0MDBkNTYzYjQxYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5ef22d039f1812000ffd0ec6",
+    "description": "В цех по обработке натурального камня требуются рабочие/распиловщики с опытом и без. \n\nЗ/П договорная.\nПолный рабочий день. 8:00-17:00, 5/2\nАдрес: пос. Коксай, ул. Арай, 119/1\nВсе вопросы по тел. \n\nОбязанности:\nРабота за станком\nРабота с натуральным камнем (распил камня, термообжиг, фаска, полировка)\nесли нет опыта, обучим. Требования: выносливость, пунктуальность, ответственность",
+    "createdAt": "2025-08-13T08:31:41.479Z",
+    "stats": {
+      "views": 88,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по обработке натурального камня",
+    "description": "В цех по обработке натурального камня требуются рабочие/распиловщики с опытом и без. \n\nЗ/П договорная.\nПолный рабочий день. 8:00-17:00, 5/2\nАдрес: пос. Коксай, ул. Арай, 119/1\nВсе вопросы по тел. \n\nОбязанности:\nРабота за станком\nРабота с натуральным камнем (распил камня, термообжиг, фаска, полировка)\nесли нет опыта, обучим. Требования: выносливость, пунктуальность, ответственность",
+    "datePosted": "2025-08-13",
+    "validThrough": "2025-09-13T08:31:41+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Изумрудный Город",
+      "sameAs": "https://rabota.kz/company/5ef22d039f1812000ffd0ec6"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

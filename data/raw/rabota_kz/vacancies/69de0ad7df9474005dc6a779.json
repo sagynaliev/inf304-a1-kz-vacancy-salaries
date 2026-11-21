@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69de0ad7df9474005dc6a779",
+  "fetched_at": "2026-11-21T12:03:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZGUwYWQ3ZGY5NDc0MDA1ZGM2YTc3OQ==",
+    "cabinetId": "69ddf430965fa304291f2d5f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-14T09:37:27.623Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69de0955953a380441f514e1",
+      "displayedName": "ТОО TMO Group Almaty",
+      "name": "ТОО TMO Group Almaty",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-14T12:53:06.929Z",
+      "cabinetId": "69ddf430965fa304291f2d5f",
+      "id": "Q29tcGFueTo2OWRlMDk1NTk1M2EzODA0NDFmNTE0ZTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Аналитика  Адаптивность Коммуникация",
+      "Умение работать с клиентами "
+    ],
+    "_id": "69de0ad7df9474005dc6a779",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9ebmj\",\"text\":\"Работа Алматы \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nced\",\"text\":\"Менеджер по продажам металлопроката ТМО Group\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"m0fd\",\"text\":\"Алматы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ck2r5\",\"text\":\"Выплаты:200 000 оклад + бонусы от выполнения плана продаж. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2e13e\",\"text\":\"Возраст: от 23-40 лет \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9e2jl\",\"text\":\"Полная занятость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff7l0\",\"text\":\"График: 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qa3o\",\"text\":\"Рабочие часы: 8\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1otge\",\"text\":\"Формат работы: на месте работодателя Бц станица \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10c8q\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"auq04\",\"text\":\"•Официальное трудоустройство по истечению испытательного срока;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9lfps\",\"text\":\"•График работы: 5/2, с 9:00 до 18:00, обед с 13:00 - 14:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5soa3\",\"text\":\"•Комфортный офис в центре города;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dta9u\",\"text\":\"•набор Молодого и дружного коллектива \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bs450\",\"text\":\"•Возможности профессионального роста и обучения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGUwYWQ3ZGY5NDc0MDA1ZGM2YTc3OQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69de0ad7df9474005dc6a779",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69de0ad7df9474005dc6a779",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5ZGUwYWQ3ZGY5NDc0MDA1ZGM2YTc3OQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69de0955953a380441f514e1",
+    "description": "Работа Алматы \nМенеджер по продажам металлопроката ТМО Group\nАлматы\nВыплаты:200 000 оклад + бонусы от выполнения плана продаж. \nВозраст: от 23-40 лет \nПолная занятость\nГрафик: 5/2\nРабочие часы: 8\nФормат работы: на месте работодателя Бц станица \nУсловия:\n•Официальное трудоустройство по истечению испытательного срока;\n•График работы: 5/2, с 9:00 до 18:00, обед с 13:00 - 14:00.\n•Комфортный офис в центре города;\n•набор Молодого и дружного коллектива \n•Возможности профессионального роста и обучения",
+    "createdAt": "2026-04-14T09:37:27.619Z",
+    "stats": {
+      "views": 122,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Работа Алматы \nМенеджер по продажам металлопроката ТМО Group\nАлматы\nВыплаты:200 000 оклад + бонусы от выполнения плана продаж. \nВозраст: от 23-40 лет \nПолная занятость\nГрафик: 5/2\nРабочие часы: 8\nФормат работы: на месте работодателя Бц станица \nУсловия:\n•Официальное трудоустройство по истечению испытательного срока;\n•График работы: 5/2, с 9:00 до 18:00, обед с 13:00 - 14:00.\n•Комфортный офис в центре города;\n•набор Молодого и дружного коллектива \n•Возможности профессионального роста и обучения",
+    "datePosted": "2026-04-14",
+    "validThrough": "2026-05-14T09:37:27+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО TMO Group Almaty",
+      "sameAs": "https://rabota.kz/company/69de0955953a380441f514e1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

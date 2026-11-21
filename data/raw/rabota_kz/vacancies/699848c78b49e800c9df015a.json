@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%BA%D0%B0%D1%87/699848c78b49e800c9df015a",
+  "fetched_at": "2026-11-21T12:07:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OTg0OGM3OGI0OWU4MDBjOWRmMDE1YQ==",
+    "cabinetId": "6952272b9f4e110039cae899",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-20T11:43:03.343Z",
+    "position": "Ткач",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6995b00287132d0039c94b8e",
+      "displayedName": "ТОО \"RuMa Farm\"",
+      "name": "\"RuMa Farm\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-18T12:32:30.887Z",
+      "cabinetId": "6952272b9f4e110039cae899",
+      "id": "Q29tcGFueTo2OTk1YjAwMjg3MTMyZDAwMzljOTRiOGU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Навыками работы с оборудованием",
+      "Внимательность, хорошее зрение",
+      "Физическая выносливость"
+    ],
+    "_id": "699848c78b49e800c9df015a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2jsuf\",\"text\":\"Ткач должен обладать навыками работы с оборудованием (заправка нитей, устранение обрывов, регулировка станков), знать технологии ткачества, уметь определять дефекты тканей и работать с различными видами сырья. Необходимы внимательность, хорошее зрение, физическая выносливость и мелкая моторика рук. Работа связана с изготовлением марли.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTg0OGM3OGI0OWU4MDBjOWRmMDE1YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699848c78b49e800c9df015a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699848c78b49e800c9df015a",
+          "position": "Ткач",
+          "id": "Sm9iOjY5OTg0OGM3OGI0OWU4MDBjOWRmMDE1YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6995b00287132d0039c94b8e",
+    "description": "Ткач должен обладать навыками работы с оборудованием (заправка нитей, устранение обрывов, регулировка станков), знать технологии ткачества, уметь определять дефекты тканей и работать с различными видами сырья. Необходимы внимательность, хорошее зрение, физическая выносливость и мелкая моторика рук. Работа связана с изготовлением марли.",
+    "createdAt": "2026-02-20T11:43:03.341Z",
+    "stats": {
+      "views": 84,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ткач",
+    "description": "Ткач должен обладать навыками работы с оборудованием (заправка нитей, устранение обрывов, регулировка станков), знать технологии ткачества, уметь определять дефекты тканей и работать с различными видами сырья. Необходимы внимательность, хорошее зрение, физическая выносливость и мелкая моторика рук. Работа связана с изготовлением марли.",
+    "datePosted": "2026-02-20",
+    "validThrough": "2026-03-20T11:43:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"RuMa Farm\"",
+      "sameAs": "https://rabota.kz/company/6995b00287132d0039c94b8e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%B8%D1%80%D0%B5%D0%BA%D1%82-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%A3%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE/6a219b4894f13f0011555c11",
+  "fetched_at": "2026-11-21T11:58:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMjE5YjQ4OTRmMTNmMDAxMTU1NWMxMQ==",
+    "cabinetId": "6a2198c08c9cc10011986e94",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-04T15:39:55.809Z",
+    "position": "Директ-менеджер (Удалённо)",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2199a6129c080021859f58",
+      "displayedName": "ТОО \"FIRST MOTOR GROUP\"",
+      "name": "Шамгонов Нурлан",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-05T09:16:32.655Z",
+      "cabinetId": "6a2198c08c9cc10011986e94",
+      "id": "Q29tcGFueTo2YTIxOTlhNjEyOWMwODAwMjE4NTlmNTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Наличие ПК или ноутбука",
+      "Желание учиться",
+      "Ответственность"
+    ],
+    "_id": "6a219b4894f13f0011555c11",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4rff1\",\"text\":\"«First Motor Group» — наша компания по оптовой торговле автомобилями, и большинство приложений сегодня действуют не через звонки, а через мессенджеры. За каждым обращением стоит человек, который ждёт ответа.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbns6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgeif\",\"text\":\"Чем занимаетесь:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"758q4\",\"text\":\"Ответы на сообщения в Instagram Direct и мессенджерах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffaii\",\"text\":\"Консультации по автомобилям и услугам компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bi37d\",\"text\":\"Уточнение деталей по обращениям клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dihlu\",\"text\":\"Ведение диалогов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1d2s6\",\"text\":\"Передача отдельных обращений в нужный отдел внутри компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8690h\",\"text\":\"Что предлагается:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3eqav\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7u81\",\"text\":\"Формат — полностью дистанционный. Работаете в любом удобном месте.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"askfa\",\"text\":\"Оплата — от $1 000 + бонусы. Бонусы числятся за:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4n1ju\",\"text\":\"качество общения с клиентами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bhpaa\",\"text\":\"скорость обработки сообщений.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fk2r6\",\"text\":\"На старте — обучение. Объясняем процесс, показываем как всё устроено, и даём время на адаптацию.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":96,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8694h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2s4g\",\"text\":\"Что важно:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"23gn1\",\"text\":\"Грамотная письменная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhvlh\",\"text\":\"Ответственный подход к задачам;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"46abn\",\"text\":\"Желание разобраться в новом процессе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"csett\",\"text\":\"Ждем вашего ответа — ответим всем и обсудим все детали сотрудничества подробнее.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":80,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjE5YjQ4OTRmMTNmMDAxMTU1NWMxMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a219b4894f13f0011555c11",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a219b4894f13f0011555c11",
+          "position": "Директ-менеджер (Удалённо)",
+          "id": "Sm9iOjZhMjE5YjQ4OTRmMTNmMDAxMTU1NWMxMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2199a6129c080021859f58",
+    "description": "«First Motor Group» — наша компания по оптовой торговле автомобилями, и большинство приложений сегодня действуют не через звонки, а через мессенджеры. За каждым обращением стоит человек, который ждёт ответа.\n\nЧем занимаетесь:\nОтветы на сообщения в Instagram Direct и мессенджерах;\nКонсультации по автомобилям и услугам компании;\nУточнение деталей по обращениям клиентов;\nВедение диалогов;\nПередача отдельных обращений в нужный отдел внутри компании.\nЧто предлагается:\n\nФормат — полностью дистанционный. Работаете в любом удобном месте.\nОплата — от $1 000 + бонусы. Бонусы числятся за:\nкачество общения с клиентами;\nскорость обработки сообщений.\nНа старте — обучение. Объясняем процесс, показываем как всё устроено, и даём время на адаптацию.\n\nЧто важно:\nГрамотная письменная речь;\nОтветственный подход к задачам;\nЖелание разобраться в новом процессе.\nЖдем вашего ответа — ответим всем и обсудим все детали сотрудничества подробнее.",
+    "createdAt": "2026-06-04T15:35:36.036Z",
+    "stats": {
+      "views": 377,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Директ-менеджер (Удалённо)",
+    "description": "«First Motor Group» — наша компания по оптовой торговле автомобилями, и большинство приложений сегодня действуют не через звонки, а через мессенджеры. За каждым обращением стоит человек, который ждёт ответа.\n\nЧем занимаетесь:\nОтветы на сообщения в Instagram Direct и мессенджерах;\nКонсультации по автомобилям и услугам компании;\nУточнение деталей по обращениям клиентов;\nВедение диалогов;\nПередача отдельных обращений в нужный отдел внутри компании.\nЧто предлагается:\n\nФормат — полностью дистанционный. Работаете в любом удобном месте.\nОплата — от $1 000 + бонусы. Бонусы числятся за:\nкачество общения с клиентами;\nскорость обработки сообщений.\nНа старте — обучение. Объясняем процесс, показываем как всё устроено, и даём время на адаптацию.\n\nЧто важно:\nГрамотная письменная речь;\nОтветственный подход к задачам;\nЖелание разобраться в новом процессе.\nЖдем вашего ответа — ответим всем и обсудим все детали сотрудничества подробнее.",
+    "datePosted": "2026-06-04",
+    "validThrough": "2026-07-04T15:35:36+00:00",
+    "employmentType": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"FIRST MOTOR GROUP\"",
+      "sameAs": "https://rabota.kz/company/6a2199a6129c080021859f58"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

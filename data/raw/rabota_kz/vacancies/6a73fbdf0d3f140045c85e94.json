@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Repair%20Engineer/6a73fbdf0d3f140045c85e94",
+  "fetched_at": "2026-11-21T11:51:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNzNmYmRmMGQzZjE0MDA0NWM4NWU5NA==",
+    "cabinetId": "6a73f8cbfd1dc40011663151",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-06T03:13:35.934Z",
+    "position": "Repair Engineer",
+    "status": "approved",
+    "salary": {
+      "from": 330000,
+      "to": 610000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a73faafa6124d00510adf1e",
+      "displayedName": "GRG Banking Equipment (HK) CO. Limited.",
+      "name": "GRG Banking Equipment (HK) CO. Limited.",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a73f8cbfd1dc40011663151",
+      "id": "Q29tcGFueTo2YTczZmFhZmE2MTI0ZDAwNTEwYWRmMWU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "ATM Maintenance",
+      "Repaire",
+      "Troubleshooting"
+    ],
+    "_id": "6a73fbdf0d3f140045c85e94",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eqslt\",\"text\":\"Responsibility\\nBasic responsibility is to repair ATM bad parts (mechanical replace/repair, not PCB repair) and assist in spare part inventory management. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"73nsj\",\"text\":\"The person is measured by how effectively he can repair the parts and maintain local parts availability according to management requirement.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekrim\",\"text\":\"1. Repair ATM spare parts, including but not limit to dispenser Power box, LCD, Motorized Card reader, Shutter, etc. PCB level repair is not required but is preferred.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sdkf\",\"text\":\"2. Maintain ATM spare part repair & testing environment.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eq4ec\",\"text\":\"3. Record spare part repair log in system.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bjqf\",\"text\":\"4. Make quarter/annual local spare part & repair material consumption forecast and apply from HQ.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ue58\",\"text\":\"5. Coordinate with local partner to manage local spare part inventory.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"elo82\",\"text\":\"6. Assist on local Hardware test project.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aavdh\",\"text\":\"7. Other jobs assigned by management.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nj22\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"agd09\",\"text\":\"Job Specification:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9sgm0\",\"text\":\"Skills:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpgl0\",\"text\":\"1. Familiar with the working principle about the mechanism & electronics.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57ktu\",\"text\":\"2. Armed with skills to repair hardware modules. PCB level repair is typically not required but is preferred.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ek49i\",\"text\":\"3. Read and Write all the technical documents in English. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3duas\",\"text\":\"4. Possess passion to self-learn and ability to learn how to repair the new products.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c835f\",\"text\":\"5. Have good communication with team and customer.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6itaf\",\"text\":\"6. Ability to manage spare-parts warehouse/ inventory.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31f7b\",\"text\":\"7. Good knowledge on computer operations hardware and office applications such as Microsoft Work, Excel, Outlook, PPT; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5cv3k\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"77bid\",\"text\":\"Education Qualifications:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3vgn\",\"text\":\"Senior high school or better education required, major in Computer Science, Electronics Engineering or Mechanical Engineering. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqnk2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4ku\",\"text\":\"Special requirements:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8b65j\",\"text\":\"1. Minimum 2 years working experience in hardware repair, technical support or customer service. Good performance record. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ctg\",\"text\":\"2. Experience in banking equipment technology is preferred. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"739sn\",\"text\":\"3. Outgoing & proactive personality, strong teamwork spirit & good interpersonal communication skills;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bupo5\",\"text\":\"4. English speaking is preferred. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzNmYmRmMGQzZjE0MDA0NWM4NWU5NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a73fbdf0d3f140045c85e94",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a73fbdf0d3f140045c85e94",
+          "position": "Repair Engineer",
+          "id": "Sm9iOjZhNzNmYmRmMGQzZjE0MDA0NWM4NWU5NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a73faafa6124d00510adf1e",
+    "description": "Responsibility\nBasic responsibility is to repair ATM bad parts (mechanical replace/repair, not PCB repair) and assist in spare part inventory management. \nThe person is measured by how effectively he can repair the parts and maintain local parts availability according to management requirement.\n1. Repair ATM spare parts, including but not limit to dispenser Power box, LCD, Motorized Card reader, Shutter, etc. PCB level repair is not required but is preferred.\n2. Maintain ATM spare part repair & testing environment.\n3. Record spare part repair log in system.\n4. Make quarter/annual local spare part & repair material consumption forecast and apply from HQ.\n5. Coordinate with local partner to manage local spare part inventory.\n6. Assist on local Hardware test project.\n7. Other jobs assigned by management.\n\nJob Specification:\nSkills:\n1. Familiar with the working principle about the mechanism & electronics.\n2. Armed with skills to repair hardware modules. PCB level repair is typically not required but is preferred.\n3. Read and Write all the technical documents in English. \n4. Possess passion to self-learn and ability to learn how to repair the new products.\n5. Have good communication with team and customer.\n6. Ability to manage spare-parts warehouse/ inventory.\n7. Good knowledge on computer operations hardware and office applications such as Microsoft Work, Excel, Outlook, PPT; \n\nEducation Qualifications:\nSenior high school or better education required, major in Computer Science, Electronics Engineering or Mechanical Engineering. \n\nSpecial requirements:\n1. Minimum 2 years working experience in hardware repair, technical support or customer service. Good performance record. \n2. Experience in banking equipment technology is preferred. \n3. Outgoing & proactive personality, strong teamwork spirit & good interpersonal communication skills;\n4. English speaking is preferred. ",
+    "createdAt": "2026-08-06T03:13:35.927Z",
+    "stats": {
+      "views": 108,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Repair Engineer",
+    "description": "Responsibility\nBasic responsibility is to repair ATM bad parts (mechanical replace/repair, not PCB repair) and assist in spare part inventory management. \nThe person is measured by how effectively he can repair the parts and maintain local parts availability according to management requirement.\n1. Repair ATM spare parts, including but not limit to dispenser Power box, LCD, Motorized Card reader, Shutter, etc. PCB level repair is not required but is preferred.\n2. Maintain ATM spare part repair & testing environment.\n3. Record spare part repair log in system.\n4. Make quarter/annual local spare part & repair material consumption forecast and apply from HQ.\n5. Coordinate with local partner to manage local spare part inventory.\n6. Assist on local Hardware test project.\n7. Other jobs assigned by management.\n\nJob Specification:\nSkills:\n1. Familiar with the working principle about the mechanism & electronics.\n2. Armed with skills to repair hardware modules. PCB level repair is typically not required but is preferred.\n3. Read and Write all the technical documents in English. \n4. Possess passion to self-learn and ability to learn how to repair the new products.\n5. Have good communication with team and customer.\n6. Ability to manage spare-parts warehouse/ inventory.\n7. Good knowledge on computer operations hardware and office applications such as Microsoft Work, Excel, Outlook, PPT; \n\nEducation Qualifications:\nSenior high school or better education required, major in Computer Science, Electronics Engineering or Mechanical Engineering. \n\nSpecial requirements:\n1. Minimum 2 years working experience in hardware repair, technical support or customer service. Good performance record. \n2. Experience in banking equipment technology is preferred. \n3. Outgoing & proactive personality, strong teamwork spirit & good interpersonal communication skills;\n4. English speaking is preferred. ",
+    "datePosted": "2026-08-06",
+    "validThrough": "2026-09-06T03:13:35+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "GRG Banking Equipment (HK) CO. Limited.",
+      "sameAs": "https://rabota.kz/company/6a73faafa6124d00510adf1e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 610000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

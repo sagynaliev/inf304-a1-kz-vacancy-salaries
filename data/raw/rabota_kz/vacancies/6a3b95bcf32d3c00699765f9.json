@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80%20%D0%B2%20%D0%BD%D0%B0%D1%80%D1%83%D0%B6%D0%BD%D1%83%D1%8E%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%83%20/6a3b95bcf32d3c00699765f9",
+  "fetched_at": "2026-11-21T11:55:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhM2I5NWJjZjMyZDNjMDA2OTk3NjVmOQ==",
+    "cabinetId": "6a3b9364c3cecb0219d264be",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-24T08:31:25.977Z",
+    "position": "Дизайнер в наружную рекламу ",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3b94a3f8093e00394f90f6",
+      "displayedName": "AstanaProfiART",
+      "name": "AstanaProfiART",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-24T12:04:35.809Z",
+      "cabinetId": "6a3b9364c3cecb0219d264be",
+      "id": "Q29tcGFueTo2YTNiOTRhM2Y4MDkzZTAwMzk0ZjkwZjY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Знать программу CorelDRAW (обязательно)",
+      "Навыки грамотного общения с клиентами.",
+      "Навыки графического дизайна и композиции"
+    ],
+    "_id": "6a3b95bcf32d3c00699765f9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8nls4\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jgbs\",\"text\":\"Разработка макетов для наружной рекламы (баннеры, вывески, постеры, брендирование)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m6c2\",\"text\":\"Подготовка файлов к печати (широкоформатная, интерьерная, UV DTF и др.)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gv2e\",\"text\":\"Адаптация дизайнов под различные форматы и носители\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fkrr\",\"text\":\"Взаимодействие с производственным отделом и менеджерами проектов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tkf9\",\"text\":\"Контроль соответствия макетов техническим требованиям\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71cbd\",\"text\":\"Требования к кандидату:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3u5u1\",\"text\":\"Опыт работы в сфере полиграфии и наружной рекламы от 2 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"85b6p\",\"text\":\"Уверенное владение программой CorelDRAW (обязательно)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpbsc\",\"text\":\"Понимание процессов печати и постпечатной обработки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5iqqa\",\"text\":\"Навыки графического дизайна и композиции\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fagp\",\"text\":\"Умение работать в режиме многозадачности и соблюдать сроки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8tfm9\",\"text\":\"Способность эффективно взаимодействовать в команде\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcjr6\",\"text\":\"Ключевые компетенции:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7b8ps\",\"text\":\"Наружная реклама\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6ph2\",\"text\":\"Подготовка макетов к печати\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a4v6\",\"text\":\"CorelDRAW\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7tjhu\",\"text\":\"Графический дизайн\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1iqb1\",\"text\":\"Техническая грамотность в полиграфии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"844a5\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ao6i8\",\"text\":\"Заработная плата: 350 000 – 450 000 ₸ (до вычета налогов)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"94ufp\",\"text\":\"Своевременные выплаты (1 раз в месяц)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c57aj\",\"text\":\"Полная занятость, работа на территории работодателя (г. Астана)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7br66\",\"text\":\"Ключевые навыки\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"auv5a\",\"text\":\"Наружная реклама\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9g19i\",\"text\":\"CorelDRAW\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"an5tp\",\"text\":\"Графический дизайн\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2I5NWJjZjMyZDNjMDA2OTk3NjVmOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3b95bcf32d3c00699765f9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3b95bcf32d3c00699765f9",
+          "position": "Дизайнер в наружную рекламу ",
+          "id": "Sm9iOjZhM2I5NWJjZjMyZDNjMDA2OTk3NjVmOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3b94a3f8093e00394f90f6",
+    "description": "Обязанности:\nРазработка макетов для наружной рекламы (баннеры, вывески, постеры, брендирование)\nПодготовка файлов к печати (широкоформатная, интерьерная, UV DTF и др.)\nАдаптация дизайнов под различные форматы и носители\nВзаимодействие с производственным отделом и менеджерами проектов\nКонтроль соответствия макетов техническим требованиям\nТребования к кандидату:\nОпыт работы в сфере полиграфии и наружной рекламы от 2 лет\nУверенное владение программой CorelDRAW (обязательно)\nПонимание процессов печати и постпечатной обработки\nНавыки графического дизайна и композиции\nУмение работать в режиме многозадачности и соблюдать сроки\nСпособность эффективно взаимодействовать в команде\nКлючевые компетенции:\nНаружная реклама\nПодготовка макетов к печати\nCorelDRAW\nГрафический дизайн\nТехническая грамотность в полиграфии\nУсловия:\nЗаработная плата: 350 000 – 450 000 ₸ (до вычета налогов)\nСвоевременные выплаты (1 раз в месяц)\nПолная занятость, работа на территории работодателя (г. Астана)\nКлючевые навыки\nНаружная реклама\nCorelDRAW\nГрафический дизайн",
+    "createdAt": "2026-06-24T08:30:52.546Z",
+    "stats": {
+      "views": 119,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Дизайнер в наружную рекламу ",
+    "description": "Обязанности:\nРазработка макетов для наружной рекламы (баннеры, вывески, постеры, брендирование)\nПодготовка файлов к печати (широкоформатная, интерьерная, UV DTF и др.)\nАдаптация дизайнов под различные форматы и носители\nВзаимодействие с производственным отделом и менеджерами проектов\nКонтроль соответствия макетов техническим требованиям\nТребования к кандидату:\nОпыт работы в сфере полиграфии и наружной рекламы от 2 лет\nУверенное владение программой CorelDRAW (обязательно)\nПонимание процессов печати и постпечатной обработки\nНавыки графического дизайна и композиции\nУмение работать в режиме многозадачности и соблюдать сроки\nСпособность эффективно взаимодействовать в команде\nКлючевые компетенции:\nНаружная реклама\nПодготовка макетов к печати\nCorelDRAW\nГрафический дизайн\nТехническая грамотность в полиграфии\nУсловия:\nЗаработная плата: 350 000 – 450 000 ₸ (до вычета налогов)\nСвоевременные выплаты (1 раз в месяц)\nПолная занятость, работа на территории работодателя (г. Астана)\nКлючевые навыки\nНаружная реклама\nCorelDRAW\nГрафический дизайн",
+    "datePosted": "2026-06-24",
+    "validThrough": "2026-07-24T08:30:52+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "AstanaProfiART",
+      "sameAs": "https://rabota.kz/company/6a3b94a3f8093e00394f90f6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

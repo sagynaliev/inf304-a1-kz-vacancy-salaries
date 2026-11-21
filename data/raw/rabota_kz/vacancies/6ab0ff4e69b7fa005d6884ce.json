@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2/6ab0ff4e69b7fa005d6884ce",
+  "fetched_at": "2026-11-21T11:45:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYjBmZjRlNjliN2ZhMDA1ZDY4ODRjZQ==",
+    "cabinetId": "6901f51a6f2e350099340a87",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T09:57:25.901Z",
+    "position": "Менеджер по приему заказов",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6901f81e6f2e350099340c9e",
+      "displayedName": "продуктовый магазин \"Family Market\"",
+      "name": " \"Family Market Company\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-14T12:54:50.732Z",
+      "cabinetId": "6901f51a6f2e350099340a87",
+      "id": "Q29tcGFueTo2OTAxZjgxZTZmMmUzNTAwOTkzNDBjOWU=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Прием товара у поставщиков",
+      "Работа через ТСД (терминала сбора данных)",
+      "Проверять накладные в соответствии с товаром"
+    ],
+    "_id": "6ab0ff4e69b7fa005d6884ce",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"666t9\",\"text\":\"🔷Требуется менеджер приёмщик (желательно женщина, девушка) товара в минимаркет магазина \\\"Family market\\\". Обязанность: прием товара у поставщика. Внимательно осматривать каждую единицу сравнивать с деталями в накладной и счетах, сверять количество, качество, сроки годности Прием товара по ТСД (терминал сбора данных). Подготовка товара для торгового зала.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6d9i4\",\"text\":\"⏱️Время работы с 08.00 до 17.00 с графиком 5/2 (суббота воскресенье выходные дни). \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"94ik2\",\"text\":\"🏠Место работы: Есенберлина 13/1. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"237hs\",\"text\":\"💰З/п 200 000 тг на руки, официальное трудоустройство + соц. пакет \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjBmZjRlNjliN2ZhMDA1ZDY4ODRjZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab0ff4e69b7fa005d6884ce",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab0ff4e69b7fa005d6884ce",
+          "position": "Менеджер по приему заказов",
+          "id": "Sm9iOjZhYjBmZjRlNjliN2ZhMDA1ZDY4ODRjZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6901f81e6f2e350099340c9e",
+    "description": "🔷Требуется менеджер приёмщик (желательно женщина, девушка) товара в минимаркет магазина \"Family market\". Обязанность: прием товара у поставщика. Внимательно осматривать каждую единицу сравнивать с деталями в накладной и счетах, сверять количество, качество, сроки годности Прием товара по ТСД (терминал сбора данных). Подготовка товара для торгового зала.\n⏱️Время работы с 08.00 до 17.00 с графиком 5/2 (суббота воскресенье выходные дни). \n🏠Место работы: Есенберлина 13/1. \n💰З/п 200 000 тг на руки, официальное трудоустройство + соц. пакет ",
+    "createdAt": "2026-09-21T09:56:30.739Z",
+    "stats": {
+      "views": 79,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по приему заказов",
+    "description": "🔷Требуется менеджер приёмщик (желательно женщина, девушка) товара в минимаркет магазина \"Family market\". Обязанность: прием товара у поставщика. Внимательно осматривать каждую единицу сравнивать с деталями в накладной и счетах, сверять количество, качество, сроки годности Прием товара по ТСД (терминал сбора данных). Подготовка товара для торгового зала.\n⏱️Время работы с 08.00 до 17.00 с графиком 5/2 (суббота воскресенье выходные дни). \n🏠Место работы: Есенберлина 13/1. \n💰З/п 200 000 тг на руки, официальное трудоустройство + соц. пакет ",
+    "datePosted": "2026-09-21",
+    "validThrough": "2026-10-21T09:56:30+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "продуктовый магазин \"Family Market\"",
+      "sameAs": "https://rabota.kz/company/6901f81e6f2e350099340c9e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

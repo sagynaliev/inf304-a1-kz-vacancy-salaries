@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA%D0%B0/6a259cb62060420011840ea9",
+  "fetched_at": "2026-11-21T11:58:16+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMjU5Y2I2MjA2MDQyMDAxMTg0MGVhOQ==",
+    "cabinetId": "6a2599df0cc5b000d57bf1d6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-07T16:30:46.768Z",
+    "position": "Помощник монтажника",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a259c0cb19fd40011eac3c6",
+      "displayedName": "PRO plintus.kz",
+      "name": "Семченко К.В.",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a2599df0cc5b000d57bf1d6",
+      "id": "Q29tcGFueTo2YTI1OWMwY2IxOWZkNDAwMTFlYWMzYzY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность ",
+      "Пунктуальность",
+      "Добропорядочность"
+    ],
+    "_id": "6a259cb62060420011840ea9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dfqic\",\"text\":\"Компания Pro Plintus.kz приглашает в команду!\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e461e\",\"text\":\"В связи с расширением мы открываем набор помощников мастера для работы в мебельном цеху и на монтажных объектах (квартиры и коммерческие помещения).\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"790cq\",\"text\":\"Мы предлагаем: \\nОбучение с нуля под руководством опытных мастеров \\nВозможность карьерного роста и увеличения дохода \\nПолный или частичный график работы \\nСтабильную заработную плату от 300 000 тенге \\nОфициальное трудоустройство \\nДружный коллектив и комфортные условия труда\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3lr2i\",\"text\":\"Кого мы ищем: \\n• Ответственных и исполнительных сотрудников\\n• Людей, готовых учиться и развиваться в мебельном производстве \\n• Опыт работы приветствуется, но не обязателен\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0tca\",\"text\":\"Обязанности: \\n• Помощь мастеру на производстве и объектах \\n• Монтаж декоративных элементов и мебели \\n• Выполнение производственных и монтажных работ\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehc3t\",\"text\":\" Вакансии актуальны.\\n\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjU5Y2I2MjA2MDQyMDAxMTg0MGVhOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a259cb62060420011840ea9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a259cb62060420011840ea9",
+          "position": "Помощник монтажника",
+          "id": "Sm9iOjZhMjU5Y2I2MjA2MDQyMDAxMTg0MGVhOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a259c0cb19fd40011eac3c6",
+    "description": "Компания Pro Plintus.kz приглашает в команду!\n\nВ связи с расширением мы открываем набор помощников мастера для работы в мебельном цеху и на монтажных объектах (квартиры и коммерческие помещения).\n\nМы предлагаем: \nОбучение с нуля под руководством опытных мастеров \nВозможность карьерного роста и увеличения дохода \nПолный или частичный график работы \nСтабильную заработную плату от 300 000 тенге \nОфициальное трудоустройство \nДружный коллектив и комфортные условия труда\n\nКого мы ищем: \n• Ответственных и исполнительных сотрудников\n• Людей, готовых учиться и развиваться в мебельном производстве \n• Опыт работы приветствуется, но не обязателен\n\nОбязанности: \n• Помощь мастеру на производстве и объектах \n• Монтаж декоративных элементов и мебели \n• Выполнение производственных и монтажных работ\n\n Вакансии актуальны.\n\n",
+    "createdAt": "2026-06-07T16:30:46.766Z",
+    "stats": {
+      "views": 112,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник монтажника",
+    "description": "Компания Pro Plintus.kz приглашает в команду!\n\nВ связи с расширением мы открываем набор помощников мастера для работы в мебельном цеху и на монтажных объектах (квартиры и коммерческие помещения).\n\nМы предлагаем: \nОбучение с нуля под руководством опытных мастеров \nВозможность карьерного роста и увеличения дохода \nПолный или частичный график работы \nСтабильную заработную плату от 300 000 тенге \nОфициальное трудоустройство \nДружный коллектив и комфортные условия труда\n\nКого мы ищем: \n• Ответственных и исполнительных сотрудников\n• Людей, готовых учиться и развиваться в мебельном производстве \n• Опыт работы приветствуется, но не обязателен\n\nОбязанности: \n• Помощь мастеру на производстве и объектах \n• Монтаж декоративных элементов и мебели \n• Выполнение производственных и монтажных работ\n\n Вакансии актуальны.\n\n",
+    "datePosted": "2026-06-07",
+    "validThrough": "2026-07-07T16:30:46+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "PRO plintus.kz",
+      "sameAs": "https://rabota.kz/company/6a259c0cb19fd40011eac3c6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

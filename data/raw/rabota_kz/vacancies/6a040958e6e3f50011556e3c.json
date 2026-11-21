@@ -1,0 +1,114 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B2%D1%8C%D1%8E%D0%B5%D1%80/6a040958e6e3f50011556e3c",
+  "fetched_at": "2026-11-21T12:01:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDQwOTU4ZTZlM2Y1MDAxMTU1NmUzYw==",
+    "cabinetId": "68710a26d6256c00999a663c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-13T05:17:12.856Z",
+    "position": "Интервьюер",
+    "status": "approved",
+    "salary": {
+      "from": 50000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0408f0861ffc00e198b5e6",
+      "displayedName": "ИП Кустова",
+      "name": "Кустова",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-05-13T12:48:38.608Z",
+      "cabinetId": "68710a26d6256c00999a663c",
+      "id": "Q29tcGFueTo2YTA0MDhmMDg2MWZmYzAwZTE5OGI1ZTY=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "shift",
+      "piecework",
+      "project"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "Знание казахского языка",
+      "Знание русского языка",
+      "Умение работать с техникой"
+    ],
+    "_id": "6a040958e6e3f50011556e3c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"af5mg\",\"text\":\"Интервьюер / специалист по опросам (г. Актобе)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjglh\",\"text\":\"Обязанности:\\n— Проведение опросов населения (личные интервью)\\n— Работа по готовым анкетам (ничего придумывать не нужно)\\n— Заполнение данных в телефон/планшет\\n— Соблюдение инструкций по проекту\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"80fbj\",\"text\":\"Что важно:\\n— Умение общаться с людьми\\n— Ответственность и внимательность\\n— Готовность работать «в полях» (на улице, в ТЦ, по адресам)\\n— Опыт не обязателен — обучим\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ass2u\",\"text\":\"Условия:\\n— Гибкий график (можно совмещать)\\n— Оплата сдельная, зависит от количества анкет\\n— Выплаты без задержек\\n— Обучение перед началом работы\\n— Поддержка супервайзера на всех этапах\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"900kc\",\"text\":\"О работе:\\nМы проводим маркетинговые исследования — изучаем мнение людей о продуктах, сервисах и привычках. Это не продажи и не реклама — только сбор мнений.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDQwOTU4ZTZlM2Y1MDAxMTU1NmUzYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a040958e6e3f50011556e3c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a040958e6e3f50011556e3c",
+          "position": "Интервьюер",
+          "id": "Sm9iOjZhMDQwOTU4ZTZlM2Y1MDAxMTU1NmUzYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0408f0861ffc00e198b5e6",
+    "description": "Интервьюер / специалист по опросам (г. Актобе)\nОбязанности:\n— Проведение опросов населения (личные интервью)\n— Работа по готовым анкетам (ничего придумывать не нужно)\n— Заполнение данных в телефон/планшет\n— Соблюдение инструкций по проекту\nЧто важно:\n— Умение общаться с людьми\n— Ответственность и внимательность\n— Готовность работать «в полях» (на улице, в ТЦ, по адресам)\n— Опыт не обязателен — обучим\nУсловия:\n— Гибкий график (можно совмещать)\n— Оплата сдельная, зависит от количества анкет\n— Выплаты без задержек\n— Обучение перед началом работы\n— Поддержка супервайзера на всех этапах\nО работе:\nМы проводим маркетинговые исследования — изучаем мнение людей о продуктах, сервисах и привычках. Это не продажи и не реклама — только сбор мнений.",
+    "createdAt": "2026-05-13T05:17:12.849Z",
+    "stats": {
+      "views": 134,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Интервьюер",
+    "description": "Интервьюер / специалист по опросам (г. Актобе)\nОбязанности:\n— Проведение опросов населения (личные интервью)\n— Работа по готовым анкетам (ничего придумывать не нужно)\n— Заполнение данных в телефон/планшет\n— Соблюдение инструкций по проекту\nЧто важно:\n— Умение общаться с людьми\n— Ответственность и внимательность\n— Готовность работать «в полях» (на улице, в ТЦ, по адресам)\n— Опыт не обязателен — обучим\nУсловия:\n— Гибкий график (можно совмещать)\n— Оплата сдельная, зависит от количества анкет\n— Выплаты без задержек\n— Обучение перед началом работы\n— Поддержка супервайзера на всех этапах\nО работе:\nМы проводим маркетинговые исследования — изучаем мнение людей о продуктах, сервисах и привычках. Это не продажи и не реклама — только сбор мнений.",
+    "datePosted": "2026-05-13",
+    "validThrough": "2026-06-13T05:17:12+00:00",
+    "employmentType": [
+      "partial",
+      "shift",
+      "piecework",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Кустова",
+      "sameAs": "https://rabota.kz/company/6a0408f0861ffc00e198b5e6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 50000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

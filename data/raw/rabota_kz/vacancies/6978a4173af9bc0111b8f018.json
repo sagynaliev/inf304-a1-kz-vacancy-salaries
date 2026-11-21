@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B5%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%2F%D0%A0%D0%B8%D0%B5%D0%BB%D1%82%D0%BE%D1%80%20%D0%B2%20%D0%BC%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8%20%22%D0%AD%D0%A2%D0%90%D0%96%D0%98%22/6978a4173af9bc0111b8f018",
+  "fetched_at": "2026-11-21T12:09:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NzhhNDE3M2FmOWJjMDExMWI4ZjAxOA==",
+    "cabinetId": "6978a150121a30008dcf8268",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-27T11:40:07.932Z",
+    "position": "Специалист по продаже недвижимости/Риелтор в международное агентство недвижимости \"ЭТАЖИ\"",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 2000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6978a2f20c3cfe0069b63144",
+      "displayedName": "Этажи",
+      "name": "Мир Квартир",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-27T12:49:19.116Z",
+      "cabinetId": "6978a150121a30008dcf8268",
+      "id": "Q29tcGFueTo2OTc4YTJmMjBjM2NmZTAwNjliNjMxNDQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Желание зарабатывать;",
+      "Опыт работы в сфере продаж (желателен);",
+      "Обучаемость, стрессоустойчивость."
+    ],
+    "_id": "6978a4173af9bc0111b8f018",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ekbsv\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"66c7i\",\"text\":\"Консультация клиентов по вопросам купли-продажи жилой недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"76hp2\",\"text\":\"Выезды на объекты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"evi42\",\"text\":\"Совершение холодных звонков, расширение клиентской базы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lpsk\",\"text\":\"Анализ рынка недвижимости, владение актуальной информацией;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hnh0\",\"text\":\"Заключение и сопровождение сделок по покупке/продаже/аренде недвижимости.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"iolm\",\"text\":\" МЫ ПРЕДЛАГАЕМ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"af2ta\",\"text\":\"Бесплатное обучение в течение 2-х месяцев параллельно с работой;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cohs\",\"text\":\"Доступ к базе недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b2uf6\",\"text\":\"Карьерный рост до наставника, руководителя отдела продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6oj7o\",\"text\":\"Консультацию и помощь в работе оказывают опытные специалисты по недвижимости, юристы, специалисты по ипотеки и страхованию;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbl81\",\"text\":\"Самый высокий процент среди агентств недвижимости от совершённой сделки без ограничения уровня дохода.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"asb39\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzhhNDE3M2FmOWJjMDExMWI4ZjAxOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6978a4173af9bc0111b8f018",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6978a4173af9bc0111b8f018",
+          "position": "Специалист по продаже недвижимости/Риелтор в международное агентство недвижимости \"ЭТАЖИ\"",
+          "id": "Sm9iOjY5NzhhNDE3M2FmOWJjMDExMWI4ZjAxOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6978a2f20c3cfe0069b63144",
+    "description": "Обязанности:\nКонсультация клиентов по вопросам купли-продажи жилой недвижимости;\nВыезды на объекты;\nСовершение холодных звонков, расширение клиентской базы;\nАнализ рынка недвижимости, владение актуальной информацией;\nЗаключение и сопровождение сделок по покупке/продаже/аренде недвижимости.\n МЫ ПРЕДЛАГАЕМ:\nБесплатное обучение в течение 2-х месяцев параллельно с работой;\nДоступ к базе недвижимости;\nКарьерный рост до наставника, руководителя отдела продаж;\nКонсультацию и помощь в работе оказывают опытные специалисты по недвижимости, юристы, специалисты по ипотеки и страхованию;\nСамый высокий процент среди агентств недвижимости от совершённой сделки без ограничения уровня дохода.\n",
+    "createdAt": "2026-01-27T11:40:07.916Z",
+    "stats": {
+      "views": 98,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по продаже недвижимости/Риелтор в международное агентство недвижимости \"ЭТАЖИ\"",
+    "description": "Обязанности:\nКонсультация клиентов по вопросам купли-продажи жилой недвижимости;\nВыезды на объекты;\nСовершение холодных звонков, расширение клиентской базы;\nАнализ рынка недвижимости, владение актуальной информацией;\nЗаключение и сопровождение сделок по покупке/продаже/аренде недвижимости.\n МЫ ПРЕДЛАГАЕМ:\nБесплатное обучение в течение 2-х месяцев параллельно с работой;\nДоступ к базе недвижимости;\nКарьерный рост до наставника, руководителя отдела продаж;\nКонсультацию и помощь в работе оказывают опытные специалисты по недвижимости, юристы, специалисты по ипотеки и страхованию;\nСамый высокий процент среди агентств недвижимости от совершённой сделки без ограничения уровня дохода.\n",
+    "datePosted": "2026-01-27",
+    "validThrough": "2026-02-27T11:40:07+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Этажи",
+      "sameAs": "https://rabota.kz/company/6978a2f20c3cfe0069b63144"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 2000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

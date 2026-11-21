@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A3%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82/6a85ce97c0821800113ffdab",
+  "fetched_at": "2026-11-21T11:49:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODVjZTk3YzA4MjE4MDAxMTNmZmRhYg==",
+    "cabinetId": "6a771d4e4b6249002d28944d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-19T15:41:11.808Z",
+    "position": "Удалённый бизнес-ассистент",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a85cd12cd1809004562f880",
+      "displayedName": "ИП \"SHOA\"",
+      "name": "SHOA",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-20T10:52:47.336Z",
+      "cabinetId": "6a771d4e4b6249002d28944d",
+      "id": "Q29tcGFueTo2YTg1Y2QxMmNkMTgwOTAwNDU2MmY4ODA=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "partial"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Деловая переписка",
+      "Клиентская поддержка",
+      "Составление инструкций"
+    ],
+    "_id": "6a85ce97c0821800113ffdab",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7169f\",\"text\":\"Компания, оказывающая услуги в сфере информационных технологий и технической поддержки, ищет внимательного и ответственного бизнес-ассистента.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ehql\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fd5l6\",\"text\":\"обрабатывать входящие обращения клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egbur\",\"text\":\"готовить грамотные ответы на основании предоставленной информации и шаблонов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aoh00\",\"text\":\"составлять инструкции, отчёты и другие рабочие документы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86fdv\",\"text\":\"систематизировать информацию;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj5qu\",\"text\":\"отслеживать статусы текущих задач;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4evk9\",\"text\":\"выполнять несложные административные поручения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ef8bv\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dla4\",\"text\":\"грамотная письменная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7kaj\",\"text\":\"внимательность к деталям;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6fp6\",\"text\":\"ответственность и соблюдение сроков;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"20aim\",\"text\":\"уверенное владение компьютером;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8n140\",\"text\":\"умение самостоятельно организовывать работу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37vu7\",\"text\":\"готовность изучать новые инструменты и инструкции;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"u4ji\",\"text\":\"знание английского языка будет преимуществом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9hco2\",\"text\":\"опыт работы необязателен — обучение и необходимые инструкции предоставляются.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f5ilg\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"adrvl\",\"text\":\"полностью удалённая работа;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3k6bp\",\"text\":\"занятость до четырёх часов в день;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42ob7\",\"text\":\"график согласовывается индивидуально;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tuc1\",\"text\":\"выплаты два раза в месяц;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5r24s\",\"text\":\"обучение и поддержка на начальном этапе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36djm\",\"text\":\"возможность увеличения занятости и дохода в дальнейшем.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p96a\",\"text\":\"Ключевые навыки:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5t280\",\"text\":\"деловая переписка;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6ke4\",\"text\":\"грамотная письменная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6opv1\",\"text\":\"клиентская поддержка;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fodta\",\"text\":\"подготовка отчётов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cd6ri\",\"text\":\"составление инструкций;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dt8k\",\"text\":\"работа с Google Docs и Microsoft Office;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cfcir\",\"text\":\"поиск и систематизация информации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbcoh\",\"text\":\"управление временем;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epfq\",\"text\":\"внимательность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2q5vr\",\"text\":\"английский язык на уровне чтения и письменного общения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODVjZTk3YzA4MjE4MDAxMTNmZmRhYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a85ce97c0821800113ffdab",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a85ce97c0821800113ffdab",
+          "position": "Удалённый бизнес-ассистент",
+          "id": "Sm9iOjZhODVjZTk3YzA4MjE4MDAxMTNmZmRhYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a85cd12cd1809004562f880",
+    "description": "Компания, оказывающая услуги в сфере информационных технологий и технической поддержки, ищет внимательного и ответственного бизнес-ассистента.\nОбязанности:\nобрабатывать входящие обращения клиентов;\nготовить грамотные ответы на основании предоставленной информации и шаблонов;\nсоставлять инструкции, отчёты и другие рабочие документы;\nсистематизировать информацию;\nотслеживать статусы текущих задач;\nвыполнять несложные административные поручения.\nТребования:\nграмотная письменная речь;\nвнимательность к деталям;\nответственность и соблюдение сроков;\nуверенное владение компьютером;\nумение самостоятельно организовывать работу;\nготовность изучать новые инструменты и инструкции;\nзнание английского языка будет преимуществом;\nопыт работы необязателен — обучение и необходимые инструкции предоставляются.\nУсловия:\nполностью удалённая работа;\nзанятость до четырёх часов в день;\nграфик согласовывается индивидуально;\nвыплаты два раза в месяц;\nобучение и поддержка на начальном этапе;\nвозможность увеличения занятости и дохода в дальнейшем.\nКлючевые навыки:\nделовая переписка;\nграмотная письменная речь;\nклиентская поддержка;\nподготовка отчётов;\nсоставление инструкций;\nработа с Google Docs и Microsoft Office;\nпоиск и систематизация информации;\nуправление временем;\nвнимательность;\nанглийский язык на уровне чтения и письменного общения.",
+    "createdAt": "2026-08-19T15:41:11.782Z",
+    "stats": {
+      "views": 402,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Удалённый бизнес-ассистент",
+    "description": "Компания, оказывающая услуги в сфере информационных технологий и технической поддержки, ищет внимательного и ответственного бизнес-ассистента.\nОбязанности:\nобрабатывать входящие обращения клиентов;\nготовить грамотные ответы на основании предоставленной информации и шаблонов;\nсоставлять инструкции, отчёты и другие рабочие документы;\nсистематизировать информацию;\nотслеживать статусы текущих задач;\nвыполнять несложные административные поручения.\nТребования:\nграмотная письменная речь;\nвнимательность к деталям;\nответственность и соблюдение сроков;\nуверенное владение компьютером;\nумение самостоятельно организовывать работу;\nготовность изучать новые инструменты и инструкции;\nзнание английского языка будет преимуществом;\nопыт работы необязателен — обучение и необходимые инструкции предоставляются.\nУсловия:\nполностью удалённая работа;\nзанятость до четырёх часов в день;\nграфик согласовывается индивидуально;\nвыплаты два раза в месяц;\nобучение и поддержка на начальном этапе;\nвозможность увеличения занятости и дохода в дальнейшем.\nКлючевые навыки:\nделовая переписка;\nграмотная письменная речь;\nклиентская поддержка;\nподготовка отчётов;\nсоставление инструкций;\nработа с Google Docs и Microsoft Office;\nпоиск и систематизация информации;\nуправление временем;\nвнимательность;\nанглийский язык на уровне чтения и письменного общения.",
+    "datePosted": "2026-08-19",
+    "validThrough": "2026-09-19T15:41:11+00:00",
+    "employmentType": [
+      "remote",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП \"SHOA\"",
+      "sameAs": "https://rabota.kz/company/6a85cd12cd1809004562f880"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

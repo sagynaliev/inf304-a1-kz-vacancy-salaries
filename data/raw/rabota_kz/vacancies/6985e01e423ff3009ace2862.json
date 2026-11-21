@@ -1,0 +1,114 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%9C%D0%9C%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D1%81%D0%BE%20%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0/6985e01e423ff3009ace2862",
+  "fetched_at": "2026-11-21T12:09:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ODVlMDFlNDIzZmYzMDA5YWNlMjg2Mg==",
+    "cabinetId": "6985d5a28be2da002dd31835",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-06T12:38:32.752Z",
+    "position": "СММ менеджер (со знанием казахского языка)",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6985d9f366899c00edee7d10",
+      "displayedName": "Daryn.online",
+      "name": "Daryn.online",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-06T12:32:32.472Z",
+      "cabinetId": "6985d5a28be2da002dd31835",
+      "id": "Q29tcGFueTo2OTg1ZDlmMzY2ODk5YzAwZWRlZTdkMTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "project",
+      "intern",
+      "partial",
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Мониторинг контент-трендов",
+      "Анализ целевой аудитории",
+      "Контентная стратегия"
+    ],
+    "_id": "6985e01e423ff3009ace2862",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a1grk\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8vlor\",\"text\":\"Daryn online компаниясының Маркетинг бөліміне\\n\\\"SMM-manager\\\" іздейді!\\n\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":45,\"style\":\"BOLD\"},{\"offset\":46,\"length\":22,\"style\":\"BOLD\"},{\"offset\":0,\"length\":45,\"style\":\"ITALIC\"},{\"offset\":46,\"length\":22,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f39jt\",\"text\":\"Өз кейстарыңызды \\\"отклик\\\"-пен бірге жіберіңіз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3g5d\",\"text\":\"Біз ұсынатын мүмкіндіктер:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mkic\",\"text\":\"Тұрақты жалақы және нәтиже үшін көп таба алу мүмкіндігі\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"502qt\",\"text\":\"Жас әрі тәжірибелі командада жұмыс істеу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcrjj\",\"text\":\"Шығармашылық еркіндік пен жаңа идеяларды жүзеге асыру мүмкіндігі\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ee2a4\",\"text\":\"Өсу мен дамуға қолдау көрсететін орта\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c15uj\",\"text\":\"Мықты маркетинг, псиохология бойынша білімдер, тренингтар алу + teambuilding\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j10s\",\"text\":\"Дамушы, амбициясы жоғары команда.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4eujj\",\"text\":\"Міндеттері:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"edjnt\",\"text\":\"Компанияның әлеуметтік желілерін жүргізу және дамыту\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d33g2\",\"text\":\"Апталық және айлық контент-план құру, оны жүйелі түрде орындау\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tjjg\",\"text\":\"Аудиториямен кері байланыс жүргізу, пікірлер мен сұрақтарға жауап беру\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eid6m\",\"text\":\"Статистиканы талдау: жазылушылар саны, қамту, белсенділік деңгейі\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5veq\",\"text\":\"Маркетинг бөлімімен, дизайн, видеограф мамандармен бірлесе жұмыс істеу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"757n2\",\"text\":\"Талаптар:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"agvi5\",\"text\":\"SMM және digital маркетинг саласында кемінде 2 жыл тәжірибе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpfcf\",\"text\":\"Жеке қасиеттері: жоғары жауапкершілік, жеке дара шешім қабылдай алу, идеялы болу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"an4h2\",\"text\":\"Графикалық редакторлармен, MS Office бағдарламасымен жұмыс жасай алу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODVlMDFlNDIzZmYzMDA5YWNlMjg2Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6985e01e423ff3009ace2862",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6985e01e423ff3009ace2862",
+          "position": "СММ менеджер (со знанием казахского языка)",
+          "id": "Sm9iOjY5ODVlMDFlNDIzZmYzMDA5YWNlMjg2Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6985d9f366899c00edee7d10",
+    "description": " \nDaryn online компаниясының Маркетинг бөліміне\n\"SMM-manager\" іздейді!\n\nӨз кейстарыңызды \"отклик\"-пен бірге жіберіңіз.\nБіз ұсынатын мүмкіндіктер:\nТұрақты жалақы және нәтиже үшін көп таба алу мүмкіндігі\nЖас әрі тәжірибелі командада жұмыс істеу\nШығармашылық еркіндік пен жаңа идеяларды жүзеге асыру мүмкіндігі\nӨсу мен дамуға қолдау көрсететін орта\nМықты маркетинг, псиохология бойынша білімдер, тренингтар алу + teambuilding\nДамушы, амбициясы жоғары команда.\nМіндеттері:\nКомпанияның әлеуметтік желілерін жүргізу және дамыту\nАпталық және айлық контент-план құру, оны жүйелі түрде орындау\nАудиториямен кері байланыс жүргізу, пікірлер мен сұрақтарға жауап беру\nСтатистиканы талдау: жазылушылар саны, қамту, белсенділік деңгейі\nМаркетинг бөлімімен, дизайн, видеограф мамандармен бірлесе жұмыс істеу\nТалаптар:\nSMM және digital маркетинг саласында кемінде 2 жыл тәжірибе\nЖеке қасиеттері: жоғары жауапкершілік, жеке дара шешім қабылдай алу, идеялы болу\nГрафикалық редакторлармен, MS Office бағдарламасымен жұмыс жасай алу;",
+    "createdAt": "2026-02-06T12:35:42.467Z",
+    "stats": {
+      "views": 131,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "СММ менеджер (со знанием казахского языка)",
+    "description": " \nDaryn online компаниясының Маркетинг бөліміне\n\"SMM-manager\" іздейді!\n\nӨз кейстарыңызды \"отклик\"-пен бірге жіберіңіз.\nБіз ұсынатын мүмкіндіктер:\nТұрақты жалақы және нәтиже үшін көп таба алу мүмкіндігі\nЖас әрі тәжірибелі командада жұмыс істеу\nШығармашылық еркіндік пен жаңа идеяларды жүзеге асыру мүмкіндігі\nӨсу мен дамуға қолдау көрсететін орта\nМықты маркетинг, псиохология бойынша білімдер, тренингтар алу + teambuilding\nДамушы, амбициясы жоғары команда.\nМіндеттері:\nКомпанияның әлеуметтік желілерін жүргізу және дамыту\nАпталық және айлық контент-план құру, оны жүйелі түрде орындау\nАудиториямен кері байланыс жүргізу, пікірлер мен сұрақтарға жауап беру\nСтатистиканы талдау: жазылушылар саны, қамту, белсенділік деңгейі\nМаркетинг бөлімімен, дизайн, видеограф мамандармен бірлесе жұмыс істеу\nТалаптар:\nSMM және digital маркетинг саласында кемінде 2 жыл тәжірибе\nЖеке қасиеттері: жоғары жауапкершілік, жеке дара шешім қабылдай алу, идеялы болу\nГрафикалық редакторлармен, MS Office бағдарламасымен жұмыс жасай алу;",
+    "datePosted": "2026-02-06",
+    "validThrough": "2026-03-06T12:35:42+00:00",
+    "employmentType": [
+      "project",
+      "intern",
+      "partial",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Daryn.online",
+      "sameAs": "https://rabota.kz/company/6985d9f366899c00edee7d10"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%96%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%D1%82/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82/6970a4efa528630099ee473f",
+  "fetched_at": "2026-11-21T12:10:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NzBhNGVmYTUyODYzMDA5OWVlNDczZg==",
+    "cabinetId": "6970a03084225000ed47979e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-21T10:05:35.977Z",
+    "position": "Ассистент",
+    "status": "approved",
+    "salary": {
+      "from": 50000,
+      "to": 150000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6970a2467a30100045307cd1",
+      "displayedName": "ИП Шумекбаева",
+      "name": "Шумекбаева",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6970a03084225000ed47979e",
+      "id": "Q29tcGFueTo2OTcwYTI0NjdhMzAxMDAwNDUzMDdjZDE=",
+      "location": {
+        "name": "Жаркент"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Жаркент"
+    },
+    "skills": [],
+    "_id": "6970a4efa528630099ee473f",
+    "jobVisibility": "published",
+    "descriptionRaw": "Обязанности: выполнение домашних заданий за ноутбуком, работа с документами и текстами.\n\nТребования: уверенное владение ПК, ответственность, грамотность.\n\nУсловия: удобный график, обучение, своевременная оплата.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzBhNGVmYTUyODYzMDA5OWVlNDczZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6970a4efa528630099ee473f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6970a4efa528630099ee473f",
+          "position": "Ассистент",
+          "id": "Sm9iOjY5NzBhNGVmYTUyODYzMDA5OWVlNDczZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6970a2467a30100045307cd1",
+    "description": "Обязанности: выполнение домашних заданий за ноутбуком, работа с документами и текстами.\n\nТребования: уверенное владение ПК, ответственность, грамотность.\n\nУсловия: удобный график, обучение, своевременная оплата.",
+    "createdAt": "2026-01-21T10:05:35.975Z",
+    "stats": {
+      "views": 61,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент",
+    "description": "Обязанности: выполнение домашних заданий за ноутбуком, работа с документами и текстами.\n\nТребования: уверенное владение ПК, ответственность, грамотность.\n\nУсловия: удобный график, обучение, своевременная оплата.",
+    "datePosted": "2026-01-21",
+    "validThrough": "2026-02-21T10:05:35+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Шумекбаева",
+      "sameAs": "https://rabota.kz/company/6970a2467a30100045307cd1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Жаркент"
+      }
+    }
+  }
+}

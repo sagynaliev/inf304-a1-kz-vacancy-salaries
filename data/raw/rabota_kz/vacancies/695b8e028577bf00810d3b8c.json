@@ -1,0 +1,111 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82/695b8e028577bf00810d3b8c",
+  "fetched_at": "2026-11-21T12:13:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NWI4ZTAyODU3N2JmMDA4MTBkM2I4Yw==",
+    "cabinetId": "695b8b2c6df9d30045be0bb1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-05T10:10:10.529Z",
+    "position": "Ассистент",
+    "status": "approved",
+    "salary": {
+      "from": 30000,
+      "to": 50000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "695b8d498eba3a0051da39f1",
+      "displayedName": "ИП\"Керім сұлу-Qyzylorda\"",
+      "name": "Керім сұлу-Qyzylorda",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-01-05T11:30:15.741Z",
+      "cabinetId": "695b8b2c6df9d30045be0bb1",
+      "id": "Q29tcGFueTo2OTViOGQ0OThlYmEzYTAwNTFkYTM5ZjE=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Планирование и контроль рабочего графика",
+      "Организация встреч, звонков и напоминаний"
+    ],
+    "_id": "695b8e028577bf00810d3b8c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"alp31\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5aon\",\"text\":\"Планирование и контроль рабочего графика\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8vr\",\"text\":\"• Организация встреч, звонков и напоминаний\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecl6d\",\"text\":\"• Работа с документами (письма, отчёты, таблицы)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"583b9\",\"text\":\"• Контроль выполнения поставленных задач\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9pvp\",\"text\":\"• Деловая переписка и коммуникация\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3klng\",\"text\":\"• Проведение анализа конкурентов (сбор информации, сравнение, отчёты)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NWI4ZTAyODU3N2JmMDA4MTBkM2I4Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "695b8e028577bf00810d3b8c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "695b8e028577bf00810d3b8c",
+          "position": "Ассистент",
+          "id": "Sm9iOjY5NWI4ZTAyODU3N2JmMDA4MTBkM2I4Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "695b8d498eba3a0051da39f1",
+    "description": " \nПланирование и контроль рабочего графика\n• Организация встреч, звонков и напоминаний\n• Работа с документами (письма, отчёты, таблицы)\n• Контроль выполнения поставленных задач\n• Деловая переписка и коммуникация\n• Проведение анализа конкурентов (сбор информации, сравнение, отчёты)",
+    "createdAt": "2026-01-05T10:10:10.525Z",
+    "stats": {
+      "views": 116,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент",
+    "description": " \nПланирование и контроль рабочего графика\n• Организация встреч, звонков и напоминаний\n• Работа с документами (письма, отчёты, таблицы)\n• Контроль выполнения поставленных задач\n• Деловая переписка и коммуникация\n• Проведение анализа конкурентов (сбор информации, сравнение, отчёты)",
+    "datePosted": "2026-01-05",
+    "validThrough": "2026-02-05T10:10:10+00:00",
+    "employmentType": [
+      "partial",
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП\"Керім сұлу-Qyzylorda\"",
+      "sameAs": "https://rabota.kz/company/695b8d498eba3a0051da39f1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 50000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D1%80%D0%B0%D0%B7/%D0%90%D0%B3%D1%80%D0%BE%D0%BD%D0%BE%D0%BC/69773404f74b1c00d5cf8a15",
+  "fetched_at": "2026-11-21T12:09:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NzczNDA0Zjc0YjFjMDBkNWNmOGExNQ==",
+    "cabinetId": "6977326ac4d74d0105857e21",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-26T09:29:40.895Z",
+    "position": "Агроном",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6977331b9b2776003907cf4c",
+      "displayedName": null,
+      "name": "«АрайАгроӨнімдері»",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6977326ac4d74d0105857e21",
+      "id": "Q29tcGFueTo2OTc3MzMxYjliMjc3NjAwMzkwN2NmNGM=",
+      "location": {
+        "name": "Тараз"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Тараз"
+    },
+    "skills": [
+      "Технолог по переработке семян рапса и льна",
+      "Агроном по выращиванию бобовых культур",
+      "Технолог по переработке семян подсолнечника"
+    ],
+    "_id": "69773404f74b1c00d5cf8a15",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"crnpc\",\"text\":\"Вакансии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0kr8\",\"text\":\"Товарищество с ограниченной ответственностью «АрайАгроӨнімдері» приглашает на работу квалифицированных специалистов в сфере сельского хозяйства и переработки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":63,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4eagv\",\"text\":\"Открытые вакансии:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mqad\",\"text\":\"1. Технолог по переработке семян рапса и льна\\n 2. Технолог по переработке семян подсолнечника\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":45,\"style\":\"BOLD\"},{\"offset\":47,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6oksq\",\"text\":\"3. Агроном\\n (по выращиванию бобовых культур, картофеля и зерновых культур)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aqc7n\",\"text\":\"4. Ветеринарный врач (зооветеринар)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2f09t\",\"text\":\"5. Зоотехник\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gge9\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"892v5\",\"text\":\"Требования к кандидатам:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1emej\",\"text\":\"Профильное высшее или среднее специальное образование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"56nqp\",\"text\":\"Стаж работы по специальности не менее 5 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":29,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2q6pk\",\"text\":\"Практический опыт работы в сельскохозяйственном или производственном секторе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gssg\",\"text\":\"Знание современных технологий и производственных процессов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6q5ps\",\"text\":\"Ответственность, дисциплинированность, умение работать в команде\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"313i4\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rrbg\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"20s0g\",\"text\":\"Место работы: Республика Казахстан, Жамбылская область, г. Тараз, ул. Байзак батыра, 272\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4uhv\",\"text\":\"Режим работы — согласно трудовому законодательству Республики Казахстан\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvkko\",\"text\":\"Заработная плата: от 1 000 до 2 000 долларов США (в зависимости от квалификации и опыта работы)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":53,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ceb2\",\"text\":\"Питание и проживание предоставляются за счет работодателя\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":57,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e65oq\",\"text\":\"Оформление в соответствии с Трудовым кодексом Республики Казахстан\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzczNDA0Zjc0YjFjMDBkNWNmOGExNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69773404f74b1c00d5cf8a15",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69773404f74b1c00d5cf8a15",
+          "position": "Агроном",
+          "id": "Sm9iOjY5NzczNDA0Zjc0YjFjMDBkNWNmOGExNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6977331b9b2776003907cf4c",
+    "description": "Вакансии\nТоварищество с ограниченной ответственностью «АрайАгроӨнімдері» приглашает на работу квалифицированных специалистов в сфере сельского хозяйства и переработки.\nОткрытые вакансии:\n1. Технолог по переработке семян рапса и льна\n 2. Технолог по переработке семян подсолнечника\n3. Агроном\n (по выращиванию бобовых культур, картофеля и зерновых культур)\n4. Ветеринарный врач (зооветеринар)\n5. Зоотехник\n \nТребования к кандидатам:\nПрофильное высшее или среднее специальное образование\nСтаж работы по специальности не менее 5 лет\nПрактический опыт работы в сельскохозяйственном или производственном секторе\nЗнание современных технологий и производственных процессов\nОтветственность, дисциплинированность, умение работать в команде\n \nУсловия работы:\nМесто работы: Республика Казахстан, Жамбылская область, г. Тараз, ул. Байзак батыра, 272\nРежим работы — согласно трудовому законодательству Республики Казахстан\nЗаработная плата: от 1 000 до 2 000 долларов США (в зависимости от квалификации и опыта работы)\nПитание и проживание предоставляются за счет работодателя\nОформление в соответствии с Трудовым кодексом Республики Казахстан",
+    "createdAt": "2026-01-26T09:29:40.887Z",
+    "stats": {
+      "views": 142,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Агроном",
+    "description": "Вакансии\nТоварищество с ограниченной ответственностью «АрайАгроӨнімдері» приглашает на работу квалифицированных специалистов в сфере сельского хозяйства и переработки.\nОткрытые вакансии:\n1. Технолог по переработке семян рапса и льна\n 2. Технолог по переработке семян подсолнечника\n3. Агроном\n (по выращиванию бобовых культур, картофеля и зерновых культур)\n4. Ветеринарный врач (зооветеринар)\n5. Зоотехник\n \nТребования к кандидатам:\nПрофильное высшее или среднее специальное образование\nСтаж работы по специальности не менее 5 лет\nПрактический опыт работы в сельскохозяйственном или производственном секторе\nЗнание современных технологий и производственных процессов\nОтветственность, дисциплинированность, умение работать в команде\n \nУсловия работы:\nМесто работы: Республика Казахстан, Жамбылская область, г. Тараз, ул. Байзак батыра, 272\nРежим работы — согласно трудовому законодательству Республики Казахстан\nЗаработная плата: от 1 000 до 2 000 долларов США (в зависимости от квалификации и опыта работы)\nПитание и проживание предоставляются за счет работодателя\nОформление в соответствии с Трудовым кодексом Республики Казахстан",
+    "datePosted": "2026-01-26",
+    "validThrough": "2026-02-26T09:29:40+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "«АрайАгроӨнімдері»",
+      "sameAs": "https://rabota.kz/company/6977331b9b2776003907cf4c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Тараз"
+      }
+    }
+  }
+}

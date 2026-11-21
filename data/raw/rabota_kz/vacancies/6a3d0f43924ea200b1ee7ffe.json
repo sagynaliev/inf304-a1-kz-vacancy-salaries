@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%9C%D0%B5%D1%82%D1%80%D0%BE%D0%BB%D0%BE%D0%B3/6a3d0f43924ea200b1ee7ffe",
+  "fetched_at": "2026-11-21T11:55:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhM2QwZjQzOTI0ZWEyMDBiMWVlN2ZmZQ==",
+    "cabinetId": "68e77da1c4b5d700113f562e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-25T11:21:59.520Z",
+    "position": "Метролог",
+    "status": "approved",
+    "salary": {
+      "from": 160000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68e7892bec7358008ddbf060",
+      "displayedName": "Munai Gas Engineering",
+      "name": "Munai Gas Engineering",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-10-09T12:02:56.019Z",
+      "cabinetId": "68e77da1c4b5d700113f562e",
+      "id": "Q29tcGFueTo2OGU3ODkyYmVjNzM1ODAwOGRkYmYwNjA=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Поверка",
+      "Составление КП",
+      "Пользователь ПК"
+    ],
+    "_id": "6a3d0f43924ea200b1ee7ffe",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f17vj\",\"text\":\"Требуется малоопытный специалист c высшим образованием в сфере метрологии, стандартизации.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bgkv3\",\"text\":\"Опыт от 1 года\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bpri\",\"text\":\"Знание ПК\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"o2mo\",\"text\":\"Поверка измерительных приборов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"elhuc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2QwZjQzOTI0ZWEyMDBiMWVlN2ZmZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3d0f43924ea200b1ee7ffe",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3d0f43924ea200b1ee7ffe",
+          "position": "Метролог",
+          "id": "Sm9iOjZhM2QwZjQzOTI0ZWEyMDBiMWVlN2ZmZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68e7892bec7358008ddbf060",
+    "description": "Требуется малоопытный специалист c высшим образованием в сфере метрологии, стандартизации.\nОпыт от 1 года\nЗнание ПК\nПоверка измерительных приборов\n",
+    "createdAt": "2026-06-25T11:21:39.197Z",
+    "stats": {
+      "views": 94,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Метролог",
+    "description": "Требуется малоопытный специалист c высшим образованием в сфере метрологии, стандартизации.\nОпыт от 1 года\nЗнание ПК\nПоверка измерительных приборов\n",
+    "datePosted": "2026-06-25",
+    "validThrough": "2026-07-25T11:21:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Munai Gas Engineering",
+      "sameAs": "https://rabota.kz/company/68e7892bec7358008ddbf060"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 160000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

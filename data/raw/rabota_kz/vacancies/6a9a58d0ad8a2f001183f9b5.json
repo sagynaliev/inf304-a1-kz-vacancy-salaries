@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a9a58d0ad8a2f001183f9b5",
+  "fetched_at": "2026-11-21T11:47:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOWE1OGQwYWQ4YTJmMDAxMTgzZjliNQ==",
+    "cabinetId": "6a9a57d1ad8a2f001183f940",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-04T05:36:17.072Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9a588b9481e90011f0cec1",
+      "displayedName": "KazGroupMetal",
+      "name": "KazGroupMetal",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-04T12:41:44.414Z",
+      "cabinetId": "6a9a57d1ad8a2f001183f940",
+      "id": "Q29tcGFueTo2YTlhNTg4Yjk0ODFlOTAwMTFmMGNlYzE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a9a58d0ad8a2f001183f9b5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4ko1v\",\"text\":\"В августе наш сотрудник Акжан заработал 5.000.000 тенге за один месяц — и это не предел. Хочешь также? Присоединяйся к команде KazGroupMetal и начни строить карьеру в продажах уже сегодня!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":40,\"length\":29,\"style\":\"BOLD\"},{\"offset\":127,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fa12\",\"text\":\"Почему стоит выбрать нас:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejdfc\",\"text\":\"Без опыта? Не проблема! Мы обучим с нуля.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"47ntr\",\"text\":\"Высокий доход: оклад + до 30% с каждой сделки — это больше, чем у конкурентов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d5dgq\",\"text\":\"Быстрый старт: официальное трудоустройство с первого дня.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9v67f\",\"text\":\"Бонусы: розыгрыши iPhone, путёвки, сертификаты в рестораны и SPA.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2f92s\",\"text\":\"Карьерный рост: от новичка до руководителя отдела за 6–12 месяцев.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6q9dc\",\"text\":\"Комфорт: современный офис, всё оборудование предоставляем.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvmhf\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c959g\",\"text\":\"Активный поиск и привлечение новых клиентов (B2B сегмент);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"isbq\",\"text\":\"Проведение встреч, переговоров, заключение договоров;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ea4n4\",\"text\":\"Ведение документации и отчетности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3j7ua\",\"text\":\"Работа с входящими заявками и звонками.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ll9i\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1v9b6\",\"text\":\"Заработная плата: от 500.000 до 600.000 ₸ в среднем на старте. Лучшие менеджеры зарабатывают до 5.000.000 ₸.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1h0ev\",\"text\":\"График: 5/2, с 9:00 до 18:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"efog3\",\"text\":\"Оформление: официальное трудоустройство с первого дня;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3k3eg\",\"text\":\"Адрес офиса: г. Алматы, пр. Райымбека, 481а, БЦ «Эталон».\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9j5np\",\"text\":\"Немного о нас:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dj9a4\",\"text\":\"KazGroupMetal — один из ведущих производителей и поставщиков металлических изделий в Казахстане. Нашими клиентами являются крупнейшие компании страны. Мы стремимся к росту и ищем амбициозных людей, готовых расти вместе с нами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"51e5q\",\"text\":\"Готовы к новому этапу в жизни?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0hc9\",\"text\":\"Оставьте отклик — и наш HR-менеджер свяжется с вами в течение нескольких часов!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7ica\",\"text\":\"P.S. Эта вакансия подходит также для менеджер по продажам, продажник, менеджер, менеджер по привлечению, менеджер по развитию бизнеса, B2B продажи, оптовые продажи, опт, sales, МОП, руководитель отдела продаж, key account manager, kam, сатушы, менеджер консультант, продавец, продавец-консультант, администратор.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":4,\"style\":\"BOLD\"},{\"offset\":242,\"length\":1,\"style\":\"BOLD\"},{\"offset\":5,\"length\":237,\"style\":\"ITALIC\"},{\"offset\":244,\"length\":68,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWE1OGQwYWQ4YTJmMDAxMTgzZjliNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9a58d0ad8a2f001183f9b5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9a58d0ad8a2f001183f9b5",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhOWE1OGQwYWQ4YTJmMDAxMTgzZjliNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9a588b9481e90011f0cec1",
+    "description": "В августе наш сотрудник Акжан заработал 5.000.000 тенге за один месяц — и это не предел. Хочешь также? Присоединяйся к команде KazGroupMetal и начни строить карьеру в продажах уже сегодня!\nПочему стоит выбрать нас:\nБез опыта? Не проблема! Мы обучим с нуля.\nВысокий доход: оклад + до 30% с каждой сделки — это больше, чем у конкурентов.\nБыстрый старт: официальное трудоустройство с первого дня.\nБонусы: розыгрыши iPhone, путёвки, сертификаты в рестораны и SPA.\nКарьерный рост: от новичка до руководителя отдела за 6–12 месяцев.\nКомфорт: современный офис, всё оборудование предоставляем.\nОбязанности:\nАктивный поиск и привлечение новых клиентов (B2B сегмент);\nПроведение встреч, переговоров, заключение договоров;\nВедение документации и отчетности;\nРабота с входящими заявками и звонками.\nУсловия:\nЗаработная плата: от 500.000 до 600.000 ₸ в среднем на старте. Лучшие менеджеры зарабатывают до 5.000.000 ₸.\nГрафик: 5/2, с 9:00 до 18:00;\nОформление: официальное трудоустройство с первого дня;\nАдрес офиса: г. Алматы, пр. Райымбека, 481а, БЦ «Эталон».\nНемного о нас:\nKazGroupMetal — один из ведущих производителей и поставщиков металлических изделий в Казахстане. Нашими клиентами являются крупнейшие компании страны. Мы стремимся к росту и ищем амбициозных людей, готовых расти вместе с нами.\nГотовы к новому этапу в жизни?\nОставьте отклик — и наш HR-менеджер свяжется с вами в течение нескольких часов!\nP.S. Эта вакансия подходит также для менеджер по продажам, продажник, менеджер, менеджер по привлечению, менеджер по развитию бизнеса, B2B продажи, оптовые продажи, опт, sales, МОП, руководитель отдела продаж, key account manager, kam, сатушы, менеджер консультант, продавец, продавец-консультант, администратор.",
+    "createdAt": "2026-09-04T05:36:17.000Z",
+    "stats": {
+      "views": 260,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "В августе наш сотрудник Акжан заработал 5.000.000 тенге за один месяц — и это не предел. Хочешь также? Присоединяйся к команде KazGroupMetal и начни строить карьеру в продажах уже сегодня!\nПочему стоит выбрать нас:\nБез опыта? Не проблема! Мы обучим с нуля.\nВысокий доход: оклад + до 30% с каждой сделки — это больше, чем у конкурентов.\nБыстрый старт: официальное трудоустройство с первого дня.\nБонусы: розыгрыши iPhone, путёвки, сертификаты в рестораны и SPA.\nКарьерный рост: от новичка до руководителя отдела за 6–12 месяцев.\nКомфорт: современный офис, всё оборудование предоставляем.\nОбязанности:\nАктивный поиск и привлечение новых клиентов (B2B сегмент);\nПроведение встреч, переговоров, заключение договоров;\nВедение документации и отчетности;\nРабота с входящими заявками и звонками.\nУсловия:\nЗаработная плата: от 500.000 до 600.000 ₸ в среднем на старте. Лучшие менеджеры зарабатывают до 5.000.000 ₸.\nГрафик: 5/2, с 9:00 до 18:00;\nОформление: официальное трудоустройство с первого дня;\nАдрес офиса: г. Алматы, пр. Райымбека, 481а, БЦ «Эталон».\nНемного о нас:\nKazGroupMetal — один из ведущих производителей и поставщиков металлических изделий в Казахстане. Нашими клиентами являются крупнейшие компании страны. Мы стремимся к росту и ищем амбициозных людей, готовых расти вместе с нами.\nГотовы к новому этапу в жизни?\nОставьте отклик — и наш HR-менеджер свяжется с вами в течение нескольких часов!\nP.S. Эта вакансия подходит также для менеджер по продажам, продажник, менеджер, менеджер по привлечению, менеджер по развитию бизнеса, B2B продажи, оптовые продажи, опт, sales, МОП, руководитель отдела продаж, key account manager, kam, сатушы, менеджер консультант, продавец, продавец-консультант, администратор.",
+    "datePosted": "2026-09-04",
+    "validThrough": "2026-10-04T05:36:17+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "KazGroupMetal",
+      "sameAs": "https://rabota.kz/company/6a9a588b9481e90011f0cec1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

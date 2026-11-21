@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86/69961626d712c0011d49d97b",
+  "fetched_at": "2026-11-21T12:08:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OTYxNjI2ZDcxMmMwMDExZDQ5ZDk3Yg==",
+    "cabinetId": "6996149b7a59b000b1234818",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-18T19:42:30.509Z",
+    "position": "Продавец",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6996155d68feea016521beac",
+      "displayedName": "ЭПЛ Даймонд",
+      "name": "Достык Трейдинг",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6996149b7a59b000b1234818",
+      "id": "Q29tcGFueTo2OTk2MTU1ZDY4ZmVlYTAxNjUyMWJlYWM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответсвенность, коммуникабильность, "
+    ],
+    "_id": "69961626d712c0011d49d97b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d7e6l\",\"text\":\" ПРОДАВЕЦ-КОНСУЛЬТАНТ В ЭПЛ ДАЙМОНД (Алматы) \\nИщем амбициозных людей, которые любят продавать!\\nУсловия:\\nВысокий % от личных продаж (доход не ограничен).\\nОфициально: трудоустройство по ТК РК, пенсионка, оплата отпуска и больничных.\\nГрафик: 2/2\\nОпыт не обязателен — научим всему! Главное — твоя уверенность и желание зарабатывать. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":95,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTYxNjI2ZDcxMmMwMDExZDQ5ZDk3Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69961626d712c0011d49d97b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69961626d712c0011d49d97b",
+          "position": "Продавец",
+          "id": "Sm9iOjY5OTYxNjI2ZDcxMmMwMDExZDQ5ZDk3Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6996155d68feea016521beac",
+    "description": " ПРОДАВЕЦ-КОНСУЛЬТАНТ В ЭПЛ ДАЙМОНД (Алматы) \nИщем амбициозных людей, которые любят продавать!\nУсловия:\nВысокий % от личных продаж (доход не ограничен).\nОфициально: трудоустройство по ТК РК, пенсионка, оплата отпуска и больничных.\nГрафик: 2/2\nОпыт не обязателен — научим всему! Главное — твоя уверенность и желание зарабатывать. ",
+    "createdAt": "2026-02-18T19:42:30.500Z",
+    "stats": {
+      "views": 249,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец",
+    "description": " ПРОДАВЕЦ-КОНСУЛЬТАНТ В ЭПЛ ДАЙМОНД (Алматы) \nИщем амбициозных людей, которые любят продавать!\nУсловия:\nВысокий % от личных продаж (доход не ограничен).\nОфициально: трудоустройство по ТК РК, пенсионка, оплата отпуска и больничных.\nГрафик: 2/2\nОпыт не обязателен — научим всему! Главное — твоя уверенность и желание зарабатывать. ",
+    "datePosted": "2026-02-18",
+    "validThrough": "2026-03-18T19:42:30+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ЭПЛ Даймонд",
+      "sameAs": "https://rabota.kz/company/6996155d68feea016521beac"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

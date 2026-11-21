@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9B%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%B0%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%2F%20%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B0%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F/6a96615a6823c6001184c3df",
+  "fetched_at": "2026-11-21T11:47:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOTY2MTVhNjgyM2M2MDAxMTg0YzNkZg==",
+    "cabinetId": "6a7cc1a94d695c0099e59638",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-03T19:03:53.604Z",
+    "position": "Личный ассистент / Бизнес-ассистент руководителя",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a965e9165d52202a933b93d",
+      "displayedName": "ZIVELLI",
+      "name": "SATTAR HASANOV",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a7cc1a94d695c0099e59638",
+      "id": "Q29tcGFueTo2YTk2NWU5MTY1ZDUyMjAyYTkzM2I5M2Q=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Организация и контроль задач",
+      "Деловая коммуникация и переговоры",
+      "Поиск поставщиков и решение задач"
+    ],
+    "_id": "6a96615a6823c6001184c3df",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1suf1\",\"text\":\"Ищем личного ассистента / бизнес-ассистента руководителя в Астане.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"96kji\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"abcsi\",\"text\":\"ZIVELLI — развивающийся премиальный бренд. Мы расширяем бизнес и ищем активного, ответственного и инициативного человека, который станет правой рукой руководителя и поможет организовать текущие рабочие процессы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qtb3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1hb3\",\"text\":\"ОБЯЗАННОСТИ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kdg0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0s8d\",\"text\":\"* выполнение поручений руководителя;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcns\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahef8\",\"text\":\"* организация и контроль текущих задач;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amo7e\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n8to\",\"text\":\"* поиск информации, поставщиков, товаров и услуг;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bh9fl\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a67k7\",\"text\":\"* работа с поставщиками, подрядчиками и партнёрами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ud2h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a2i4f\",\"text\":\"* организация закупок, доставок и других рабочих вопросов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"89jg3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gdr1\",\"text\":\"* помощь в подготовке документов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1ln8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3di08\",\"text\":\"* контроль сроков выполнения задач;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4slc3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"487a6\",\"text\":\"* организация встреч и переговоров;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6dmed\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3972b\",\"text\":\"* решение административных и организационных вопросов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5sqte\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fp3e\",\"text\":\"* участие в запуске и развитии новых торговых точек и проектов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4d6j\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6pfae\",\"text\":\"* контроль выполнения задач на разных объектах;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"arf6m\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"75bis\",\"text\":\"* выполнение личных и рабочих поручений руководителя;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6to26\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ppkm\",\"text\":\"* самостоятельное решение поставленных задач и доведение их до результата.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5m74r\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1464\",\"text\":\"ВАЖНО:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gvnl\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecb34\",\"text\":\"Нам нужен не просто офисный сотрудник, а человек, который умеет самостоятельно организовать работу, быстро находить решения и доводить задачи до конца.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3det8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9pmg0\",\"text\":\"ТРЕБОВАНИЯ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0iq5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfope\",\"text\":\"* ответственность и пунктуальность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0vr9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0mop\",\"text\":\"* инициативность и самостоятельность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgobd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9rnjf\",\"text\":\"* грамотная устная и письменная речь;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqktd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"q3lv\",\"text\":\"* умение общаться и договариваться;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dqre\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9d8d3\",\"text\":\"* уверенное пользование телефоном, WhatsApp, компьютером и офисными программами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cnuq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47l3f\",\"text\":\"* готовность работать с разными задачами одновременно;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2e5j\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dddv\",\"text\":\"* водительские права будут преимуществом;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ag5o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"22u19\",\"text\":\"* опыт работы ассистентом не обязателен — главное, способности, ответственность и желание работать.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emegh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bcrd\",\"text\":\"УСЛОВИЯ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8orua\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"28ju0\",\"text\":\"* заработная плата: 300 000 – 600 000 ₸;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"etu42\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2svi\",\"text\":\"* дополнительные бонусы за результат и выполнение задач;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvang\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f66gg\",\"text\":\"* работа непосредственно с руководителем;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"269t4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37knv\",\"text\":\"* возможность профессионального и финансового роста;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ugef\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"821o4\",\"text\":\"* работа с развивающимся бизнесом и несколькими проектами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9iak3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jb1l\",\"text\":\"* график и условия обсуждаются на собеседовании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fgijj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d831g\",\"text\":\"Если вы организованный, активный и ответственный человек, который любит решать задачи и видеть результат своей работы — будем рады познакомиться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTY2MTVhNjgyM2M2MDAxMTg0YzNkZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a96615a6823c6001184c3df",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a96615a6823c6001184c3df",
+          "position": "Личный ассистент / Бизнес-ассистент руководителя",
+          "id": "Sm9iOjZhOTY2MTVhNjgyM2M2MDAxMTg0YzNkZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a965e9165d52202a933b93d",
+    "description": "Ищем личного ассистента / бизнес-ассистента руководителя в Астане.\n\nZIVELLI — развивающийся премиальный бренд. Мы расширяем бизнес и ищем активного, ответственного и инициативного человека, который станет правой рукой руководителя и поможет организовать текущие рабочие процессы.\n\nОБЯЗАННОСТИ:\n\n* выполнение поручений руководителя;\n\n* организация и контроль текущих задач;\n\n* поиск информации, поставщиков, товаров и услуг;\n\n* работа с поставщиками, подрядчиками и партнёрами;\n\n* организация закупок, доставок и других рабочих вопросов;\n\n* помощь в подготовке документов;\n\n* контроль сроков выполнения задач;\n\n* организация встреч и переговоров;\n\n* решение административных и организационных вопросов;\n\n* участие в запуске и развитии новых торговых точек и проектов;\n\n* контроль выполнения задач на разных объектах;\n\n* выполнение личных и рабочих поручений руководителя;\n\n* самостоятельное решение поставленных задач и доведение их до результата.\n\nВАЖНО:\n\nНам нужен не просто офисный сотрудник, а человек, который умеет самостоятельно организовать работу, быстро находить решения и доводить задачи до конца.\n\nТРЕБОВАНИЯ:\n\n* ответственность и пунктуальность;\n\n* инициативность и самостоятельность;\n\n* грамотная устная и письменная речь;\n\n* умение общаться и договариваться;\n\n* уверенное пользование телефоном, WhatsApp, компьютером и офисными программами;\n\n* готовность работать с разными задачами одновременно;\n\n* водительские права будут преимуществом;\n\n* опыт работы ассистентом не обязателен — главное, способности, ответственность и желание работать.\n\nУСЛОВИЯ:\n\n* заработная плата: 300 000 – 600 000 ₸;\n\n* дополнительные бонусы за результат и выполнение задач;\n\n* работа непосредственно с руководителем;\n\n* возможность профессионального и финансового роста;\n\n* работа с развивающимся бизнесом и несколькими проектами;\n\n* график и условия обсуждаются на собеседовании.\n\nЕсли вы организованный, активный и ответственный человек, который любит решать задачи и видеть результат своей работы — будем рады познакомиться.",
+    "createdAt": "2026-09-01T05:23:38.782Z",
+    "stats": {
+      "views": 249,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Личный ассистент / Бизнес-ассистент руководителя",
+    "description": "Ищем личного ассистента / бизнес-ассистента руководителя в Астане.\n\nZIVELLI — развивающийся премиальный бренд. Мы расширяем бизнес и ищем активного, ответственного и инициативного человека, который станет правой рукой руководителя и поможет организовать текущие рабочие процессы.\n\nОБЯЗАННОСТИ:\n\n* выполнение поручений руководителя;\n\n* организация и контроль текущих задач;\n\n* поиск информации, поставщиков, товаров и услуг;\n\n* работа с поставщиками, подрядчиками и партнёрами;\n\n* организация закупок, доставок и других рабочих вопросов;\n\n* помощь в подготовке документов;\n\n* контроль сроков выполнения задач;\n\n* организация встреч и переговоров;\n\n* решение административных и организационных вопросов;\n\n* участие в запуске и развитии новых торговых точек и проектов;\n\n* контроль выполнения задач на разных объектах;\n\n* выполнение личных и рабочих поручений руководителя;\n\n* самостоятельное решение поставленных задач и доведение их до результата.\n\nВАЖНО:\n\nНам нужен не просто офисный сотрудник, а человек, который умеет самостоятельно организовать работу, быстро находить решения и доводить задачи до конца.\n\nТРЕБОВАНИЯ:\n\n* ответственность и пунктуальность;\n\n* инициативность и самостоятельность;\n\n* грамотная устная и письменная речь;\n\n* умение общаться и договариваться;\n\n* уверенное пользование телефоном, WhatsApp, компьютером и офисными программами;\n\n* готовность работать с разными задачами одновременно;\n\n* водительские права будут преимуществом;\n\n* опыт работы ассистентом не обязателен — главное, способности, ответственность и желание работать.\n\nУСЛОВИЯ:\n\n* заработная плата: 300 000 – 600 000 ₸;\n\n* дополнительные бонусы за результат и выполнение задач;\n\n* работа непосредственно с руководителем;\n\n* возможность профессионального и финансового роста;\n\n* работа с развивающимся бизнесом и несколькими проектами;\n\n* график и условия обсуждаются на собеседовании.\n\nЕсли вы организованный, активный и ответственный человек, который любит решать задачи и видеть результат своей работы — будем рады познакомиться.",
+    "datePosted": "2026-09-01",
+    "validThrough": "2026-10-01T05:23:38+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ZIVELLI",
+      "sameAs": "https://rabota.kz/company/6a965e9165d52202a933b93d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

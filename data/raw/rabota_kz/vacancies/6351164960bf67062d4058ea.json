@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80%20%D1%81%20%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%BC%20%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%B2%D1%8B%D0%BC%20%D0%B0%D0%B2%D1%82%D0%BE/6351164960bf67062d4058ea",
+  "fetched_at": "2026-11-21T11:42:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjYzNTExNjQ5NjBiZjY3MDYyZDQwNThlYQ==",
+    "cabinetId": "6242ce9a4aad6f000f88e9b7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-29T09:53:12.200Z",
+    "position": "Водитель-экспедитор с личным грузовым авто",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6242cf59c47514000f219ec3",
+      "displayedName": "ТОО \"КАПИТАЛПРОФСНАБ\"",
+      "name": "КАПИТАЛПРОФСНАБ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2022-03-30T10:11:37.484Z",
+      "cabinetId": "6242ce9a4aad6f000f88e9b7",
+      "id": "Q29tcGFueTo2MjQyY2Y1OWM0NzUxNDAwMGYyMTllYzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6351164960bf67062d4058ea",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"72mun\",\"text\":\"Торгово-производственной компании (бытовая химия, хозтовары и бумажная продукция) требуется Водитель-экспедитор с личным авто.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sef3\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"49ure\",\"text\":\"Наличие собственного автомобиля 8-14 м3:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2132o\",\"text\":\"ГАЗель будка / Мерседес Спринтер / FAW будка.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8sqs7\",\"text\":\"ГАЗель цельномет. фургон / FORD TRANSIT цельномет. фургон.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atpui\",\"text\":\"ЗАРАБОТНАЯ ПЛАТА ЗАВИСИТ ОТ ТИПА И ОБЪЁМА КУЗОВА АВТОМОБИЛЯ.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tpbi\",\"text\":\"Отличное знание города Алматы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"boan0\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vnlr\",\"text\":\"Своевременная доставка товара по торговым точкам г. Алматы. (около 15-25 заявок на определенном районе).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"145et\",\"text\":\"Сбор денежных средств с торговых точек.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6n5ua\",\"text\":\"Забор товара от поставщика.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kjfi\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jtnn\",\"text\":\"График работы: 5/2.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"anu0e\",\"text\":\"Дополнительно оплата мобильной связи и ГСМ (по километражу).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqc3n\",\"text\":\"Офис в районе Рыскулова-Казыбаева (р-н Мясокомбината).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":54,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjYzNTExNjQ5NjBiZjY3MDYyZDQwNThlYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6351164960bf67062d4058ea",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6351164960bf67062d4058ea",
+          "position": "Водитель-экспедитор с личным грузовым авто",
+          "id": "Sm9iOjYzNTExNjQ5NjBiZjY3MDYyZDQwNThlYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6242cf59c47514000f219ec3",
+    "description": "Торгово-производственной компании (бытовая химия, хозтовары и бумажная продукция) требуется Водитель-экспедитор с личным авто.\nТребования:\nНаличие собственного автомобиля 8-14 м3:\nГАЗель будка / Мерседес Спринтер / FAW будка.\nГАЗель цельномет. фургон / FORD TRANSIT цельномет. фургон.\nЗАРАБОТНАЯ ПЛАТА ЗАВИСИТ ОТ ТИПА И ОБЪЁМА КУЗОВА АВТОМОБИЛЯ.\nОтличное знание города Алматы.\nОбязанности:\nСвоевременная доставка товара по торговым точкам г. Алматы. (около 15-25 заявок на определенном районе).\nСбор денежных средств с торговых точек.\nЗабор товара от поставщика.\nУсловия:\nГрафик работы: 5/2.\nДополнительно оплата мобильной связи и ГСМ (по километражу).\nОфис в районе Рыскулова-Казыбаева (р-н Мясокомбината).",
+    "createdAt": "2022-10-20T09:35:05.634Z",
+    "stats": {
+      "views": 116,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-экспедитор с личным грузовым авто",
+    "description": "Торгово-производственной компании (бытовая химия, хозтовары и бумажная продукция) требуется Водитель-экспедитор с личным авто.\nТребования:\nНаличие собственного автомобиля 8-14 м3:\nГАЗель будка / Мерседес Спринтер / FAW будка.\nГАЗель цельномет. фургон / FORD TRANSIT цельномет. фургон.\nЗАРАБОТНАЯ ПЛАТА ЗАВИСИТ ОТ ТИПА И ОБЪЁМА КУЗОВА АВТОМОБИЛЯ.\nОтличное знание города Алматы.\nОбязанности:\nСвоевременная доставка товара по торговым точкам г. Алматы. (около 15-25 заявок на определенном районе).\nСбор денежных средств с торговых точек.\nЗабор товара от поставщика.\nУсловия:\nГрафик работы: 5/2.\nДополнительно оплата мобильной связи и ГСМ (по километражу).\nОфис в районе Рыскулова-Казыбаева (р-н Мясокомбината).",
+    "datePosted": "2022-10-20",
+    "validThrough": "2022-11-20T09:35:05+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"КАПИТАЛПРОФСНАБ\"",
+      "sameAs": "https://rabota.kz/company/6242cf59c47514000f219ec3"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

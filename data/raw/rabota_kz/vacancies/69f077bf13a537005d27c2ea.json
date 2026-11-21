@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A8%D1%82%D1%83%D0%BA%D0%B0%D1%82%D1%83%D1%80/69f077bf13a537005d27c2ea",
+  "fetched_at": "2026-11-21T12:01:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZjA3N2JmMTNhNTM3MDA1ZDI3YzJlYQ==",
+    "cabinetId": "69f0728313a537005d27c05b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-30T07:03:17.745Z",
+    "position": "Штукатур",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f0741084caad00512f088b",
+      "displayedName": "ТОО АрхВэтСтрой",
+      "name": "АрхВэтСтрой",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-28T12:29:54.554Z",
+      "cabinetId": "69f0728313a537005d27c05b",
+      "id": "Q29tcGFueTo2OWYwNzQxMDg0Y2FhZDAwNTEyZjA4OGI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Подготовка поверхности",
+      "Нанесение и выравнивание раствора",
+      "Финишная обработка (затирка)"
+    ],
+    "_id": "69f077bf13a537005d27c2ea",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"jbl4\",\"text\":\"Работа в г. Усть-Каменогорск. Осуществлять штукатурные работы — наносить выравнивающий раствор (цементный, гипсовый) на внутренние или наружные поверхности (стены, потолки) для защиты конструкций и придания им ровной, прочной формы. Этап включает подготовку, нанесение раствора и затирку, обеспечивая подготовку основания под финишную отделку. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"618ng\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7f42q\",\"text\":\"Обратная связь: с. т. Виталий +7-705-502-59-75\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjA3N2JmMTNhNTM3MDA1ZDI3YzJlYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f077bf13a537005d27c2ea",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f077bf13a537005d27c2ea",
+          "position": "Штукатур",
+          "id": "Sm9iOjY5ZjA3N2JmMTNhNTM3MDA1ZDI3YzJlYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f0741084caad00512f088b",
+    "description": "Работа в г. Усть-Каменогорск. Осуществлять штукатурные работы — наносить выравнивающий раствор (цементный, гипсовый) на внутренние или наружные поверхности (стены, потолки) для защиты конструкций и придания им ровной, прочной формы. Этап включает подготовку, нанесение раствора и затирку, обеспечивая подготовку основания под финишную отделку. \n\nОбратная связь: с. т. Виталий +7-705-502-59-75",
+    "createdAt": "2026-04-28T09:02:55.117Z",
+    "stats": {
+      "views": 73,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Штукатур",
+    "description": "Работа в г. Усть-Каменогорск. Осуществлять штукатурные работы — наносить выравнивающий раствор (цементный, гипсовый) на внутренние или наружные поверхности (стены, потолки) для защиты конструкций и придания им ровной, прочной формы. Этап включает подготовку, нанесение раствора и затирку, обеспечивая подготовку основания под финишную отделку. \n\nОбратная связь: с. т. Виталий +7-705-502-59-75",
+    "datePosted": "2026-04-28",
+    "validThrough": "2026-05-28T09:02:55+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО АрхВэтСтрой",
+      "sameAs": "https://rabota.kz/company/69f0741084caad00512f088b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

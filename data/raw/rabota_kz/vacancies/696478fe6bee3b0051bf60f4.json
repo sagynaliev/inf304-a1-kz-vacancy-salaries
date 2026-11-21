@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/696478fe6bee3b0051bf60f4",
+  "fetched_at": "2026-11-21T12:12:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjY5NjQ3OGZlNmJlZTNiMDA1MWJmNjBmNA==",
+    "cabinetId": "6960fc878f4cad0081246de8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-12T05:55:59.698Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6960fd7a2a642700393c7fcc",
+      "displayedName": "",
+      "name": "Компания Жанкент",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-09T13:26:44.797Z",
+      "cabinetId": "6960fc878f4cad0081246de8",
+      "id": "Q29tcGFueTo2OTYwZmQ3YTJhNjQyNzAwMzkzYzdmY2M=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Оформления расчётов",
+      "Расчёт и оплата налогов и взносов",
+      "Оформления и сдача бухгалтерской отчётности"
+    ],
+    "_id": "696478fe6bee3b0051bf60f4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"74bka\",\"text\":\"ТОО \\\"Компания Жанкент\\\" требуется бухгалтер со стажем работы, компания ведет строительно-монтажные работы, а также предоставляет услуги по техническому надзору, график работы 5/2, с 9:00 до 18:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"clac1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjQ3OGZlNmJlZTNiMDA1MWJmNjBmNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696478fe6bee3b0051bf60f4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696478fe6bee3b0051bf60f4",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5NjQ3OGZlNmJlZTNiMDA1MWJmNjBmNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6960fd7a2a642700393c7fcc",
+    "description": "ТОО \"Компания Жанкент\" требуется бухгалтер со стажем работы, компания ведет строительно-монтажные работы, а также предоставляет услуги по техническому надзору, график работы 5/2, с 9:00 до 18:00.\n",
+    "createdAt": "2026-01-12T04:30:54.747Z",
+    "stats": {
+      "views": 81,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "ТОО \"Компания Жанкент\" требуется бухгалтер со стажем работы, компания ведет строительно-монтажные работы, а также предоставляет услуги по техническому надзору, график работы 5/2, с 9:00 до 18:00.\n",
+    "datePosted": "2026-01-12",
+    "validThrough": "2026-02-12T04:30:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Компания Жанкент",
+      "sameAs": "https://rabota.kz/company/6960fd7a2a642700393c7fcc"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

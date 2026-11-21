@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/69e74a244189b6004525ee74",
+  "fetched_at": "2026-11-21T12:03:01+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5ZTc0YTI0NDE4OWI2MDA0NTI1ZWU3NA==",
+    "cabinetId": "69e7487dd1bf3c0075f6eba4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-21T11:24:17.327Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e749bdd1bf3c0075f6ec25",
+      "displayedName": "Nomad Taxi ",
+      "name": "R&T Group company",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-21T12:33:23.321Z",
+      "cabinetId": "69e7487dd1bf3c0075f6eba4",
+      "id": "Q29tcGFueTo2OWU3NDliZGQxYmYzYzAwNzVmNmVjMjU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Внимательность",
+      "Ответственность",
+      "Безопасность"
+    ],
+    "_id": "69e74a244189b6004525ee74",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ef3mq\",\"text\":\"Ищем ответственных водителей в Астане!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2a88\",\"text\":\"Без аренды, без депозита, без первоначалки — наоборот, вы получаете зарплату!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4idhu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4ipu\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7dtr\",\"text\":\"* Выплата 2 раза в месяц — 15 и 31 числа (наличными)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"iq6o\",\"text\":\"* Все расходы за наш счет — топливо, мойка, ремонт, страховка, комиссия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"asim9\",\"text\":\"* Зарплата стабильная и без задержек\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ngjf\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fralq\",\"text\":\"График:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ubla\",\"text\":\"* 6/1, по 10 часов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4f6su\",\"text\":\"* Смены на выбор:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7iug9\",\"text\":\"— Дневная: 9:00–21:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffpii\",\"text\":\"— Ночная: 21:00–9:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f5ak\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dv6ii\",\"text\":\"Авто предоставляем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kmaf\",\"text\":\"* Hyundai Accent 2023\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kms5\",\"text\":\"* Hyundai Elantra 2024\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3v35\",\"text\":\"* Geely Emgrand 2024\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6c3ko\",\"text\":\"* Chery Arrizo 8 2024 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hteg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"17b7o\",\"text\":\"Офис: г. Астана, Коргалжинское шоссе 19, 1 этаж, кабинет 6, БЦ «Коргалжын»\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTc0YTI0NDE4OWI2MDA0NTI1ZWU3NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e74a244189b6004525ee74",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e74a244189b6004525ee74",
+          "position": "Водитель",
+          "id": "Sm9iOjY5ZTc0YTI0NDE4OWI2MDA0NTI1ZWU3NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e749bdd1bf3c0075f6ec25",
+    "description": "Ищем ответственных водителей в Астане!\nБез аренды, без депозита, без первоначалки — наоборот, вы получаете зарплату!\n\nУсловия:\n* Выплата 2 раза в месяц — 15 и 31 числа (наличными)\n* Все расходы за наш счет — топливо, мойка, ремонт, страховка, комиссия\n* Зарплата стабильная и без задержек\n\nГрафик:\n* 6/1, по 10 часов\n* Смены на выбор:\n— Дневная: 9:00–21:00\n— Ночная: 21:00–9:00\n\nАвто предоставляем:\n* Hyundai Accent 2023\n* Hyundai Elantra 2024\n* Geely Emgrand 2024\n* Chery Arrizo 8 2024 \n\nОфис: г. Астана, Коргалжинское шоссе 19, 1 этаж, кабинет 6, БЦ «Коргалжын»",
+    "createdAt": "2026-04-21T09:57:56.225Z",
+    "stats": {
+      "views": 231,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Ищем ответственных водителей в Астане!\nБез аренды, без депозита, без первоначалки — наоборот, вы получаете зарплату!\n\nУсловия:\n* Выплата 2 раза в месяц — 15 и 31 числа (наличными)\n* Все расходы за наш счет — топливо, мойка, ремонт, страховка, комиссия\n* Зарплата стабильная и без задержек\n\nГрафик:\n* 6/1, по 10 часов\n* Смены на выбор:\n— Дневная: 9:00–21:00\n— Ночная: 21:00–9:00\n\nАвто предоставляем:\n* Hyundai Accent 2023\n* Hyundai Elantra 2024\n* Geely Emgrand 2024\n* Chery Arrizo 8 2024 \n\nОфис: г. Астана, Коргалжинское шоссе 19, 1 этаж, кабинет 6, БЦ «Коргалжын»",
+    "datePosted": "2026-04-21",
+    "validThrough": "2026-05-21T09:57:56+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Nomad Taxi ",
+      "sameAs": "https://rabota.kz/company/69e749bdd1bf3c0075f6ec25"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D0%B5%D0%BA%D0%BE%D0%BD%D1%89%D0%B8%D0%BA/6a2a41a00cd78800456eee21",
+  "fetched_at": "2026-11-21T11:57:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMmE0MWEwMGNkNzg4MDA0NTZlZWUyMQ==",
+    "cabinetId": "6730a6c941a0ac218de757fe",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-11T05:03:44.337Z",
+    "position": "Беконщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2a412ff90af3001100348a",
+      "displayedName": null,
+      "name": "Ак жол",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-11T12:43:40.047Z",
+      "cabinetId": "6730a6c941a0ac218de757fe",
+      "id": "Q29tcGFueTo2YTJhNDEyZmY5MGFmMzAwMTEwMDM0OGE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Требуется бригада бетонщиков "
+    ],
+    "_id": "6a2a41a00cd78800456eee21",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1ohee\",\"text\":\"Требуется бригада бетонщиков на объект, цена за куб 22 000 тенге, объект находится в Алматы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmE0MWEwMGNkNzg4MDA0NTZlZWUyMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2a41a00cd78800456eee21",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2a41a00cd78800456eee21",
+          "position": "Беконщик",
+          "id": "Sm9iOjZhMmE0MWEwMGNkNzg4MDA0NTZlZWUyMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2a412ff90af3001100348a",
+    "description": "Требуется бригада бетонщиков на объект, цена за куб 22 000 тенге, объект находится в Алматы",
+    "createdAt": "2026-06-11T05:03:28.014Z",
+    "stats": {
+      "views": 60,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Беконщик",
+    "description": "Требуется бригада бетонщиков на объект, цена за куб 22 000 тенге, объект находится в Алматы",
+    "datePosted": "2026-06-11",
+    "validThrough": "2026-07-11T05:03:28+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Ак жол",
+      "sameAs": "https://rabota.kz/company/6a2a412ff90af3001100348a"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

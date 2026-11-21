@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%9C%D0%B0%D0%BB%D1%8F%D1%80/6a69d6e69e3740005d445d3d",
+  "fetched_at": "2026-11-21T11:52:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNjlkNmU2OWUzNzQwMDA1ZDQ0NWQzZA==",
+    "cabinetId": "6a69d1e19e3740005d44593c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-29T10:33:10.507Z",
+    "position": "Маляр",
+    "status": "approved",
+    "salary": {
+      "from": 289575,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a69d5f0f9bfc2009947d585",
+      "displayedName": "ТОО Автопарк №5",
+      "name": "Автобусный парк № 5",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-29T12:02:07.291Z",
+      "cabinetId": "6a69d1e19e3740005d44593c",
+      "id": "Q29tcGFueTo2YTY5ZDVmMGY5YmZjMjAwOTk0N2Q1ODU=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Знание производственных процессов",
+      "Знание техника безопасности",
+      "Опыт в малярных работах"
+    ],
+    "_id": "6a69d6e69e3740005d445d3d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5s6m\",\"text\":\"Малярные работы, покраска автобусов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjlkNmU2OWUzNzQwMDA1ZDQ0NWQzZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a69d6e69e3740005d445d3d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a69d6e69e3740005d445d3d",
+          "position": "Маляр",
+          "id": "Sm9iOjZhNjlkNmU2OWUzNzQwMDA1ZDQ0NWQzZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a69d5f0f9bfc2009947d585",
+    "description": "Малярные работы, покраска автобусов",
+    "createdAt": "2026-07-29T10:33:10.506Z",
+    "stats": {
+      "views": 97,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Маляр",
+    "description": "Малярные работы, покраска автобусов",
+    "datePosted": "2026-07-29",
+    "validThrough": "2026-08-29T10:33:10+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Автопарк №5",
+      "sameAs": "https://rabota.kz/company/6a69d5f0f9bfc2009947d585"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

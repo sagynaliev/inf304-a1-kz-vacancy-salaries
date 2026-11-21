@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B5/6aff5940167bbf18bd455150",
+  "fetched_at": "2026-11-21T11:40:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZmY1OTQwMTY3YmJmMThiZDQ1NTE1MA==",
+    "cabinetId": "6aff554ca7c61c0465133b52",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-19T20:22:09.568Z",
+    "position": "Специалист по рекламе",
+    "status": "approved",
+    "salary": {
+      "from": 1100000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aff5889ed4b2a02a9eb1fbf",
+      "displayedName": "Leedwim",
+      "name": "\"ИП Сарматов\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aff554ca7c61c0465133b52",
+      "id": "Q29tcGFueTo2YWZmNTg4OWVkNGIyYTAyYTllYjFmYmY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6aff5940167bbf18bd455150",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ed1sc\",\"text\":\"Специалист по интернет-рекламе — удалённая работа, 3–5 часов в день\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cms7v\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b366e\",\"text\":\"Открыт набор сотрудников для работы с рекламой в интернете. Опыт и специальное образование не требуются. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ditfv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2i6eo\",\"text\":\"Что нужно будет делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epe5d\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ngp0\",\"text\":\"— Изучать, какие товары и услуги интересны людям, и подбирать подходящую аудиторию. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"co9l3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjic9\",\"text\":\"— Создавать рекламные объявления и настраивать их перед запуском.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"90hus\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tb10\",\"text\":\"— Анализировать результаты, менять настройки чтобы реклама приносила больше пользы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bg3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0kvl\",\"text\":\"Основная задача — запускать и улучшать рекламу, чтобы привлекать новых клиентов для проектов компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64adp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekbvl\",\"text\":\"Как проходит обучение и начало работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cmjfa\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6i9ij\",\"text\":\"Обучение и стажировка предоставляются за счет компании. Также при стажировки вы познакомитесь с рекламными инструментами, узнаете основы работы и выполните первое практическое задание вместе с наставником.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bdhus\",\"text\":\"Проверка знаний - После обучения нужно будет пройти небольшой экзамен, чтобы показать, чему вы научились и насколько хорошо понимаете задачи.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8u3r\",\"text\":\"Начало работы. После успешного прохождения проверки вы сможете присоединиться к команде и приступить к работе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6n3h\",\"text\":\"Для отклика: Telegram - @sponedrive\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"gn3j\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZmY1OTQwMTY3YmJmMThiZDQ1NTE1MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aff5940167bbf18bd455150",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aff5940167bbf18bd455150",
+          "position": "Специалист по рекламе",
+          "id": "Sm9iOjZhZmY1OTQwMTY3YmJmMThiZDQ1NTE1MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aff5889ed4b2a02a9eb1fbf",
+    "description": "Специалист по интернет-рекламе — удалённая работа, 3–5 часов в день\n\nОткрыт набор сотрудников для работы с рекламой в интернете. Опыт и специальное образование не требуются. \n\nЧто нужно будет делать:\n\n— Изучать, какие товары и услуги интересны людям, и подбирать подходящую аудиторию. \n\n— Создавать рекламные объявления и настраивать их перед запуском.\n\n— Анализировать результаты, менять настройки чтобы реклама приносила больше пользы.\n\nОсновная задача — запускать и улучшать рекламу, чтобы привлекать новых клиентов для проектов компании.\n\nКак проходит обучение и начало работы:\n\nОбучение и стажировка предоставляются за счет компании. Также при стажировки вы познакомитесь с рекламными инструментами, узнаете основы работы и выполните первое практическое задание вместе с наставником.\nПроверка знаний - После обучения нужно будет пройти небольшой экзамен, чтобы показать, чему вы научились и насколько хорошо понимаете задачи.\nНачало работы. После успешного прохождения проверки вы сможете присоединиться к команде и приступить к работе.\nДля отклика: Telegram - @sponedrive\n",
+    "createdAt": "2026-11-19T20:17:05.071Z",
+    "stats": {
+      "views": 38,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по рекламе",
+    "description": "Специалист по интернет-рекламе — удалённая работа, 3–5 часов в день\n\nОткрыт набор сотрудников для работы с рекламой в интернете. Опыт и специальное образование не требуются. \n\nЧто нужно будет делать:\n\n— Изучать, какие товары и услуги интересны людям, и подбирать подходящую аудиторию. \n\n— Создавать рекламные объявления и настраивать их перед запуском.\n\n— Анализировать результаты, менять настройки чтобы реклама приносила больше пользы.\n\nОсновная задача — запускать и улучшать рекламу, чтобы привлекать новых клиентов для проектов компании.\n\nКак проходит обучение и начало работы:\n\nОбучение и стажировка предоставляются за счет компании. Также при стажировки вы познакомитесь с рекламными инструментами, узнаете основы работы и выполните первое практическое задание вместе с наставником.\nПроверка знаний - После обучения нужно будет пройти небольшой экзамен, чтобы показать, чему вы научились и насколько хорошо понимаете задачи.\nНачало работы. После успешного прохождения проверки вы сможете присоединиться к команде и приступить к работе.\nДля отклика: Telegram - @sponedrive\n",
+    "datePosted": "2026-11-19",
+    "validThrough": "2026-12-19T20:17:05+00:00",
+    "employmentType": [
+      "remote",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Leedwim",
+      "sameAs": "https://rabota.kz/company/6aff5889ed4b2a02a9eb1fbf"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

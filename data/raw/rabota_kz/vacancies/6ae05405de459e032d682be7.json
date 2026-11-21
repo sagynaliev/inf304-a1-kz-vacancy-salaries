@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%AD%D0%BD%D0%B4%D0%BE%D0%BA%D1%80%D0%B8%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3/6ae05405de459e032d682be7",
+  "fetched_at": "2026-11-21T11:41:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhZTA1NDA1ZGU0NTllMDMyZDY4MmJlNw==",
+    "cabinetId": "6ae04d492ad50700399171f5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-27T07:34:29.371Z",
+    "position": "Эндокринолог",
+    "status": "approved",
+    "salary": {
+      "from": 370000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae050f2e3c54a00694c575d",
+      "displayedName": "Шынай Групп",
+      "name": "Шынай Групп",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-27T07:51:12.635Z",
+      "cabinetId": "6ae04d492ad50700399171f5",
+      "id": "Q29tcGFueTo2YWUwNTBmMmUzYzU0YTAwNjk0YzU3NWQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Консультирование",
+      "Расшифровка анализов",
+      "Знание пептидов и IV-терапии"
+    ],
+    "_id": "6ae05405de459e032d682be7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eh5sk\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8jnf\",\"text\":\"Мы ищем Врача-Эндокринолога, который готов работать в современном офисе в центре города, получать хороший доход и расти вместе с нами!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":3,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vv8m\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dq5ia\",\"text\":\"Заработная плата: от 370 000 +%\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9dil\",\"text\":\"\\nГрафик: понедельник - среда - пятница\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":7,\"style\":\"BOLD\"},{\"offset\":9,\"length\":29,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6d6g\",\"text\":\"\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8q9o6\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"68j26\",\"text\":\"Проведение первичных и повторных консультаций\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbher\",\"text\":\"Диагностика и назначение индивидуальных схем лечения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ebfdo\",\"text\":\"Интерпретация анализов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5duq\",\"text\":\"Ведение медицинской документации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"90omg\",\"text\":\"Назначение процедур, IV-терапии и восстановительных протоколов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9m9j\",\"text\":\"Работа с пациентами в направлениях:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40pk9\",\"text\":\"коррекция веса\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"af4dv\",\"text\":\"гормональный баланс\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"60ilq\",\"text\":\"Соблюдение медицинских протоколов и стандартов премиум-клиники\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9m54\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1n8mv\",\"text\":\"Высшее медицинское образование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mf47\",\"text\":\"Действующий сертификат специалиста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"588t5\",\"text\":\"Опыт работы от 2- 3 лет самостоятельной практики\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dko00\",\"text\":\"Ответственность, внимательность, аккуратность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcfip\",\"text\":\"Мы предлагаем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3tvn\",\"text\":\"Новый современный офис в центре города\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fu06\",\"text\":\"Обучение и повышение квалификации за счёт клиники\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"baqi2\",\"text\":\"Работа с IV-терапией и современным оборудованием\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31ldk\",\"text\":\"Современные методики, ориентированные на улучшение качества жизни пациентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fu973\",\"text\":\"Скидки на услуги клиники\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8f1pu\",\"text\":\"Комфортные условия и поддерживающая команда\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"39dls\",\"text\":\"Погрузитесь в динамичную и дружелюбную атмосферу частной клиники, где ценят профессионализм и развитие!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":103,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTA1NDA1ZGU0NTllMDMyZDY4MmJlNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae05405de459e032d682be7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae05405de459e032d682be7",
+          "position": "Эндокринолог",
+          "id": "Sm9iOjZhZTA1NDA1ZGU0NTllMDMyZDY4MmJlNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae050f2e3c54a00694c575d",
+    "description": " \nМы ищем Врача-Эндокринолога, который готов работать в современном офисе в центре города, получать хороший доход и расти вместе с нами!\n\nЗаработная плата: от 370 000 +%\n\nГрафик: понедельник - среда - пятница\n\n\nОбязанности\nПроведение первичных и повторных консультаций\nДиагностика и назначение индивидуальных схем лечения\nИнтерпретация анализов\nВедение медицинской документации\nНазначение процедур, IV-терапии и восстановительных протоколов\nРабота с пациентами в направлениях:\nкоррекция веса\nгормональный баланс\nСоблюдение медицинских протоколов и стандартов премиум-клиники\nТребования\nВысшее медицинское образование\nДействующий сертификат специалиста\nОпыт работы от 2- 3 лет самостоятельной практики\nОтветственность, внимательность, аккуратность\nМы предлагаем\nНовый современный офис в центре города\nОбучение и повышение квалификации за счёт клиники\nРабота с IV-терапией и современным оборудованием\nСовременные методики, ориентированные на улучшение качества жизни пациентов\nСкидки на услуги клиники\nКомфортные условия и поддерживающая команда\nПогрузитесь в динамичную и дружелюбную атмосферу частной клиники, где ценят профессионализм и развитие!",
+    "createdAt": "2026-10-27T07:34:29.359Z",
+    "stats": {
+      "views": 91,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Эндокринолог",
+    "description": " \nМы ищем Врача-Эндокринолога, который готов работать в современном офисе в центре города, получать хороший доход и расти вместе с нами!\n\nЗаработная плата: от 370 000 +%\n\nГрафик: понедельник - среда - пятница\n\n\nОбязанности\nПроведение первичных и повторных консультаций\nДиагностика и назначение индивидуальных схем лечения\nИнтерпретация анализов\nВедение медицинской документации\nНазначение процедур, IV-терапии и восстановительных протоколов\nРабота с пациентами в направлениях:\nкоррекция веса\nгормональный баланс\nСоблюдение медицинских протоколов и стандартов премиум-клиники\nТребования\nВысшее медицинское образование\nДействующий сертификат специалиста\nОпыт работы от 2- 3 лет самостоятельной практики\nОтветственность, внимательность, аккуратность\nМы предлагаем\nНовый современный офис в центре города\nОбучение и повышение квалификации за счёт клиники\nРабота с IV-терапией и современным оборудованием\nСовременные методики, ориентированные на улучшение качества жизни пациентов\nСкидки на услуги клиники\nКомфортные условия и поддерживающая команда\nПогрузитесь в динамичную и дружелюбную атмосферу частной клиники, где ценят профессионализм и развитие!",
+    "datePosted": "2026-10-27",
+    "validThrough": "2026-11-27T07:34:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Шынай Групп",
+      "sameAs": "https://rabota.kz/company/6ae050f2e3c54a00694c575d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A4%D0%BE%D1%80%D0%BC%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a09609df4fdea0081af891c",
+  "fetched_at": "2026-11-21T12:00:33+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMDk2MDlkZjRmZGVhMDA4MWFmODkxYw==",
+    "cabinetId": "6a095a15e9e3d30045e33304",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-17T06:30:53.903Z",
+    "position": "Формовщик",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a095f93ed50b10075e1c01f",
+      "displayedName": "BARAKAT INVEST",
+      "name": "BARAKAT INVEST",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-18T12:35:24.797Z",
+      "cabinetId": "6a095a15e9e3d30045e33304",
+      "id": "Q29tcGFueTo2YTA5NWY5M2VkNTBiMTAwNzVlMWMwMWY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Работа с бетонными смесями и формами ЖБИ"
+    ],
+    "_id": "6a09609df4fdea0081af891c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fj17e\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ercq7\",\"text\":\"• Официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a3c3s\",\"text\":\"• Питание\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7j8f0\",\"text\":\"• Проживание в общежитии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tntl\",\"text\":\"• Развозка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ch8k6\",\"text\":\"• Спецодежда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1bud\",\"text\":\"• График работы: 6/1, сменный\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tno2\",\"text\":\"Адрес: Индустриальный парк, Кимасар 12, Астана\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"53ne7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDk2MDlkZjRmZGVhMDA4MWFmODkxYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a09609df4fdea0081af891c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a09609df4fdea0081af891c",
+          "position": "Формовщик",
+          "id": "Sm9iOjZhMDk2MDlkZjRmZGVhMDA4MWFmODkxYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a095f93ed50b10075e1c01f",
+    "description": "Условия:\n• Официальное трудоустройство\n• Питание\n• Проживание в общежитии\n• Развозка\n• Спецодежда\n• График работы: 6/1, сменный\n\nАдрес: Индустриальный парк, Кимасар 12, Астана\n\n",
+    "createdAt": "2026-05-17T06:30:53.903Z",
+    "stats": {
+      "views": 105,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Формовщик",
+    "description": "Условия:\n• Официальное трудоустройство\n• Питание\n• Проживание в общежитии\n• Развозка\n• Спецодежда\n• График работы: 6/1, сменный\n\nАдрес: Индустриальный парк, Кимасар 12, Астана\n\n",
+    "datePosted": "2026-05-17",
+    "validThrough": "2026-06-17T06:30:53+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "BARAKAT INVEST",
+      "sameAs": "https://rabota.kz/company/6a095f93ed50b10075e1c01f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

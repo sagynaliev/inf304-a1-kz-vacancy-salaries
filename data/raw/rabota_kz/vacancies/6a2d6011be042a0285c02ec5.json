@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BA%D0%B0%D1%82%D0%B5%2F%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%B5%20-%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0%2C%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D1%8B%20%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C/6a2d6011be042a0285c02ec5",
+  "fetched_at": "2026-11-21T11:57:16+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMmQ2MDExYmUwNDJhMDI4NWMwMmVjNQ==",
+    "cabinetId": "6a22f6baadc03401d17f918f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-14T12:00:20.888Z",
+    "position": "Курьер на самокате/велосипеде - Астана, выплаты каждый день",
+    "status": "approved",
+    "salary": {
+      "from": 135000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a231587d8c20001b9336672",
+      "displayedName": "HR Жұмыс",
+      "name": "Миллер А.И.",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a22f6baadc03401d17f918f",
+      "id": "Q29tcGFueTo2YTIzMTU4N2Q4YzIwMDAxYjkzMzY2NzI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Свободный график",
+      "Рядом с домом",
+      "Быстрый старт за один день"
+    ],
+    "_id": "6a2d6011be042a0285c02ec5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3phvv\",\"text\":\"Курьер на самокате/велосипеде — Астана, выплаты каждый день\\n\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":59,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6v3ne\",\"text\":\"Полная смена ≈ 18 000 ₸/день. Можно 2–3 часа после учёбы/работы. Деньги на карту каждый день.\\nЧто даём: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":94,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2s008\",\"text\":\"Свободный график — сам выбираешь время \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8j3m\",\"text\":\"Быстрый старт за 1 день \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5a2sl\",\"text\":\"Опыт не нужен \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"75nfe\",\"text\":\"Бесплатная фирменная термосумка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8g1il\",\"text\":\"Нужно: \\n18+, смартфон. Свой велик/самокат — плюс, но можно начать без.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7sbv6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmQ2MDExYmUwNDJhMDI4NWMwMmVjNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2d6011be042a0285c02ec5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2d6011be042a0285c02ec5",
+          "position": "Курьер на самокате/велосипеде - Астана, выплаты каждый день",
+          "id": "Sm9iOjZhMmQ2MDExYmUwNDJhMDI4NWMwMmVjNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a231587d8c20001b9336672",
+    "description": "Курьер на самокате/велосипеде — Астана, выплаты каждый день\n\n\nПолная смена ≈ 18 000 ₸/день. Можно 2–3 часа после учёбы/работы. Деньги на карту каждый день.\nЧто даём: \nСвободный график — сам выбираешь время \nБыстрый старт за 1 день \nОпыт не нужен \nБесплатная фирменная термосумка\nНужно: \n18+, смартфон. Свой велик/самокат — плюс, но можно начать без.\n",
+    "createdAt": "2026-06-13T13:50:09.291Z",
+    "stats": {
+      "views": 122,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер на самокате/велосипеде - Астана, выплаты каждый день",
+    "description": "Курьер на самокате/велосипеде — Астана, выплаты каждый день\n\n\nПолная смена ≈ 18 000 ₸/день. Можно 2–3 часа после учёбы/работы. Деньги на карту каждый день.\nЧто даём: \nСвободный график — сам выбираешь время \nБыстрый старт за 1 день \nОпыт не нужен \nБесплатная фирменная термосумка\nНужно: \n18+, смартфон. Свой велик/самокат — плюс, но можно начать без.\n",
+    "datePosted": "2026-06-13",
+    "validThrough": "2026-07-13T13:50:09+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "HR Жұмыс",
+      "sameAs": "https://rabota.kz/company/6a231587d8c20001b9336672"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 135000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

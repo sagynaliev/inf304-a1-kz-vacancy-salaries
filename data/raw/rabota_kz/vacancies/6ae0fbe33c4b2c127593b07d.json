@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/6ae0fbe33c4b2c127593b07d",
+  "fetched_at": "2026-11-21T11:40:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZTBmYmUzM2M0YjJjMTI3NTkzYjA3ZA==",
+    "cabinetId": "6ae0faaec3f464023dd9ba63",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-27T19:30:43.278Z",
+    "position": "Помощник",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae0fb203f117601295414ca",
+      "displayedName": "Доверие Качество Результат",
+      "name": "Доверие качество результат",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ae0faaec3f464023dd9ba63",
+      "id": "Q29tcGFueTo2YWUwZmIyMDNmMTE3NjAxMjk1NDE0Y2E=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Шустрость",
+      "Сообразительность"
+    ],
+    "_id": "6ae0fbe33c4b2c127593b07d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1jhi7\",\"text\":\"Нужен помощник директора в оценочную компанию\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ca5h6\",\"text\":\"Обязанности: выполнять поручения директора\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTBmYmUzM2M0YjJjMTI3NTkzYjA3ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae0fbe33c4b2c127593b07d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae0fbe33c4b2c127593b07d",
+          "position": "Помощник",
+          "id": "Sm9iOjZhZTBmYmUzM2M0YjJjMTI3NTkzYjA3ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae0fb203f117601295414ca",
+    "description": "Нужен помощник директора в оценочную компанию\nОбязанности: выполнять поручения директора",
+    "createdAt": "2026-10-27T19:30:43.276Z",
+    "stats": {
+      "views": 122,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник",
+    "description": "Нужен помощник директора в оценочную компанию\nОбязанности: выполнять поручения директора",
+    "datePosted": "2026-10-27",
+    "validThrough": "2026-11-27T19:30:43+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Доверие Качество Результат",
+      "sameAs": "https://rabota.kz/company/6ae0fb203f117601295414ca"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

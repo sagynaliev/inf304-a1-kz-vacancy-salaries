@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86%20%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D0%B0/6acf7b601f38f20291e48c30",
+  "fetched_at": "2026-11-21T11:43:23+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhY2Y3YjYwMWYzOGYyMDI5MWU0OGMzMA==",
+    "cabinetId": "6acf7887f92ec20efddb2ae0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-14T12:53:52.651Z",
+    "position": "Продавец магазина",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 220000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6acf7a071f38f20291e48b10",
+      "displayedName": "Продуктовый магазин",
+      "name": "Уроваева",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6acf7887f92ec20efddb2ae0",
+      "id": "Q29tcGFueTo2YWNmN2EwNzFmMzhmMjAyOTFlNDhiMTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Доброжелательный ",
+      "Трудолюбивый",
+      "Честный"
+    ],
+    "_id": "6acf7b601f38f20291e48c30",
+    "jobVisibility": "published",
+    "descriptionRaw": "Требуется продавец в продуктовый магазин, возрастом от 35 лет, основные обязанности;\nФасовка товара\nВыкладка товара\nПодача заявок\nВежливое обращение к покупателям\nКоммуникабельность и ответственность \nБез вредных привычек\nСо знанием русского языка ",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhY2Y3YjYwMWYzOGYyMDI5MWU0OGMzMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6acf7b601f38f20291e48c30",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6acf7b601f38f20291e48c30",
+          "position": "Продавец магазина",
+          "id": "Sm9iOjZhY2Y3YjYwMWYzOGYyMDI5MWU0OGMzMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6acf7a071f38f20291e48b10",
+    "description": "Требуется продавец в продуктовый магазин, возрастом от 35 лет, основные обязанности;\nФасовка товара\nВыкладка товара\nПодача заявок\nВежливое обращение к покупателям\nКоммуникабельность и ответственность \nБез вредных привычек\nСо знанием русского языка ",
+    "createdAt": "2026-10-14T12:53:52.650Z",
+    "stats": {
+      "views": 78,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец магазина",
+    "description": "Требуется продавец в продуктовый магазин, возрастом от 35 лет, основные обязанности;\nФасовка товара\nВыкладка товара\nПодача заявок\nВежливое обращение к покупателям\nКоммуникабельность и ответственность \nБез вредных привычек\nСо знанием русского языка ",
+    "datePosted": "2026-10-14",
+    "validThrough": "2026-11-14T12:53:52+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Продуктовый магазин",
+      "sameAs": "https://rabota.kz/company/6acf7a071f38f20291e48b10"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

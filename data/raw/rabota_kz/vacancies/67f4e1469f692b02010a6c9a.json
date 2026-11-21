@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A1%D1%82%D0%B5%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B3%D0%B0%D0%B7%D0%BE%D1%81%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/67f4e1469f692b02010a6c9a",
+  "fetched_at": "2026-11-21T11:52:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY3ZjRlMTQ2OWY2OTJiMDIwMTBhNmM5YQ==",
+    "cabinetId": "67f4e0393e5cb90011821160",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-30T04:10:03.700Z",
+    "position": "Электрогазосварщик",
+    "status": "approved",
+    "salary": {
+      "from": 203500,
+      "to": 280000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67f4e0c2039744002d3f3f07",
+      "displayedName": "ТОО \"СГХК\"",
+      "name": "Степногорский горно-химический комбинат",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-04-08T12:02:02.919Z",
+      "cabinetId": "67f4e0393e5cb90011821160",
+      "id": "Q29tcGFueTo2N2Y0ZTBjMjAzOTc0NDAwMmQzZjNmMDc=",
+      "location": {
+        "name": "Степногорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Степногорск"
+    },
+    "skills": [
+      "Сварка элементов маталлоконстркций"
+    ],
+    "_id": "67f4e1469f692b02010a6c9a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4fl7l\",\"text\":\" ТОО \\\"СГХК\\\" срочно примет на работу электрогазосварщиков.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b65l6\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2mfv3\",\"text\":\"Контакты для резюме:\\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"},{\"offset\":22,\"length\":1,\"style\":\"BOLD\"},{\"offset\":24,\"length\":15,\"style\":\"BOLD\"},{\"offset\":40,\"length\":1,\"style\":\"BOLD\"},{\"offset\":42,\"length\":17,\"style\":\"BOLD\"},{\"offset\":60,\"length\":1,\"style\":\"BOLD\"},{\"offset\":62,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[{\"offset\":24,\"length\":15,\"key\":0},{\"offset\":42,\"length\":17,\"key\":1},{\"offset\":62,\"length\":20,\"key\":2}],\"data\":{}},{\"key\":\"9a57b\",\"text\":\"Телефон (WhasApp):\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e02cr\",\"text\":\"📞 +7 775 203 3957\\n \\n \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{\"0\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Serdyuk@sghk.kz\",\"url\":\"mailto:Serdyuk@sghk.kz\"}},\"1\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Nazarenko@sghk.kz\",\"url\":\"mailto:Nazarenko@sghk.kz\"}},\"2\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Shevchenko.V@sghk.kz\",\"url\":\"mailto:Shevchenko.V@sghk.kz\"}}}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY3ZjRlMTQ2OWY2OTJiMDIwMTBhNmM5YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "67f4e1469f692b02010a6c9a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "67f4e1469f692b02010a6c9a",
+          "position": "Электрогазосварщик",
+          "id": "Sm9iOjY3ZjRlMTQ2OWY2OTJiMDIwMTBhNmM5YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67f4e0c2039744002d3f3f07",
+    "description": " ТОО \"СГХК\" срочно примет на работу электрогазосварщиков.\n \nКонтакты для резюме:\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\nТелефон (WhasApp):\n📞 +7 775 203 3957\n \n ",
+    "createdAt": "2025-04-08T08:41:42.684Z",
+    "stats": {
+      "views": 55,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электрогазосварщик",
+    "description": " ТОО \"СГХК\" срочно примет на работу электрогазосварщиков.\n \nКонтакты для резюме:\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\nТелефон (WhasApp):\n📞 +7 775 203 3957\n \n ",
+    "datePosted": "2025-04-08",
+    "validThrough": "2025-05-08T08:41:42+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"СГХК\"",
+      "sameAs": "https://rabota.kz/company/67f4e0c2039744002d3f3f07"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 280000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Степногорск"
+      }
+    }
+  }
+}

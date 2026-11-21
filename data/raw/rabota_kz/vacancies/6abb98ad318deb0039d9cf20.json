@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6abb98ad318deb0039d9cf20",
+  "fetched_at": "2026-11-21T11:44:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYmI5OGFkMzE4ZGViMDAzOWQ5Y2YyMA==",
+    "cabinetId": "69b78fc2d7baba01e9d72cbf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-29T10:53:33.448Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abb9784661ce2001102d591",
+      "displayedName": "SPAN INTERNATIONAL",
+      "name": "ТОО \"SPAN INTERNATIONAL NEW MATERIALS KAZAKHSTAN\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-29T12:13:11.415Z",
+      "cabinetId": "69b78fc2d7baba01e9d72cbf",
+      "id": "Q29tcGFueTo2YWJiOTc4NDY2MWNlMjAwMTEwMmQ1OTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Навыки продаж",
+      "Обучаемость",
+      "Языки"
+    ],
+    "_id": "6abb98ad318deb0039d9cf20",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1ov17\",\"text\":\"Вакансия: Менеджер по B2B-продажам (Нержавеющий металлопрокат)\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"esle1\",\"text\":\"Компания: ТОО «SPAN International New Materials Kazakhstan»\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mot6\",\"text\":\"Локация: Алматинская обл., Илийский р-н, с. М. Туймебаева (производственно-складская база)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vjj6\",\"text\":\"Занятость: Полная, 5/2 (09:00–18:00)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2kfrm\",\"text\":\"Доход: Оклад 200 000 – 300 000 тг + % от продаж (без потолка)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cojvv\",\"text\":\"О компании:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"difij\",\"text\":\"Мы — официальный представитель крупного завода-производителя нержавеющего металлопроката из Китая. Поставляем продукцию напрямую и с собственного склада в Казахстане (листы, трубы, рулоны, сортовой прокат, фитинги из марок AISI 304, 316, 316L, 321, 201, 430 и др.). Прямой статус дает нам минимальные заводские цены и высокие шансы на победу в крупных сделках.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":5,\"length\":92,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"clsis\",\"text\":\"Задачи:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpugi\",\"text\":\"Активный B2B-поиск: привлечение новых клиентов (производства, стройка, пищевая и химическая промышленность, HoReCa).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"434hq\",\"text\":\"Переговоры: звонки, встречи и выезды к ЛПР, главным инженерам и руководителям закупа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cs0he\",\"text\":\"Сделки «под ключ»: подбор спецификаций, подготовка КП, заключение договоров, контроль отгрузок и оплат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"17pk\",\"text\":\"Развитие базы: работа с действующими клиентами, повторные продажи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlvo1\",\"text\":\"Контроль дебиторской задолженности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a1lc\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6faae\",\"text\":\"Опыт в B2B-продажах от 1–2 лет (металл, стройматериалы или промышленное оборудование — преимущество).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7klc8\",\"text\":\"Навыки продаж: свободное владение холодными звонками, отработкой возражений и закрытием сделок.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"egf8k\",\"text\":\"Обучаемость: готовность освоить техническую номенклатуру (марки стали, ГОСТ/GB/ASTM, типы поверхности).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b394c\",\"text\":\"Языки: свободно устный и письменный казахский и русский языки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ajoo1\",\"text\":\"Качества: ориентация на результат, системность и высокие финансовые амбиции.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bk7nc\",\"text\":\"Условия:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4jki\",\"text\":\"Конкурентный продукт: минимальные цены от завода-производителя и склад в Казахстане.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3jk5k\",\"text\":\"Высокий доход: оклад + прозрачный % от продаж без ограничений.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"981h7\",\"text\":\"Перспективы: возможность возглавить отдел или направление продаж по мере роста объемов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cj7r\",\"text\":\"Оформление: официальное по ТК РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmI5OGFkMzE4ZGViMDAzOWQ5Y2YyMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abb98ad318deb0039d9cf20",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abb98ad318deb0039d9cf20",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYmI5OGFkMzE4ZGViMDAzOWQ5Y2YyMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abb9784661ce2001102d591",
+    "description": "Вакансия: Менеджер по B2B-продажам (Нержавеющий металлопрокат)\nКомпания: ТОО «SPAN International New Materials Kazakhstan»\nЛокация: Алматинская обл., Илийский р-н, с. М. Туймебаева (производственно-складская база)\nЗанятость: Полная, 5/2 (09:00–18:00)\nДоход: Оклад 200 000 – 300 000 тг + % от продаж (без потолка)\nО компании:\nМы — официальный представитель крупного завода-производителя нержавеющего металлопроката из Китая. Поставляем продукцию напрямую и с собственного склада в Казахстане (листы, трубы, рулоны, сортовой прокат, фитинги из марок AISI 304, 316, 316L, 321, 201, 430 и др.). Прямой статус дает нам минимальные заводские цены и высокие шансы на победу в крупных сделках.\nЗадачи:\nАктивный B2B-поиск: привлечение новых клиентов (производства, стройка, пищевая и химическая промышленность, HoReCa).\nПереговоры: звонки, встречи и выезды к ЛПР, главным инженерам и руководителям закупа.\nСделки «под ключ»: подбор спецификаций, подготовка КП, заключение договоров, контроль отгрузок и оплат.\nРазвитие базы: работа с действующими клиентами, повторные продажи.\nКонтроль дебиторской задолженности.\nТребования:\nОпыт в B2B-продажах от 1–2 лет (металл, стройматериалы или промышленное оборудование — преимущество).\nНавыки продаж: свободное владение холодными звонками, отработкой возражений и закрытием сделок.\nОбучаемость: готовность освоить техническую номенклатуру (марки стали, ГОСТ/GB/ASTM, типы поверхности).\nЯзыки: свободно устный и письменный казахский и русский языки.\nКачества: ориентация на результат, системность и высокие финансовые амбиции.\nУсловия:\nКонкурентный продукт: минимальные цены от завода-производителя и склад в Казахстане.\nВысокий доход: оклад + прозрачный % от продаж без ограничений.\nПерспективы: возможность возглавить отдел или направление продаж по мере роста объемов.\nОформление: официальное по ТК РК",
+    "createdAt": "2026-09-29T10:53:33.437Z",
+    "stats": {
+      "views": 178,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Вакансия: Менеджер по B2B-продажам (Нержавеющий металлопрокат)\nКомпания: ТОО «SPAN International New Materials Kazakhstan»\nЛокация: Алматинская обл., Илийский р-н, с. М. Туймебаева (производственно-складская база)\nЗанятость: Полная, 5/2 (09:00–18:00)\nДоход: Оклад 200 000 – 300 000 тг + % от продаж (без потолка)\nО компании:\nМы — официальный представитель крупного завода-производителя нержавеющего металлопроката из Китая. Поставляем продукцию напрямую и с собственного склада в Казахстане (листы, трубы, рулоны, сортовой прокат, фитинги из марок AISI 304, 316, 316L, 321, 201, 430 и др.). Прямой статус дает нам минимальные заводские цены и высокие шансы на победу в крупных сделках.\nЗадачи:\nАктивный B2B-поиск: привлечение новых клиентов (производства, стройка, пищевая и химическая промышленность, HoReCa).\nПереговоры: звонки, встречи и выезды к ЛПР, главным инженерам и руководителям закупа.\nСделки «под ключ»: подбор спецификаций, подготовка КП, заключение договоров, контроль отгрузок и оплат.\nРазвитие базы: работа с действующими клиентами, повторные продажи.\nКонтроль дебиторской задолженности.\nТребования:\nОпыт в B2B-продажах от 1–2 лет (металл, стройматериалы или промышленное оборудование — преимущество).\nНавыки продаж: свободное владение холодными звонками, отработкой возражений и закрытием сделок.\nОбучаемость: готовность освоить техническую номенклатуру (марки стали, ГОСТ/GB/ASTM, типы поверхности).\nЯзыки: свободно устный и письменный казахский и русский языки.\nКачества: ориентация на результат, системность и высокие финансовые амбиции.\nУсловия:\nКонкурентный продукт: минимальные цены от завода-производителя и склад в Казахстане.\nВысокий доход: оклад + прозрачный % от продаж без ограничений.\nПерспективы: возможность возглавить отдел или направление продаж по мере роста объемов.\nОформление: официальное по ТК РК",
+    "datePosted": "2026-09-29",
+    "validThrough": "2026-10-29T10:53:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SPAN INTERNATIONAL",
+      "sameAs": "https://rabota.kz/company/6abb9784661ce2001102d591"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

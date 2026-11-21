@@ -12,9 +12,7 @@ from src.storage import CSV_FIELDS
 INPUT = DATA_ROOT / "processed" / "rabota_kz_archive.csv"
 OUTPUT = Path("reports/preparation")
 RAW_PAGES = DATA_ROOT / "raw" / "rabota_kz" / "vacancies"
-REVIEWED_FOREIGN_ADS = {
-    "6afcbe798090090d95f2e481",  # Pilot text explicitly places the jobs in Canada.
-}
+FOREIGN_AD_REVIEW = DATA / "reviewed_foreign_ads.csv"
 IDENTITY = ["source", "vacancy_id"]
 REQUIRED_VALUES = [*IDENTITY, "title", "city", "url", "description"]
 
@@ -51,7 +49,8 @@ def prepare(raw, areas, wages, page_metadata):
     if clean.active_at_fetch.isna().any():
         raise ValueError("A vacancy has no matching source JSON snapshot")
     foreign = ~clean.advertised_country.isin(["", "KZ"])
-    foreign |= clean.vacancy_id.isin(REVIEWED_FOREIGN_ADS)
+    reviewed_foreign_ids = pd.read_csv(FOREIGN_AD_REVIEW, dtype="string").vacancy_id
+    foreign |= clean.vacancy_id.isin(reviewed_foreign_ids)
     clean = clean.loc[~foreign].copy()
     record("Check snapshot and exclude explicitly foreign jobs", before, len(clean), len(clean))
 

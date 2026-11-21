@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a06bea26241240011e7ebb9",
+  "fetched_at": "2026-11-21T12:00:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDZiZWEyNjI0MTI0MDAxMWU3ZWJiOQ==",
+    "cabinetId": "68ac2faef417b60045a98db6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-15T06:35:14.152Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68ac31aef2d0b30011a3be90",
+      "displayedName": "SHANYRAQ STUDY",
+      "name": "SHANYRAQ STUDY",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-08-26T05:45:11.512Z",
+      "cabinetId": "68ac2faef417b60045a98db6",
+      "id": "Q29tcGFueTo2OGFjMzFhZWYyZDBiMzAwMTFhM2JlOTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ведение переговоров",
+      "Телефонные звонки",
+      "Автономность"
+    ],
+    "_id": "6a06bea26241240011e7ebb9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"i83o\",\"text\":\"Привет! Меня зовут Азат - я являюсь сооснователем компании Shanyraq study.\\nСегодня мы находимся в активном поиске сильных продаванов.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":74,\"style\":\"BOLD\"},{\"offset\":75,\"length\":58,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uuvr\",\"text\":\"О нас: Мы единственный EdTech проект, который разрабатывает свой собственный IT-продукт. Наш продукт поможет, на основе баз ИИ и машинного обучения, выявлять реальные пробелы в знаниях ученика и бить точно в боли клиента.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"ITALIC\"},{\"offset\":7,\"length\":214,\"style\":\"ITALIC\"},{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"al8tp\",\"text\":\"Но на данный момент, основной локомотив, который двигает нас вперёд - это онлайн школа для детей 2-9 классов, где мы готовим ребят к поступлению в лучшие школы Казахстана.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":170,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cinqi\",\"text\":\"Что это означает для тебя?:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4uosi\",\"text\":\"Горячие лиды\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eg3t7\",\"text\":\"Звонки через AMO-CRM\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43bpn\",\"text\":\"Платежеспособная, заинтересованная аудитория (родители)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36mo8\",\"text\":\"Осмысленные, прямые продажи\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egtj2\",\"text\":\"О команде: “живая энергия” с активной жизненной позицией. Отзывчивый и про-активный коллектив.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"ITALIC\"},{\"offset\":11,\"length\":83,\"style\":\"ITALIC\"},{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e30hd\",\"text\":\"Кого мы ищем? -\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"ITALIC\"},{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3b2u3\",\"text\":\"Погнали если:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4vii\",\"text\":\"Ты знаешь, чего хочешь.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"64dhb\",\"text\":\"Продажи для тебя профессия, а не пересидка.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":43,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"984rc\",\"text\":\"Знаешь русский язык в совершенстве.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fmub\",\"text\":\"Знаешь казахский не ниже B1.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"60app\",\"text\":\"Твои глаза горят и ты не можешь сидеть на месте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":48,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"boc6l\",\"text\":\"Устал от контроля руководства и умеешь работать автономно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":58,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9d57o\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jofi\",\"text\":\"100к оклад, 100к KPI, + %\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5o4vv\",\"text\":\"РЕАЛЬНАЯ средняя ЗП в команде 400-500 к. Топы 700к+\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"feoaq\",\"text\":\"График 5/2 11:00-20:00. Работа в офисе.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ca7jv\",\"text\":\"Работа с CRM и горячими звонками.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc5k3\",\"text\":\"Чтобы попасть к нам на собес - пиши свой CV в отклике на вакансию или продай себя, как специалиста интересным текстом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0778\",\"text\":\"Продаваны, общий сбор!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"ITALIC\"},{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDZiZWEyNjI0MTI0MDAxMWU3ZWJiOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a06bea26241240011e7ebb9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a06bea26241240011e7ebb9",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMDZiZWEyNjI0MTI0MDAxMWU3ZWJiOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68ac31aef2d0b30011a3be90",
+    "description": "Привет! Меня зовут Азат - я являюсь сооснователем компании Shanyraq study.\nСегодня мы находимся в активном поиске сильных продаванов.\n\nО нас: Мы единственный EdTech проект, который разрабатывает свой собственный IT-продукт. Наш продукт поможет, на основе баз ИИ и машинного обучения, выявлять реальные пробелы в знаниях ученика и бить точно в боли клиента.\nНо на данный момент, основной локомотив, который двигает нас вперёд - это онлайн школа для детей 2-9 классов, где мы готовим ребят к поступлению в лучшие школы Казахстана.\nЧто это означает для тебя?:\nГорячие лиды\nЗвонки через AMO-CRM\nПлатежеспособная, заинтересованная аудитория (родители)\nОсмысленные, прямые продажи\nО команде: “живая энергия” с активной жизненной позицией. Отзывчивый и про-активный коллектив.\nКого мы ищем? -\nПогнали если:\nТы знаешь, чего хочешь.\nПродажи для тебя профессия, а не пересидка.\nЗнаешь русский язык в совершенстве.\nЗнаешь казахский не ниже B1.\nТвои глаза горят и ты не можешь сидеть на месте.\nУстал от контроля руководства и умеешь работать автономно.\nУсловия:\n100к оклад, 100к KPI, + %\nРЕАЛЬНАЯ средняя ЗП в команде 400-500 к. Топы 700к+\nГрафик 5/2 11:00-20:00. Работа в офисе.\n\nРабота с CRM и горячими звонками.\nЧтобы попасть к нам на собес - пиши свой CV в отклике на вакансию или продай себя, как специалиста интересным текстом.\nПродаваны, общий сбор!",
+    "createdAt": "2026-05-15T06:35:14.084Z",
+    "stats": {
+      "views": 143,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Привет! Меня зовут Азат - я являюсь сооснователем компании Shanyraq study.\nСегодня мы находимся в активном поиске сильных продаванов.\n\nО нас: Мы единственный EdTech проект, который разрабатывает свой собственный IT-продукт. Наш продукт поможет, на основе баз ИИ и машинного обучения, выявлять реальные пробелы в знаниях ученика и бить точно в боли клиента.\nНо на данный момент, основной локомотив, который двигает нас вперёд - это онлайн школа для детей 2-9 классов, где мы готовим ребят к поступлению в лучшие школы Казахстана.\nЧто это означает для тебя?:\nГорячие лиды\nЗвонки через AMO-CRM\nПлатежеспособная, заинтересованная аудитория (родители)\nОсмысленные, прямые продажи\nО команде: “живая энергия” с активной жизненной позицией. Отзывчивый и про-активный коллектив.\nКого мы ищем? -\nПогнали если:\nТы знаешь, чего хочешь.\nПродажи для тебя профессия, а не пересидка.\nЗнаешь русский язык в совершенстве.\nЗнаешь казахский не ниже B1.\nТвои глаза горят и ты не можешь сидеть на месте.\nУстал от контроля руководства и умеешь работать автономно.\nУсловия:\n100к оклад, 100к KPI, + %\nРЕАЛЬНАЯ средняя ЗП в команде 400-500 к. Топы 700к+\nГрафик 5/2 11:00-20:00. Работа в офисе.\n\nРабота с CRM и горячими звонками.\nЧтобы попасть к нам на собес - пиши свой CV в отклике на вакансию или продай себя, как специалиста интересным текстом.\nПродаваны, общий сбор!",
+    "datePosted": "2026-05-15",
+    "validThrough": "2026-06-15T06:35:14+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SHANYRAQ STUDY",
+      "sameAs": "https://rabota.kz/company/68ac31aef2d0b30011a3be90"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

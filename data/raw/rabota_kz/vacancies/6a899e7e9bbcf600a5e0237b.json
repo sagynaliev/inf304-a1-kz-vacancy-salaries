@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BD%D1%82/6a899e7e9bbcf600a5e0237b",
+  "fetched_at": "2026-11-21T11:49:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhODk5ZTdlOWJiY2Y2MDBhNWUwMjM3Yg==",
+    "cabinetId": "68e14f6ee14c7b0011913b36",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-22T13:05:56.169Z",
+    "position": "Официант",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a899e12c4427500113192fb",
+      "displayedName": "THE ONE ",
+      "name": "Жумашева Айсулу Батырхановна",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-24T09:55:44.138Z",
+      "cabinetId": "68e14f6ee14c7b0011913b36",
+      "id": "Q29tcGFueTo2YTg5OWUxMmM0NDI3NTAwMTEzMTkyZmI=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Вежливое и качественное обслуживание гостей.",
+      "Знание меню и помощь в выборе блюд.",
+      "Поддержание чистоты и уюта в зале."
+    ],
+    "_id": "6a899e7e9bbcf600a5e0237b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4nfth\",\"text\":\"О нас: Приглашаем активных и доброжелательных официантов в нашу дружную команду!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7h4iu\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a41hu\",\"text\":\"Выплаты ЗП 1 раз в неделю — четко и в срок.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1suej\",\"text\":\"Сменный график: 2/2 или 5/5 (смены разбыты по времени, подберем удобный вариант).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9nul4\",\"text\":\"Бесплатное питание для сотрудников.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"foq0l\",\"text\":\"Карьерный рост (возможность вырасти до старшего официанта или администратора).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"22okr\",\"text\":\"Молодой, теплый и взаимовыручающий коллектив.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3aj2d\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9q4tc\",\"text\":\"Вежливое и качественное обслуживание гостей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"163fo\",\"text\":\"Знание меню и помощь в выборе блюд.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8jb4\",\"text\":\"Поддержание чистоты и уюта в зале.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adpij\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlktr\",\"text\":\"Грамотная речь, опрятность, пунктуальность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d4sb\",\"text\":\"Желание работать и развиваться в сфере сервиса.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODk5ZTdlOWJiY2Y2MDBhNWUwMjM3Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a899e7e9bbcf600a5e0237b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a899e7e9bbcf600a5e0237b",
+          "position": "Официант",
+          "id": "Sm9iOjZhODk5ZTdlOWJiY2Y2MDBhNWUwMjM3Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a899e12c4427500113192fb",
+    "description": "О нас: Приглашаем активных и доброжелательных официантов в нашу дружную команду!\nЧто мы предлагаем:\nВыплаты ЗП 1 раз в неделю — четко и в срок.\nСменный график: 2/2 или 5/5 (смены разбыты по времени, подберем удобный вариант).\nБесплатное питание для сотрудников.\nКарьерный рост (возможность вырасти до старшего официанта или администратора).\nМолодой, теплый и взаимовыручающий коллектив.\nЧто нужно делать:\nВежливое и качественное обслуживание гостей.\nЗнание меню и помощь в выборе блюд.\nПоддержание чистоты и уюта в зале.\nТребования:\nГрамотная речь, опрятность, пунктуальность.\nЖелание работать и развиваться в сфере сервиса.",
+    "createdAt": "2026-08-22T13:05:02.527Z",
+    "stats": {
+      "views": 121,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Официант",
+    "description": "О нас: Приглашаем активных и доброжелательных официантов в нашу дружную команду!\nЧто мы предлагаем:\nВыплаты ЗП 1 раз в неделю — четко и в срок.\nСменный график: 2/2 или 5/5 (смены разбыты по времени, подберем удобный вариант).\nБесплатное питание для сотрудников.\nКарьерный рост (возможность вырасти до старшего официанта или администратора).\nМолодой, теплый и взаимовыручающий коллектив.\nЧто нужно делать:\nВежливое и качественное обслуживание гостей.\nЗнание меню и помощь в выборе блюд.\nПоддержание чистоты и уюта в зале.\nТребования:\nГрамотная речь, опрятность, пунктуальность.\nЖелание работать и развиваться в сфере сервиса.",
+    "datePosted": "2026-08-22",
+    "validThrough": "2026-09-22T13:05:02+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "THE ONE ",
+      "sameAs": "https://rabota.kz/company/6a899e12c4427500113192fb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

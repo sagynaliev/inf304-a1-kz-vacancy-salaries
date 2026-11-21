@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B5%20ERP%20ERP%20Grade%20%E2%80%94%20part-time%2C%20%D1%83%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE/6adf413ec4b2eb0011dbb671",
+  "fetched_at": "2026-11-21T11:41:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZGY0MTNlYzRiMmViMDAxMWRiYjY3MQ==",
+    "cabinetId": "6adf3e743df6d800e11edd11",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-26T12:03:01.839Z",
+    "position": "Специалист по настройке ERP (ERP Grade) — part-time, удалённо",
+    "status": "approved",
+    "salary": {
+      "from": 4000,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6adf3fd6145ffe0249750d6e",
+      "displayedName": "Vandorix Systems",
+      "name": "Vandorix Systems",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6adf3e743df6d800e11edd11",
+      "id": "Q29tcGFueTo2YWRmM2ZkNjE0NWZmZTAyNDk3NTBkNmU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт внедрения или настройки ERP/CRM",
+      "Понимание бизнес-процессов: продажи, склад",
+      "Умение работать с API, JSON, вебхуками"
+    ],
+    "_id": "6adf413ec4b2eb0011dbb671",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5r9to\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vecu\",\"text\":\"Мы — IT-компания, которая внедряет и развивает ERP-систему Grade. Ищем специалиста, который возьмёт на себя настройку системы под бизнес-процессы клиентов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":59,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9cgus\",\"text\":\"Задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hfrc\",\"text\":\"Анализ бизнес-процессов клиента и перенос их в ERP Grade\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33ra\",\"text\":\"Настройка модулей: [продажи, склад, закупки, финансы, CRM, производство]\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gbcf\",\"text\":\"Настройка ролей, прав доступа, справочников, статусов и автоматизаций\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b06dq\",\"text\":\"Импорт и миграция данных (Excel, CSV, другие системы)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7psnt\",\"text\":\"Настройка интеграций через API (сайт, платёжные системы, мессенджеры, бухгалтерия)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4h8dp\",\"text\":\"Создание отчётов и дашбордов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj734\",\"text\":\"Тестирование, документирование настроек, обучение пользователей клиента\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mlqb\",\"text\":\"Что важно для нас:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"t7vt\",\"text\":\"Опыт внедрения или настройки ERP/CRM от 2 лет (Grade, Odoo, 1С, Bitrix24, NetSuite, SAP B1 или аналоги)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36fg7\",\"text\":\"Понимание бизнес-процессов: продажи, склад, учёт, производство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"stsc\",\"text\":\"Умение работать с API, JSON, вебхуками; базовый SQL — плюс\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dk9ur\",\"text\":\"Умение общаться с клиентом и переводить «хотелки» в чёткую настройку\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"68moo\",\"text\":\"Ответственность и самостоятельность: вы ведёте задачу от брифа до запуска\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6lnlo\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4hfim\",\"text\":\"Part-time: ~20 часов в неделю, гибкий график\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3563c\",\"text\":\"Оплата $4 000 в месяц\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ss79\",\"text\":\"Полностью удалённая работа\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lfme\",\"text\":\"Реальные проекты внедрения и возможность роста до ведущего специалиста по внедрению\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZGY0MTNlYzRiMmViMDAxMWRiYjY3MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6adf413ec4b2eb0011dbb671",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6adf413ec4b2eb0011dbb671",
+          "position": "Специалист по настройке ERP (ERP Grade) — part-time, удалённо",
+          "id": "Sm9iOjZhZGY0MTNlYzRiMmViMDAxMWRiYjY3MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6adf3fd6145ffe0249750d6e",
+    "description": " \nМы — IT-компания, которая внедряет и развивает ERP-систему Grade. Ищем специалиста, который возьмёт на себя настройку системы под бизнес-процессы клиентов.\nЗадачи:\nАнализ бизнес-процессов клиента и перенос их в ERP Grade\nНастройка модулей: [продажи, склад, закупки, финансы, CRM, производство]\nНастройка ролей, прав доступа, справочников, статусов и автоматизаций\nИмпорт и миграция данных (Excel, CSV, другие системы)\nНастройка интеграций через API (сайт, платёжные системы, мессенджеры, бухгалтерия)\nСоздание отчётов и дашбордов\nТестирование, документирование настроек, обучение пользователей клиента\nЧто важно для нас:\nОпыт внедрения или настройки ERP/CRM от 2 лет (Grade, Odoo, 1С, Bitrix24, NetSuite, SAP B1 или аналоги)\nПонимание бизнес-процессов: продажи, склад, учёт, производство\nУмение работать с API, JSON, вебхуками; базовый SQL — плюс\nУмение общаться с клиентом и переводить «хотелки» в чёткую настройку\nОтветственность и самостоятельность: вы ведёте задачу от брифа до запуска\nМы предлагаем:\nPart-time: ~20 часов в неделю, гибкий график\nОплата $4 000 в месяц\nПолностью удалённая работа\nРеальные проекты внедрения и возможность роста до ведущего специалиста по внедрению",
+    "createdAt": "2026-10-26T12:02:06.943Z",
+    "stats": {
+      "views": 114,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по настройке ERP (ERP Grade) — part-time, удалённо",
+    "description": " \nМы — IT-компания, которая внедряет и развивает ERP-систему Grade. Ищем специалиста, который возьмёт на себя настройку системы под бизнес-процессы клиентов.\nЗадачи:\nАнализ бизнес-процессов клиента и перенос их в ERP Grade\nНастройка модулей: [продажи, склад, закупки, финансы, CRM, производство]\nНастройка ролей, прав доступа, справочников, статусов и автоматизаций\nИмпорт и миграция данных (Excel, CSV, другие системы)\nНастройка интеграций через API (сайт, платёжные системы, мессенджеры, бухгалтерия)\nСоздание отчётов и дашбордов\nТестирование, документирование настроек, обучение пользователей клиента\nЧто важно для нас:\nОпыт внедрения или настройки ERP/CRM от 2 лет (Grade, Odoo, 1С, Bitrix24, NetSuite, SAP B1 или аналоги)\nПонимание бизнес-процессов: продажи, склад, учёт, производство\nУмение работать с API, JSON, вебхуками; базовый SQL — плюс\nУмение общаться с клиентом и переводить «хотелки» в чёткую настройку\nОтветственность и самостоятельность: вы ведёте задачу от брифа до запуска\nМы предлагаем:\nPart-time: ~20 часов в неделю, гибкий график\nОплата $4 000 в месяц\nПолностью удалённая работа\nРеальные проекты внедрения и возможность роста до ведущего специалиста по внедрению",
+    "datePosted": "2026-10-26",
+    "validThrough": "2026-11-26T12:02:06+00:00",
+    "employmentType": [
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Vandorix Systems",
+      "sameAs": "https://rabota.kz/company/6adf3fd6145ffe0249750d6e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 4000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

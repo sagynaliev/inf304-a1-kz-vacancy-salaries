@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%96%D0%B5%D1%81%D1%82%D1%8F%D0%BD%D1%89%D0%B8%D0%BA/6a66e4ab7d856f0075120678",
+  "fetched_at": "2026-11-21T11:49:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjZlNGFiN2Q4NTZmMDA3NTEyMDY3OA==",
+    "cabinetId": "6a55c69df2e1580081dc126d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-26T04:00:44.505Z",
+    "position": "Жестянщик",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a55c70a52545c0011422ec3",
+      "displayedName": "НикшомаС",
+      "name": "НикшомаС",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-15T13:25:40.138Z",
+      "cabinetId": "6a55c69df2e1580081dc126d",
+      "id": "Q29tcGFueTo2YTU1YzcwYTUyNTQ1YzAwMTE0MjJlYzM=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [],
+    "_id": "6a66e4ab7d856f0075120678",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6qubc\",\"text\":\"Возраст 18-45\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa78i\",\"text\":\"Производство дорожных знаков\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55i7q\",\"text\":\"-Резка, гибка, прокат листового метала\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81a15\",\"text\":\"-Работа со слесарным инструментом, электроинструментом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmbh3\",\"text\":\"-Резка пленки, оклейка масок дорожных знаков.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6d2e\",\"text\":\"Покажем, расскажем, научим.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3eeq9\",\"text\":\"Заработная плата первый месяц - 250 000 тг, последующие 350 000 тг, плюс бонусы, премия.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjZlNGFiN2Q4NTZmMDA3NTEyMDY3OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a66e4ab7d856f0075120678",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a66e4ab7d856f0075120678",
+          "position": "Жестянщик",
+          "id": "Sm9iOjZhNjZlNGFiN2Q4NTZmMDA3NTEyMDY3OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a55c70a52545c0011422ec3",
+    "description": "Возраст 18-45\nПроизводство дорожных знаков\n-Резка, гибка, прокат листового метала\n-Работа со слесарным инструментом, электроинструментом\n-Резка пленки, оклейка масок дорожных знаков.\nПокажем, расскажем, научим.\nЗаработная плата первый месяц - 250 000 тг, последующие 350 000 тг, плюс бонусы, премия.",
+    "createdAt": "2026-07-27T04:55:07.505Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Жестянщик",
+    "description": "Возраст 18-45\nПроизводство дорожных знаков\n-Резка, гибка, прокат листового метала\n-Работа со слесарным инструментом, электроинструментом\n-Резка пленки, оклейка масок дорожных знаков.\nПокажем, расскажем, научим.\nЗаработная плата первый месяц - 250 000 тг, последующие 350 000 тг, плюс бонусы, премия.",
+    "datePosted": "2026-07-27",
+    "validThrough": "2026-08-27T04:55:07+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "НикшомаС",
+      "sameAs": "https://rabota.kz/company/6a55c70a52545c0011422ec3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

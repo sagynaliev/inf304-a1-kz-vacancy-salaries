@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/6aba4cc24cfbe4001170495b",
+  "fetched_at": "2026-11-21T11:44:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYmE0Y2MyNGNmYmU0MDAxMTcwNDk1Yg==",
+    "cabinetId": "6aba4bd83dc5d5017d4c6b15",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-28T11:17:22.936Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aba4c5de5826400759498cb",
+      "displayedName": "Mediapro",
+      "name": "Mediapro",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aba4bd83dc5d5017d4c6b15",
+      "id": "Q29tcGFueTo2YWJhNGM1ZGU1ODI2NDAwNzU5NDk4Y2I=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [],
+    "_id": "6aba4cc24cfbe4001170495b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7o8a1\",\"text\":\"MEDIA PRO приглашает основного администратора филиала\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fjdkl\",\"text\":\"Актобе, Алтын Орда, 24Б\\n5/2, 09:00–19:00\\n200 000 ₸ + 50 000 ₸ KPI\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"97m16\",\"text\":\"* бонусы за посещаемость, сбор оплат и подписание табелей.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ck7oa\",\"text\":\"Основные обязанности:\\n• Контроль работы филиала и расписания\\n• Контроль посещаемости детей и педагогов\\n• Работа в CRM и ведение данных\\n• Работа с родителями\\n• Контроль оплат и задолженностей\\n• Контроль подписания табелей\\n• Контроль порядка, чистоты и безопасности филиала\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c9nca\",\"text\":\"Требования:\\n• Уверенный пользователь ПК, Excel/Google Таблиц и CRM\\n• Ответственность и внимательность\\n• Грамотная речь\\n• Умение работать с родителями\\n• Опыт администратора будет преимуществом\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mv6n\",\"text\":\"📩 Отправляйте резюме.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmE0Y2MyNGNmYmU0MDAxMTcwNDk1Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aba4cc24cfbe4001170495b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aba4cc24cfbe4001170495b",
+          "position": "Администратор",
+          "id": "Sm9iOjZhYmE0Y2MyNGNmYmU0MDAxMTcwNDk1Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aba4c5de5826400759498cb",
+    "description": "MEDIA PRO приглашает основного администратора филиала\n\nАктобе, Алтын Орда, 24Б\n5/2, 09:00–19:00\n200 000 ₸ + 50 000 ₸ KPI\n\n* бонусы за посещаемость, сбор оплат и подписание табелей.\n\nОсновные обязанности:\n• Контроль работы филиала и расписания\n• Контроль посещаемости детей и педагогов\n• Работа в CRM и ведение данных\n• Работа с родителями\n• Контроль оплат и задолженностей\n• Контроль подписания табелей\n• Контроль порядка, чистоты и безопасности филиала\n\nТребования:\n• Уверенный пользователь ПК, Excel/Google Таблиц и CRM\n• Ответственность и внимательность\n• Грамотная речь\n• Умение работать с родителями\n• Опыт администратора будет преимуществом\n\n📩 Отправляйте резюме.",
+    "createdAt": "2026-09-28T11:17:22.936Z",
+    "stats": {
+      "views": 83,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": "MEDIA PRO приглашает основного администратора филиала\n\nАктобе, Алтын Орда, 24Б\n5/2, 09:00–19:00\n200 000 ₸ + 50 000 ₸ KPI\n\n* бонусы за посещаемость, сбор оплат и подписание табелей.\n\nОсновные обязанности:\n• Контроль работы филиала и расписания\n• Контроль посещаемости детей и педагогов\n• Работа в CRM и ведение данных\n• Работа с родителями\n• Контроль оплат и задолженностей\n• Контроль подписания табелей\n• Контроль порядка, чистоты и безопасности филиала\n\nТребования:\n• Уверенный пользователь ПК, Excel/Google Таблиц и CRM\n• Ответственность и внимательность\n• Грамотная речь\n• Умение работать с родителями\n• Опыт администратора будет преимуществом\n\n📩 Отправляйте резюме.",
+    "datePosted": "2026-09-28",
+    "validThrough": "2026-10-28T11:17:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Mediapro",
+      "sameAs": "https://rabota.kz/company/6aba4c5de5826400759498cb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

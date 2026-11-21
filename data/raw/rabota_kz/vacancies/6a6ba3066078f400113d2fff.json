@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D1%89%D0%B8%D0%BA/6a6ba3066078f400113d2fff",
+  "fetched_at": "2026-11-21T11:52:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNmJhMzA2NjA3OGY0MDAxMTNkMmZmZg==",
+    "cabinetId": "6a6b9ea44cc17d0011f6272a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-30T19:16:22.539Z",
+    "position": "Арматурщик",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a6ba148426bc6008dbb5428",
+      "displayedName": "ИП KULKE",
+      "name": "KULKE",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-07-31T13:18:48.948Z",
+      "cabinetId": "6a6b9ea44cc17d0011f6272a",
+      "id": "Q29tcGFueTo2YTZiYTE0ODQyNmJjNjAwOGRiYjU0Mjg=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "watch",
+      "shift"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [],
+    "_id": "6a6ba3066078f400113d2fff",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8fb00\",\"text\":\"Требования к кандидату на должность арматурщика-бетонщика-монолитчика\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9vi8\",\"text\":\"Основные требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8dv6v\",\"text\":\"Желательно со своей бригадой\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ntmi\",\"text\":\"Опыт работы в монолитном строительстве от 1 года (желательно).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5p9jp\",\"text\":\"Знание технологии выполнения монолитных железобетонных работ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r2bh\",\"text\":\"Умение читать строительные чертежи и схемы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"58jfi\",\"text\":\"Навыки вязки арматурных каркасов любой сложности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbh21\",\"text\":\"Опыт установки и демонтажа опалубки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ve0h\",\"text\":\"Знание укладки и ухода за бетонной смесью.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5cit\",\"text\":\"Умение работать с ручным и электроинструментом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dt4l5\",\"text\":\"Соблюдение требований охраны труда и техники безопасности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23rq1\",\"text\":\"Физическая выносливость, ответственность, дисциплинированность и умение работать в команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t2rh\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8vg4p\",\"text\":\"Монтаж и вязка арматурных каркасов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8f96\",\"text\":\"Установка, выверка и демонтаж опалубки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9rlq9\",\"text\":\"Прием, укладка, уплотнение и выравнивание бетонной смеси.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29pga\",\"text\":\"Выполнение монолитных железобетонных конструкций в соответствии с проектной документацией.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ip3l\",\"text\":\"Контроль качества выполняемых работ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"khgm\",\"text\":\"Соблюдение производственной дисциплины и требований техники безопасности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3f5ne\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lcmu\",\"text\":\"Дополнительные требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kscc\",\"text\":\"Приветствуется наличие собственной сформированной бригады (арматурщики, бетонщики, монолитчики), так как предстоит выполнение большого объема монолитных работ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qafj\",\"text\":\"Рассматриваются как отдельные специалисты, так и готовые бригады.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5dfp0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"flesr\",\"text\":\"Личные качества:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbev7\",\"text\":\"Ответственность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftr00\",\"text\":\"Исполнительность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"gogk\",\"text\":\"Внимательность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7m0m9\",\"text\":\"Аккуратность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNmJhMzA2NjA3OGY0MDAxMTNkMmZmZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a6ba3066078f400113d2fff",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a6ba3066078f400113d2fff",
+          "position": "Арматурщик",
+          "id": "Sm9iOjZhNmJhMzA2NjA3OGY0MDAxMTNkMmZmZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a6ba148426bc6008dbb5428",
+    "description": "Требования к кандидату на должность арматурщика-бетонщика-монолитчика\nОсновные требования:\nЖелательно со своей бригадой\nОпыт работы в монолитном строительстве от 1 года (желательно).\nЗнание технологии выполнения монолитных железобетонных работ\nУмение читать строительные чертежи и схемы.\nНавыки вязки арматурных каркасов любой сложности.\nОпыт установки и демонтажа опалубки.\nЗнание укладки и ухода за бетонной смесью.\nУмение работать с ручным и электроинструментом.\nСоблюдение требований охраны труда и техники безопасности.\nФизическая выносливость, ответственность, дисциплинированность и умение работать в команде.\nОбязанности:\nМонтаж и вязка арматурных каркасов.\nУстановка, выверка и демонтаж опалубки.\nПрием, укладка, уплотнение и выравнивание бетонной смеси.\nВыполнение монолитных железобетонных конструкций в соответствии с проектной документацией.\nКонтроль качества выполняемых работ.\nСоблюдение производственной дисциплины и требований техники безопасности.\n\nДополнительные требования:\nПриветствуется наличие собственной сформированной бригады (арматурщики, бетонщики, монолитчики), так как предстоит выполнение большого объема монолитных работ.\nРассматриваются как отдельные специалисты, так и готовые бригады.\n\nЛичные качества:\nОтветственность.\nИсполнительность.\nВнимательность.\nАккуратность.",
+    "createdAt": "2026-07-30T19:16:22.527Z",
+    "stats": {
+      "views": 123,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Арматурщик",
+    "description": "Требования к кандидату на должность арматурщика-бетонщика-монолитчика\nОсновные требования:\nЖелательно со своей бригадой\nОпыт работы в монолитном строительстве от 1 года (желательно).\nЗнание технологии выполнения монолитных железобетонных работ\nУмение читать строительные чертежи и схемы.\nНавыки вязки арматурных каркасов любой сложности.\nОпыт установки и демонтажа опалубки.\nЗнание укладки и ухода за бетонной смесью.\nУмение работать с ручным и электроинструментом.\nСоблюдение требований охраны труда и техники безопасности.\nФизическая выносливость, ответственность, дисциплинированность и умение работать в команде.\nОбязанности:\nМонтаж и вязка арматурных каркасов.\nУстановка, выверка и демонтаж опалубки.\nПрием, укладка, уплотнение и выравнивание бетонной смеси.\nВыполнение монолитных железобетонных конструкций в соответствии с проектной документацией.\nКонтроль качества выполняемых работ.\nСоблюдение производственной дисциплины и требований техники безопасности.\n\nДополнительные требования:\nПриветствуется наличие собственной сформированной бригады (арматурщики, бетонщики, монолитчики), так как предстоит выполнение большого объема монолитных работ.\nРассматриваются как отдельные специалисты, так и готовые бригады.\n\nЛичные качества:\nОтветственность.\nИсполнительность.\nВнимательность.\nАккуратность.",
+    "datePosted": "2026-07-30",
+    "validThrough": "2026-08-30T19:16:22+00:00",
+    "employmentType": [
+      "watch",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП KULKE",
+      "sameAs": "https://rabota.kz/company/6a6ba148426bc6008dbb5428"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

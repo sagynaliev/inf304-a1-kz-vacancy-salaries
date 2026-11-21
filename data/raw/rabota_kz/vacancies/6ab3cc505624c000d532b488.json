@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Content%20Research%20Analyst%20%2F%20%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D1%82-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA/6ab3cc505624c000d532b488",
+  "fetched_at": "2026-11-21T11:45:20+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYjNjYzUwNTYyNGMwMDBkNTMyYjQ4OA==",
+    "cabinetId": "6a58e0082922670045383c1e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-23T12:55:44.373Z",
+    "position": "Content Research Analyst / Контент-аналитик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a5a22deaf7f620011a60d03",
+      "displayedName": "РРСDB",
+      "name": "\"РРСDB\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-17T12:46:53.683Z",
+      "cabinetId": "6a58e0082922670045383c1e",
+      "id": "Q29tcGFueTo2YTVhMjJkZWFmN2Y2MjAwMTFhNjBkMDM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ежедневно исследовать TikTok",
+      "Исследовать Instagram Reels и YouTube Shorts",
+      "Отбирать перспективные ролики"
+    ],
+    "_id": "6ab3cc505624c000d532b488",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2l6\",\"text\":\"Чем предстоит заниматься:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6akb\",\"text\":\"Ежедневно исследовать TikTok, Instagram Reels и YouTube Shorts по заданным категориям, регионам, хештегам и креаторам;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frrqr\",\"text\":\"Проводить первичный screening ориентировочно 80–120 роликов в день;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35iuo\",\"text\":\"Отбирать перспективные ролики для глубокого анализа;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"329hc\",\"text\":\"Анализировать просмотры, вовлеченность, динамику, показатели аккаунта и внутренний коэффициент виральности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2sllo\",\"text\":\"Проверять ролики по внутреннему чек-листу на релевантность и воспроизводимость механики;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ifsh\",\"text\":\"Корректно заносить результаты в рабочую таблицу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmt4r\",\"text\":\"Передавать лучшие находки менеджеру на подтверждение;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6unh8\",\"text\":\"Формировать базу успешных креаторов, хуков, форматов и повторяющихся механик;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ktc1\",\"text\":\"Собирать и актуализировать данные по результативности креаторов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44le6\",\"text\":\"Что мы ожидаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9hnlb\",\"text\":\"Опыт в сходных задачах в роли Marketing Analyst / Influence Marketing specialist от 1-2 лет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"70qmk\",\"text\":\"Высокая внимательность к цифрам и деталям и уверенная работа с Google Sheets / Excel: фильтры, сортировка, базовые формулы, большие таблицы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4crmc\",\"text\":\"Хорошее понимание TikTok / Reels / Shorts;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e116q\",\"text\":\"Способность аргументировать выбор данными и критериями, а не только субъективным мнением;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9c6hb\",\"text\":\"Готовность работать с большим объемом однотипной информации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhdth\",\"text\":\"Аналитическое мышление, системность, дисциплина и самостоятельность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cuvq\",\"text\":\"Готовность к ежедневной research-работе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dg2ds\",\"text\":\"Будет плюсом:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ogtd\",\"text\":\"Опыт анализа short-form контента;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":33,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bv3fq\",\"text\":\"Понимание performance-маркетинга и контент-метрик;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":50,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"25gs\",\"text\":\"Опыт с VidIQ, SocialBlade или аналогами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":40,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1b9n\",\"text\":\"Английский язык от Intermediate;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ggcb\",\"text\":\"Понимание US/EU digital-контекста, трендов и мемов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":51,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8fv2\",\"text\":\"Опыт research-задач или работы с большими массивами данных.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":59,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"da4v1\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7np83\",\"text\":\"Официальное трудоустройство;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmuea\",\"text\":\"Пятидневная рабочая неделя с гибридным или удаленным форматом работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"rukl\",\"text\":\"Быстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bghht\",\"text\":\"Работа с современным англоязычным контентом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kei0\",\"text\":\"Постоянный поток задач и возможность расти внутри команды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2pcr4\",\"text\":\"Открытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4402n\",\"text\":\"Обсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjNjYzUwNTYyNGMwMDBkNTMyYjQ4OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab3cc505624c000d532b488",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab3cc505624c000d532b488",
+          "position": "Content Research Analyst / Контент-аналитик",
+          "id": "Sm9iOjZhYjNjYzUwNTYyNGMwMDBkNTMyYjQ4OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a5a22deaf7f620011a60d03",
+    "description": "Чем предстоит заниматься:\nЕжедневно исследовать TikTok, Instagram Reels и YouTube Shorts по заданным категориям, регионам, хештегам и креаторам;\nПроводить первичный screening ориентировочно 80–120 роликов в день;\nОтбирать перспективные ролики для глубокого анализа;\nАнализировать просмотры, вовлеченность, динамику, показатели аккаунта и внутренний коэффициент виральности;\nПроверять ролики по внутреннему чек-листу на релевантность и воспроизводимость механики;\nКорректно заносить результаты в рабочую таблицу;\nПередавать лучшие находки менеджеру на подтверждение;\nФормировать базу успешных креаторов, хуков, форматов и повторяющихся механик;\nСобирать и актуализировать данные по результативности креаторов.\nЧто мы ожидаем:\nОпыт в сходных задачах в роли Marketing Analyst / Influence Marketing specialist от 1-2 лет;\nВысокая внимательность к цифрам и деталям и уверенная работа с Google Sheets / Excel: фильтры, сортировка, базовые формулы, большие таблицы;\nХорошее понимание TikTok / Reels / Shorts;\nСпособность аргументировать выбор данными и критериями, а не только субъективным мнением;\nГотовность работать с большим объемом однотипной информации;\nАналитическое мышление, системность, дисциплина и самостоятельность;\nГотовность к ежедневной research-работе.\nБудет плюсом:\nОпыт анализа short-form контента;\nПонимание performance-маркетинга и контент-метрик;\nОпыт с VidIQ, SocialBlade или аналогами;\nАнглийский язык от Intermediate;\nПонимание US/EU digital-контекста, трендов и мемов;\nОпыт research-задач или работы с большими массивами данных.\nЧто мы предлагаем:\nОфициальное трудоустройство;\nПятидневная рабочая неделя с гибридным или удаленным форматом работы;\nБыстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\nРабота с современным англоязычным контентом;\nПостоянный поток задач и возможность расти внутри команды;\nОткрытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\nОбсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.",
+    "createdAt": "2026-09-23T12:55:44.346Z",
+    "stats": {
+      "views": 125,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Content Research Analyst / Контент-аналитик",
+    "description": "Чем предстоит заниматься:\nЕжедневно исследовать TikTok, Instagram Reels и YouTube Shorts по заданным категориям, регионам, хештегам и креаторам;\nПроводить первичный screening ориентировочно 80–120 роликов в день;\nОтбирать перспективные ролики для глубокого анализа;\nАнализировать просмотры, вовлеченность, динамику, показатели аккаунта и внутренний коэффициент виральности;\nПроверять ролики по внутреннему чек-листу на релевантность и воспроизводимость механики;\nКорректно заносить результаты в рабочую таблицу;\nПередавать лучшие находки менеджеру на подтверждение;\nФормировать базу успешных креаторов, хуков, форматов и повторяющихся механик;\nСобирать и актуализировать данные по результативности креаторов.\nЧто мы ожидаем:\nОпыт в сходных задачах в роли Marketing Analyst / Influence Marketing specialist от 1-2 лет;\nВысокая внимательность к цифрам и деталям и уверенная работа с Google Sheets / Excel: фильтры, сортировка, базовые формулы, большие таблицы;\nХорошее понимание TikTok / Reels / Shorts;\nСпособность аргументировать выбор данными и критериями, а не только субъективным мнением;\nГотовность работать с большим объемом однотипной информации;\nАналитическое мышление, системность, дисциплина и самостоятельность;\nГотовность к ежедневной research-работе.\nБудет плюсом:\nОпыт анализа short-form контента;\nПонимание performance-маркетинга и контент-метрик;\nОпыт с VidIQ, SocialBlade или аналогами;\nАнглийский язык от Intermediate;\nПонимание US/EU digital-контекста, трендов и мемов;\nОпыт research-задач или работы с большими массивами данных.\nЧто мы предлагаем:\nОфициальное трудоустройство;\nПятидневная рабочая неделя с гибридным или удаленным форматом работы;\nБыстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\nРабота с современным англоязычным контентом;\nПостоянный поток задач и возможность расти внутри команды;\nОткрытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\nОбсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.",
+    "datePosted": "2026-09-23",
+    "validThrough": "2026-10-23T12:55:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "РРСDB",
+      "sameAs": "https://rabota.kz/company/6a5a22deaf7f620011a60d03"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

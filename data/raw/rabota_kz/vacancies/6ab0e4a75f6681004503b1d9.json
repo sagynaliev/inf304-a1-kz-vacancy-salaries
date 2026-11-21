@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20%2F%20%D0%A1%D0%B0%D1%82%D1%83%20%D0%BC%D0%B0%D0%BC%D0%B0%D0%BD%D1%8B%20/6ab0e4a75f6681004503b1d9",
+  "fetched_at": "2026-11-21T11:45:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhYjBlNGE3NWY2NjgxMDA0NTAzYjFkOQ==",
+    "cabinetId": "6ab0ccadc8f16e002ded3486",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T08:40:35.541Z",
+    "position": "Менеджер по продажам / Сату маманы ",
+    "status": "approved",
+    "salary": {
+      "from": 480000,
+      "to": 980000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab0e3f920ff7c0011e89bd9",
+      "displayedName": "EcoZere Omega",
+      "name": "EcoZere Omega",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-21T12:06:40.487Z",
+      "cabinetId": "6ab0ccadc8f16e002ded3486",
+      "id": "Q29tcGFueTo2YWIwZTNmOTIwZmY3YzAwMTFlODliZDk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание казахского языка ",
+      "Активный ",
+      "Телефонные переговоры"
+    ],
+    "_id": "6ab0e4a75f6681004503b1d9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3nrrj\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9pj08\",\"text\":\"EcoZere компаниясы буынға арналған өнімдерді шығарудағы ең озат компания! Сату маманы вакансиясына шақырамыз!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"},{\"offset\":19,\"length\":26,\"style\":\"BOLD\"},{\"offset\":74,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2s38b\",\"text\":\"Жұмыс міндеті:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4h28g\",\"text\":\"Дайын лидтерге (клиенттерге) консультация беру;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"11orr\",\"text\":\"Неғұрлым көп продажа жасау;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jim3\",\"text\":\"Аптасына қойылған планды орындау;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dfn\",\"text\":\"CRM жүйесімен жұмыс жасау;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"n0li\",\"text\":\"Талаптар:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fcfh9\",\"text\":\"Қазақ тілінде сауатты ауызша және жазбаша сөйлеу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d9r4h\",\"text\":\"Адамадармен жақсы тіл табыса алу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epm1s\",\"text\":\"Үлкен амбиция және ақша табуға құмарлық;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eik2q\",\"text\":\"Лидерлік қасиет және жауапкершілік;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2skj8\",\"text\":\"Біздің жұмыс шартымыз:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvb7o\",\"text\":\"Жұмыс уақыты 10:00 нан 19:00 аралығында 6/1\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":13,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8762i\",\"text\":\"Әр дүйсенбі апталық жалақы беріледі 170 000 - 250 000 теңге;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"},{\"offset\":36,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3nen8\",\"text\":\"Жалақы оклад + проценттер жүреді;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":7,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"duslk\",\"text\":\"Офис қала ортасында, әдемі көрініспен және ыңғайлы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8vrfu\",\"text\":\"Сенімді өнім, мықты дамушы орта, білікті мамандардар біздің компаниямызда. Егер сіз жарқын болашағыңыз үшін жақсы төленетін жұмыс қарастыруда болсаңыз біздің командаға қосылыңыз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjBlNGE3NWY2NjgxMDA0NTAzYjFkOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab0e4a75f6681004503b1d9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab0e4a75f6681004503b1d9",
+          "position": "Менеджер по продажам / Сату маманы ",
+          "id": "Sm9iOjZhYjBlNGE3NWY2NjgxMDA0NTAzYjFkOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab0e3f920ff7c0011e89bd9",
+    "description": " \nEcoZere компаниясы буынға арналған өнімдерді шығарудағы ең озат компания! Сату маманы вакансиясына шақырамыз!\nЖұмыс міндеті:\nДайын лидтерге (клиенттерге) консультация беру;\nНеғұрлым көп продажа жасау;\nАптасына қойылған планды орындау;\nCRM жүйесімен жұмыс жасау;\nТалаптар:\nҚазақ тілінде сауатты ауызша және жазбаша сөйлеу;\nАдамадармен жақсы тіл табыса алу;\nҮлкен амбиция және ақша табуға құмарлық;\nЛидерлік қасиет және жауапкершілік;\nБіздің жұмыс шартымыз:\nЖұмыс уақыты 10:00 нан 19:00 аралығында 6/1\nӘр дүйсенбі апталық жалақы беріледі 170 000 - 250 000 теңге;\nЖалақы оклад + проценттер жүреді;\nОфис қала ортасында, әдемі көрініспен және ыңғайлы;\nСенімді өнім, мықты дамушы орта, білікті мамандардар біздің компаниямызда. Егер сіз жарқын болашағыңыз үшін жақсы төленетін жұмыс қарастыруда болсаңыз біздің командаға қосылыңыз.",
+    "createdAt": "2026-09-21T08:02:47.540Z",
+    "stats": {
+      "views": 153,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам / Сату маманы ",
+    "description": " \nEcoZere компаниясы буынға арналған өнімдерді шығарудағы ең озат компания! Сату маманы вакансиясына шақырамыз!\nЖұмыс міндеті:\nДайын лидтерге (клиенттерге) консультация беру;\nНеғұрлым көп продажа жасау;\nАптасына қойылған планды орындау;\nCRM жүйесімен жұмыс жасау;\nТалаптар:\nҚазақ тілінде сауатты ауызша және жазбаша сөйлеу;\nАдамадармен жақсы тіл табыса алу;\nҮлкен амбиция және ақша табуға құмарлық;\nЛидерлік қасиет және жауапкершілік;\nБіздің жұмыс шартымыз:\nЖұмыс уақыты 10:00 нан 19:00 аралығында 6/1\nӘр дүйсенбі апталық жалақы беріледі 170 000 - 250 000 теңге;\nЖалақы оклад + проценттер жүреді;\nОфис қала ортасында, әдемі көрініспен және ыңғайлы;\nСенімді өнім, мықты дамушы орта, білікті мамандардар біздің компаниямызда. Егер сіз жарқын болашағыңыз үшін жақсы төленетін жұмыс қарастыруда болсаңыз біздің командаға қосылыңыз.",
+    "datePosted": "2026-09-21",
+    "validThrough": "2026-10-21T08:02:47+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "EcoZere Omega",
+      "sameAs": "https://rabota.kz/company/6ab0e3f920ff7c0011e89bd9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 980000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

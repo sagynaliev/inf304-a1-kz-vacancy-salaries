@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/69731322f513790045869b18",
+  "fetched_at": "2026-11-21T12:10:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NzMxMzIyZjUxMzc5MDA0NTg2OWIxOA==",
+    "cabinetId": "6973101f79d5ed004526c592",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-23T06:21:45.580Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69731104cd66dd0075248f4f",
+      "displayedName": "ТОО \"Титан-Восток\"",
+      "name": "Титан-Восток",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-23T12:33:57.835Z",
+      "cabinetId": "6973101f79d5ed004526c592",
+      "id": "Q29tcGFueTo2OTczMTEwNGNkNjZkZDAwNzUyNDhmNGY=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Поиск лотов на торг площадках Госзакупки итд",
+      "Подготовка заявок сбор и проверка документа",
+      "Сопровождение сделок, продажа"
+    ],
+    "_id": "69731322f513790045869b18",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a9adq\",\"text\":\"Вакансия: Менеджер по тендерам и продажам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"alm17\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0v8l\",\"text\":\"Мониторинг и анализ: поиск лотов на электронных торговых площадках (Госзакупки, Самрук-Казына, MITWORK, NADLoC);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ffn1\",\"text\":\"Подготовка заявок: сбор и проверка документации на соответствие квалификационным требованиям (технические спецификации, сертификаты, лицензии);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cha9b\",\"text\":\"Сопровождение сделок: от подачи заявки до контроля исполнения договора, выпуска ЭАВ (электронных актов выполненных работ) и ЭСФ в интеграции с 1С;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"da0qd\",\"text\":\"Продажи: ведение переговоров, выполнение плана продаж и расширение базы контрагентов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9p7rf\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ek3nr\",\"text\":\"Опыт работы: обязателен успешный опыт участия в тендерах от 1 года;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"94h07\",\"text\":\"Знание НПА: понимание Закона РК «О государственных закупках» и правил закупок квазигосударственного сектора;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"vqrm\",\"text\":\"Навыки: уверенный пользователь ПК, знание основ 1С (для выставления счетов и контроля дебиторской задолженности);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"19u5j\",\"text\":\"Мобильность: наличие личного автомобиля приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"78obo\",\"text\":\"Условия оплаты:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b39ef\",\"text\":\"Фиксированная часть: стабильный оклад (300 000тг на руки);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqug4\",\"text\":\"Бонусная часть: % от маржинальной прибыли по сделкам \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzMxMzIyZjUxMzc5MDA0NTg2OWIxOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69731322f513790045869b18",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69731322f513790045869b18",
+          "position": "Менеджер",
+          "id": "Sm9iOjY5NzMxMzIyZjUxMzc5MDA0NTg2OWIxOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69731104cd66dd0075248f4f",
+    "description": "Вакансия: Менеджер по тендерам и продажам\nОбязанности:\nМониторинг и анализ: поиск лотов на электронных торговых площадках (Госзакупки, Самрук-Казына, MITWORK, NADLoC);\nПодготовка заявок: сбор и проверка документации на соответствие квалификационным требованиям (технические спецификации, сертификаты, лицензии);\nСопровождение сделок: от подачи заявки до контроля исполнения договора, выпуска ЭАВ (электронных актов выполненных работ) и ЭСФ в интеграции с 1С;\nПродажи: ведение переговоров, выполнение плана продаж и расширение базы контрагентов.\nТребования:\nОпыт работы: обязателен успешный опыт участия в тендерах от 1 года;\nЗнание НПА: понимание Закона РК «О государственных закупках» и правил закупок квазигосударственного сектора;\nНавыки: уверенный пользователь ПК, знание основ 1С (для выставления счетов и контроля дебиторской задолженности);\nМобильность: наличие личного автомобиля приветствуется.\nУсловия оплаты:\nФиксированная часть: стабильный оклад (300 000тг на руки);\nБонусная часть: % от маржинальной прибыли по сделкам ",
+    "createdAt": "2026-01-23T06:20:18.680Z",
+    "stats": {
+      "views": 91,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Вакансия: Менеджер по тендерам и продажам\nОбязанности:\nМониторинг и анализ: поиск лотов на электронных торговых площадках (Госзакупки, Самрук-Казына, MITWORK, NADLoC);\nПодготовка заявок: сбор и проверка документации на соответствие квалификационным требованиям (технические спецификации, сертификаты, лицензии);\nСопровождение сделок: от подачи заявки до контроля исполнения договора, выпуска ЭАВ (электронных актов выполненных работ) и ЭСФ в интеграции с 1С;\nПродажи: ведение переговоров, выполнение плана продаж и расширение базы контрагентов.\nТребования:\nОпыт работы: обязателен успешный опыт участия в тендерах от 1 года;\nЗнание НПА: понимание Закона РК «О государственных закупках» и правил закупок квазигосударственного сектора;\nНавыки: уверенный пользователь ПК, знание основ 1С (для выставления счетов и контроля дебиторской задолженности);\nМобильность: наличие личного автомобиля приветствуется.\nУсловия оплаты:\nФиксированная часть: стабильный оклад (300 000тг на руки);\nБонусная часть: % от маржинальной прибыли по сделкам ",
+    "datePosted": "2026-01-23",
+    "validThrough": "2026-02-23T06:20:18+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Титан-Восток\"",
+      "sameAs": "https://rabota.kz/company/69731104cd66dd0075248f4f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

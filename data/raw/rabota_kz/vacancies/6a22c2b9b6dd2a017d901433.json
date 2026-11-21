@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C-%D1%81%D0%B0%D0%BD%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA/6a22c2b9b6dd2a017d901433",
+  "fetched_at": "2026-11-21T11:58:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMjJjMmI5YjZkZDJhMDE3ZDkwMTQzMw==",
+    "cabinetId": "6a22bd4df60ecb00398edc48",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-05T12:36:09.257Z",
+    "position": "Слесарь-сантехник",
+    "status": "approved",
+    "salary": {
+      "from": 210000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a22bea5f60ecb00398edd00",
+      "displayedName": "ТОО Теплодом Алматы",
+      "name": "Теплодом Алматы",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-05T12:30:41.508Z",
+      "cabinetId": "6a22bd4df60ecb00398edc48",
+      "id": "Q29tcGFueTo2YTIyYmVhNWY2MGVjYjAwMzk4ZWRkMDA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Слесарные работы",
+      "Монтаж трубопроводов",
+      "Монтаж инженерных систем"
+    ],
+    "_id": "6a22c2b9b6dd2a017d901433",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"aiq8t\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehrvv\",\"text\":\"опыт работы по монтажу внутренних систем отопления, водопровода, канализации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6b7gi\",\"text\":\"помощь сварщику\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9lrg2\",\"text\":\"демонтаж/монтаж труб холодного, горячего водоснабжения, отопления, канализации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1qd5\",\"text\":\"пайка пластиковых труб\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"da357\",\"text\":\"ремонт элеваторных узлов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ufgj\",\"text\":\"замена канализации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31jgf\",\"text\":\"знание элеваторного узла\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65g2b\",\"text\":\"умение работать инструментом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fthjc\",\"text\":\"промывка системы отопления перед началом отопительного сезона\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74jia\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7kvq\",\"text\":\"ответственный, исполнительный\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4v4l\",\"text\":\"энергичный\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"507no\",\"text\":\"легко обучаемый\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rg7j\",\"text\":\"имеющий реальный опыт работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5kthf\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rtqb\",\"text\":\"​​​​​​​​​​​​​​работа в стабильной компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d5e4t\",\"text\":\"карьерный рост до руководителя объекта\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1q2se\",\"text\":\"выплата заработной платы вовремя и без задержек, на испытательный срок от 200 000 тг, после испытательного срока до 350 000 тг.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjJjMmI5YjZkZDJhMDE3ZDkwMTQzMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a22c2b9b6dd2a017d901433",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a22c2b9b6dd2a017d901433",
+          "position": "Слесарь-сантехник",
+          "id": "Sm9iOjZhMjJjMmI5YjZkZDJhMDE3ZDkwMTQzMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a22bea5f60ecb00398edd00",
+    "description": "Обязанности:\nопыт работы по монтажу внутренних систем отопления, водопровода, канализации\nпомощь сварщику\nдемонтаж/монтаж труб холодного, горячего водоснабжения, отопления, канализации\nпайка пластиковых труб\nремонт элеваторных узлов\nзамена канализации\nзнание элеваторного узла\nумение работать инструментом\nпромывка системы отопления перед началом отопительного сезона\nТребования:\nответственный, исполнительный\nэнергичный\nлегко обучаемый\nимеющий реальный опыт работы\nУсловия:\n​​​​​​​​​​​​​​работа в стабильной компании\nкарьерный рост до руководителя объекта\nвыплата заработной платы вовремя и без задержек, на испытательный срок от 200 000 тг, после испытательного срока до 350 000 тг.",
+    "createdAt": "2026-06-05T12:36:09.253Z",
+    "stats": {
+      "views": 94,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь-сантехник",
+    "description": "Обязанности:\nопыт работы по монтажу внутренних систем отопления, водопровода, канализации\nпомощь сварщику\nдемонтаж/монтаж труб холодного, горячего водоснабжения, отопления, канализации\nпайка пластиковых труб\nремонт элеваторных узлов\nзамена канализации\nзнание элеваторного узла\nумение работать инструментом\nпромывка системы отопления перед началом отопительного сезона\nТребования:\nответственный, исполнительный\nэнергичный\nлегко обучаемый\nимеющий реальный опыт работы\nУсловия:\n​​​​​​​​​​​​​​работа в стабильной компании\nкарьерный рост до руководителя объекта\nвыплата заработной платы вовремя и без задержек, на испытательный срок от 200 000 тг, после испытательного срока до 350 000 тг.",
+    "datePosted": "2026-06-05",
+    "validThrough": "2026-07-05T12:36:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Теплодом Алматы",
+      "sameAs": "https://rabota.kz/company/6a22bea5f60ecb00398edd00"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D1%87%D0%B0%D1%82%D0%B0%D0%BC%20%D0%92%D0%B0%D1%82%D1%81%D0%B0%D0%BF/6975e7c9b397f4007550b1a9",
+  "fetched_at": "2026-11-21T12:09:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NzVlN2M5YjM5N2Y0MDA3NTUwYjFhOQ==",
+    "cabinetId": "6975e70e22d92d0045239983",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-25T09:54:08.004Z",
+    "position": "Менеджер по чатам Ватсап",
+    "status": "approved",
+    "salary": {
+      "from": 50000,
+      "to": 80000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6975e75e22d92d00452399db",
+      "displayedName": "Auto Liba",
+      "name": "Auto Liba",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6975e70e22d92d0045239983",
+      "id": "Q29tcGFueTo2OTc1ZTc1ZTIyZDkyZDAwNDUyMzk5ZGI=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Умение излагать мысли"
+    ],
+    "_id": "6975e7c9b397f4007550b1a9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4sm8j\",\"text\":\"Требуется менеджер для работы с WhatsApp чатами. Нужно будет Общение с клиентами, обрабатывать входящие заявки, быть на связи онлайн! Работа не сложная. Оплата своевременная. Более подробнее можете написать в ватсап менеджеру\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzVlN2M5YjM5N2Y0MDA3NTUwYjFhOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6975e7c9b397f4007550b1a9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6975e7c9b397f4007550b1a9",
+          "position": "Менеджер по чатам Ватсап",
+          "id": "Sm9iOjY5NzVlN2M5YjM5N2Y0MDA3NTUwYjFhOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6975e75e22d92d00452399db",
+    "description": "Требуется менеджер для работы с WhatsApp чатами. Нужно будет Общение с клиентами, обрабатывать входящие заявки, быть на связи онлайн! Работа не сложная. Оплата своевременная. Более подробнее можете написать в ватсап менеджеру",
+    "createdAt": "2026-01-25T09:52:09.520Z",
+    "stats": {
+      "views": 675,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по чатам Ватсап",
+    "description": "Требуется менеджер для работы с WhatsApp чатами. Нужно будет Общение с клиентами, обрабатывать входящие заявки, быть на связи онлайн! Работа не сложная. Оплата своевременная. Более подробнее можете написать в ватсап менеджеру",
+    "datePosted": "2026-01-25",
+    "validThrough": "2026-02-25T09:52:09+00:00",
+    "employmentType": [
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Auto Liba",
+      "sameAs": "https://rabota.kz/company/6975e75e22d92d00452399db"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 80000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/696f4b2207e42d0081cdd41b",
+  "fetched_at": "2026-11-21T12:10:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NmY0YjIyMDdlNDJkMDA4MWNkZDQxYg==",
+    "cabinetId": "68e799e7bf267400216d69eb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-20T09:30:10.780Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 320000,
+      "to": 340000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696f4a5835abab0189a2787d",
+      "displayedName": "ТОО \"Юг-ЭлектроКомплект\"",
+      "name": "Юг-ЭлектроКомплект",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68e799e7bf267400216d69eb",
+      "id": "Q29tcGFueTo2OTZmNGE1ODM1YWJhYjAxODlhMjc4N2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "696f4b2207e42d0081cdd41b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5k1n9\",\"text\":\" Обязанности:\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"erpei\",\"text\":\"ВЫГРУЗКА/ПОГРУЗКА ТМЦ согласно правилам складского учета Компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5e04c\",\"text\":\"Соблюдение техники безопасности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1u75\",\"text\":\"Соблюдение трудового распорядка;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"clc55\",\"text\":\"Требования:\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuuda\",\"text\":\"Среднее, средне-специальное образование;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpgp9\",\"text\":\"Физическая выносливость (условия труда предполагают выгрузку, загрузку, выдачу товара);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6qhcg\",\"text\":\"Стрессоустойчивость, пунктуальность, порядочность, целеустремленность, командный дух\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f3pu8\",\"text\":\"Условия:\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ci82o\",\"text\":\"Своевременная оплата труда и премии по результатам работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10rnu\",\"text\":\"Возможность получить опыт работы в крупной компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7runv\",\"text\":\"Прекрасный дружный коллектив;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4jums\",\"text\":\"Горячие обеды за счет компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4itpo\",\"text\":\"Множество различных корпоративных мероприятий;;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jfeg\",\"text\":\"Оплачиваемый отпуск и больничные;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehpv5\",\"text\":\"Спец. одежда;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vu6l\",\"text\":\"Официальное трудоустройство и оформление согласно ТК РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8lbl2\",\"text\":\"График работы ПН-ПТ с 09:00 до 18:00, СБ с 09:00 до 13:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ftvj\",\"text\":\"Ежегодный бонус за выслугу лет, подарки ко Дню рождения, Новому году для детей и взрослых, поздравления с рождением малыша;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4b78l\",\"text\":\"Поддержка инициативы, командного духа и результативности и еще много всего, благодаря чему, работа - вторая семья\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NmY0YjIyMDdlNDJkMDA4MWNkZDQxYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696f4b2207e42d0081cdd41b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696f4b2207e42d0081cdd41b",
+          "position": "Грузчик",
+          "id": "Sm9iOjY5NmY0YjIyMDdlNDJkMDA4MWNkZDQxYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696f4a5835abab0189a2787d",
+    "description": " Обязанности:\n\nВЫГРУЗКА/ПОГРУЗКА ТМЦ согласно правилам складского учета Компании;\nСоблюдение техники безопасности;\nСоблюдение трудового распорядка;\nТребования:\n\nСреднее, средне-специальное образование;\nФизическая выносливость (условия труда предполагают выгрузку, загрузку, выдачу товара);\nСтрессоустойчивость, пунктуальность, порядочность, целеустремленность, командный дух\nУсловия:\n\nСвоевременная оплата труда и премии по результатам работы;\nВозможность получить опыт работы в крупной компании;\nПрекрасный дружный коллектив;\nГорячие обеды за счет компании;\nМножество различных корпоративных мероприятий;;\nОплачиваемый отпуск и больничные;\nСпец. одежда;\nОфициальное трудоустройство и оформление согласно ТК РК;\nГрафик работы ПН-ПТ с 09:00 до 18:00, СБ с 09:00 до 13:00\nЕжегодный бонус за выслугу лет, подарки ко Дню рождения, Новому году для детей и взрослых, поздравления с рождением малыша;\nПоддержка инициативы, командного духа и результативности и еще много всего, благодаря чему, работа - вторая семья",
+    "createdAt": "2026-01-20T09:30:10.759Z",
+    "stats": {
+      "views": 252,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": " Обязанности:\n\nВЫГРУЗКА/ПОГРУЗКА ТМЦ согласно правилам складского учета Компании;\nСоблюдение техники безопасности;\nСоблюдение трудового распорядка;\nТребования:\n\nСреднее, средне-специальное образование;\nФизическая выносливость (условия труда предполагают выгрузку, загрузку, выдачу товара);\nСтрессоустойчивость, пунктуальность, порядочность, целеустремленность, командный дух\nУсловия:\n\nСвоевременная оплата труда и премии по результатам работы;\nВозможность получить опыт работы в крупной компании;\nПрекрасный дружный коллектив;\nГорячие обеды за счет компании;\nМножество различных корпоративных мероприятий;;\nОплачиваемый отпуск и больничные;\nСпец. одежда;\nОфициальное трудоустройство и оформление согласно ТК РК;\nГрафик работы ПН-ПТ с 09:00 до 18:00, СБ с 09:00 до 13:00\nЕжегодный бонус за выслугу лет, подарки ко Дню рождения, Новому году для детей и взрослых, поздравления с рождением малыша;\nПоддержка инициативы, командного духа и результативности и еще много всего, благодаря чему, работа - вторая семья",
+    "datePosted": "2026-01-20",
+    "validThrough": "2026-02-20T09:30:10+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Юг-ЭлектроКомплект\"",
+      "sameAs": "https://rabota.kz/company/696f4a5835abab0189a2787d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 340000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

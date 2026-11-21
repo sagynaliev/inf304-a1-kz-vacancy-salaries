@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/6a7964a6d482ca002deb489d",
+  "fetched_at": "2026-11-21T11:51:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNzk2NGE2ZDQ4MmNhMDAyZGViNDg5ZA==",
+    "cabinetId": "6a795f0c6caaad0011387dd8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-10T05:41:58.009Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 270000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a79637f0dccab00502f4f7c",
+      "displayedName": "ТОО «КРАУЗЕ-СИСТЕМС»",
+      "name": "КРАУЗЕ-СИСТЕМС",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-10T12:28:38.043Z",
+      "cabinetId": "6a795f0c6caaad0011387dd8",
+      "id": "Q29tcGFueTo2YTc5NjM3ZjBkY2NhYjAwNTAyZjRmN2M=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность и дисциплинированность;",
+      "Физическая выносливость;",
+      "Опыт работы приветствуется"
+    ],
+    "_id": "6a7964a6d482ca002deb489d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fosbs\",\"text\":\"ТОО «Krause Systems» приглашает на работу грузчика в г. Астана. Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"},{\"offset\":42,\"length\":8,\"style\":\"BOLD\"},{\"offset\":63,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9t7fg\",\"text\":\"Погрузочно-разгрузочные работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ai6oj\",\"text\":\"Перемещение товаров по складу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e45ue\",\"text\":\"Размещение продукции на местах хранения;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"58vdu\",\"text\":\"Поддержание порядка на складе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"27hmn\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7pu8\",\"text\":\"Ответственность и дисциплинированность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ua8f\",\"text\":\"Физическая выносливость;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23e0p\",\"text\":\"Опыт работы приветствуется, но не обязателен.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"alt98\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gfd7\",\"text\":\"Официальное трудоустройство;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aeinr\",\"text\":\"Заработная плата: 270 000 тенге на руки;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":18,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"66r20\",\"text\":\"График работы: понедельник – пятница;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":15,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"82j5a\",\"text\":\"Рабочее время: с 08:00 до 17:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":15,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"19v0d\",\"text\":\"Своевременная выплата заработной платы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzk2NGE2ZDQ4MmNhMDAyZGViNDg5ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7964a6d482ca002deb489d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7964a6d482ca002deb489d",
+          "position": "Грузчик",
+          "id": "Sm9iOjZhNzk2NGE2ZDQ4MmNhMDAyZGViNDg5ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a79637f0dccab00502f4f7c",
+    "description": "ТОО «Krause Systems» приглашает на работу грузчика в г. Астана. Обязанности:\nПогрузочно-разгрузочные работы;\nПеремещение товаров по складу;\nРазмещение продукции на местах хранения;\nПоддержание порядка на складе.\nТребования:\nОтветственность и дисциплинированность;\nФизическая выносливость;\nОпыт работы приветствуется, но не обязателен.\nУсловия:\nОфициальное трудоустройство;\nЗаработная плата: 270 000 тенге на руки;\nГрафик работы: понедельник – пятница;\nРабочее время: с 08:00 до 17:00;\nСвоевременная выплата заработной платы;",
+    "createdAt": "2026-08-10T05:41:58.005Z",
+    "stats": {
+      "views": 76,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": "ТОО «Krause Systems» приглашает на работу грузчика в г. Астана. Обязанности:\nПогрузочно-разгрузочные работы;\nПеремещение товаров по складу;\nРазмещение продукции на местах хранения;\nПоддержание порядка на складе.\nТребования:\nОтветственность и дисциплинированность;\nФизическая выносливость;\nОпыт работы приветствуется, но не обязателен.\nУсловия:\nОфициальное трудоустройство;\nЗаработная плата: 270 000 тенге на руки;\nГрафик работы: понедельник – пятница;\nРабочее время: с 08:00 до 17:00;\nСвоевременная выплата заработной платы;",
+    "datePosted": "2026-08-10",
+    "validThrough": "2026-09-10T05:41:58+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «КРАУЗЕ-СИСТЕМС»",
+      "sameAs": "https://rabota.kz/company/6a79637f0dccab00502f4f7c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 270000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

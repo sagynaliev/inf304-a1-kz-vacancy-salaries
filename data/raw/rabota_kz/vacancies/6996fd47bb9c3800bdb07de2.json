@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3/6996fd47bb9c3800bdb07de2",
+  "fetched_at": "2026-11-21T11:59:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OTZmZDQ3YmI5YzM4MDBiZGIwN2RlMg==",
+    "cabinetId": "6942846833041e0011728ede",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-25T09:23:58.058Z",
+    "position": "Маркетолог",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6942871c5c585d0011c26c2c",
+      "displayedName": "СТМС-С.К.",
+      "name": "СТМС-С.К.",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-12-17T13:02:48.719Z",
+      "cabinetId": "6942846833041e0011728ede",
+      "id": "Q29tcGFueTo2OTQyODcxYzVjNTg1ZDAwMTFjMjZjMmM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Разрабатывать маркетинговую стратегию ",
+      "Рекламировать продукцию компании",
+      "Использовать социальные сети для продаж"
+    ],
+    "_id": "6996fd47bb9c3800bdb07de2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2hib8\",\"text\":\"Ждем от кандидатов умения:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4uofe\",\"text\":\"Продвигать товары компании и способствовать увеличению количества продаж по всем каналам, использовать онлайн-площадки, умение составлять каталоги, прайс-листы, заниматься дизайном., работать с таблицами Excel.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24ogu\",\"text\":\"Социальные сети\\n- контроль соцсетей: TikTok, Instagram, Telegram.\\n- контроль качества контента.\\n- ведение планов:\\n- рост подписчиков,\\n- охваты,\\n- лайки,\\n- просмотры.\\n- Контроль и актуализация всех торговых площадок: Kaspi, Satu, 2GIS (витрины), OLX.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ooum\",\"text\":\"Обновление ассортимента, цен, описаний, фото и статусов наличия.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f55h6\",\"text\":\"Ответственность за корректность информации и визуальный вид карточек товаров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ceir\",\"text\":\"Карты и репутация\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sinh\",\"text\":\"ведение и обновление Яндекс. Карт, Google Maps, 2GIS:,\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71p7i\",\"text\":\"- фотографии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"82u7l\",\"text\":\"- описание компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mfbv\",\"text\":\"- работа с отзывами: ответы, репутационный контроль, инициирование положительной обратной связи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5q847\",\"text\":\"Оффлайн-маркетинг и торговые залы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1pam\",\"text\":\"- оформление стендов и рекламных материалов в торговых залах.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9b8lq\",\"text\":\"- регулярная проверка актуальности ценников, баннеров, POS-материалов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ct08k\",\"text\":\"- актуализация наружной рекламы по всем торговым точкам и на автотранспорте компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qnlr\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"er01e\",\"text\":\"Требования: среднее профессиональное образование по специальности \\\"Маркетинг\\\", можно без опты работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bq1q\",\"text\":\"Условия работы: график 5/2, выплата заработной платы 2 раза в месяц.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTZmZDQ3YmI5YzM4MDBiZGIwN2RlMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6996fd47bb9c3800bdb07de2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6996fd47bb9c3800bdb07de2",
+          "position": "Маркетолог",
+          "id": "Sm9iOjY5OTZmZDQ3YmI5YzM4MDBiZGIwN2RlMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6942871c5c585d0011c26c2c",
+    "description": "Ждем от кандидатов умения:\nПродвигать товары компании и способствовать увеличению количества продаж по всем каналам, использовать онлайн-площадки, умение составлять каталоги, прайс-листы, заниматься дизайном., работать с таблицами Excel.\nСоциальные сети\n- контроль соцсетей: TikTok, Instagram, Telegram.\n- контроль качества контента.\n- ведение планов:\n- рост подписчиков,\n- охваты,\n- лайки,\n- просмотры.\n- Контроль и актуализация всех торговых площадок: Kaspi, Satu, 2GIS (витрины), OLX.\nОбновление ассортимента, цен, описаний, фото и статусов наличия.\nОтветственность за корректность информации и визуальный вид карточек товаров.\nКарты и репутация\nведение и обновление Яндекс. Карт, Google Maps, 2GIS:,\n- фотографии\n- описание компании.\n- работа с отзывами: ответы, репутационный контроль, инициирование положительной обратной связи.\nОффлайн-маркетинг и торговые залы\n- оформление стендов и рекламных материалов в торговых залах.\n- регулярная проверка актуальности ценников, баннеров, POS-материалов.\n- актуализация наружной рекламы по всем торговым точкам и на автотранспорте компании.\n\nТребования: среднее профессиональное образование по специальности \"Маркетинг\", можно без опты работы\nУсловия работы: график 5/2, выплата заработной платы 2 раза в месяц.",
+    "createdAt": "2026-02-19T12:08:39.966Z",
+    "stats": {
+      "views": 162,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Маркетолог",
+    "description": "Ждем от кандидатов умения:\nПродвигать товары компании и способствовать увеличению количества продаж по всем каналам, использовать онлайн-площадки, умение составлять каталоги, прайс-листы, заниматься дизайном., работать с таблицами Excel.\nСоциальные сети\n- контроль соцсетей: TikTok, Instagram, Telegram.\n- контроль качества контента.\n- ведение планов:\n- рост подписчиков,\n- охваты,\n- лайки,\n- просмотры.\n- Контроль и актуализация всех торговых площадок: Kaspi, Satu, 2GIS (витрины), OLX.\nОбновление ассортимента, цен, описаний, фото и статусов наличия.\nОтветственность за корректность информации и визуальный вид карточек товаров.\nКарты и репутация\nведение и обновление Яндекс. Карт, Google Maps, 2GIS:,\n- фотографии\n- описание компании.\n- работа с отзывами: ответы, репутационный контроль, инициирование положительной обратной связи.\nОффлайн-маркетинг и торговые залы\n- оформление стендов и рекламных материалов в торговых залах.\n- регулярная проверка актуальности ценников, баннеров, POS-материалов.\n- актуализация наружной рекламы по всем торговым точкам и на автотранспорте компании.\n\nТребования: среднее профессиональное образование по специальности \"Маркетинг\", можно без опты работы\nУсловия работы: график 5/2, выплата заработной платы 2 раза в месяц.",
+    "datePosted": "2026-02-19",
+    "validThrough": "2026-03-19T12:08:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "СТМС-С.К.",
+      "sameAs": "https://rabota.kz/company/6942871c5c585d0011c26c2c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

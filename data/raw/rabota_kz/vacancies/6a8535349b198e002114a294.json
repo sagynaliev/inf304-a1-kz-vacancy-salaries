@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA/6a8535349b198e002114a294",
+  "fetched_at": "2026-11-21T11:49:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhODUzNTM0OWIxOThlMDAyMTE0YTI5NA==",
+    "cabinetId": "6a85342b10070700112d1be6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-19T15:28:53.499Z",
+    "position": "Водитель-механик",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 280000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8534a917923c0045029603",
+      "displayedName": "Anytime ",
+      "name": "Anytime",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a85342b10070700112d1be6",
+      "id": "Q29tcGFueTo2YTg1MzRhOTE3OTIzYzAwNDUwMjk2MDM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Права категории В"
+    ],
+    "_id": "6a8535349b198e002114a294",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"et2nc\",\"text\":\"ВАКАНСИЯ • Алматы 🚗 Водитель-механик 💼 Официальная работа, полная занятость 💰 до 280 000 ₸ на руки ⏱️ График 2/2, с 21.00-09.00 🌙 Ночные смены 📍 Разъездной формат\\n________________________________________\\nЧто нужно: * Права категории B * Опыт от 1года * Знание устройства авто\\n________________________________________\\nЧто делать: * Осмотр и первичная диагностика * Мелкий ремонт (лампы, щётки и т. п.) * Перегон авто (мойка, сервис, заправка) * Техпомощь на линии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODUzNTM0OWIxOThlMDAyMTE0YTI5NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8535349b198e002114a294",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8535349b198e002114a294",
+          "position": "Водитель-механик",
+          "id": "Sm9iOjZhODUzNTM0OWIxOThlMDAyMTE0YTI5NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8534a917923c0045029603",
+    "description": "ВАКАНСИЯ • Алматы 🚗 Водитель-механик 💼 Официальная работа, полная занятость 💰 до 280 000 ₸ на руки ⏱️ График 2/2, с 21.00-09.00 🌙 Ночные смены 📍 Разъездной формат\n________________________________________\nЧто нужно: * Права категории B * Опыт от 1года * Знание устройства авто\n________________________________________\nЧто делать: * Осмотр и первичная диагностика * Мелкий ремонт (лампы, щётки и т. п.) * Перегон авто (мойка, сервис, заправка) * Техпомощь на линии",
+    "createdAt": "2026-08-19T04:46:44.972Z",
+    "stats": {
+      "views": 186,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-механик",
+    "description": "ВАКАНСИЯ • Алматы 🚗 Водитель-механик 💼 Официальная работа, полная занятость 💰 до 280 000 ₸ на руки ⏱️ График 2/2, с 21.00-09.00 🌙 Ночные смены 📍 Разъездной формат\n________________________________________\nЧто нужно: * Права категории B * Опыт от 1года * Знание устройства авто\n________________________________________\nЧто делать: * Осмотр и первичная диагностика * Мелкий ремонт (лампы, щётки и т. п.) * Перегон авто (мойка, сервис, заправка) * Техпомощь на линии",
+    "datePosted": "2026-08-19",
+    "validThrough": "2026-09-19T04:46:44+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Anytime ",
+      "sameAs": "https://rabota.kz/company/6a8534a917923c0045029603"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 280000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

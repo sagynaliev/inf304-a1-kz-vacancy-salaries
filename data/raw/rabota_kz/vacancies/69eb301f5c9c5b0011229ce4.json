@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/69eb301f5c9c5b0011229ce4",
+  "fetched_at": "2026-11-21T12:02:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZWIzMDFmNWM5YzViMDAxMTIyOWNlNA==",
+    "cabinetId": "69eb2d816322a0005de3704c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-24T08:55:59.037Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 230000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69eb2f62fc8716001151dddc",
+      "displayedName": "TOO Lodicom Group ",
+      "name": "Lodicom Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-24T12:48:06.345Z",
+      "cabinetId": "69eb2d816322a0005de3704c",
+      "id": "Q29tcGFueTo2OWViMmY2MmZjODcxNjAwMTE1MWRkZGM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Физическая выносливость ",
+      "Сбор товаров по заявкам ",
+      "Внимательность "
+    ],
+    "_id": "69eb301f5c9c5b0011229ce4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"20gpn\",\"text\":\"На не большой склад требуется работник склада-грузчик \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bom57\",\"text\":\"Обязанности: Разгрузка и отгрузка товаров, сбор товаров по заявкам и поддержание чистоты на складе\\n \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8cs1\",\"text\":\"График: 5/2 с 7:00-18:00 \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8thn\",\"text\":\"Адрес: Проспект Райымбека 212 А корпус 3 (район оптовки )\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZWIzMDFmNWM5YzViMDAxMTIyOWNlNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69eb301f5c9c5b0011229ce4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69eb301f5c9c5b0011229ce4",
+          "position": "Грузчик",
+          "id": "Sm9iOjY5ZWIzMDFmNWM5YzViMDAxMTIyOWNlNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69eb2f62fc8716001151dddc",
+    "description": "На не большой склад требуется работник склада-грузчик \n\nОбязанности: Разгрузка и отгрузка товаров, сбор товаров по заявкам и поддержание чистоты на складе\n \nГрафик: 5/2 с 7:00-18:00 \n\nАдрес: Проспект Райымбека 212 А корпус 3 (район оптовки )",
+    "createdAt": "2026-04-24T08:55:59.036Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": "На не большой склад требуется работник склада-грузчик \n\nОбязанности: Разгрузка и отгрузка товаров, сбор товаров по заявкам и поддержание чистоты на складе\n \nГрафик: 5/2 с 7:00-18:00 \n\nАдрес: Проспект Райымбека 212 А корпус 3 (район оптовки )",
+    "datePosted": "2026-04-24",
+    "validThrough": "2026-05-24T08:55:59+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO Lodicom Group ",
+      "sameAs": "https://rabota.kz/company/69eb2f62fc8716001151dddc"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 230000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

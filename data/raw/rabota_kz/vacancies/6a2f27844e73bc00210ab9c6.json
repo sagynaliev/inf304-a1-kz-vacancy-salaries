@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Remote%20Parts%20Coordinator%20%2F%20Warranty%20Coordinator%20%E2%80%93%20Appliance%20Repair%20Company/6a2f27844e73bc00210ab9c6",
+  "fetched_at": "2026-11-21T11:57:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMmYyNzg0NGU3M2JjMDAyMTBhYjljNg==",
+    "cabinetId": "6a2f1b184088e200e12ede1b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-14T22:13:24.854Z",
+    "position": "Remote Parts Coordinator / Warranty Coordinator – Appliance Repair Company",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2f252a94c4ad00459ba42f",
+      "displayedName": "Misha Service LLC",
+      "name": "Misha Service",
+      "orgType": 30,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a2f1b184088e200e12ede1b",
+      "id": "Q29tcGFueTo2YTJmMjUyYTk0YzRhZDAwNDU5YmE0MmY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a2f27844e73bc00210ab9c6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6q605\",\"text\":\"Misha Service LLC is an appliance repair company based in Fort Worth, Texas. We work with home warranty companies and appliance factories that provide us with daily work orders.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m1il\",\"text\":\"We are looking for an experienced, responsible, and independent Parts / Warranty Coordinator. This is not an entry-level position. Mistakes in this role can cost the company money, delay repairs, and affect our reputation.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3vao\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ovv6\",\"text\":\"Position Details:\\nRemote position\\nFull-time remote contractor position\\nMust be available during CST working hours\\nSalary is paid on a monthly basis\\n\\nMonday–Friday: 8:00 AM – 4:00 PM CST\\nSaturday: 10:00 AM – 2:00 PM CST\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7h1kf\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"l4jo\",\"text\":\"Requirements:\\nProven experience with parts ordering, warranty claims, insurance, or home warranty companies\\nExperience communicating with U.S. customers, technicians, and vendors\\nExcellent English — C1 level or higher\\nClear, professional, easy-to-understand voice\\nStrong attention to detail\\nAbility to work independently without constant supervision\\nAbility to follow through and not forget open jobs\\nFast response time, reliability, multitasking, and problem-solving skills\\nAbility to work under pressure and take responsibility for results\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ta65\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"851tb\",\"text\":\"Main Responsibilities:\\nOrder correct appliance parts\\nTrack parts, approvals, authorizations, and open warranty jobs\\nCommunicate with home warranty companies and insurance companies\\nPush approvals and follow up until the job is completed\\nCoordinate with technicians and management\\nMake sure jobs are not forgotten or delayed\\nKeep accurate records and update job statuses\\nReview job notes, parts information, model numbers, and warranty requirements\\nSolve problems independently and escalate only when needed\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6e8i7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2g0k\",\"text\":\"Software Knowledge:\\nExperience with Dispatch.me, Gmail, Google Sheets, Zoom, CRM systems, parts websites, and home warranty portals is a plus.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"375ri\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4dok\",\"text\":\"Important:\\nWe are looking for someone who can think independently, stay organized, and take ownership of the work. This position requires accuracy, responsibility, and strong follow-through. We do not want someone who needs constant reminders or babysitting.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8c5h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30ohp\",\"text\":\"We Offer:\\nPerformance-based bonuses\\nCareer growth and professional development opportunities\\nPaid time off, including vacation days, sick leave, and holidays\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmYyNzg0NGU3M2JjMDAyMTBhYjljNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2f27844e73bc00210ab9c6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2f27844e73bc00210ab9c6",
+          "position": "Remote Parts Coordinator / Warranty Coordinator – Appliance Repair Company",
+          "id": "Sm9iOjZhMmYyNzg0NGU3M2JjMDAyMTBhYjljNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2f252a94c4ad00459ba42f",
+    "description": "Misha Service LLC is an appliance repair company based in Fort Worth, Texas. We work with home warranty companies and appliance factories that provide us with daily work orders.\nWe are looking for an experienced, responsible, and independent Parts / Warranty Coordinator. This is not an entry-level position. Mistakes in this role can cost the company money, delay repairs, and affect our reputation.\n\nPosition Details:\nRemote position\nFull-time remote contractor position\nMust be available during CST working hours\nSalary is paid on a monthly basis\n\nMonday–Friday: 8:00 AM – 4:00 PM CST\nSaturday: 10:00 AM – 2:00 PM CST\n\nRequirements:\nProven experience with parts ordering, warranty claims, insurance, or home warranty companies\nExperience communicating with U.S. customers, technicians, and vendors\nExcellent English — C1 level or higher\nClear, professional, easy-to-understand voice\nStrong attention to detail\nAbility to work independently without constant supervision\nAbility to follow through and not forget open jobs\nFast response time, reliability, multitasking, and problem-solving skills\nAbility to work under pressure and take responsibility for results\n\nMain Responsibilities:\nOrder correct appliance parts\nTrack parts, approvals, authorizations, and open warranty jobs\nCommunicate with home warranty companies and insurance companies\nPush approvals and follow up until the job is completed\nCoordinate with technicians and management\nMake sure jobs are not forgotten or delayed\nKeep accurate records and update job statuses\nReview job notes, parts information, model numbers, and warranty requirements\nSolve problems independently and escalate only when needed\n\nSoftware Knowledge:\nExperience with Dispatch.me, Gmail, Google Sheets, Zoom, CRM systems, parts websites, and home warranty portals is a plus.\n\nImportant:\nWe are looking for someone who can think independently, stay organized, and take ownership of the work. This position requires accuracy, responsibility, and strong follow-through. We do not want someone who needs constant reminders or babysitting.\n\nWe Offer:\nPerformance-based bonuses\nCareer growth and professional development opportunities\nPaid time off, including vacation days, sick leave, and holidays",
+    "createdAt": "2026-06-14T22:13:24.835Z",
+    "stats": {
+      "views": 192,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Remote Parts Coordinator / Warranty Coordinator – Appliance Repair Company",
+    "description": "Misha Service LLC is an appliance repair company based in Fort Worth, Texas. We work with home warranty companies and appliance factories that provide us with daily work orders.\nWe are looking for an experienced, responsible, and independent Parts / Warranty Coordinator. This is not an entry-level position. Mistakes in this role can cost the company money, delay repairs, and affect our reputation.\n\nPosition Details:\nRemote position\nFull-time remote contractor position\nMust be available during CST working hours\nSalary is paid on a monthly basis\n\nMonday–Friday: 8:00 AM – 4:00 PM CST\nSaturday: 10:00 AM – 2:00 PM CST\n\nRequirements:\nProven experience with parts ordering, warranty claims, insurance, or home warranty companies\nExperience communicating with U.S. customers, technicians, and vendors\nExcellent English — C1 level or higher\nClear, professional, easy-to-understand voice\nStrong attention to detail\nAbility to work independently without constant supervision\nAbility to follow through and not forget open jobs\nFast response time, reliability, multitasking, and problem-solving skills\nAbility to work under pressure and take responsibility for results\n\nMain Responsibilities:\nOrder correct appliance parts\nTrack parts, approvals, authorizations, and open warranty jobs\nCommunicate with home warranty companies and insurance companies\nPush approvals and follow up until the job is completed\nCoordinate with technicians and management\nMake sure jobs are not forgotten or delayed\nKeep accurate records and update job statuses\nReview job notes, parts information, model numbers, and warranty requirements\nSolve problems independently and escalate only when needed\n\nSoftware Knowledge:\nExperience with Dispatch.me, Gmail, Google Sheets, Zoom, CRM systems, parts websites, and home warranty portals is a plus.\n\nImportant:\nWe are looking for someone who can think independently, stay organized, and take ownership of the work. This position requires accuracy, responsibility, and strong follow-through. We do not want someone who needs constant reminders or babysitting.\n\nWe Offer:\nPerformance-based bonuses\nCareer growth and professional development opportunities\nPaid time off, including vacation days, sick leave, and holidays",
+    "datePosted": "2026-06-14",
+    "validThrough": "2026-07-14T22:13:24+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Misha Service LLC",
+      "sameAs": "https://rabota.kz/company/6a2f252a94c4ad00459ba42f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

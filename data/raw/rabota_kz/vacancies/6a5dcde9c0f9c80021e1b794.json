@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C-%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA/6a5dcde9c0f9c80021e1b794",
+  "fetched_at": "2026-11-21T11:42:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNWRjZGU5YzBmOWM4MDAyMWUxYjc5NA==",
+    "cabinetId": "6a5dc59021e3c20011be7baa",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-29T04:02:50.760Z",
+    "position": "Слесарь-монтажник",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a5dc97a7bb6150051076c42",
+      "displayedName": "ТОО\"ВостокСтрой\"",
+      "name": "ТОО\"ВостокСтрой\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-20T12:33:31.065Z",
+      "cabinetId": "6a5dc59021e3c20011be7baa",
+      "id": "Q29tcGFueTo2YTVkYzk3YTdiYjYxNTAwNTEwNzZjNDI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      " уверенное обращение с электроинструментом"
+    ],
+    "_id": "6a5dcde9c0f9c80021e1b794",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"edbu6\",\"text\":\"Уверенное обращение с ручным, измерительным и электроинструментом (болгарки, дрели, перфораторы, сварочные аппараты при необходимости)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNWRjZGU5YzBmOWM4MDAyMWUxYjc5NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a5dcde9c0f9c80021e1b794",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a5dcde9c0f9c80021e1b794",
+          "position": "Слесарь-монтажник",
+          "id": "Sm9iOjZhNWRjZGU5YzBmOWM4MDAyMWUxYjc5NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a5dc97a7bb6150051076c42",
+    "description": "Уверенное обращение с ручным, измерительным и электроинструментом (болгарки, дрели, перфораторы, сварочные аппараты при необходимости)",
+    "createdAt": "2026-07-20T07:27:37.456Z",
+    "stats": {
+      "views": 167,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь-монтажник",
+    "description": "Уверенное обращение с ручным, измерительным и электроинструментом (болгарки, дрели, перфораторы, сварочные аппараты при необходимости)",
+    "datePosted": "2026-07-20",
+    "validThrough": "2026-08-20T07:27:37+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО\"ВостокСтрой\"",
+      "sameAs": "https://rabota.kz/company/6a5dc97a7bb6150051076c42"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

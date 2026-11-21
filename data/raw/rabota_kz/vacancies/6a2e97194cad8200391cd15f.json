@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%B5%D1%88%D0%B8%D0%B9%20%D0%BA%D1%83%D1%80%D1%8C%D0%B5%D1%80%20%E2%80%94%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D1%8B%20%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C/6a2e97194cad8200391cd15f",
+  "fetched_at": "2026-11-21T11:57:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMmU5NzE5NGNhZDgyMDAzOTFjZDE1Zg==",
+    "cabinetId": "6a22f6baadc03401d17f918f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-14T11:59:23.044Z",
+    "position": "Пеший курьер — Алматы, выплаты каждый день",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a231587d8c20001b9336672",
+      "displayedName": "HR Жұмыс",
+      "name": "Миллер А.И.",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a22f6baadc03401d17f918f",
+      "id": "Q29tcGFueTo2YTIzMTU4N2Q4YzIwMDAxYjkzMzY2NzI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Свободный график",
+      "Быстрый старт за 1 день",
+      " Работа рядом с домом"
+    ],
+    "_id": "6a2e97194cad8200391cd15f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"748vq\",\"text\":\"Пеший курьер — Алматы, выплаты каждый день\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":42,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5k1qp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tbup\",\"text\":\"Полная смена ≈ 16 000 ₸/день, до 595 000 ₸/месяц. Можно работать 2–3 часа после учёбы/работы. Деньги на карту каждый день.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qjd6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7buvd\",\"text\":\"Что даём:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"940rc\",\"text\":\"Свободный график — сам выбираешь время\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ljpu\",\"text\":\"Быстрый старт за 1 день\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"957g7\",\"text\":\"Опыт не нужен\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mb55\",\"text\":\"Транспорт не нужен — работаешь пешком в своём районе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7brje\",\"text\":\"Бесплатная фирменная термосумка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fl9e7\",\"text\":\"Нужно:\\n 18+, смартфон, удобная обувь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":37,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fom5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmU5NzE5NGNhZDgyMDAzOTFjZDE1Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2e97194cad8200391cd15f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2e97194cad8200391cd15f",
+          "position": "Пеший курьер — Алматы, выплаты каждый день",
+          "id": "Sm9iOjZhMmU5NzE5NGNhZDgyMDAzOTFjZDE1Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a231587d8c20001b9336672",
+    "description": "Пеший курьер — Алматы, выплаты каждый день\n\nПолная смена ≈ 16 000 ₸/день, до 595 000 ₸/месяц. Можно работать 2–3 часа после учёбы/работы. Деньги на карту каждый день.\n\nЧто даём:\nСвободный график — сам выбираешь время\nБыстрый старт за 1 день\nОпыт не нужен\nТранспорт не нужен — работаешь пешком в своём районе\nБесплатная фирменная термосумка\nНужно:\n 18+, смартфон, удобная обувь.\n",
+    "createdAt": "2026-06-14T11:57:13.680Z",
+    "stats": {
+      "views": 275,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Пеший курьер — Алматы, выплаты каждый день",
+    "description": "Пеший курьер — Алматы, выплаты каждый день\n\nПолная смена ≈ 16 000 ₸/день, до 595 000 ₸/месяц. Можно работать 2–3 часа после учёбы/работы. Деньги на карту каждый день.\n\nЧто даём:\nСвободный график — сам выбираешь время\nБыстрый старт за 1 день\nОпыт не нужен\nТранспорт не нужен — работаешь пешком в своём районе\nБесплатная фирменная термосумка\nНужно:\n 18+, смартфон, удобная обувь.\n",
+    "datePosted": "2026-06-14",
+    "validThrough": "2026-07-14T11:57:13+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "HR Жұмыс",
+      "sameAs": "https://rabota.kz/company/6a231587d8c20001b9336672"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

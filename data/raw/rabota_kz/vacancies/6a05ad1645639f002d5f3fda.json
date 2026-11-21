@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/6a05ad1645639f002d5f3fda",
+  "fetched_at": "2026-11-21T12:00:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMDVhZDE2NDU2MzlmMDAyZDVmM2ZkYQ==",
+    "cabinetId": "69c0fdb7289fb0005d224763",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-14T11:08:06.717Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69c0febd7f77b40011093e69",
+      "displayedName": "TOO KSS",
+      "name": "Khimzaschita Stroy Service",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-26T12:16:27.826Z",
+      "cabinetId": "69c0fdb7289fb0005d224763",
+      "id": "Q29tcGFueTo2OWMwZmViZDdmNzdiNDAwMTEwOTNlNjk=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Знание системы качества",
+      "Знание тендерных площадок"
+    ],
+    "_id": "6a05ad1645639f002d5f3fda",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cco09\",\"text\":\"Вакансия: Офис-менеджер / Административный менеджер\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dtic9\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1u761\",\"text\":\"Работа на тендерных площадках (поиск закупок, подготовка и подача заявок, работа с ЭЦП);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6pdgm\",\"text\":\"Ведение и актуализация документов по системе менеджмента качества (ИСО 9001 и др.);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffovu\",\"text\":\"Общее административное обеспечение офиса (приём звонков, документооборот, взаимодействие с поставщиками);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"boa6b\",\"text\":\"Контроль соблюдения процедур в рамках СМК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9uv8s\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"iitg\",\"text\":\"Опыт работы на тендерных площадках (от 1 года);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6f377\",\"text\":\"Знание документации по ИСО (желателен опыт внедрения/сопровождения);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuq6f\",\"text\":\"Уверенный пользователь ПК (ЭЦП, площадки, офисные программы);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k33v\",\"text\":\"Ответственность, внимательность, умение работать с регламентами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"gn4f\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7g9i3\",\"text\":\"График 5/2, Офис в черте города \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6maap\",\"text\":\"Заработная плата обсуждается на собеседовании по результатам оценки Вашего опыта;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"757tb\",\"text\":\"Оформление по ТК РК\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDVhZDE2NDU2MzlmMDAyZDVmM2ZkYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a05ad1645639f002d5f3fda",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a05ad1645639f002d5f3fda",
+          "position": "Администратор",
+          "id": "Sm9iOjZhMDVhZDE2NDU2MzlmMDAyZDVmM2ZkYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69c0febd7f77b40011093e69",
+    "description": "Вакансия: Офис-менеджер / Административный менеджер\nОбязанности:\nРабота на тендерных площадках (поиск закупок, подготовка и подача заявок, работа с ЭЦП);\nВедение и актуализация документов по системе менеджмента качества (ИСО 9001 и др.);\nОбщее административное обеспечение офиса (приём звонков, документооборот, взаимодействие с поставщиками);\nКонтроль соблюдения процедур в рамках СМК.\nТребования:\nОпыт работы на тендерных площадках (от 1 года);\nЗнание документации по ИСО (желателен опыт внедрения/сопровождения);\nУверенный пользователь ПК (ЭЦП, площадки, офисные программы);\nОтветственность, внимательность, умение работать с регламентами.\nУсловия:\nГрафик 5/2, Офис в черте города \nЗаработная плата обсуждается на собеседовании по результатам оценки Вашего опыта;\nОформление по ТК РК",
+    "createdAt": "2026-05-14T11:08:06.704Z",
+    "stats": {
+      "views": 166,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": "Вакансия: Офис-менеджер / Административный менеджер\nОбязанности:\nРабота на тендерных площадках (поиск закупок, подготовка и подача заявок, работа с ЭЦП);\nВедение и актуализация документов по системе менеджмента качества (ИСО 9001 и др.);\nОбщее административное обеспечение офиса (приём звонков, документооборот, взаимодействие с поставщиками);\nКонтроль соблюдения процедур в рамках СМК.\nТребования:\nОпыт работы на тендерных площадках (от 1 года);\nЗнание документации по ИСО (желателен опыт внедрения/сопровождения);\nУверенный пользователь ПК (ЭЦП, площадки, офисные программы);\nОтветственность, внимательность, умение работать с регламентами.\nУсловия:\nГрафик 5/2, Офис в черте города \nЗаработная плата обсуждается на собеседовании по результатам оценки Вашего опыта;\nОформление по ТК РК",
+    "datePosted": "2026-05-14",
+    "validThrough": "2026-06-14T11:08:06+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO KSS",
+      "sameAs": "https://rabota.kz/company/69c0febd7f77b40011093e69"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

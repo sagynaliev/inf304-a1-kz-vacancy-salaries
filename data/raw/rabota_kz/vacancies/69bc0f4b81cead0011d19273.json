@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D1%82%D1%83%D1%80%D0%B5%D1%86%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0/69bc0f4b81cead0011d19273",
+  "fetched_at": "2026-11-21T12:05:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YmMwZjRiODFjZWFkMDAxMWQxOTI3Mw==",
+    "cabinetId": "69bc0561b1d52e0011e1f898",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-19T15:01:51.028Z",
+    "position": "Преподаватель турецкого языка",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69bc05d9bc2e590021b7e49a",
+      "displayedName": "STUDY-Y.E.S",
+      "name": "STUDY-Y.E.S",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69bc0561b1d52e0011e1f898",
+      "id": "Q29tcGFueTo2OWJjMDVkOWJjMmU1OTAwMjFiN2U0OWE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность, планирование уроков",
+      "Адаптивность",
+      "Организованность"
+    ],
+    "_id": "69bc0f4b81cead0011d19273",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9cb8i\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2p0ru\",\"text\":\"Мы в поисках преподавателя турецкого языка для проведения выездных занятий в корпоративном секторе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":58,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"boojf\",\"text\":\"📍 Адрес:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2scea\",\"text\":\"Наурызбай Батыра 154а\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8oouv\",\"text\":\"📍 Формат работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3504g\",\"text\":\"Выездные занятия (индивидуальные и групповые)\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1aguc\",\"text\":\"📅 График:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"36b8l\",\"text\":\"Предоставляется после согласования\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"27k0o\",\"text\":\"💰 Оплата:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnt0\",\"text\":\"Индивидуальные занятия — 6000 тг / 60 мин\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ci1ii\",\"text\":\"Групповые занятия — 7000 тг / 60 мин\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecmhi\",\"text\":\"📌 Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ctqm\",\"text\":\"Опыт преподавания турецкого языка\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a8dj\",\"text\":\"Ответственность и внимательность\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8jfm\",\"text\":\"Умение работать с учениками разного уровня\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2h437\",\"text\":\"📩 Резюме отправлять в личные сообщения / на WhatsApp +77077980619\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YmMwZjRiODFjZWFkMDAxMWQxOTI3Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69bc0f4b81cead0011d19273",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69bc0f4b81cead0011d19273",
+          "position": "Преподаватель турецкого языка",
+          "id": "Sm9iOjY5YmMwZjRiODFjZWFkMDAxMWQxOTI3Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69bc05d9bc2e590021b7e49a",
+    "description": " \nМы в поисках преподавателя турецкого языка для проведения выездных занятий в корпоративном секторе.\n📍 Адрес:\nНаурызбай Батыра 154а\n \n📍 Формат работы:\nВыездные занятия (индивидуальные и групповые)\n \n📅 График:\nПредоставляется после согласования\n \n💰 Оплата:\nИндивидуальные занятия — 6000 тг / 60 мин\n \nГрупповые занятия — 7000 тг / 60 мин\n \n📌 Требования:\nОпыт преподавания турецкого языка\n \nОтветственность и внимательность\n \nУмение работать с учениками разного уровня\n \n📩 Резюме отправлять в личные сообщения / на WhatsApp +77077980619",
+    "createdAt": "2026-03-19T14:59:23.109Z",
+    "stats": {
+      "views": 87,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Преподаватель турецкого языка",
+    "description": " \nМы в поисках преподавателя турецкого языка для проведения выездных занятий в корпоративном секторе.\n📍 Адрес:\nНаурызбай Батыра 154а\n \n📍 Формат работы:\nВыездные занятия (индивидуальные и групповые)\n \n📅 График:\nПредоставляется после согласования\n \n💰 Оплата:\nИндивидуальные занятия — 6000 тг / 60 мин\n \nГрупповые занятия — 7000 тг / 60 мин\n \n📌 Требования:\nОпыт преподавания турецкого языка\n \nОтветственность и внимательность\n \nУмение работать с учениками разного уровня\n \n📩 Резюме отправлять в личные сообщения / на WhatsApp +77077980619",
+    "datePosted": "2026-03-19",
+    "validThrough": "2026-04-19T14:59:23+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "STUDY-Y.E.S",
+      "sameAs": "https://rabota.kz/company/69bc05d9bc2e590021b7e49a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

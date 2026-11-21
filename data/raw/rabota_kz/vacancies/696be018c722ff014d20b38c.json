@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A4%D0%BB%D0%BE%D1%80%D0%B8%D1%81%D1%82/696be018c722ff014d20b38c",
+  "fetched_at": "2026-11-21T12:10:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NmJlMDE4YzcyMmZmMDE0ZDIwYjM4Yw==",
+    "cabinetId": "696bde18c722ff014d20b22b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-17T19:19:06.415Z",
+    "position": "Флорист",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696bdf7fe16b1e0045b021c3",
+      "displayedName": "IVLIKA",
+      "name": "IVLIKA",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "696bde18c722ff014d20b22b",
+      "id": "Q29tcGFueTo2OTZiZGY3ZmUxNmIxZTAwNDViMDIxYzM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Опыт во флористики",
+      "Сборка букетов",
+      "Уход за цветком"
+    ],
+    "_id": "696be018c722ff014d20b38c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fmol9\",\"text\":\"В цветочный салон “Ivlika” Туран 34Б требуется флорист с опытом работы, и умением продавать! Проходимость слабая поэтому пока без менеджера. \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24uej\",\"text\":\"Зп 15.000тг выход + % от продаж \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4bff\",\"text\":\"график 3:1 с 10:00 до 00:00 \\nВ дальнейшем можно сделать 2:2. \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47j11\",\"text\":\"Обязанности: \\nсборка букетов и композиций, \\nприемка и уход за цветком, \\nподдержание порядка, \\nобслуживание заходящих покупателей, \\nприем и обработка заявок в ватсап, \\nотправка букетов через курьера. \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvlk8\",\"text\":\"Желательно проживающие в этом районе или не подалёку. \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4uf5f\",\"text\":\"Обязательно с опытом во флористике. Без опыта просьба не беспокоить. \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NmJlMDE4YzcyMmZmMDE0ZDIwYjM4Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696be018c722ff014d20b38c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696be018c722ff014d20b38c",
+          "position": "Флорист",
+          "id": "Sm9iOjY5NmJlMDE4YzcyMmZmMDE0ZDIwYjM4Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696bdf7fe16b1e0045b021c3",
+    "description": "В цветочный салон “Ivlika” Туран 34Б требуется флорист с опытом работы, и умением продавать! Проходимость слабая поэтому пока без менеджера. \n\nЗп 15.000тг выход + % от продаж \n\nграфик 3:1 с 10:00 до 00:00 \nВ дальнейшем можно сделать 2:2. \n\nОбязанности: \nсборка букетов и композиций, \nприемка и уход за цветком, \nподдержание порядка, \nобслуживание заходящих покупателей, \nприем и обработка заявок в ватсап, \nотправка букетов через курьера. \n\nЖелательно проживающие в этом районе или не подалёку. \n\nОбязательно с опытом во флористике. Без опыта просьба не беспокоить. \n",
+    "createdAt": "2026-01-17T19:16:40.662Z",
+    "stats": {
+      "views": 115,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Флорист",
+    "description": "В цветочный салон “Ivlika” Туран 34Б требуется флорист с опытом работы, и умением продавать! Проходимость слабая поэтому пока без менеджера. \n\nЗп 15.000тг выход + % от продаж \n\nграфик 3:1 с 10:00 до 00:00 \nВ дальнейшем можно сделать 2:2. \n\nОбязанности: \nсборка букетов и композиций, \nприемка и уход за цветком, \nподдержание порядка, \nобслуживание заходящих покупателей, \nприем и обработка заявок в ватсап, \nотправка букетов через курьера. \n\nЖелательно проживающие в этом районе или не подалёку. \n\nОбязательно с опытом во флористике. Без опыта просьба не беспокоить. \n",
+    "datePosted": "2026-01-17",
+    "validThrough": "2026-02-17T19:16:40+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "IVLIKA",
+      "sameAs": "https://rabota.kz/company/696bdf7fe16b1e0045b021c3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

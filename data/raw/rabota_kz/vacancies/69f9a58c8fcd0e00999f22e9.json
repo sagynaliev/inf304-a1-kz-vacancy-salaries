@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82/69f9a58c8fcd0e00999f22e9",
+  "fetched_at": "2026-11-21T12:01:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZjlhNThjOGZjZDBlMDA5OTlmMjJlOQ==",
+    "cabinetId": "69f9a29c30f49600699f8309",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-05T08:08:44.598Z",
+    "position": "Продавец-консультант",
+    "status": "approved",
+    "salary": {
+      "from": 160000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f9a3cceccded00103d0b5c",
+      "displayedName": "Green bean",
+      "name": "Клуб 108",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69f9a29c30f49600699f8309",
+      "id": "Q29tcGFueTo2OWY5YTNjY2VjY2RlZDAwMTAzZDBiNWM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Умение продавать ",
+      "Заинтересованность в зож тематике",
+      "Ответственность "
+    ],
+    "_id": "69f9a58c8fcd0e00999f22e9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dol53\",\"text\":\"Вакансия: продавец‑консультант в магазин Green Bean\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":51,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3vk7u\",\"text\":\"Мы ищем ответственного и клиентоориентированного продавца‑консультанта для работы в магазине Green Bean.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6h4d\",\"text\":\"Что мы ждем от кандидата:\\nопыт работы в продажах (приветствуется, но не обязателен);\\nзаинтересованность в тематике здорового образа жизни (ЗОЖ);\\nумение выстраивать диалог с клиентом и предлагать решения;\\nответственность и пунктуальность.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fb2vp\",\"text\":\"Условия работы:\\nграфик: 2/2, с 10:00 до 21:30;\\nоплата труда: фиксированная часть — 7 000 руб. за смену + бонусная система от объёма продаж;\\nработа в дружном коллективе единомышленников;\\nвозможность развиваться в сфере ЗОЖ‑ритейла.\\n \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"124ss\",\"text\":\"Ждём вас в Green Bean!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjlhNThjOGZjZDBlMDA5OTlmMjJlOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f9a58c8fcd0e00999f22e9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f9a58c8fcd0e00999f22e9",
+          "position": "Продавец-консультант",
+          "id": "Sm9iOjY5ZjlhNThjOGZjZDBlMDA5OTlmMjJlOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f9a3cceccded00103d0b5c",
+    "description": "Вакансия: продавец‑консультант в магазин Green Bean\n\nМы ищем ответственного и клиентоориентированного продавца‑консультанта для работы в магазине Green Bean.\n\nЧто мы ждем от кандидата:\nопыт работы в продажах (приветствуется, но не обязателен);\nзаинтересованность в тематике здорового образа жизни (ЗОЖ);\nумение выстраивать диалог с клиентом и предлагать решения;\nответственность и пунктуальность.\n\nУсловия работы:\nграфик: 2/2, с 10:00 до 21:30;\nоплата труда: фиксированная часть — 7 000 руб. за смену + бонусная система от объёма продаж;\nработа в дружном коллективе единомышленников;\nвозможность развиваться в сфере ЗОЖ‑ритейла.\n \n\nЖдём вас в Green Bean!",
+    "createdAt": "2026-05-05T08:08:44.598Z",
+    "stats": {
+      "views": 100,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-консультант",
+    "description": "Вакансия: продавец‑консультант в магазин Green Bean\n\nМы ищем ответственного и клиентоориентированного продавца‑консультанта для работы в магазине Green Bean.\n\nЧто мы ждем от кандидата:\nопыт работы в продажах (приветствуется, но не обязателен);\nзаинтересованность в тематике здорового образа жизни (ЗОЖ);\nумение выстраивать диалог с клиентом и предлагать решения;\nответственность и пунктуальность.\n\nУсловия работы:\nграфик: 2/2, с 10:00 до 21:30;\nоплата труда: фиксированная часть — 7 000 руб. за смену + бонусная система от объёма продаж;\nработа в дружном коллективе единомышленников;\nвозможность развиваться в сфере ЗОЖ‑ритейла.\n \n\nЖдём вас в Green Bean!",
+    "datePosted": "2026-05-05",
+    "validThrough": "2026-06-05T08:08:44+00:00",
+    "employmentType": [],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Green bean",
+      "sameAs": "https://rabota.kz/company/69f9a3cceccded00103d0b5c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

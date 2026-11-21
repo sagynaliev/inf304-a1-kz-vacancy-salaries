@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C/6971b9119f460b0039c25c0c",
+  "fetched_at": "2026-11-21T12:10:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NzFiOTExOWY0NjBiMDAzOWMyNWMwYw==",
+    "cabinetId": "6486bad671df010c8db36116",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-22T05:43:45.758Z",
+    "position": "Автослесарь",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6486bc54756b2f0cb1eac3ab",
+      "displayedName": "СТО \"АЛМА-СЕРВИС\"",
+      "name": "ЛЫКОВА",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6486bad671df010c8db36116",
+      "id": "Q29tcGFueTo2NDg2YmM1NDc1NmIyZjBjYjFlYWMzYWI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Компетентность",
+      "Умение работать на подъемнике",
+      "Пунктуальность"
+    ],
+    "_id": "6971b9119f460b0039c25c0c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7bbht\",\"text\":\"Диагностика и ремонт ходовой части автомобиля\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzFiOTExOWY0NjBiMDAzOWMyNWMwYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6971b9119f460b0039c25c0c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6971b9119f460b0039c25c0c",
+          "position": "Автослесарь",
+          "id": "Sm9iOjY5NzFiOTExOWY0NjBiMDAzOWMyNWMwYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6486bc54756b2f0cb1eac3ab",
+    "description": "Диагностика и ремонт ходовой части автомобиля",
+    "createdAt": "2026-01-22T05:43:45.757Z",
+    "stats": {
+      "views": 56,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Автослесарь",
+    "description": "Диагностика и ремонт ходовой части автомобиля",
+    "datePosted": "2026-01-22",
+    "validThrough": "2026-02-22T05:43:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "СТО \"АЛМА-СЕРВИС\"",
+      "sameAs": "https://rabota.kz/company/6486bc54756b2f0cb1eac3ab"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

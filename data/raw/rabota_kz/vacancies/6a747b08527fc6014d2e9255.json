@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D0%BB%D0%B3%D0%B0%D1%80/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a747b08527fc6014d2e9255",
+  "fetched_at": "2026-11-21T11:51:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNzQ3YjA4NTI3ZmM2MDE0ZDJlOTI1NQ==",
+    "cabinetId": "6a747899bef1120011416815",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-06T12:16:08.361Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 249999,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a747a6a527fc6014d2e91fe",
+      "displayedName": null,
+      "name": "Ковчег",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a747899bef1120011416815",
+      "id": "Q29tcGFueTo2YTc0N2E2YTUyN2ZjNjAxNGQyZTkxZmU=",
+      "location": {
+        "name": "Талгар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Талгар"
+    },
+    "skills": [
+      "1С: Предприятие 8",
+      "Первичная документация",
+      "Авансовые отчеты "
+    ],
+    "_id": "6a747b08527fc6014d2e9255",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cftq\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2hkd\",\"text\":\"Первичная документация\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"56qqr\",\"text\":\"Расчёты с поставщиками\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aakjs\",\"text\":\"Акты сверок\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"333as\",\"text\":\"Работа в 1С рознице, 1С Бухгалтерии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2heur\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fogj0\",\"text\":\"Опыт работы не менее 3 лет на участках материальный стол, банк-клиент\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"evkor\",\"text\":\"Знание эксель\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36m4d\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"53ikj\",\"text\":\"Пятидневка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jdon\",\"text\":\"Своевременная оплата труда\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzQ3YjA4NTI3ZmM2MDE0ZDJlOTI1NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a747b08527fc6014d2e9255",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a747b08527fc6014d2e9255",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhNzQ3YjA4NTI3ZmM2MDE0ZDJlOTI1NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a747a6a527fc6014d2e91fe",
+    "description": " Обязанности:\nПервичная документация\nРасчёты с поставщиками\nАкты сверок\nРабота в 1С рознице, 1С Бухгалтерии\nТребования:\nОпыт работы не менее 3 лет на участках материальный стол, банк-клиент\nЗнание эксель\nУсловия:\nПятидневка\nСвоевременная оплата труда",
+    "createdAt": "2026-08-06T12:16:08.358Z",
+    "stats": {
+      "views": 62,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": " Обязанности:\nПервичная документация\nРасчёты с поставщиками\nАкты сверок\nРабота в 1С рознице, 1С Бухгалтерии\nТребования:\nОпыт работы не менее 3 лет на участках материальный стол, банк-клиент\nЗнание эксель\nУсловия:\nПятидневка\nСвоевременная оплата труда",
+    "datePosted": "2026-08-06",
+    "validThrough": "2026-09-06T12:16:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Ковчег",
+      "sameAs": "https://rabota.kz/company/6a747a6a527fc6014d2e91fe"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Талгар"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D1%84%D0%B8%D1%81-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/699fe24197084301d1fadcb8",
+  "fetched_at": "2026-11-21T12:07:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OWZlMjQxOTcwODQzMDFkMWZhZGNiOA==",
+    "cabinetId": "699fde294d543b0201a92c14",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-26T06:03:45.527Z",
+    "position": "Офис-менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699fe1444d543b0201a93089",
+      "displayedName": "RN Kaz Building",
+      "name": "RN Kaz Building",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-26T12:56:25.219Z",
+      "cabinetId": "699fde294d543b0201a92c14",
+      "id": "Q29tcGFueTo2OTlmZTE0NDRkNTQzYjAyMDFhOTMwODk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "MS Word, Excel",
+      "Составление коммерческих предложений",
+      "Работа с документами"
+    ],
+    "_id": "699fe24197084301d1fadcb8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6bfan\",\"text\":\"В строительную компанию “RN Kaz Building” требуется офис менеджер.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bqh2\",\"text\":\"Обязанности: Подготовка и заключение договоров, подготовка коммерческих предложений, работа с документами, встреча гостей, поддержка чистоты в офисе (посуда, кофе-машина).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsn80\",\"text\":\"Условия: График работы с пн по пт: 9:00 до 18:00,\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3bek\",\"text\":\"з/п 200 000 на руки с дальнейшим повышением з/п, карьерный рост.\\nОфициальное трудоустройство, полный соц пакет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OWZlMjQxOTcwODQzMDFkMWZhZGNiOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699fe24197084301d1fadcb8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699fe24197084301d1fadcb8",
+          "position": "Офис-менеджер",
+          "id": "Sm9iOjY5OWZlMjQxOTcwODQzMDFkMWZhZGNiOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699fe1444d543b0201a93089",
+    "description": "В строительную компанию “RN Kaz Building” требуется офис менеджер.\nОбязанности: Подготовка и заключение договоров, подготовка коммерческих предложений, работа с документами, встреча гостей, поддержка чистоты в офисе (посуда, кофе-машина).\nУсловия: График работы с пн по пт: 9:00 до 18:00,\nз/п 200 000 на руки с дальнейшим повышением з/п, карьерный рост.\nОфициальное трудоустройство, полный соц пакет.",
+    "createdAt": "2026-02-26T06:03:45.523Z",
+    "stats": {
+      "views": 160,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Офис-менеджер",
+    "description": "В строительную компанию “RN Kaz Building” требуется офис менеджер.\nОбязанности: Подготовка и заключение договоров, подготовка коммерческих предложений, работа с документами, встреча гостей, поддержка чистоты в офисе (посуда, кофе-машина).\nУсловия: График работы с пн по пт: 9:00 до 18:00,\nз/п 200 000 на руки с дальнейшим повышением з/п, карьерный рост.\nОфициальное трудоустройство, полный соц пакет.",
+    "datePosted": "2026-02-26",
+    "validThrough": "2026-03-26T06:03:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "RN Kaz Building",
+      "sameAs": "https://rabota.kz/company/699fe1444d543b0201a93089"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

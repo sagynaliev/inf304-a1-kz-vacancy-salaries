@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80/6ab0fe83d9661000bd0ccbe9",
+  "fetched_at": "2026-11-21T11:45:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhYjBmZTgzZDk2NjEwMDBiZDBjY2JlOQ==",
+    "cabinetId": "6901f51a6f2e350099340a87",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T09:53:07.259Z",
+    "position": "Кассир",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6901f81e6f2e350099340c9e",
+      "displayedName": "продуктовый магазин \"Family Market\"",
+      "name": " \"Family Market Company\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-14T12:54:50.732Z",
+      "cabinetId": "6901f51a6f2e350099340a87",
+      "id": "Q29tcGFueTo2OTAxZjgxZTZmMmUzNTAwOTkzNDBjOWU=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Работа с кассой 1С",
+      "Наличный и безналичный расчет",
+      "Вежливое общение с клиентами магазина"
+    ],
+    "_id": "6ab0fe83d9661000bd0ccbe9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8jca7\",\"text\":\"Требуется вечерний продавец кассир. Вакансия: Продавец-Кассир вечерний\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"13d6c\",\"text\":\"📍 Наименование организации: минимаркет \\\"Family Market\\\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cnnic\",\"text\":\"💰 Зарплата: 200 000 тг на руки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4reg5\",\"text\":\"⏰ График: 6/1 ( с пн-пят 16:00-23:00, суб 19.00-23.00, вс-вых)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"27a54\",\"text\":\"🚖 Развозка в вечернее время до дома\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bavpo\",\"text\":\"🏡 Адреса работы: ул. Сатпаева, 55А, ул. Есенберлина 13/1\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e32sb\",\"text\":\"📲 Контакты: 8-705-968-28-69\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhcl\",\"text\":\"🔸 Работа за кассой и в при-кассовой зоне\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1pl2k\",\"text\":\"🔸 Работа с POS-терминалами, наличными средствами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t680\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjBmZTgzZDk2NjEwMDBiZDBjY2JlOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab0fe83d9661000bd0ccbe9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab0fe83d9661000bd0ccbe9",
+          "position": "Кассир",
+          "id": "Sm9iOjZhYjBmZTgzZDk2NjEwMDBiZDBjY2JlOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6901f81e6f2e350099340c9e",
+    "description": "Требуется вечерний продавец кассир. Вакансия: Продавец-Кассир вечерний\n📍 Наименование организации: минимаркет \"Family Market\"\n💰 Зарплата: 200 000 тг на руки\n⏰ График: 6/1 ( с пн-пят 16:00-23:00, суб 19.00-23.00, вс-вых)\n🚖 Развозка в вечернее время до дома\n🏡 Адреса работы: ул. Сатпаева, 55А, ул. Есенберлина 13/1\n📲 Контакты: 8-705-968-28-69\n🔸 Работа за кассой и в при-кассовой зоне\n🔸 Работа с POS-терминалами, наличными средствами\n",
+    "createdAt": "2026-09-21T09:53:07.255Z",
+    "stats": {
+      "views": 87,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир",
+    "description": "Требуется вечерний продавец кассир. Вакансия: Продавец-Кассир вечерний\n📍 Наименование организации: минимаркет \"Family Market\"\n💰 Зарплата: 200 000 тг на руки\n⏰ График: 6/1 ( с пн-пят 16:00-23:00, суб 19.00-23.00, вс-вых)\n🚖 Развозка в вечернее время до дома\n🏡 Адреса работы: ул. Сатпаева, 55А, ул. Есенберлина 13/1\n📲 Контакты: 8-705-968-28-69\n🔸 Работа за кассой и в при-кассовой зоне\n🔸 Работа с POS-терминалами, наличными средствами\n",
+    "datePosted": "2026-09-21",
+    "validThrough": "2026-10-21T09:53:07+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "продуктовый магазин \"Family Market\"",
+      "sameAs": "https://rabota.kz/company/6901f81e6f2e350099340c9e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

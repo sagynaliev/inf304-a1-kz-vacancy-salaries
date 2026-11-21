@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D0%B8%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%BF%D0%BE%D0%B4%D1%8A%D0%B5%D0%BC%D0%BD%D1%8B%D1%85%20%D0%BA%D1%80%D0%B0%D0%BD%D0%BE%D0%B2/6a439a93ed47d600110870dc",
+  "fetched_at": "2026-11-21T11:55:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhNDM5YTkzZWQ0N2Q2MDAxMTA4NzBkYw==",
+    "cabinetId": "68ca418af536920012d51790",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-30T10:29:39.987Z",
+    "position": "Механик по ремонту и обслуживанию грузоподъемных кранов",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68ca4369f536920012d51884",
+      "displayedName": "Elevate Kazakhstan",
+      "name": "Elevate Kazakhstan",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-09-17T11:14:53.142Z",
+      "cabinetId": "68ca418af536920012d51790",
+      "id": "Q29tcGFueTo2OGNhNDM2OWY1MzY5MjAwMTJkNTE4ODQ=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [],
+    "_id": "6a439a93ed47d600110870dc",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"du0f5\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cruho\",\"text\":\"Техническое обслуживание и ремонт ГПМ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"95che\",\"text\":\"Проведение диагностики неисправностей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rnu3\",\"text\":\"Контроль технического состояния кранового оборудования.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mbu6\",\"text\":\"Организация своевременного проведения планово-предупредительных ремонтов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4omg\",\"text\":\"Ведение технической документации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rcfl\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ancj\",\"text\":\"Техническое образование.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"clm3j\",\"text\":\"Опыт работы механиком по ремонту и обслуживанию грузоподъемных кранов от 5 лет.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7eh46\",\"text\":\"Знание устройства мостовых, козловых, консольных или других грузоподъемных кранов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgg8m\",\"text\":\"Навыки диагностики и ремонта механического оборудования.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1omk3\",\"text\":\"Знание требований промышленной безопасности при эксплуатации грузоподъемных механизмов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bt6me\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9o72i\",\"text\":\"Официальное трудоустройство согласно ТК РК.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6tfvt\",\"text\":\"Стабильную заработную плату.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"nj5h\",\"text\":\"Оплачиваемый трудовой отпуск.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8hhu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDM5YTkzZWQ0N2Q2MDAxMTA4NzBkYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a439a93ed47d600110870dc",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a439a93ed47d600110870dc",
+          "position": "Механик по ремонту и обслуживанию грузоподъемных кранов",
+          "id": "Sm9iOjZhNDM5YTkzZWQ0N2Q2MDAxMTA4NzBkYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68ca4369f536920012d51884",
+    "description": " Обязанности:\nТехническое обслуживание и ремонт ГПМ.\nПроведение диагностики неисправностей.\nКонтроль технического состояния кранового оборудования.\nОрганизация своевременного проведения планово-предупредительных ремонтов.\nВедение технической документации.\nТребования:\nТехническое образование.\nОпыт работы механиком по ремонту и обслуживанию грузоподъемных кранов от 5 лет.\nЗнание устройства мостовых, козловых, консольных или других грузоподъемных кранов.\nНавыки диагностики и ремонта механического оборудования.\nЗнание требований промышленной безопасности при эксплуатации грузоподъемных механизмов.\nУсловия:\nОфициальное трудоустройство согласно ТК РК.\nСтабильную заработную плату.\nОплачиваемый трудовой отпуск.\n",
+    "createdAt": "2026-06-30T10:29:39.972Z",
+    "stats": {
+      "views": 40,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Механик по ремонту и обслуживанию грузоподъемных кранов",
+    "description": " Обязанности:\nТехническое обслуживание и ремонт ГПМ.\nПроведение диагностики неисправностей.\nКонтроль технического состояния кранового оборудования.\nОрганизация своевременного проведения планово-предупредительных ремонтов.\nВедение технической документации.\nТребования:\nТехническое образование.\nОпыт работы механиком по ремонту и обслуживанию грузоподъемных кранов от 5 лет.\nЗнание устройства мостовых, козловых, консольных или других грузоподъемных кранов.\nНавыки диагностики и ремонта механического оборудования.\nЗнание требований промышленной безопасности при эксплуатации грузоподъемных механизмов.\nУсловия:\nОфициальное трудоустройство согласно ТК РК.\nСтабильную заработную плату.\nОплачиваемый трудовой отпуск.\n",
+    "datePosted": "2026-06-30",
+    "validThrough": "2026-07-30T10:29:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Elevate Kazakhstan",
+      "sameAs": "https://rabota.kz/company/68ca4369f536920012d51884"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

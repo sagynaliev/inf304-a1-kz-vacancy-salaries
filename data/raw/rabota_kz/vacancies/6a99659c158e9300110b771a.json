@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D0%BD%D0%B0%D0%BB%D0%B0%D0%B4%D1%87%D0%B8%D0%BA/6a99659c158e9300110b771a",
+  "fetched_at": "2026-11-21T11:47:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTk2NTljMTU4ZTkzMDAxMTBiNzcxYQ==",
+    "cabinetId": "6a996453c2628a00518d9926",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-03T12:20:46.958Z",
+    "position": "Оператор-наладчик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a996506acd78b005110889b",
+      "displayedName": "KazAlPack",
+      "name": "KazAlPack",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a996453c2628a00518d9926",
+      "id": "Q29tcGFueTo2YTk5NjUwNmFjZDc4YjAwNTExMDg4OWI=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Опыт работы на производстве",
+      "Опыт работы авто-механиком"
+    ],
+    "_id": "6a99659c158e9300110b771a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d59bl\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2td65\",\"text\":\"участие в монтаже, установке и пуско-наладке оборудования и конвейерных систем;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ds91\",\"text\":\"техобслуживание и ремонт оборудования и конвейерных систем;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dnhvh\",\"text\":\"разборка, ремонт, сборка и испытания узлов и механизмов оборудования и конвейерных систем;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3jhd\",\"text\":\"слесарная обработка деталей и узлов оборудования, доработка деталей;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbtq7\",\"text\":\"умение работы на электро-сварочном аппарате;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f8iet\",\"text\":\"обеспечение оперативного ремонта машин в своей сфере ответственности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62s5u\",\"text\":\"проведение профилактических мероприятий по предотвращению поломок закреплённого оборудования;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amts5\",\"text\":\"поддержание в порядке рабочих инструментов, спецодежды и инвентаря;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qkf1\",\"text\":\"осмотр и тестирование оборудования;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4p8gk\",\"text\":\"мониторинг ситуации с наличием запасных частей и деталей;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fn7jl\",\"text\":\"соблюдение нормативов технологической и пожарной безопасности.\\n\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mg26\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fccuj\",\"text\":\"средне специальное/высшее техническое\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8l3pj\",\"text\":\"опыт работы не менее 3-х лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1u59u\",\"text\":\"знание английского языка приветствуется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jdtc\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d9rui\",\"text\":\"Согласно ТК РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40ovm\",\"text\":\"Питание, развозка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTk2NTljMTU4ZTkzMDAxMTBiNzcxYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a99659c158e9300110b771a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a99659c158e9300110b771a",
+          "position": "Оператор-наладчик",
+          "id": "Sm9iOjZhOTk2NTljMTU4ZTkzMDAxMTBiNzcxYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a996506acd78b005110889b",
+    "description": " Обязанности:\nучастие в монтаже, установке и пуско-наладке оборудования и конвейерных систем;\nтехобслуживание и ремонт оборудования и конвейерных систем;\nразборка, ремонт, сборка и испытания узлов и механизмов оборудования и конвейерных систем;\nслесарная обработка деталей и узлов оборудования, доработка деталей;\nумение работы на электро-сварочном аппарате;\nобеспечение оперативного ремонта машин в своей сфере ответственности;\nпроведение профилактических мероприятий по предотвращению поломок закреплённого оборудования;\nподдержание в порядке рабочих инструментов, спецодежды и инвентаря;\nосмотр и тестирование оборудования;\nмониторинг ситуации с наличием запасных частей и деталей;\nсоблюдение нормативов технологической и пожарной безопасности.\n\nТребования:\nсредне специальное/высшее техническое\nопыт работы не менее 3-х лет\nзнание английского языка приветствуется\nУсловия:\nСогласно ТК РК\nПитание, развозка",
+    "createdAt": "2026-09-03T12:18:36.887Z",
+    "stats": {
+      "views": 120,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор-наладчик",
+    "description": " Обязанности:\nучастие в монтаже, установке и пуско-наладке оборудования и конвейерных систем;\nтехобслуживание и ремонт оборудования и конвейерных систем;\nразборка, ремонт, сборка и испытания узлов и механизмов оборудования и конвейерных систем;\nслесарная обработка деталей и узлов оборудования, доработка деталей;\nумение работы на электро-сварочном аппарате;\nобеспечение оперативного ремонта машин в своей сфере ответственности;\nпроведение профилактических мероприятий по предотвращению поломок закреплённого оборудования;\nподдержание в порядке рабочих инструментов, спецодежды и инвентаря;\nосмотр и тестирование оборудования;\nмониторинг ситуации с наличием запасных частей и деталей;\nсоблюдение нормативов технологической и пожарной безопасности.\n\nТребования:\nсредне специальное/высшее техническое\nопыт работы не менее 3-х лет\nзнание английского языка приветствуется\nУсловия:\nСогласно ТК РК\nПитание, развозка",
+    "datePosted": "2026-09-03",
+    "validThrough": "2026-10-03T12:18:36+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "KazAlPack",
+      "sameAs": "https://rabota.kz/company/6a996506acd78b005110889b"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

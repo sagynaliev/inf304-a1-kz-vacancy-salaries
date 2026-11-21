@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B0%20/6ab38a3582ec7901955fd0b1",
+  "fetched_at": "2026-11-21T11:45:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYjM4YTM1ODJlYzc5MDE5NTVmZDBiMQ==",
+    "cabinetId": "6ab130efd8a34b008d7eb618",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-23T08:20:45.629Z",
+    "position": "Ассистент маркетолога ",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab3887744f4b70011a5ecee",
+      "displayedName": "Международная онлайн-школа Мантак Чиа (Universal Healing Tao)",
+      "name": "Tao Garden Health Spa & Resort Co., Ltd..",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ab130efd8a34b008d7eb618",
+      "id": "Q29tcGFueTo2YWIzODg3NzQ0ZjRiNzAwMTFhNWVjZWU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Digital-маркетинг и воронки продаж ",
+      "Администрирование CMS (Tilda/WP), CRM",
+      "Операционный менеджмент и таблицы "
+    ],
+    "_id": "6ab38a3582ec7901955fd0b1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ccsv1\",\"text\":\"О проекте\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0uop\",\"text\":\"Mantak Chia Online School, это международный образовательный проект вокруг практик Мантака Чиа и Universal Healing Tao. https://en.wikipedia.org/wiki/Mantak_Chia \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"},{\"offset\":97,\"length\":21,\"style\":\"BOLD\"},{\"offset\":120,\"length\":41,\"style\":\"UNDERLINE\"}],\"entityRanges\":[{\"offset\":120,\"length\":41,\"key\":0}],\"data\":{}},{\"key\":\"chjmr\",\"text\":\"Проект работает с международной аудиторией более 2 млн человек через Instagram, Facebook, YouTube, email и онлайн-продукты.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":49,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"49g5q\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsu15\",\"text\":\"У нас есть маркетинговая команда, которая занимается запусками, сайтами, CRM, email-маркетингом, контентом, аналитикой и другими digital-направлениями.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5aq9e\",\"text\":\"Сейчас мы ищем в команду Ассистента маркетолога / Marketing Operations Assistant, человека, который поможет команде с текущей маркетинговой операционкой, координацией задач, работой с данными и разными техническими вопросами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":25,\"length\":55,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"clt34\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f07cp\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"68gea\",\"text\":\"Координация задач: Фиксация договоренностей на планерках, постановка задач команде, контроль статусов и дедлайнов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5dteo\",\"text\":\"Работа с данными: Сбор и сведение еженедельной/ежемесячной отчетности, проверка цифр по каналам продаж и настройка UTM-меток.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6degs\",\"text\":\"Техническое администрирование: Внесение изменений в CRM, email-сервисы, чат-боты, конструкторы сайтов (Tilda/WordPress).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6gs25\",\"text\":\"Тестирование воронки: Проверка корректности работы страниц, форм оплаты, писем и ссылок (тестирование пути пользователя).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7745k\",\"text\":\"Маркетинговые запуски: Сбор и структурирование материалов для лендингов и email-кампаний, подготовка ТЗ и чек-листов перед стартами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b94li\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"432oj\",\"text\":\"Опыт работы: От 6 месяцев на позиции ассистента, координатора проектов или маркетолога (опыт в Edtech или Wellness будет плюсом).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d6fpm\",\"text\":\"Hard Skills: Практический опыт работы с CRM, email-рассыльщиками, базами данных, таблицами и инструментами искусственного интеллекта (AI).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eo86v\",\"text\":\"Маркетинговая база: Понимание основ digital-маркетинга (лиды, конверсии, воронки продаж, UTM-метки).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"92nbk\",\"text\":\"Знание языков: Английский язык на уровне, достаточном для работы с англоязычным контентом и интерфейсами сервисов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"als8t\",\"text\":\"Личные качества: Высокая внимательность к деталям (привычка проверять свою работу), технический склад ума, самостоятельность и проактивность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ssvv\",\"text\":\" Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"avjpi\",\"text\":\"Формат работы: Полная удаленка (Remote), занятость part-time (в среднем 4–5 часов в день) с гибким графиком.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dn73\",\"text\":\"Оплата: 600 EUR в месяц с выплатой через Wise. Перспектива пересмотра ставки и KPI по мере роста ответственности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8fice\",\"text\":\"География: Рассматриваем кандидатов из стран СНГ и других регионов (за исключением проживающих на территории рф).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bnls4\",\"text\":\"Оценка на старте: Прозрачный отбор, 2 коротких тестовых задания, далее оплачиваемая тестовая неделя и тестовый месяц.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"47klf\",\"text\":\"Развитие: Работа в слаженной международной digital-команде, возможность карьерного роста до Project/Marketing Manager.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"89r9t\",\"text\":\"Бонус: Возможность бесплатного онлайн/офлайн обучения практикам цигун и даосской медитации напрямую у Грандмастера Мантака Чиа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"18lln\",\"text\":\"Если вам откликаются наши ценности и задачи, пишите в Telegram: @anastasiammarketing. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":63,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8lbh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jsbo\",\"text\":\"Пожалуйста, отправляйте сразу в одном сообщении:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"k66f\",\"text\":\"Свое резюме.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"39jb5\",\"text\":\"Коротко о том, какой у вас есть релевантный опыт.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eicqf\",\"text\":\"Почему вам было бы интересно работать на этой должности.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a2gu6\",\"text\":\"Будем рады знакомству!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3hrsb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{\"0\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"https://en.wikipedia.org/wiki/Mantak_Chia\",\"url\":\"https://en.wikipedia.org/wiki/Mantak_Chia\"}}}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjM4YTM1ODJlYzc5MDE5NTVmZDBiMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab38a3582ec7901955fd0b1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab38a3582ec7901955fd0b1",
+          "position": "Ассистент маркетолога ",
+          "id": "Sm9iOjZhYjM4YTM1ODJlYzc5MDE5NTVmZDBiMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab3887744f4b70011a5ecee",
+    "description": "О проекте\nMantak Chia Online School, это международный образовательный проект вокруг практик Мантака Чиа и Universal Healing Tao. https://en.wikipedia.org/wiki/Mantak_Chia \nПроект работает с международной аудиторией более 2 млн человек через Instagram, Facebook, YouTube, email и онлайн-продукты.\n\nУ нас есть маркетинговая команда, которая занимается запусками, сайтами, CRM, email-маркетингом, контентом, аналитикой и другими digital-направлениями.\nСейчас мы ищем в команду Ассистента маркетолога / Marketing Operations Assistant, человека, который поможет команде с текущей маркетинговой операционкой, координацией задач, работой с данными и разными техническими вопросами.\n\nОбязанности:\nКоординация задач: Фиксация договоренностей на планерках, постановка задач команде, контроль статусов и дедлайнов.\nРабота с данными: Сбор и сведение еженедельной/ежемесячной отчетности, проверка цифр по каналам продаж и настройка UTM-меток.\nТехническое администрирование: Внесение изменений в CRM, email-сервисы, чат-боты, конструкторы сайтов (Tilda/WordPress).\nТестирование воронки: Проверка корректности работы страниц, форм оплаты, писем и ссылок (тестирование пути пользователя).\nМаркетинговые запуски: Сбор и структурирование материалов для лендингов и email-кампаний, подготовка ТЗ и чек-листов перед стартами.\nТребования:\nОпыт работы: От 6 месяцев на позиции ассистента, координатора проектов или маркетолога (опыт в Edtech или Wellness будет плюсом).\nHard Skills: Практический опыт работы с CRM, email-рассыльщиками, базами данных, таблицами и инструментами искусственного интеллекта (AI).\nМаркетинговая база: Понимание основ digital-маркетинга (лиды, конверсии, воронки продаж, UTM-метки).\nЗнание языков: Английский язык на уровне, достаточном для работы с англоязычным контентом и интерфейсами сервисов.\nЛичные качества: Высокая внимательность к деталям (привычка проверять свою работу), технический склад ума, самостоятельность и проактивность.\n Условия:\nФормат работы: Полная удаленка (Remote), занятость part-time (в среднем 4–5 часов в день) с гибким графиком.\nОплата: 600 EUR в месяц с выплатой через Wise. Перспектива пересмотра ставки и KPI по мере роста ответственности.\nГеография: Рассматриваем кандидатов из стран СНГ и других регионов (за исключением проживающих на территории рф).\nОценка на старте: Прозрачный отбор, 2 коротких тестовых задания, далее оплачиваемая тестовая неделя и тестовый месяц.\nРазвитие: Работа в слаженной международной digital-команде, возможность карьерного роста до Project/Marketing Manager.\nБонус: Возможность бесплатного онлайн/офлайн обучения практикам цигун и даосской медитации напрямую у Грандмастера Мантака Чиа.\nЕсли вам откликаются наши ценности и задачи, пишите в Telegram: @anastasiammarketing. \n\nПожалуйста, отправляйте сразу в одном сообщении:\nСвое резюме.\nКоротко о том, какой у вас есть релевантный опыт.\nПочему вам было бы интересно работать на этой должности.\nБудем рады знакомству!\n",
+    "createdAt": "2026-09-23T08:13:41.712Z",
+    "stats": {
+      "views": 168,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент маркетолога ",
+    "description": "О проекте\nMantak Chia Online School, это международный образовательный проект вокруг практик Мантака Чиа и Universal Healing Tao. https://en.wikipedia.org/wiki/Mantak_Chia \nПроект работает с международной аудиторией более 2 млн человек через Instagram, Facebook, YouTube, email и онлайн-продукты.\n\nУ нас есть маркетинговая команда, которая занимается запусками, сайтами, CRM, email-маркетингом, контентом, аналитикой и другими digital-направлениями.\nСейчас мы ищем в команду Ассистента маркетолога / Marketing Operations Assistant, человека, который поможет команде с текущей маркетинговой операционкой, координацией задач, работой с данными и разными техническими вопросами.\n\nОбязанности:\nКоординация задач: Фиксация договоренностей на планерках, постановка задач команде, контроль статусов и дедлайнов.\nРабота с данными: Сбор и сведение еженедельной/ежемесячной отчетности, проверка цифр по каналам продаж и настройка UTM-меток.\nТехническое администрирование: Внесение изменений в CRM, email-сервисы, чат-боты, конструкторы сайтов (Tilda/WordPress).\nТестирование воронки: Проверка корректности работы страниц, форм оплаты, писем и ссылок (тестирование пути пользователя).\nМаркетинговые запуски: Сбор и структурирование материалов для лендингов и email-кампаний, подготовка ТЗ и чек-листов перед стартами.\nТребования:\nОпыт работы: От 6 месяцев на позиции ассистента, координатора проектов или маркетолога (опыт в Edtech или Wellness будет плюсом).\nHard Skills: Практический опыт работы с CRM, email-рассыльщиками, базами данных, таблицами и инструментами искусственного интеллекта (AI).\nМаркетинговая база: Понимание основ digital-маркетинга (лиды, конверсии, воронки продаж, UTM-метки).\nЗнание языков: Английский язык на уровне, достаточном для работы с англоязычным контентом и интерфейсами сервисов.\nЛичные качества: Высокая внимательность к деталям (привычка проверять свою работу), технический склад ума, самостоятельность и проактивность.\n Условия:\nФормат работы: Полная удаленка (Remote), занятость part-time (в среднем 4–5 часов в день) с гибким графиком.\nОплата: 600 EUR в месяц с выплатой через Wise. Перспектива пересмотра ставки и KPI по мере роста ответственности.\nГеография: Рассматриваем кандидатов из стран СНГ и других регионов (за исключением проживающих на территории рф).\nОценка на старте: Прозрачный отбор, 2 коротких тестовых задания, далее оплачиваемая тестовая неделя и тестовый месяц.\nРазвитие: Работа в слаженной международной digital-команде, возможность карьерного роста до Project/Marketing Manager.\nБонус: Возможность бесплатного онлайн/офлайн обучения практикам цигун и даосской медитации напрямую у Грандмастера Мантака Чиа.\nЕсли вам откликаются наши ценности и задачи, пишите в Telegram: @anastasiammarketing. \n\nПожалуйста, отправляйте сразу в одном сообщении:\nСвое резюме.\nКоротко о том, какой у вас есть релевантный опыт.\nПочему вам было бы интересно работать на этой должности.\nБудем рады знакомству!\n",
+    "datePosted": "2026-09-23",
+    "validThrough": "2026-10-23T08:13:41+00:00",
+    "employmentType": [
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Международная онлайн-школа Мантак Чиа (Universal Healing Tao)",
+      "sameAs": "https://rabota.kz/company/6ab3887744f4b70011a5ecee"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6abce7495ef0bd002de57b22",
+  "fetched_at": "2026-11-21T11:44:38+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhYmNlNzQ5NWVmMGJkMDAyZGU1N2IyMg==",
+    "cabinetId": "6abcd275f97195013d1bccf0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-30T10:41:13.763Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abcd3584aa266011d5d93e7",
+      "displayedName": "Хоккейный клуб \"Торпедо\"",
+      "name": "Профессиональный хоккейный клуб \"Торпедо\"",
+      "orgType": 13,
+      "bin": null,
+      "verified": "2026-10-01T05:38:12.915Z",
+      "cabinetId": "6abcd275f97195013d1bccf0",
+      "id": "Q29tcGFueTo2YWJjZDM1ODRhYTI2NjAxMWQ1ZDkzZTc=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Работа с первичными документами",
+      "Работа на кассе",
+      "Работа с кассовыми документами "
+    ],
+    "_id": "6abce7495ef0bd002de57b22",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"94ove\",\"text\":\"В хоккейный клуб Торпедо (дворец спорта им. Б. Александрова) срочно требуется бухгалтер-кассир с опытом работы с первичными документами, работой в кассе и кассовыми документами. Обязательно профильное обучение. Зарплата оговаривается при собеседовании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5kvpm\",\"text\":\"Обращаться и направлять резюме на ватсап +7 777 151 0402 Наталья.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmNlNzQ5NWVmMGJkMDAyZGU1N2IyMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abce7495ef0bd002de57b22",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abce7495ef0bd002de57b22",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhYmNlNzQ5NWVmMGJkMDAyZGU1N2IyMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abcd3584aa266011d5d93e7",
+    "description": "В хоккейный клуб Торпедо (дворец спорта им. Б. Александрова) срочно требуется бухгалтер-кассир с опытом работы с первичными документами, работой в кассе и кассовыми документами. Обязательно профильное обучение. Зарплата оговаривается при собеседовании.\nОбращаться и направлять резюме на ватсап +7 777 151 0402 Наталья.",
+    "createdAt": "2026-09-30T10:41:13.761Z",
+    "stats": {
+      "views": 90,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "В хоккейный клуб Торпедо (дворец спорта им. Б. Александрова) срочно требуется бухгалтер-кассир с опытом работы с первичными документами, работой в кассе и кассовыми документами. Обязательно профильное обучение. Зарплата оговаривается при собеседовании.\nОбращаться и направлять резюме на ватсап +7 777 151 0402 Наталья.",
+    "datePosted": "2026-09-30",
+    "validThrough": "2026-10-30T10:41:13+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Хоккейный клуб \"Торпедо\"",
+      "sameAs": "https://rabota.kz/company/6abcd3584aa266011d5d93e7"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

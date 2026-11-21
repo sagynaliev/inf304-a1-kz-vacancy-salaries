@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A8%D0%B2%D0%B5%D1%8F/69c3790f5e3bd400112f83d3",
+  "fetched_at": "2026-11-21T12:05:29+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjY5YzM3OTBmNWUzYmQ0MDAxMTJmODNkMw==",
+    "cabinetId": "5e3157b6cfa311000f65e58a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-25T05:56:31.304Z",
+    "position": "Швея",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5e3157b7cfa311000f65e591",
+      "displayedName": null,
+      "name": "Samal textile",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5e3157b6cfa311000f65e58a",
+      "id": "Q29tcGFueTo1ZTMxNTdiN2NmYTMxMTAwMGY2NWU1OTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание технологии пошива изделий ",
+      "Уверенное владение различными видами швов ",
+      "Умение работать с деликатными и дорогими тк"
+    ],
+    "_id": "69c3790f5e3bd400112f83d3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7086l\",\"text\":\"Швея высокой квалификации Стаж не менее 6 л. Знание технологии пошива изделий Умение работать с деликатными и дорогими материалами Ответственность и соблюдение сроков. У нас спокойная рабочая атмосфера, уважительное отношение и стабильная работа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YzM3OTBmNWUzYmQ0MDAxMTJmODNkMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69c3790f5e3bd400112f83d3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69c3790f5e3bd400112f83d3",
+          "position": "Швея",
+          "id": "Sm9iOjY5YzM3OTBmNWUzYmQ0MDAxMTJmODNkMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5e3157b7cfa311000f65e591",
+    "description": "Швея высокой квалификации Стаж не менее 6 л. Знание технологии пошива изделий Умение работать с деликатными и дорогими материалами Ответственность и соблюдение сроков. У нас спокойная рабочая атмосфера, уважительное отношение и стабильная работа",
+    "createdAt": "2026-03-25T05:56:31.303Z",
+    "stats": {
+      "views": 70,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Швея",
+    "description": "Швея высокой квалификации Стаж не менее 6 л. Знание технологии пошива изделий Умение работать с деликатными и дорогими материалами Ответственность и соблюдение сроков. У нас спокойная рабочая атмосфера, уважительное отношение и стабильная работа",
+    "datePosted": "2026-03-25",
+    "validThrough": "2026-04-25T05:56:31+00:00",
+    "employmentType": [
+      "full",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Samal textile",
+      "sameAs": "https://rabota.kz/company/5e3157b7cfa311000f65e591"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

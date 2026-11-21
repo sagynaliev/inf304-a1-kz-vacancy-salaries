@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D1%80%D0%B0%D1%87/6a6715c7bdb66b00757fddf5",
+  "fetched_at": "2026-11-21T11:52:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNjcxNWM3YmRiNjZiMDA3NTdmZGRmNQ==",
+    "cabinetId": "6a62e77c8dee7d005ddd93bd",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-27T08:24:39.509Z",
+    "position": "Врач",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a6706e34aff0100b15958ed",
+      "displayedName": "ASAI-CLINIC",
+      "name": "ASAI-CLINIC",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-27T12:25:18.995Z",
+      "cabinetId": "6a62e77c8dee7d005ddd93bd",
+      "id": "Q29tcGFueTo2YTY3MDZlMzRhZmYwMTAwYjE1OTU4ZWQ=",
+      "location": {
+        "name": "Тараз"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a6715c7bdb66b00757fddf5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2b8m\",\"text\":\" ВРАЧ - Терпавет, Эндокринолог, Гастроэтеролог. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1lbe9\",\"text\":\"В связи с открытием нового филиала открыто несколько позиций.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ea3hq\",\"text\":\"В клинику Aston требуется врач с опытом для назначения IV-терапии, нутрицевтиков и сопровождения программ снижения веса. Работа - без перегрузок, в новом филиале.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":10,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"crvdi\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1889r\",\"text\":\"Проведение первичных и повторных консультаций\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mont\",\"text\":\"Сопровождение пациентов в рамках программ контроля веса и похудательной терапии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9vn26\",\"text\":\"Мониторинг состояния, контроль эффективности терапии, коррекция схем\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"faobp\",\"text\":\"Ведение медицинской документации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fjdb5\",\"text\":\"Взаимодействие с отделом терапии (врачи эндокринологи, гастроэнетрологи, диетологи, медсестры и др.)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"91tlh\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eh912\",\"text\":\"Высшее медицинское образование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a942m\",\"text\":\"Действующий сертификат специалиста (при наличии доп. обучения в нутрициологии, восстановительной медицине и т. д.)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2s29\",\"text\":\"Клинический опыт от 3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":12,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fempp\",\"text\":\"Базовое понимание или опыт применения пептидов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fdbl\",\"text\":\"Умение интерпретировать с лабораторными анализами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"favkf\",\"text\":\"Тактичность, клиентоориентированность, грамотная речь\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":53,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d2j0l\",\"text\":\"Мы предлагаем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1nam\",\"text\":\"Официальное оформление\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8na2\",\"text\":\"Совокупный доход оклад (в зависимости от графика, опыта и категории) + бонусы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":17,\"length\":5,\"style\":\"BOLD\"},{\"offset\":71,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fmh3c\",\"text\":\"График: 5/2, с 09:00 до 18:00 или с 11:00 до 20:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9nco\",\"text\":\"Современная клиника с полной технической базой\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5o503\",\"text\":\"Обучение международным стандартам IV-терапии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ead99\",\"text\":\"Наставничество и поддержка на этапе адаптации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5bk16\",\"text\":\"Карьерный рост - возможность стать куратором терапевтического направления\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9k00l\",\"text\":\"Откликайтесь — обсудим формат и условия лично.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"ITALIC\"},{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjcxNWM3YmRiNjZiMDA3NTdmZGRmNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a6715c7bdb66b00757fddf5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a6715c7bdb66b00757fddf5",
+          "position": "Врач",
+          "id": "Sm9iOjZhNjcxNWM3YmRiNjZiMDA3NTdmZGRmNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a6706e34aff0100b15958ed",
+    "description": " ВРАЧ - Терпавет, Эндокринолог, Гастроэтеролог. \nВ связи с открытием нового филиала открыто несколько позиций.\nВ клинику Aston требуется врач с опытом для назначения IV-терапии, нутрицевтиков и сопровождения программ снижения веса. Работа - без перегрузок, в новом филиале.\nОбязанности\nПроведение первичных и повторных консультаций\nСопровождение пациентов в рамках программ контроля веса и похудательной терапии\nМониторинг состояния, контроль эффективности терапии, коррекция схем\nВедение медицинской документации\nВзаимодействие с отделом терапии (врачи эндокринологи, гастроэнетрологи, диетологи, медсестры и др.)\nТребования\nВысшее медицинское образование\nДействующий сертификат специалиста (при наличии доп. обучения в нутрициологии, восстановительной медицине и т. д.)\nКлинический опыт от 3 лет\nБазовое понимание или опыт применения пептидов\nУмение интерпретировать с лабораторными анализами\nТактичность, клиентоориентированность, грамотная речь\nМы предлагаем\nОфициальное оформление\nСовокупный доход оклад (в зависимости от графика, опыта и категории) + бонусы\nГрафик: 5/2, с 09:00 до 18:00 или с 11:00 до 20:00\nСовременная клиника с полной технической базой\nОбучение международным стандартам IV-терапии\nНаставничество и поддержка на этапе адаптации\nКарьерный рост - возможность стать куратором терапевтического направления\nОткликайтесь — обсудим формат и условия лично.",
+    "createdAt": "2026-07-27T08:24:39.497Z",
+    "stats": {
+      "views": 148,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Врач",
+    "description": " ВРАЧ - Терпавет, Эндокринолог, Гастроэтеролог. \nВ связи с открытием нового филиала открыто несколько позиций.\nВ клинику Aston требуется врач с опытом для назначения IV-терапии, нутрицевтиков и сопровождения программ снижения веса. Работа - без перегрузок, в новом филиале.\nОбязанности\nПроведение первичных и повторных консультаций\nСопровождение пациентов в рамках программ контроля веса и похудательной терапии\nМониторинг состояния, контроль эффективности терапии, коррекция схем\nВедение медицинской документации\nВзаимодействие с отделом терапии (врачи эндокринологи, гастроэнетрологи, диетологи, медсестры и др.)\nТребования\nВысшее медицинское образование\nДействующий сертификат специалиста (при наличии доп. обучения в нутрициологии, восстановительной медицине и т. д.)\nКлинический опыт от 3 лет\nБазовое понимание или опыт применения пептидов\nУмение интерпретировать с лабораторными анализами\nТактичность, клиентоориентированность, грамотная речь\nМы предлагаем\nОфициальное оформление\nСовокупный доход оклад (в зависимости от графика, опыта и категории) + бонусы\nГрафик: 5/2, с 09:00 до 18:00 или с 11:00 до 20:00\nСовременная клиника с полной технической базой\nОбучение международным стандартам IV-терапии\nНаставничество и поддержка на этапе адаптации\nКарьерный рост - возможность стать куратором терапевтического направления\nОткликайтесь — обсудим формат и условия лично.",
+    "datePosted": "2026-07-27",
+    "validThrough": "2026-08-27T08:24:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ASAI-CLINIC",
+      "sameAs": "https://rabota.kz/company/6a6706e34aff0100b15958ed"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

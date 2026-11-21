@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D1%84%D0%B8%D1%81-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/69ba97f28ac48500110be3a8",
+  "fetched_at": "2026-11-21T12:05:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YmE5N2YyOGFjNDg1MDAxMTBiZTNhOA==",
+    "cabinetId": "69ba928fc943180011dc1c7e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-18T12:17:54.969Z",
+    "position": "Офис-менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ba93c2c4238a00bd3ce998",
+      "displayedName": "CS coworking",
+      "name": "CS coworking",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-18T12:46:49.122Z",
+      "cabinetId": "69ba928fc943180011dc1c7e",
+      "id": "Q29tcGFueTo2OWJhOTNjMmM0MjM4YTAwYmQzY2U5OTg=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Грамотная речь и письмо ",
+      "Креативное и быстрое мышление",
+      "Ответственность и исполнительность"
+    ],
+    "_id": "69ba97f28ac48500110be3a8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d83o2\",\"text\":\"1. Документооборот: Ведение учета входящей/исходящей корреспонденции и контроль их движения \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bueav\",\"text\":\"2. ​Жизнеобеспечение офиса: Контроль чистоты, порядка и наличия необходимых расходных материалов, внутреннее и внешнее взаимодействие \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6d7ht\",\"text\":\"3. ​Работа с клиентами Компании: Профессиональное обслуживание и выявление потребностей клиентов, обеспечение соблюдение процедуры оформления услуги (заключение договора. своевременное выставление счета на оплату, своевременное получение АВР по действующим и новым клиентам).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tk4f\",\"text\":\"4. Ведение делопроизводства: ведение таблиц учета, ведение архива договоров, оцифровка документов и т. д.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpldp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f8ff4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YmE5N2YyOGFjNDg1MDAxMTBiZTNhOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ba97f28ac48500110be3a8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ba97f28ac48500110be3a8",
+          "position": "Офис-менеджер",
+          "id": "Sm9iOjY5YmE5N2YyOGFjNDg1MDAxMTBiZTNhOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ba93c2c4238a00bd3ce998",
+    "description": "1. Документооборот: Ведение учета входящей/исходящей корреспонденции и контроль их движения \n2. ​Жизнеобеспечение офиса: Контроль чистоты, порядка и наличия необходимых расходных материалов, внутреннее и внешнее взаимодействие \n3. ​Работа с клиентами Компании: Профессиональное обслуживание и выявление потребностей клиентов, обеспечение соблюдение процедуры оформления услуги (заключение договора. своевременное выставление счета на оплату, своевременное получение АВР по действующим и новым клиентам).\n4. Ведение делопроизводства: ведение таблиц учета, ведение архива договоров, оцифровка документов и т. д.\n\n",
+    "createdAt": "2026-03-18T12:17:54.955Z",
+    "stats": {
+      "views": 167,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Офис-менеджер",
+    "description": "1. Документооборот: Ведение учета входящей/исходящей корреспонденции и контроль их движения \n2. ​Жизнеобеспечение офиса: Контроль чистоты, порядка и наличия необходимых расходных материалов, внутреннее и внешнее взаимодействие \n3. ​Работа с клиентами Компании: Профессиональное обслуживание и выявление потребностей клиентов, обеспечение соблюдение процедуры оформления услуги (заключение договора. своевременное выставление счета на оплату, своевременное получение АВР по действующим и новым клиентам).\n4. Ведение делопроизводства: ведение таблиц учета, ведение архива договоров, оцифровка документов и т. д.\n\n",
+    "datePosted": "2026-03-18",
+    "validThrough": "2026-04-18T12:17:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "CS coworking",
+      "sameAs": "https://rabota.kz/company/69ba93c2c4238a00bd3ce998"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

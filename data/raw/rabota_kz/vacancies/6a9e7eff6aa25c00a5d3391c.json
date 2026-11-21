@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA/6a9e7eff6aa25c00a5d3391c",
+  "fetched_at": "2026-11-21T11:47:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOWU3ZWZmNmFhMjVjMDBhNWQzMzkxYw==",
+    "cabinetId": "6a9e7e506aa25c00a5d338b9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-07T09:08:15.124Z",
+    "position": "Электрик",
+    "status": "approved",
+    "salary": {
+      "from": 220000,
+      "to": 280000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9e7eb3af7288008d920b54",
+      "displayedName": "Таза Оскемен ",
+      "name": "Таза Оскемен",
+      "orgType": 11,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a9e7e506aa25c00a5d338b9",
+      "id": "Q29tcGFueTo2YTllN2ViM2FmNzI4ODAwOGQ5MjBiNTQ=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [],
+    "_id": "6a9e7eff6aa25c00a5d3391c",
+    "jobVisibility": "published",
+    "descriptionRaw": "Вакансия: Электромонтер по ремонту и обслуживанию электрооборудования\nОбязанности:\nтехническое обслуживание и ремонт электрооборудования;\nмонтаж и подключение электрооборудования;\nработа с электрощитами, автоматами, контакторами, электродвигателями;\nпоиск и устранение неисправностей;\nвыполнение работ согласно требованиям электробезопасности.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWU3ZWZmNmFhMjVjMDBhNWQzMzkxYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9e7eff6aa25c00a5d3391c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9e7eff6aa25c00a5d3391c",
+          "position": "Электрик",
+          "id": "Sm9iOjZhOWU3ZWZmNmFhMjVjMDBhNWQzMzkxYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9e7eb3af7288008d920b54",
+    "description": "Вакансия: Электромонтер по ремонту и обслуживанию электрооборудования\nОбязанности:\nтехническое обслуживание и ремонт электрооборудования;\nмонтаж и подключение электрооборудования;\nработа с электрощитами, автоматами, контакторами, электродвигателями;\nпоиск и устранение неисправностей;\nвыполнение работ согласно требованиям электробезопасности.",
+    "createdAt": "2026-09-07T09:08:15.124Z",
+    "stats": {
+      "views": 116,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электрик",
+    "description": "Вакансия: Электромонтер по ремонту и обслуживанию электрооборудования\nОбязанности:\nтехническое обслуживание и ремонт электрооборудования;\nмонтаж и подключение электрооборудования;\nработа с электрощитами, автоматами, контакторами, электродвигателями;\nпоиск и устранение неисправностей;\nвыполнение работ согласно требованиям электробезопасности.",
+    "datePosted": "2026-09-07",
+    "validThrough": "2026-10-07T09:08:15+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Таза Оскемен ",
+      "sameAs": "https://rabota.kz/company/6a9e7eb3af7288008d920b54"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 280000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

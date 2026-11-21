@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/6ac77ecaff3fd5001120a625",
+  "fetched_at": "2026-11-21T11:43:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYzc3ZWNhZmYzZmQ1MDAxMTIwYTYyNQ==",
+    "cabinetId": "67f4ef1844c7b5020d0118e9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-08T11:30:32.298Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 160000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67f4f6b8b92ece0219afe85b",
+      "displayedName": "BIGLINE COMPANY",
+      "name": "BIGLINE COMPANY",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "67f4ef1844c7b5020d0118e9",
+      "id": "Q29tcGFueTo2N2Y0ZjZiOGI5MmVjZTAyMTlhZmU4NWI=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Аккуратность ",
+      "Ответственность ",
+      "Пунктуальность"
+    ],
+    "_id": "6ac77ecaff3fd5001120a625",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d02ug\",\"text\":\"В нашу компанию требуется чистоплотная, ответственная и аккуратная сотрудница для поддержания чистоты и порядка в офисе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ass\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1jse\",\"text\":\"Место работы: ул. Затаевича 87а (центр города, за ТД «Таир»)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rfef\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8k5lr\",\"text\":\"Офис с новым ремонтом и комфортными условиями\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"440ms\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fi8g\",\"text\":\"График: 5/2, с 09:00 до 18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nmml\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"58j5t\",\"text\":\"Заработная плата: 160 000 ₸ на руки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amtma\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24j1q\",\"text\":\"Подробности по телефону: 8 775 248 99 40\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzc3ZWNhZmYzZmQ1MDAxMTIwYTYyNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac77ecaff3fd5001120a625",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac77ecaff3fd5001120a625",
+          "position": "Уборщица",
+          "id": "Sm9iOjZhYzc3ZWNhZmYzZmQ1MDAxMTIwYTYyNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67f4f6b8b92ece0219afe85b",
+    "description": "В нашу компанию требуется чистоплотная, ответственная и аккуратная сотрудница для поддержания чистоты и порядка в офисе.\n\nМесто работы: ул. Затаевича 87а (центр города, за ТД «Таир»)\n\nОфис с новым ремонтом и комфортными условиями\n\nГрафик: 5/2, с 09:00 до 18:00\n\nЗаработная плата: 160 000 ₸ на руки\n\nПодробности по телефону: 8 775 248 99 40",
+    "createdAt": "2026-10-08T11:30:18.991Z",
+    "stats": {
+      "views": 56,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "В нашу компанию требуется чистоплотная, ответственная и аккуратная сотрудница для поддержания чистоты и порядка в офисе.\n\nМесто работы: ул. Затаевича 87а (центр города, за ТД «Таир»)\n\nОфис с новым ремонтом и комфортными условиями\n\nГрафик: 5/2, с 09:00 до 18:00\n\nЗаработная плата: 160 000 ₸ на руки\n\nПодробности по телефону: 8 775 248 99 40",
+    "datePosted": "2026-10-08",
+    "validThrough": "2026-11-08T11:30:18+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "BIGLINE COMPANY",
+      "sameAs": "https://rabota.kz/company/67f4f6b8b92ece0219afe85b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 160000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

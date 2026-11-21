@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80/6a2fe2747f2c4b0189b04f73",
+  "fetched_at": "2026-11-21T11:57:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMmZlMjc0N2YyYzRiMDE4OWIwNGY3Mw==",
+    "cabinetId": "6a2fe15c5eda1500695dbc07",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-15T11:31:00.551Z",
+    "position": "Водитель-экспедитор",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2fe23759532c006951d214",
+      "displayedName": "ТОО \"Almatytrade\"",
+      "name": "Almatytrade",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a2fe15c5eda1500695dbc07",
+      "id": "Q29tcGFueTo2YTJmZTIzNzU5NTMyYzAwNjk1MWQyMTQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a2fe2747f2c4b0189b04f73",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"beloq\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aebmm\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmdrh\",\"text\":\"Доставка товара на точки;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eu1d8\",\"text\":\"Отгрузка и погрузка заказов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"732p1\",\"text\":\"Контроль и учет денежных средств;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7jpv\",\"text\":\"Обеспечение сохранности материальных ценностей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c0ofi\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tgjl\",\"text\":\"Опыт управления грузовым транспортом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atfl\",\"text\":\"Права категории В, С;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ckae5\",\"text\":\"Опыт в доставке будет преимуществом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72keb\",\"text\":\"Открытые банковские счета.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"95kic\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"90h0u\",\"text\":\"График работы: 6/1, 08:00-18:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6f1sq\",\"text\":\"Заработная плата фиксированный оклад+ бонусы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"56rvt\",\"text\":\"Оформление по ТК РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fb4k\",\"text\":\"Предоставляется грузчик;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5d0j\",\"text\":\"Выплаты без задержек;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"307up\",\"text\":\"Лояльное руководство, дружный коллектив;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frucr\",\"text\":\"Карьерный рост.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmZlMjc0N2YyYzRiMDE4OWIwNGY3Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2fe2747f2c4b0189b04f73",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2fe2747f2c4b0189b04f73",
+          "position": "Водитель-экспедитор",
+          "id": "Sm9iOjZhMmZlMjc0N2YyYzRiMDE4OWIwNGY3Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2fe23759532c006951d214",
+    "description": " \nОбязанности:\nДоставка товара на точки;\nОтгрузка и погрузка заказов;\nКонтроль и учет денежных средств;\nОбеспечение сохранности материальных ценностей.\nТребования:\nОпыт управления грузовым транспортом;\nПрава категории В, С;\nОпыт в доставке будет преимуществом;\nОткрытые банковские счета.\nУсловия:\nГрафик работы: 6/1, 08:00-18:00;\nЗаработная плата фиксированный оклад+ бонусы;\nОформление по ТК РК;\nПредоставляется грузчик;\nВыплаты без задержек;\nЛояльное руководство, дружный коллектив;\nКарьерный рост.",
+    "createdAt": "2026-06-15T11:31:00.547Z",
+    "stats": {
+      "views": 236,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-экспедитор",
+    "description": " \nОбязанности:\nДоставка товара на точки;\nОтгрузка и погрузка заказов;\nКонтроль и учет денежных средств;\nОбеспечение сохранности материальных ценностей.\nТребования:\nОпыт управления грузовым транспортом;\nПрава категории В, С;\nОпыт в доставке будет преимуществом;\nОткрытые банковские счета.\nУсловия:\nГрафик работы: 6/1, 08:00-18:00;\nЗаработная плата фиксированный оклад+ бонусы;\nОформление по ТК РК;\nПредоставляется грузчик;\nВыплаты без задержек;\nЛояльное руководство, дружный коллектив;\nКарьерный рост.",
+    "datePosted": "2026-06-15",
+    "validThrough": "2026-07-15T11:31:00+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Almatytrade\"",
+      "sameAs": "https://rabota.kz/company/6a2fe23759532c006951d214"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

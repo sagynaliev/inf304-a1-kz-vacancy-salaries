@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%AD%D0%BD%D0%B4%D0%BE%D0%BA%D1%80%D0%B8%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3/6a4655997a3bff00119dc1c9",
+  "fetched_at": "2026-11-21T11:55:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNDY1NTk5N2EzYmZmMDAxMTlkYzFjOQ==",
+    "cabinetId": "6a465343dcde360099ec99a2",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-02T12:14:39.560Z",
+    "position": "Эндокринолог",
+    "status": "approved",
+    "salary": {
+      "from": 700000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a46544d7a3bff00119dc0e1",
+      "displayedName": "Aston",
+      "name": "ASAL-CLINIC",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-03T09:45:03.703Z",
+      "cabinetId": "6a465343dcde360099ec99a2",
+      "id": "Q29tcGFueTo2YTQ2NTQ0ZDdhM2JmZjAwMTE5ZGMwZTE=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "Медицинская документация",
+      "Лекарственные препараты"
+    ],
+    "_id": "6a4655997a3bff00119dc1c9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"111vn\",\"text\":\"В клинику Aston требуется врач с опытом для назначения IV-терапии, нутрицевтиков и сопровождения программ снижения веса. Работа - без перегрузок, в новом филиале.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":162,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2agsk\",\"text\":\"Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ufn3\",\"text\":\"Проведение первичных и повторных консультаций\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":45,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3q3ab\",\"text\":\"Сопровождение пациентов в рамках программ контроля веса и похудательной терапии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":79,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dr7i\",\"text\":\"Мониторинг состояния, контроль эффективности терапии, коррекция схем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":68,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"sdbq\",\"text\":\"Ведение медицинской документации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tte\",\"text\":\"Взаимодействие с отделом терапии (врачи эндокринологи, гастроэнетрологи, диетологи, медсестры и др.)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":100,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsou0\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlika\",\"text\":\"Высшее медицинское образование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vv5l\",\"text\":\"Действующий сертификат специалиста (при наличии доп. обучения в нутрициологии, восстановительной медицине и т. д.)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":113,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rvag\",\"text\":\"Клинический опыт от 3 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3c2b3\",\"text\":\"Базовое понимание или опыт применения пептидов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2js2\",\"text\":\"Умение интерпретировать с лабораторными анализами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":49,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftd6h\",\"text\":\"Тактичность, клиентоориентированность, грамотная речь\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":53,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4q227\",\"text\":\"Мы предлагаем:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvoas\",\"text\":\"Официальное оформление\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mmo7\",\"text\":\"Совокупный доход оклад (в зависимости от графика, опыта и категории) + бонусы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":77,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8kkad\",\"text\":\"График работы: 5\\\\2, с 09:00 до 18:00 или с 11:00 до 20:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":58,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ovnr\",\"text\":\"Современная клиника с полной технической базой\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejmrs\",\"text\":\"Обучение международным стандартам IV-терапии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":44,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lnsv\",\"text\":\"Наставничество и поддержка на этапе адаптации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":45,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"av958\",\"text\":\"Карьерный рост - возможность стать куратором терапевтического направления\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":73,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a19v8\",\"text\":\"Откликайтесь — обсудим формат и условия лично.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDY1NTk5N2EzYmZmMDAxMTlkYzFjOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4655997a3bff00119dc1c9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4655997a3bff00119dc1c9",
+          "position": "Эндокринолог",
+          "id": "Sm9iOjZhNDY1NTk5N2EzYmZmMDAxMTlkYzFjOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a46544d7a3bff00119dc0e1",
+    "description": "В клинику Aston требуется врач с опытом для назначения IV-терапии, нутрицевтиков и сопровождения программ снижения веса. Работа - без перегрузок, в новом филиале.\nОбязанности:\nПроведение первичных и повторных консультаций\nСопровождение пациентов в рамках программ контроля веса и похудательной терапии\nМониторинг состояния, контроль эффективности терапии, коррекция схем\nВедение медицинской документации\nВзаимодействие с отделом терапии (врачи эндокринологи, гастроэнетрологи, диетологи, медсестры и др.)\nТребования:\nВысшее медицинское образование\nДействующий сертификат специалиста (при наличии доп. обучения в нутрициологии, восстановительной медицине и т. д.)\nКлинический опыт от 3 лет\nБазовое понимание или опыт применения пептидов\nУмение интерпретировать с лабораторными анализами\nТактичность, клиентоориентированность, грамотная речь\nМы предлагаем:\nОфициальное оформление\nСовокупный доход оклад (в зависимости от графика, опыта и категории) + бонусы\nГрафик работы: 5\\2, с 09:00 до 18:00 или с 11:00 до 20:00.\nСовременная клиника с полной технической базой\nОбучение международным стандартам IV-терапии\nНаставничество и поддержка на этапе адаптации\nКарьерный рост - возможность стать куратором терапевтического направления\nОткликайтесь — обсудим формат и условия лично.",
+    "createdAt": "2026-07-02T12:12:09.766Z",
+    "stats": {
+      "views": 99,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Эндокринолог",
+    "description": "В клинику Aston требуется врач с опытом для назначения IV-терапии, нутрицевтиков и сопровождения программ снижения веса. Работа - без перегрузок, в новом филиале.\nОбязанности:\nПроведение первичных и повторных консультаций\nСопровождение пациентов в рамках программ контроля веса и похудательной терапии\nМониторинг состояния, контроль эффективности терапии, коррекция схем\nВедение медицинской документации\nВзаимодействие с отделом терапии (врачи эндокринологи, гастроэнетрологи, диетологи, медсестры и др.)\nТребования:\nВысшее медицинское образование\nДействующий сертификат специалиста (при наличии доп. обучения в нутрициологии, восстановительной медицине и т. д.)\nКлинический опыт от 3 лет\nБазовое понимание или опыт применения пептидов\nУмение интерпретировать с лабораторными анализами\nТактичность, клиентоориентированность, грамотная речь\nМы предлагаем:\nОфициальное оформление\nСовокупный доход оклад (в зависимости от графика, опыта и категории) + бонусы\nГрафик работы: 5\\2, с 09:00 до 18:00 или с 11:00 до 20:00.\nСовременная клиника с полной технической базой\nОбучение международным стандартам IV-терапии\nНаставничество и поддержка на этапе адаптации\nКарьерный рост - возможность стать куратором терапевтического направления\nОткликайтесь — обсудим формат и условия лично.",
+    "datePosted": "2026-07-02",
+    "validThrough": "2026-08-02T12:12:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Aston",
+      "sameAs": "https://rabota.kz/company/6a46544d7a3bff00119dc0e1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

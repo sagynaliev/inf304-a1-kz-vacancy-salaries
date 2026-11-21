@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%81%D1%82/6a70243b51477c00459373d5",
+  "fetched_at": "2026-11-21T11:52:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNzAyNDNiNTE0NzdjMDA0NTkzNzNkNQ==",
+    "cabinetId": "6a702135257e310011b5cff5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-03T05:16:43.160Z",
+    "position": "Массажист",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a702262257e310011b5d0c0",
+      "displayedName": "Массажный центр \"Мерей\"",
+      "name": "Belozerova-irishka@internet.ru",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-03T09:50:28.550Z",
+      "cabinetId": "6a702135257e310011b5cff5",
+      "id": "Q29tcGFueTo2YTcwMjI2MjI1N2UzMTAwMTFiNWQwYzA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Владение техниками массажа",
+      "Знание физиологии и противопоказаний",
+      "Умение правильно опросить клиента"
+    ],
+    "_id": "6a70243b51477c00459373d5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"b262a\",\"text\":\" В связи с расширением и увеличением потока клиентов, Массажный центр «Мерей» приглашает в свою команду квалифицированного массажиста / мастера массажа! \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":54,\"length\":23,\"style\":\"BOLD\"},{\"offset\":123,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"di1qf\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpd0c\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"72p34\",\"text\":\"Качественное проведение программ массажа (классический, оздоровительный, расслабляющий, спортивный и др.);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vf2o\",\"text\":\"Консультирование клиентов и подбор индивидуального курса;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"qari\",\"text\":\"Поддержание чистоты и порядка;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qnng\",\"text\":\"Соблюдение стандартов сервиса и гигиены.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8skh\",\"text\":\"Наши требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d31gf\",\"text\":\"Владение различными техниками массажа;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9egl7\",\"text\":\"Наличие подтверждающих дипломов / сертификатов (медицинское образование будет преимуществом);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"839bq\",\"text\":\"Опыт работы от 1 года:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"418f3\",\"text\":\"Пунктуальность, вежливость, клиентоориентированность и опрятность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cs92a\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"60v1i\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dev65\",\"text\":\"Стабильный поток клиентов и регулярная запись;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fh8i8\",\"text\":\"Комфортные, светлые и полностью оборудованные кабинеты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"63fnh\",\"text\":\"Все необходимые одноразовые расходные материалы и профессиональные масла предоставляются центром;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9dkgp\",\"text\":\"Дружный коллектив и адекватное руководство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6m93a\",\"text\":\"Ну и конечно же деньги\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzAyNDNiNTE0NzdjMDA0NTkzNzNkNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a70243b51477c00459373d5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a70243b51477c00459373d5",
+          "position": "Массажист",
+          "id": "Sm9iOjZhNzAyNDNiNTE0NzdjMDA0NTkzNzNkNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a702262257e310011b5d0c0",
+    "description": " В связи с расширением и увеличением потока клиентов, Массажный центр «Мерей» приглашает в свою команду квалифицированного массажиста / мастера массажа! \n \nОбязанности:\nКачественное проведение программ массажа (классический, оздоровительный, расслабляющий, спортивный и др.);\nКонсультирование клиентов и подбор индивидуального курса;\nПоддержание чистоты и порядка;\nСоблюдение стандартов сервиса и гигиены.\nНаши требования:\nВладение различными техниками массажа;\nНаличие подтверждающих дипломов / сертификатов (медицинское образование будет преимуществом);\nОпыт работы от 1 года:\nПунктуальность, вежливость, клиентоориентированность и опрятность.\n \nЧто мы предлагаем:\nСтабильный поток клиентов и регулярная запись;\nКомфортные, светлые и полностью оборудованные кабинеты;\nВсе необходимые одноразовые расходные материалы и профессиональные масла предоставляются центром;\nДружный коллектив и адекватное руководство.\nНу и конечно же деньги",
+    "createdAt": "2026-08-03T05:16:43.155Z",
+    "stats": {
+      "views": 158,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Массажист",
+    "description": " В связи с расширением и увеличением потока клиентов, Массажный центр «Мерей» приглашает в свою команду квалифицированного массажиста / мастера массажа! \n \nОбязанности:\nКачественное проведение программ массажа (классический, оздоровительный, расслабляющий, спортивный и др.);\nКонсультирование клиентов и подбор индивидуального курса;\nПоддержание чистоты и порядка;\nСоблюдение стандартов сервиса и гигиены.\nНаши требования:\nВладение различными техниками массажа;\nНаличие подтверждающих дипломов / сертификатов (медицинское образование будет преимуществом);\nОпыт работы от 1 года:\nПунктуальность, вежливость, клиентоориентированность и опрятность.\n \nЧто мы предлагаем:\nСтабильный поток клиентов и регулярная запись;\nКомфортные, светлые и полностью оборудованные кабинеты;\nВсе необходимые одноразовые расходные материалы и профессиональные масла предоставляются центром;\nДружный коллектив и адекватное руководство.\nНу и конечно же деньги",
+    "datePosted": "2026-08-03",
+    "validThrough": "2026-09-03T05:16:43+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Массажный центр \"Мерей\"",
+      "sameAs": "https://rabota.kz/company/6a702262257e310011b5d0c0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

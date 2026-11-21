@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3/6a1d5ec544eeaa002dd1f563",
+  "fetched_at": "2026-11-21T11:59:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMWQ1ZWM1NDRlZWFhMDAyZGQxZjU2Mw==",
+    "cabinetId": "6a1d5a1444eeaa002dd1f291",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-01T10:28:21.904Z",
+    "position": "Маркетолог",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a1d5e538a1f98005dd1eb5e",
+      "displayedName": null,
+      "name": "ASYLAUTO.KZ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-01T12:12:06.909Z",
+      "cabinetId": "6a1d5a1444eeaa002dd1f291",
+      "id": "Q29tcGFueTo2YTFkNWU1MzhhMWY5ODAwNWRkMWViNWU=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [],
+    "_id": "6a1d5ec544eeaa002dd1f563",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"blgeb\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0tb9\",\"text\":\"Запуск и ведение таргетированной рекламы в Instagram, Facebook, TikTok\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cleas\",\"text\":\"- Лидогенерация — привлечение клиентов в автосалон\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8fgrt\",\"text\":\"- Анализ, тестирование и оптимизация рекламных кампаний\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emfo7\",\"text\":\"- Подготовка рекламных креативов и текстов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"18e4g\",\"text\":\"- Настройка и контроль корректного поступления лидов из таргетированной рекламы в систему Bitrix CRM\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlknp\",\"text\":\"- Аналитика рекламных кампаний и повышение эффективности рекламы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kdr5\",\"text\":\"- Улучшение репутации бренда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"68nev\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5a34s\",\"text\":\"- Опыт работы в таргетированной рекламе от 3-х лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8sp3s\",\"text\":\"- Практический опыт лидогенерации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65j32\",\"text\":\"- Знание Bitrix CRM\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8hkl7\",\"text\":\"- Уверенное владение Meta Ads и TikTok Ads\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fpvd\",\"text\":\"- Умение анализировать рекламные показатели и улучшать результат\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa3q5\",\"text\":\"- Ответственность и ориентация на результат\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49f8u\",\"text\":\"- Знание графических и видео редакторов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1b998\",\"text\":\"- Владение казахским и русским языками\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49fd0\",\"text\":\"- Опыт работы с инструментами аналитики (PowerBI, Google Ads) будет вашим преимуществом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qavt\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d05\",\"text\":\"- График работы: 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dk4kg\",\"text\":\"- Стабильная работа в развивающемся автосалоне\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bp1ts\",\"text\":\"- Дружный коллектив и возможность профессионального роста\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"156og\",\"text\":\"- Комфортабельный офис класса А\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"g9oe\",\"text\":\"- Официальное оформление по ТК РК\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aplsq\",\"text\":\"- Мотивационные бонусы и подарки за высокие результаты работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMWQ1ZWM1NDRlZWFhMDAyZGQxZjU2Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a1d5ec544eeaa002dd1f563",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a1d5ec544eeaa002dd1f563",
+          "position": "Маркетолог",
+          "id": "Sm9iOjZhMWQ1ZWM1NDRlZWFhMDAyZGQxZjU2Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a1d5e538a1f98005dd1eb5e",
+    "description": " \nЗапуск и ведение таргетированной рекламы в Instagram, Facebook, TikTok\n- Лидогенерация — привлечение клиентов в автосалон\n- Анализ, тестирование и оптимизация рекламных кампаний\n- Подготовка рекламных креативов и текстов\n- Настройка и контроль корректного поступления лидов из таргетированной рекламы в систему Bitrix CRM\n- Аналитика рекламных кампаний и повышение эффективности рекламы\n- Улучшение репутации бренда\nТребования:\n- Опыт работы в таргетированной рекламе от 3-х лет\n- Практический опыт лидогенерации\n- Знание Bitrix CRM\n- Уверенное владение Meta Ads и TikTok Ads\n- Умение анализировать рекламные показатели и улучшать результат\n- Ответственность и ориентация на результат\n- Знание графических и видео редакторов\n- Владение казахским и русским языками\n- Опыт работы с инструментами аналитики (PowerBI, Google Ads) будет вашим преимуществом\nУсловия:\n- График работы: 5/2\n- Стабильная работа в развивающемся автосалоне\n- Дружный коллектив и возможность профессионального роста\n- Комфортабельный офис класса А\n- Официальное оформление по ТК РК\n- Мотивационные бонусы и подарки за высокие результаты работы",
+    "createdAt": "2026-06-01T10:28:21.867Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Маркетолог",
+    "description": " \nЗапуск и ведение таргетированной рекламы в Instagram, Facebook, TikTok\n- Лидогенерация — привлечение клиентов в автосалон\n- Анализ, тестирование и оптимизация рекламных кампаний\n- Подготовка рекламных креативов и текстов\n- Настройка и контроль корректного поступления лидов из таргетированной рекламы в систему Bitrix CRM\n- Аналитика рекламных кампаний и повышение эффективности рекламы\n- Улучшение репутации бренда\nТребования:\n- Опыт работы в таргетированной рекламе от 3-х лет\n- Практический опыт лидогенерации\n- Знание Bitrix CRM\n- Уверенное владение Meta Ads и TikTok Ads\n- Умение анализировать рекламные показатели и улучшать результат\n- Ответственность и ориентация на результат\n- Знание графических и видео редакторов\n- Владение казахским и русским языками\n- Опыт работы с инструментами аналитики (PowerBI, Google Ads) будет вашим преимуществом\nУсловия:\n- График работы: 5/2\n- Стабильная работа в развивающемся автосалоне\n- Дружный коллектив и возможность профессионального роста\n- Комфортабельный офис класса А\n- Официальное оформление по ТК РК\n- Мотивационные бонусы и подарки за высокие результаты работы",
+    "datePosted": "2026-06-01",
+    "validThrough": "2026-07-01T10:28:21+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ASYLAUTO.KZ",
+      "sameAs": "https://rabota.kz/company/6a1d5e538a1f98005dd1eb5e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

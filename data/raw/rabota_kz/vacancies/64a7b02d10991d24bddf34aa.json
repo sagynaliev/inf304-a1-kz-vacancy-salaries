@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BD%D1%82-%D0%B1%D0%B0%D1%80%D0%BC%D0%B5%D0%BD/64a7b02d10991d24bddf34aa",
+  "fetched_at": "2026-11-21T12:05:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY0YTdiMDJkMTA5OTFkMjRiZGRmMzRhYQ==",
+    "cabinetId": "64a7ad053630d93fbd3788e9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-28T14:40:32.618Z",
+    "position": "Официант-бармен",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "64a7ade73630d93fbd378af8",
+      "displayedName": "ГК \"Метелица\"",
+      "name": "Гусева",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "64a7ad053630d93fbd3788e9",
+      "id": "Q29tcGFueTo2NGE3YWRlNzM2MzBkOTNmYmQzNzhhZjg=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Ответственность",
+      "Доброжелательность",
+      "Честность"
+    ],
+    "_id": "64a7b02d10991d24bddf34aa",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a96kj\",\"text\":\"В нашу дружную команду требуется официант на постоянную работу. Мы ищем ответственного, отзывчивого, шустрого, быстро обучаемого официанта. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY0YTdiMDJkMTA5OTFkMjRiZGRmMzRhYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "64a7b02d10991d24bddf34aa",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "64a7b02d10991d24bddf34aa",
+          "position": "Официант-бармен",
+          "id": "Sm9iOjY0YTdiMDJkMTA5OTFkMjRiZGRmMzRhYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "64a7ade73630d93fbd378af8",
+    "description": "В нашу дружную команду требуется официант на постоянную работу. Мы ищем ответственного, отзывчивого, шустрого, быстро обучаемого официанта. ",
+    "createdAt": "2023-07-07T06:26:53.784Z",
+    "stats": {
+      "views": 169,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Официант-бармен",
+    "description": "В нашу дружную команду требуется официант на постоянную работу. Мы ищем ответственного, отзывчивого, шустрого, быстро обучаемого официанта. ",
+    "datePosted": "2023-07-07",
+    "validThrough": "2023-08-07T06:26:53+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ГК \"Метелица\"",
+      "sameAs": "https://rabota.kz/company/64a7ade73630d93fbd378af8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20/69e0b5876427bc00757e9fc8",
+  "fetched_at": "2026-11-21T12:01:20+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZTBiNTg3NjQyN2JjMDA3NTdlOWZjOA==",
+    "cabinetId": "69e0b2dbd009e300115b7deb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-11T16:43:43.543Z",
+    "position": "Менеджер ",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e0b4856427bc00757e9f2a",
+      "displayedName": "ТОО \"TEXNOCOM\"",
+      "name": "TEXNOCOM",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-14T11:18:39.516Z",
+      "cabinetId": "69e0b2dbd009e300115b7deb",
+      "id": "Q29tcGFueTo2OWUwYjQ4NTY0MjdiYzAwNzU3ZTlmMmE=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [],
+    "_id": "69e0b5876427bc00757e9fc8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ehe0e\",\"text\":\" Навыки активных продаж, ведения переговоров и заключение договоров. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7aq17\",\"text\":\"Работа с маркетплейсами (размещение товаров, обработка заказов) \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4k8a\",\"text\":\"Поддержание и развитие клиентской базы, поиск новых покупателей. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"airmo\",\"text\":\"Анализ рынка и конкурентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"93bm8\",\"text\":\" Возможность работать с поставщиками из Европы и Китая.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"avgds\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dj6d0\",\"text\":\"Требования: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eb71d\",\"text\":\"Навыки активных продаж и ведения переговоров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4vfqt\",\"text\":\" Ответственность, коммуникабельность, желание зарабатывать и развиваться.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9or6n\",\"text\":\"Готовность к обучению.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"94gi2\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"du9c9\",\"text\":\" Работа в компании, где ценят каждого сотрудника. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e87h0\",\"text\":\"График работы: 5/2, с 8:00 до 17:00, обед с 12:00 - 13:00. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81ta1\",\"text\":\"Стабильная заработная плата + бонусы от продаж.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7j94s\",\"text\":\"Дружный коллектив и комфортные условия работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3dlun\",\"text\":\"Возможность карьерного роста и профессионального обучения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTBiNTg3NjQyN2JjMDA3NTdlOWZjOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e0b5876427bc00757e9fc8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e0b5876427bc00757e9fc8",
+          "position": "Менеджер ",
+          "id": "Sm9iOjY5ZTBiNTg3NjQyN2JjMDA3NTdlOWZjOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e0b4856427bc00757e9f2a",
+    "description": " Навыки активных продаж, ведения переговоров и заключение договоров. \nРабота с маркетплейсами (размещение товаров, обработка заказов) \nПоддержание и развитие клиентской базы, поиск новых покупателей. \nАнализ рынка и конкурентов\n Возможность работать с поставщиками из Европы и Китая.\n\nТребования: \nНавыки активных продаж и ведения переговоров\n Ответственность, коммуникабельность, желание зарабатывать и развиваться.\nГотовность к обучению.\nУсловия:\n Работа в компании, где ценят каждого сотрудника. \nГрафик работы: 5/2, с 8:00 до 17:00, обед с 12:00 - 13:00. \nСтабильная заработная плата + бонусы от продаж.\nДружный коллектив и комфортные условия работы.\nВозможность карьерного роста и профессионального обучения.",
+    "createdAt": "2026-04-16T10:10:15.132Z",
+    "stats": {
+      "views": 169,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер ",
+    "description": " Навыки активных продаж, ведения переговоров и заключение договоров. \nРабота с маркетплейсами (размещение товаров, обработка заказов) \nПоддержание и развитие клиентской базы, поиск новых покупателей. \nАнализ рынка и конкурентов\n Возможность работать с поставщиками из Европы и Китая.\n\nТребования: \nНавыки активных продаж и ведения переговоров\n Ответственность, коммуникабельность, желание зарабатывать и развиваться.\nГотовность к обучению.\nУсловия:\n Работа в компании, где ценят каждого сотрудника. \nГрафик работы: 5/2, с 8:00 до 17:00, обед с 12:00 - 13:00. \nСтабильная заработная плата + бонусы от продаж.\nДружный коллектив и комфортные условия работы.\nВозможность карьерного роста и профессионального обучения.",
+    "datePosted": "2026-04-16",
+    "validThrough": "2026-05-16T10:10:15+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"TEXNOCOM\"",
+      "sameAs": "https://rabota.kz/company/69e0b4856427bc00757e9f2a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20HR-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D0%B0/6a841dd2cd8c1e0051442a8c",
+  "fetched_at": "2026-11-21T11:48:38+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODQxZGQyY2Q4YzFlMDA1MTQ0MmE4Yw==",
+    "cabinetId": "69fb18d1a3443700210cf0f7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-28T08:05:43.427Z",
+    "position": "Помощник HR-менеджера",
+    "status": "approved",
+    "salary": {
+      "from": 800,
+      "to": 1100,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "69fb1d24bd155100bd78963d",
+      "displayedName": "АЛСИ ",
+      "name": "АЛСИ Торговая Сеть",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-02T12:27:55.756Z",
+      "cabinetId": "69fb18d1a3443700210cf0f7",
+      "id": "Q29tcGFueTo2OWZiMWQyNGJkMTU1MTAwYmQ3ODk2M2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ведение социальных сетей",
+      "Грамотная коммуникация с аудиторией",
+      "Анализ активности и продвижение страниц"
+    ],
+    "_id": "6a841dd2cd8c1e0051442a8c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5r6m1\",\"text\":\"Зарплата: 800–1000 $\\nГрафик: 5/2\\nОпыт работы: не требуется \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"},{\"offset\":21,\"length\":7,\"style\":\"BOLD\"},{\"offset\":33,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eav7a\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2org6\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vflr\",\"text\":\"Что нужно делать:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8741p\",\"text\":\"Помогать HR-менеджеру в подборе сотрудников;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87bl0\",\"text\":\"Работать с откликами на вакансии;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fs2jm\",\"text\":\"Проводить первичное общение с кандидатами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6o203\",\"text\":\"Приглашать подходящих кандидатов на собеседование;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"835u9\",\"text\":\"Размещать и обновлять вакансии;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ub3t\",\"text\":\"Вести базу кандидатов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9cdpn\",\"text\":\"Выполнять организационные задачи HR-отдела.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7418g\",\"text\":\"Что мы ожидаем:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6eubb\",\"text\":\"Грамотную речь и хорошие коммуникативные навыки;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5m34\",\"text\":\"Ответственность и внимательность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cp3fj\",\"text\":\"Желание обучаться и развиваться;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ida6\",\"text\":\"Умение работать с компьютером;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"n6u4\",\"text\":\"Активность и доброжелательность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ahrh\",\"text\":\"Опыт в HR или рекрутинге не требуется — всему необходимому обучим.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":66,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ci2h\",\"text\":\"Мы предлагаем:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6uih7\",\"text\":\"💰 Доход 800–1000 $;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":8,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"39qhb\",\"text\":\"📅 График 5/2;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":9,\"length\":3,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bid7h\",\"text\":\"🎓 Обучение с нуля;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mbdg\",\"text\":\"🤝 Поддержку опытного HR-менеджера;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eq581\",\"text\":\"📈 Возможность карьерного роста;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftogk\",\"text\":\"🏢 Стабильную работу в команде;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5duj9\",\"text\":\"🚀 Возможность получить востребованные навыки в сфере HR.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3n65k\",\"text\":\"Рассматриваем кандидатов без опыта. Главное — желание работать, развиваться и общаться с людьми.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9a53e\",\"text\":\"📩 Откликайтесь на вакансию — свяжемся с вами и расскажем подробнее об условиях!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":77,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODQxZGQyY2Q4YzFlMDA1MTQ0MmE4Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a841dd2cd8c1e0051442a8c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a841dd2cd8c1e0051442a8c",
+          "position": "Помощник HR-менеджера",
+          "id": "Sm9iOjZhODQxZGQyY2Q4YzFlMDA1MTQ0MmE4Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69fb1d24bd155100bd78963d",
+    "description": "Зарплата: 800–1000 $\nГрафик: 5/2\nОпыт работы: не требуется \n\n \nЧто нужно делать:\nПомогать HR-менеджеру в подборе сотрудников;\nРаботать с откликами на вакансии;\nПроводить первичное общение с кандидатами;\nПриглашать подходящих кандидатов на собеседование;\nРазмещать и обновлять вакансии;\nВести базу кандидатов;\nВыполнять организационные задачи HR-отдела.\nЧто мы ожидаем:\nГрамотную речь и хорошие коммуникативные навыки;\nОтветственность и внимательность;\nЖелание обучаться и развиваться;\nУмение работать с компьютером;\nАктивность и доброжелательность.\nОпыт в HR или рекрутинге не требуется — всему необходимому обучим.\nМы предлагаем:\n💰 Доход 800–1000 $;\n📅 График 5/2;\n🎓 Обучение с нуля;\n🤝 Поддержку опытного HR-менеджера;\n📈 Возможность карьерного роста;\n🏢 Стабильную работу в команде;\n🚀 Возможность получить востребованные навыки в сфере HR.\nРассматриваем кандидатов без опыта. Главное — желание работать, развиваться и общаться с людьми.\n📩 Откликайтесь на вакансию — свяжемся с вами и расскажем подробнее об условиях!",
+    "createdAt": "2026-08-18T08:54:42.539Z",
+    "stats": {
+      "views": 311,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник HR-менеджера",
+    "description": "Зарплата: 800–1000 $\nГрафик: 5/2\nОпыт работы: не требуется \n\n \nЧто нужно делать:\nПомогать HR-менеджеру в подборе сотрудников;\nРаботать с откликами на вакансии;\nПроводить первичное общение с кандидатами;\nПриглашать подходящих кандидатов на собеседование;\nРазмещать и обновлять вакансии;\nВести базу кандидатов;\nВыполнять организационные задачи HR-отдела.\nЧто мы ожидаем:\nГрамотную речь и хорошие коммуникативные навыки;\nОтветственность и внимательность;\nЖелание обучаться и развиваться;\nУмение работать с компьютером;\nАктивность и доброжелательность.\nОпыт в HR или рекрутинге не требуется — всему необходимому обучим.\nМы предлагаем:\n💰 Доход 800–1000 $;\n📅 График 5/2;\n🎓 Обучение с нуля;\n🤝 Поддержку опытного HR-менеджера;\n📈 Возможность карьерного роста;\n🏢 Стабильную работу в команде;\n🚀 Возможность получить востребованные навыки в сфере HR.\nРассматриваем кандидатов без опыта. Главное — желание работать, развиваться и общаться с людьми.\n📩 Откликайтесь на вакансию — свяжемся с вами и расскажем подробнее об условиях!",
+    "datePosted": "2026-08-18",
+    "validThrough": "2026-09-18T08:54:42+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛСИ ",
+      "sameAs": "https://rabota.kz/company/69fb1d24bd155100bd78963d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1100
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

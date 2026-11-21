@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B3%D0%B0%D0%B7%D0%BE%D1%81%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/6a7ae09450b0d200d5adf910",
+  "fetched_at": "2026-11-21T11:51:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhN2FlMDk0NTBiMGQyMDBkNWFkZjkxMA==",
+    "cabinetId": "6a7adf8d04125800e12874ed",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-11T08:43:51.681Z",
+    "position": "Электрогазосварщик",
+    "status": "approved",
+    "salary": {
+      "from": 450000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7ae01516183801353bc04d",
+      "displayedName": "ТОО \"САЭМ-Сервис-А\"",
+      "name": "САЭМ-Сервис-А",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-11T10:04:33.569Z",
+      "cabinetId": "6a7adf8d04125800e12874ed",
+      "id": "Q29tcGFueTo2YTdhZTAxNTE2MTgzODAxMzUzYmMwNGQ=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [],
+    "_id": "6a7ae09450b0d200d5adf910",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9o90j\",\"text\":\"Официальное трудоустройство \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9umgc\",\"text\":\"Весь соц. пакет включен\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"djqbs\",\"text\":\"Выходные и переработка оплачивается отдельно, есть возможность заработать \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2FlMDk0NTBiMGQyMDBkNWFkZjkxMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7ae09450b0d200d5adf910",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7ae09450b0d200d5adf910",
+          "position": "Электрогазосварщик",
+          "id": "Sm9iOjZhN2FlMDk0NTBiMGQyMDBkNWFkZjkxMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7ae01516183801353bc04d",
+    "description": "Официальное трудоустройство \nВесь соц. пакет включен\nВыходные и переработка оплачивается отдельно, есть возможность заработать ",
+    "createdAt": "2026-08-11T08:43:00.726Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электрогазосварщик",
+    "description": "Официальное трудоустройство \nВесь соц. пакет включен\nВыходные и переработка оплачивается отдельно, есть возможность заработать ",
+    "datePosted": "2026-08-11",
+    "validThrough": "2026-09-11T08:43:00+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"САЭМ-Сервис-А\"",
+      "sameAs": "https://rabota.kz/company/6a7ae01516183801353bc04d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

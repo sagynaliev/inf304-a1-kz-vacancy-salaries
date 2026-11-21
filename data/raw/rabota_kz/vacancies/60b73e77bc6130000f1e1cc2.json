@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/60b73e77bc6130000f1e1cc2",
+  "fetched_at": "2026-11-21T11:49:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjYwYjczZTc3YmM2MTMwMDAwZjFlMWNjMg==",
+    "cabinetId": "59675b13a33fad0001728817",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-21T07:54:11.878Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 240000,
+      "to": 260000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "59675bff193b7d0001192410",
+      "displayedName": "ТОО \"МТС-SERVICE GROUP\"",
+      "name": "MTC-Service Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-04-22T12:20:18.177Z",
+      "cabinetId": "59675b13a33fad0001728817",
+      "id": "Q29tcGFueTo1OTY3NWJmZjE5M2I3ZDAwMDExOTI0MTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "60b73e77bc6130000f1e1cc2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2n8ca\",\"text\":\"Требуется грузчик на погрузку и разгрузку стройматериалов в упаковках.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":70,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c35ku\",\"text\":\"Адрес: Район Алматы-1 (напротив ярмарки «Турксиб»).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5nbv3\",\"text\":\"График: Пн– Пт с 9:00 до 18:00 (суббота и воскресенье — выходные).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fi95u\",\"text\":\"Условия: Официальное оформление по ТК РК. Выплата зарплаты наличными, без задержек. Переработки оплачиваются дополнительно. Оборудованная бытовка (душ, чайник, микроволновка).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b300m\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0t0a\",\"text\":\"Возраст от 18 до 45 лет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72mne\",\"text\":\"Полный пакет документов для трудоустройства (для мужчин военный билет или приписное — обязательно).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1b9vn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjYwYjczZTc3YmM2MTMwMDAwZjFlMWNjMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "60b73e77bc6130000f1e1cc2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "60b73e77bc6130000f1e1cc2",
+          "position": "Грузчик",
+          "id": "Sm9iOjYwYjczZTc3YmM2MTMwMDAwZjFlMWNjMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "59675bff193b7d0001192410",
+    "description": "Требуется грузчик на погрузку и разгрузку стройматериалов в упаковках.\nАдрес: Район Алматы-1 (напротив ярмарки «Турксиб»).\nГрафик: Пн– Пт с 9:00 до 18:00 (суббота и воскресенье — выходные).\nУсловия: Официальное оформление по ТК РК. Выплата зарплаты наличными, без задержек. Переработки оплачиваются дополнительно. Оборудованная бытовка (душ, чайник, микроволновка).\nТребования:\nВозраст от 18 до 45 лет;\nПолный пакет документов для трудоустройства (для мужчин военный билет или приписное — обязательно).\n",
+    "createdAt": "2021-06-02T08:16:55.715Z",
+    "stats": {
+      "views": 209,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": "Требуется грузчик на погрузку и разгрузку стройматериалов в упаковках.\nАдрес: Район Алматы-1 (напротив ярмарки «Турксиб»).\nГрафик: Пн– Пт с 9:00 до 18:00 (суббота и воскресенье — выходные).\nУсловия: Официальное оформление по ТК РК. Выплата зарплаты наличными, без задержек. Переработки оплачиваются дополнительно. Оборудованная бытовка (душ, чайник, микроволновка).\nТребования:\nВозраст от 18 до 45 лет;\nПолный пакет документов для трудоустройства (для мужчин военный билет или приписное — обязательно).\n",
+    "datePosted": "2021-06-02",
+    "validThrough": "2021-07-02T08:16:55+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"МТС-SERVICE GROUP\"",
+      "sameAs": "https://rabota.kz/company/59675bff193b7d0001192410"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 260000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

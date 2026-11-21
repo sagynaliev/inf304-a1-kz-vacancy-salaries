@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6351177860bf67062d405a46",
+  "fetched_at": "2026-11-21T12:00:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjYzNTExNzc4NjBiZjY3MDYyZDQwNWE0Ng==",
+    "cabinetId": "6242ce9a4aad6f000f88e9b7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-14T13:33:57.144Z",
+    "position": "Упаковщик",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 215000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6242cf59c47514000f219ec3",
+      "displayedName": "ТОО \"КАПИТАЛПРОФСНАБ\"",
+      "name": "КАПИТАЛПРОФСНАБ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2022-03-30T10:11:37.484Z",
+      "cabinetId": "6242ce9a4aad6f000f88e9b7",
+      "id": "Q29tcGFueTo2MjQyY2Y1OWM0NzUxNDAwMGYyMTllYzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Фасовка товара ",
+      "Маркировка и упаковка товара",
+      "Отбраковка готовой продукции"
+    ],
+    "_id": "6351177860bf67062d405a46",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f7fof\",\"text\":\"Срочно требуется УПАКОВЩИЦЫ-ФАСОВЩИЦЫ (салфетки, туалетная бумага, бумажные полотенца)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2673u\",\"text\":\"Зарплата: 180 000 - 215 000 тенге в месяц + компенсация дорожных расходов 600 тенге в день\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqha6\",\"text\":\"График работы: 5/2, 8.00-17.00 (суббота по необходимости, оплачивается дополнительно)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9juvt\",\"text\":\" ПРЕДУСМОТРЕНО ОБУЧЕНИЕ! \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bqqr\",\"text\":\"официальное трудоустройство с полным социальным пакетом (отпуск, больничный, медстраховка)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5e3tc\",\"text\":\"скидки на продукцию компании \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9q668\",\"text\":\"Местоположение: ориентировочно Рыскулова-Казыбаева\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dr4c9\",\"text\":\"Автобусы № 58 (возле офиса), 38, 77, 208 (с пр. Рыскулова)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ccr7\",\"text\":\"Автобусы № 17, 18, 30, 34, 56, 72, 123, 129 (с пр. Сейфуллина).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7sk4r\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9irv0\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9234k\",\"text\":\"фасовка товара в соответствующую тару, в соответствующем количестве (в полиэтиленовый рукав/ пакеты / кейсы / коробки);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6uqfn\",\"text\":\"маркировка и упаковка товара;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6lh2b\",\"text\":\"отбраковка готовой продукции с нарушениями изготовления.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2o6f\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"abs4l\",\"text\":\" Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ognv\",\"text\":\"ЖЕНЩИНА 18-45 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5oc4q\",\"text\":\"готовность к физическому труду\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"38s9t\",\"text\":\"ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1286\",\"text\":\"внимательность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k97i\",\"text\":\"бесконфликтность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"174kj\",\"text\":\"добросовестное отношение к работе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bq7ip\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d6ek\",\"text\":\"По всем вопросам писать на WhatsApp:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ma1b\",\"text\":\"+7 771 790 20 43\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgrnq\",\"text\":\"+7 707 81 000 65\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4st9b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9u4q0\",\"text\":\"Будем благодарны за рекомендации знакомым, которые также рассматривают вакансии.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjYzNTExNzc4NjBiZjY3MDYyZDQwNWE0Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6351177860bf67062d405a46",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6351177860bf67062d405a46",
+          "position": "Упаковщик",
+          "id": "Sm9iOjYzNTExNzc4NjBiZjY3MDYyZDQwNWE0Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6242cf59c47514000f219ec3",
+    "description": "Срочно требуется УПАКОВЩИЦЫ-ФАСОВЩИЦЫ (салфетки, туалетная бумага, бумажные полотенца)\nЗарплата: 180 000 - 215 000 тенге в месяц + компенсация дорожных расходов 600 тенге в день\nГрафик работы: 5/2, 8.00-17.00 (суббота по необходимости, оплачивается дополнительно)\n ПРЕДУСМОТРЕНО ОБУЧЕНИЕ! \nофициальное трудоустройство с полным социальным пакетом (отпуск, больничный, медстраховка)\nскидки на продукцию компании \nМестоположение: ориентировочно Рыскулова-Казыбаева\nАвтобусы № 58 (возле офиса), 38, 77, 208 (с пр. Рыскулова)\nАвтобусы № 17, 18, 30, 34, 56, 72, 123, 129 (с пр. Сейфуллина).\n\nОбязанности:\nфасовка товара в соответствующую тару, в соответствующем количестве (в полиэтиленовый рукав/ пакеты / кейсы / коробки);\nмаркировка и упаковка товара;\nотбраковка готовой продукции с нарушениями изготовления.\n\n Требования:\nЖЕНЩИНА 18-45 лет\nготовность к физическому труду\nответственность\nвнимательность\nбесконфликтность\nдобросовестное отношение к работе\n\nПо всем вопросам писать на WhatsApp:\n+7 771 790 20 43\n+7 707 81 000 65\n\nБудем благодарны за рекомендации знакомым, которые также рассматривают вакансии.",
+    "createdAt": "2022-10-20T09:40:08.796Z",
+    "stats": {
+      "views": 312,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Упаковщик",
+    "description": "Срочно требуется УПАКОВЩИЦЫ-ФАСОВЩИЦЫ (салфетки, туалетная бумага, бумажные полотенца)\nЗарплата: 180 000 - 215 000 тенге в месяц + компенсация дорожных расходов 600 тенге в день\nГрафик работы: 5/2, 8.00-17.00 (суббота по необходимости, оплачивается дополнительно)\n ПРЕДУСМОТРЕНО ОБУЧЕНИЕ! \nофициальное трудоустройство с полным социальным пакетом (отпуск, больничный, медстраховка)\nскидки на продукцию компании \nМестоположение: ориентировочно Рыскулова-Казыбаева\nАвтобусы № 58 (возле офиса), 38, 77, 208 (с пр. Рыскулова)\nАвтобусы № 17, 18, 30, 34, 56, 72, 123, 129 (с пр. Сейфуллина).\n\nОбязанности:\nфасовка товара в соответствующую тару, в соответствующем количестве (в полиэтиленовый рукав/ пакеты / кейсы / коробки);\nмаркировка и упаковка товара;\nотбраковка готовой продукции с нарушениями изготовления.\n\n Требования:\nЖЕНЩИНА 18-45 лет\nготовность к физическому труду\nответственность\nвнимательность\nбесконфликтность\nдобросовестное отношение к работе\n\nПо всем вопросам писать на WhatsApp:\n+7 771 790 20 43\n+7 707 81 000 65\n\nБудем благодарны за рекомендации знакомым, которые также рассматривают вакансии.",
+    "datePosted": "2022-10-20",
+    "validThrough": "2022-11-20T09:40:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"КАПИТАЛПРОФСНАБ\"",
+      "sameAs": "https://rabota.kz/company/6242cf59c47514000f219ec3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 215000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

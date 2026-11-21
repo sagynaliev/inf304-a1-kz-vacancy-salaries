@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0/69dd0606c1ff8a005d7a54ea",
+  "fetched_at": "2026-11-21T12:04:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZGQwNjA2YzFmZjhhMDA1ZDdhNTRlYQ==",
+    "cabinetId": "69dd04a3d1d4b0001116febb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-13T15:04:38.636Z",
+    "position": "Оператор телефонного центра",
+    "status": "approved",
+    "salary": {
+      "from": 155000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69dd054191311f00110f80df",
+      "displayedName": "Стоматологический клиника",
+      "name": "Стоматология из Германии",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69dd04a3d1d4b0001116febb",
+      "id": "Q29tcGFueTo2OWRkMDU0MTkxMzExZjAwMTEwZjgwZGY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Знание немецкого языка от B1",
+      "Дружелюбность",
+      "Стремление"
+    ],
+    "_id": "69dd0606c1ff8a005d7a54ea",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"93l90\",\"text\":\"В стоматологическую клинику, работающую в Германии, требуется 1–2 удаленных сотрудника для приема входящих звонков от пациентов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":62,\"length\":24,\"style\":\"BOLD\"},{\"offset\":98,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2e86\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1h4iv\",\"text\":\"ВАЖНО! Если вы не знаете немецкого языка - не откликайтесь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fmkc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d27ni\",\"text\":\"Работа подходит для внимательных, спокойных и вежливых людей, которые умеют общаться с пациентами, быстро обучаются и готовы работать по внутренним правилам клиники.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bgg0\",\"text\":\"График работы\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4mir\",\"text\":\"Работа организована по сменам, по полдня:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":31,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1c9d6\",\"text\":\"утренняя смена: 07:30–13:30\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"71g88\",\"text\":\"дневная/вечерняя смена: 13:30–19:30\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cid1i\",\"text\":\"График: с понедельника по субботу, 6 дней в неделю.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":51,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"93cde\",\"text\":\"Обязанности\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccfij\",\"text\":\"прием входящих звонков в клинику;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":6,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"babq6\",\"text\":\"вежливое общение с пациентами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jqh0\",\"text\":\"запись пациентов на прием;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9nhu4\",\"text\":\"перенос и изменение записей;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aonc2\",\"text\":\"подтверждение визитов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2mh5e\",\"text\":\"ответы на организационные вопросы на основе существующей базы и внутренних инструкций;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6p1su\",\"text\":\"работа во внутренней системе клиники;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c64jd\",\"text\":\"если нужной информации в базе нет или вопрос нестандартный — передача обращения другому сотруднику или уточнение информации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3krrj\",\"text\":\"Требования\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjoli\",\"text\":\"грамотная речь и доброжелательная манера общения;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dr367\",\"text\":\"умение спокойно и вежливо разговаривать с пациентами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"av9o3\",\"text\":\"быстрая обучаемость;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3hvup\",\"text\":\"внимательность, ответственность, организованность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3tfft\",\"text\":\"уверенное владение компьютером;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44bd0\",\"text\":\"знание немецкого языка от уровня B1, желательно B2;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":50,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"616jl\",\"text\":\"готовность к тому, что часть собеседования пройдет на немецком языке;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":23,\"length\":45,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"48t84\",\"text\":\"готовность работать с русскоязычными и немецкоязычными звонками.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8snl\",\"text\":\"Языки в работе\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"70ve2\",\"text\":\"Звонки распределяются примерно так:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2921g\",\"text\":\"50% на русском языке\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1avrr\",\"text\":\"50% на немецком языке\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3n3q5\",\"text\":\"Что необходимо для работы\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ec39j\",\"text\":\"стабильный интернет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dvrj\",\"text\":\"компьютер или ноутбук;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8komv\",\"text\":\"гарнитура;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1agto\",\"text\":\"тихое рабочее место без постороннего шума.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ippr\",\"text\":\"Условия\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"atda\",\"text\":\"полностью удаленная работа;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dutgr\",\"text\":\"работа с входящими звонками, без холодных продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":29,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m6c5\",\"text\":\"частичная занятость;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8j8n8\",\"text\":\"работа в стоматологической клинике, работающей в Германии;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62udv\",\"text\":\"обучение внутренней системе и правилам работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ti3j\",\"text\":\"Важно\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6ijv\",\"text\":\"Нам нужен сотрудник, который:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvits\",\"text\":\"действительно владеет немецким языком на уровне не ниже B1;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fklv\",\"text\":\"умеет вежливо и спокойно общаться с пациентами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2maf3\",\"text\":\"готов быстро освоить внутреннюю систему;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81trd\",\"text\":\"умеет работать по инструкции и корректно передавать нестандартные вопросы дальше.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2e3j6\",\"text\":\"Проверка немецкого языка на собеседовании обязательна.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":54,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGQwNjA2YzFmZjhhMDA1ZDdhNTRlYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69dd0606c1ff8a005d7a54ea",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69dd0606c1ff8a005d7a54ea",
+          "position": "Оператор телефонного центра",
+          "id": "Sm9iOjY5ZGQwNjA2YzFmZjhhMDA1ZDdhNTRlYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69dd054191311f00110f80df",
+    "description": "В стоматологическую клинику, работающую в Германии, требуется 1–2 удаленных сотрудника для приема входящих звонков от пациентов.\n\nВАЖНО! Если вы не знаете немецкого языка - не откликайтесь.\n\nРабота подходит для внимательных, спокойных и вежливых людей, которые умеют общаться с пациентами, быстро обучаются и готовы работать по внутренним правилам клиники.\nГрафик работы\nРабота организована по сменам, по полдня:\nутренняя смена: 07:30–13:30\nдневная/вечерняя смена: 13:30–19:30\nГрафик: с понедельника по субботу, 6 дней в неделю.\nОбязанности\nприем входящих звонков в клинику;\nвежливое общение с пациентами;\nзапись пациентов на прием;\nперенос и изменение записей;\nподтверждение визитов;\nответы на организационные вопросы на основе существующей базы и внутренних инструкций;\nработа во внутренней системе клиники;\nесли нужной информации в базе нет или вопрос нестандартный — передача обращения другому сотруднику или уточнение информации.\nТребования\nграмотная речь и доброжелательная манера общения;\nумение спокойно и вежливо разговаривать с пациентами;\nбыстрая обучаемость;\nвнимательность, ответственность, организованность;\nуверенное владение компьютером;\nзнание немецкого языка от уровня B1, желательно B2;\nготовность к тому, что часть собеседования пройдет на немецком языке;\nготовность работать с русскоязычными и немецкоязычными звонками.\nЯзыки в работе\nЗвонки распределяются примерно так:\n50% на русском языке\n50% на немецком языке\nЧто необходимо для работы\nстабильный интернет;\nкомпьютер или ноутбук;\nгарнитура;\nтихое рабочее место без постороннего шума.\nУсловия\nполностью удаленная работа;\nработа с входящими звонками, без холодных продаж;\nчастичная занятость;\nработа в стоматологической клинике, работающей в Германии;\nобучение внутренней системе и правилам работы.\nВажно\nНам нужен сотрудник, который:\nдействительно владеет немецким языком на уровне не ниже B1;\nумеет вежливо и спокойно общаться с пациентами;\nготов быстро освоить внутреннюю систему;\nумеет работать по инструкции и корректно передавать нестандартные вопросы дальше.\nПроверка немецкого языка на собеседовании обязательна.",
+    "createdAt": "2026-04-13T15:04:38.614Z",
+    "stats": {
+      "views": 122,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор телефонного центра",
+    "description": "В стоматологическую клинику, работающую в Германии, требуется 1–2 удаленных сотрудника для приема входящих звонков от пациентов.\n\nВАЖНО! Если вы не знаете немецкого языка - не откликайтесь.\n\nРабота подходит для внимательных, спокойных и вежливых людей, которые умеют общаться с пациентами, быстро обучаются и готовы работать по внутренним правилам клиники.\nГрафик работы\nРабота организована по сменам, по полдня:\nутренняя смена: 07:30–13:30\nдневная/вечерняя смена: 13:30–19:30\nГрафик: с понедельника по субботу, 6 дней в неделю.\nОбязанности\nприем входящих звонков в клинику;\nвежливое общение с пациентами;\nзапись пациентов на прием;\nперенос и изменение записей;\nподтверждение визитов;\nответы на организационные вопросы на основе существующей базы и внутренних инструкций;\nработа во внутренней системе клиники;\nесли нужной информации в базе нет или вопрос нестандартный — передача обращения другому сотруднику или уточнение информации.\nТребования\nграмотная речь и доброжелательная манера общения;\nумение спокойно и вежливо разговаривать с пациентами;\nбыстрая обучаемость;\nвнимательность, ответственность, организованность;\nуверенное владение компьютером;\nзнание немецкого языка от уровня B1, желательно B2;\nготовность к тому, что часть собеседования пройдет на немецком языке;\nготовность работать с русскоязычными и немецкоязычными звонками.\nЯзыки в работе\nЗвонки распределяются примерно так:\n50% на русском языке\n50% на немецком языке\nЧто необходимо для работы\nстабильный интернет;\nкомпьютер или ноутбук;\nгарнитура;\nтихое рабочее место без постороннего шума.\nУсловия\nполностью удаленная работа;\nработа с входящими звонками, без холодных продаж;\nчастичная занятость;\nработа в стоматологической клинике, работающей в Германии;\nобучение внутренней системе и правилам работы.\nВажно\nНам нужен сотрудник, который:\nдействительно владеет немецким языком на уровне не ниже B1;\nумеет вежливо и спокойно общаться с пациентами;\nготов быстро освоить внутреннюю систему;\nумеет работать по инструкции и корректно передавать нестандартные вопросы дальше.\nПроверка немецкого языка на собеседовании обязательна.",
+    "datePosted": "2026-04-13",
+    "validThrough": "2026-05-13T15:04:38+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Стоматологический клиника",
+      "sameAs": "https://rabota.kz/company/69dd054191311f00110f80df"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 155000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

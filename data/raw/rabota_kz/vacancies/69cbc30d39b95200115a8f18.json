@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20B2B/69cbc30d39b95200115a8f18",
+  "fetched_at": "2026-11-21T12:04:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5Y2JjMzBkMzliOTUyMDAxMTVhOGYxOA==",
+    "cabinetId": "69c64b2bcefa070099670ff2",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-31T12:50:21.704Z",
+    "position": "Менеджер по продажам B2B",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 1300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69cbc13d01842b0011cf1637",
+      "displayedName": "«Ивентишес»",
+      "name": "Общество с ограниченной ответственностью «Ивентишес»",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69c64b2bcefa070099670ff2",
+      "id": "Q29tcGFueTo2OWNiYzEzZDAxODQyYjAwMTFjZjE2Mzc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт работы с сложным проектным IT-продуктом",
+      "Проведение встреч с ЛПР (очно и онлайн)",
+      "Знание принципов работы с СРМ"
+    ],
+    "_id": "69cbc30d39b95200115a8f18",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5pbe4\",\"text\":\"ОБЯЗАННОСТИ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ps54\",\"text\":\"Развивайте новый рынок: расширяйте портфель клиентов и усиливайте присутствие продукта в сегменте корпоративных мероприятий\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6e14\",\"text\":\"Встречайтесь с ключевыми ЛПР: 1-2 встречи ежедневно (онлайн или офлайн в Алматы)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5euim\",\"text\":\"Выступайте экспертом и демонстрируйте клиентам, как внедрение продукта Event Rocks повышает ценность и эффективность их мероприятий\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2cdud\",\"text\":\"Формируйте устойчивую клиентскую базу и заложите фундамент для дальнейшего расширения направления\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsdju\",\"text\":\"ТРЕБОВАНИЯ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3lg1\",\"text\":\"Опыт продаж в сегменте b2b с проектным продуктом. Желательно в таких сферах, как: Event, EdTech, IT, HRTech, страховой бизнес\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6nj4\",\"text\":\"Готовность к проведению встреч с ключевыми ЛПР (очно и онлайн) и участию в мероприятиях, где используется или презентуется продукт компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epcho\",\"text\":\"Знание принципов работы в CRM-системе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ofkj\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bd35h\",\"text\":\"КОМПАНИЯ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rvt8\",\"text\":\"Eventicious — IT компания\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3uf59\",\"text\":\"10 лет на рынке EventTech решений\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b877p\",\"text\":\"35 стран мира, 2500+ проектов, 1 млн. 500 тыс. + пользователей — масштаб компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":15,\"length\":5,\"style\":\"BOLD\"},{\"offset\":31,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ea5s9\",\"text\":\"Отсутствие конкурентов схожего масштаба на рынке Казахстана — уникальный продукт\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2f0cn\",\"text\":\"ПРОДУКТ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4s2n1\",\"text\":\"Event Rocks – софт для корпоративных, публичных, государственных мероприятий (конференции, фестивали, форумы)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"},{\"offset\":6,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hie4\",\"text\":\"Более 30 модулей для разных задач – расписание, обмен контактами, вопросы спикерам, аналитика и т. д.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2h2au\",\"text\":\"ВАЖНО: свадьбы, дни рождения, концерты – это НЕ наша тема\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8c8a\",\"text\":\"ДОХОД:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6reid\",\"text\":\"472 441 ₸ – гарантированный оклад, на руки, ежемесячно. Не зависит от продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mseo\",\"text\":\"203 740 ₸ – KPI за количество и качество операций, ежемесячно. Не зависит от продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ad1r2\",\"text\":\"Премия зависит от продаж – 2,5-7% от чека за нового клиента. Премия не ограничена\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ab2i\",\"text\":\"59 055 ₸ – бонус за проактивность в течение месяца. Назначается руководителем\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqkvq\",\"text\":\"Совокупный доход среднего менеджера от 1 308 000 ₸ ежемесячно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"esb6v\",\"text\":\"Рекорд дохода одного из Менеджеров – 3 545 669 ₸\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"},{\"offset\":37,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"62enu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jc6i\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"v8fi\",\"text\":\"УСЛОВИЯ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"30vlr\",\"text\":\"Удаленный формат работы, кроме занятости на очных встречах и мероприятиях. Офис посещать не нужно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"agfhb\",\"text\":\"График: 5/2 Пн-Пт\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3cbnh\",\"text\":\"Время работы: 09:00 - 18:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rfv8\",\"text\":\"Оплата отпускных – 28 календарных дней в году\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1i0e\",\"text\":\"Оплата больничных\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8c5i4\",\"text\":\"Официальное оформление\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4i0mg\",\"text\":\"ПРЕИМУЩЕСТВА:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"11elq\",\"text\":\"Гарантированный доход не зависит от продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ar0bg\",\"text\":\"Продукт, заслуживший доверие – масса примеров позитивного клиентского опыта\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a59pp\",\"text\":\"Разнообразная деятельность – встречи, участие в мероприятиях, работа на дому\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"82j9e\",\"text\":\"Карьерный рост до руководителя направления\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gf3n\",\"text\":\"Работа в сильной команде с чёткими процессами и поддержкой руководителя\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9mng\",\"text\":\"Сбалансированный список обязанностей – времени хватает на все\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fggav\",\"text\":\"При результатах готовы усилить направление и формировать команду под вас\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2m7l1\",\"text\":\"КОНКУРС:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gtt7\",\"text\":\"1-й этап: интервью с рекрутером. Дистанционно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ek1eb\",\"text\":\"2-й этап: собеседование с руководителем. Дистанционно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Y2JjMzBkMzliOTUyMDAxMTVhOGYxOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69cbc30d39b95200115a8f18",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69cbc30d39b95200115a8f18",
+          "position": "Менеджер по продажам B2B",
+          "id": "Sm9iOjY5Y2JjMzBkMzliOTUyMDAxMTVhOGYxOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69cbc13d01842b0011cf1637",
+    "description": "ОБЯЗАННОСТИ:\nРазвивайте новый рынок: расширяйте портфель клиентов и усиливайте присутствие продукта в сегменте корпоративных мероприятий\nВстречайтесь с ключевыми ЛПР: 1-2 встречи ежедневно (онлайн или офлайн в Алматы)\nВыступайте экспертом и демонстрируйте клиентам, как внедрение продукта Event Rocks повышает ценность и эффективность их мероприятий\nФормируйте устойчивую клиентскую базу и заложите фундамент для дальнейшего расширения направления\nТРЕБОВАНИЯ:\nОпыт продаж в сегменте b2b с проектным продуктом. Желательно в таких сферах, как: Event, EdTech, IT, HRTech, страховой бизнес\nГотовность к проведению встреч с ключевыми ЛПР (очно и онлайн) и участию в мероприятиях, где используется или презентуется продукт компании\nЗнание принципов работы в CRM-системе\n \nКОМПАНИЯ:\nEventicious — IT компания\n10 лет на рынке EventTech решений\n35 стран мира, 2500+ проектов, 1 млн. 500 тыс. + пользователей — масштаб компании\nОтсутствие конкурентов схожего масштаба на рынке Казахстана — уникальный продукт\nПРОДУКТ:\nEvent Rocks – софт для корпоративных, публичных, государственных мероприятий (конференции, фестивали, форумы)\nБолее 30 модулей для разных задач – расписание, обмен контактами, вопросы спикерам, аналитика и т. д.\nВАЖНО: свадьбы, дни рождения, концерты – это НЕ наша тема\nДОХОД:\n472 441 ₸ – гарантированный оклад, на руки, ежемесячно. Не зависит от продаж\n203 740 ₸ – KPI за количество и качество операций, ежемесячно. Не зависит от продаж\nПремия зависит от продаж – 2,5-7% от чека за нового клиента. Премия не ограничена\n59 055 ₸ – бонус за проактивность в течение месяца. Назначается руководителем\nСовокупный доход среднего менеджера от 1 308 000 ₸ ежемесячно\nРекорд дохода одного из Менеджеров – 3 545 669 ₸\n\n \nУСЛОВИЯ:\nУдаленный формат работы, кроме занятости на очных встречах и мероприятиях. Офис посещать не нужно\nГрафик: 5/2 Пн-Пт\nВремя работы: 09:00 - 18:00\nОплата отпускных – 28 календарных дней в году\nОплата больничных\nОфициальное оформление\nПРЕИМУЩЕСТВА:\nГарантированный доход не зависит от продаж\nПродукт, заслуживший доверие – масса примеров позитивного клиентского опыта\nРазнообразная деятельность – встречи, участие в мероприятиях, работа на дому\nКарьерный рост до руководителя направления\nРабота в сильной команде с чёткими процессами и поддержкой руководителя\nСбалансированный список обязанностей – времени хватает на все\nПри результатах готовы усилить направление и формировать команду под вас\nКОНКУРС:\n1-й этап: интервью с рекрутером. Дистанционно\n2-й этап: собеседование с руководителем. Дистанционно",
+    "createdAt": "2026-03-31T12:50:21.685Z",
+    "stats": {
+      "views": 198,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам B2B",
+    "description": "ОБЯЗАННОСТИ:\nРазвивайте новый рынок: расширяйте портфель клиентов и усиливайте присутствие продукта в сегменте корпоративных мероприятий\nВстречайтесь с ключевыми ЛПР: 1-2 встречи ежедневно (онлайн или офлайн в Алматы)\nВыступайте экспертом и демонстрируйте клиентам, как внедрение продукта Event Rocks повышает ценность и эффективность их мероприятий\nФормируйте устойчивую клиентскую базу и заложите фундамент для дальнейшего расширения направления\nТРЕБОВАНИЯ:\nОпыт продаж в сегменте b2b с проектным продуктом. Желательно в таких сферах, как: Event, EdTech, IT, HRTech, страховой бизнес\nГотовность к проведению встреч с ключевыми ЛПР (очно и онлайн) и участию в мероприятиях, где используется или презентуется продукт компании\nЗнание принципов работы в CRM-системе\n \nКОМПАНИЯ:\nEventicious — IT компания\n10 лет на рынке EventTech решений\n35 стран мира, 2500+ проектов, 1 млн. 500 тыс. + пользователей — масштаб компании\nОтсутствие конкурентов схожего масштаба на рынке Казахстана — уникальный продукт\nПРОДУКТ:\nEvent Rocks – софт для корпоративных, публичных, государственных мероприятий (конференции, фестивали, форумы)\nБолее 30 модулей для разных задач – расписание, обмен контактами, вопросы спикерам, аналитика и т. д.\nВАЖНО: свадьбы, дни рождения, концерты – это НЕ наша тема\nДОХОД:\n472 441 ₸ – гарантированный оклад, на руки, ежемесячно. Не зависит от продаж\n203 740 ₸ – KPI за количество и качество операций, ежемесячно. Не зависит от продаж\nПремия зависит от продаж – 2,5-7% от чека за нового клиента. Премия не ограничена\n59 055 ₸ – бонус за проактивность в течение месяца. Назначается руководителем\nСовокупный доход среднего менеджера от 1 308 000 ₸ ежемесячно\nРекорд дохода одного из Менеджеров – 3 545 669 ₸\n\n \nУСЛОВИЯ:\nУдаленный формат работы, кроме занятости на очных встречах и мероприятиях. Офис посещать не нужно\nГрафик: 5/2 Пн-Пт\nВремя работы: 09:00 - 18:00\nОплата отпускных – 28 календарных дней в году\nОплата больничных\nОфициальное оформление\nПРЕИМУЩЕСТВА:\nГарантированный доход не зависит от продаж\nПродукт, заслуживший доверие – масса примеров позитивного клиентского опыта\nРазнообразная деятельность – встречи, участие в мероприятиях, работа на дому\nКарьерный рост до руководителя направления\nРабота в сильной команде с чёткими процессами и поддержкой руководителя\nСбалансированный список обязанностей – времени хватает на все\nПри результатах готовы усилить направление и формировать команду под вас\nКОНКУРС:\n1-й этап: интервью с рекрутером. Дистанционно\n2-й этап: собеседование с руководителем. Дистанционно",
+    "datePosted": "2026-03-31",
+    "validThrough": "2026-04-30T12:50:21+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "«Ивентишес»",
+      "sameAs": "https://rabota.kz/company/69cbc13d01842b0011cf1637"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

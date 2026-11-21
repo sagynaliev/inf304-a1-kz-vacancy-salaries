@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F/69b546231cfcca00f9aa69a4",
+  "fetched_at": "2026-11-21T12:06:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YjU0NjIzMWNmY2NhMDBmOWFhNjlhNA==",
+    "cabinetId": "69b542c4210ca70011bb404a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-14T11:28:31.098Z",
+    "position": "Ассистент руководителя",
+    "status": "approved",
+    "salary": {
+      "from": 50000,
+      "to": 150000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b544e3d8c54000217f2de0",
+      "displayedName": "Jazira Dala",
+      "name": "Тулебаева Г.Б.",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-03-16T12:54:44.464Z",
+      "cabinetId": "69b542c4210ca70011bb404a",
+      "id": "Q29tcGFueTo2OWI1NDRlM2Q4YzU0MDAwMjE3ZjJkZTA=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Аналитик",
+      "Знание мессенджеров и приложений",
+      "Гибкость"
+    ],
+    "_id": "69b546231cfcca00f9aa69a4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cnv08\",\"text\":\"Бизнес ассистент\\n\\nЖеке бизнес-ассистент іздеймін\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"},{\"offset\":18,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftb98\",\"text\":\"Музыкалық «Жазира Дала» курсының кәсіпкеріне сенімді, белсенді ассистент қажет.\\nЖұмыс қызықты, даму және тәжірибе алуға мүмкіндік бар.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":79,\"style\":\"BOLD\"},{\"offset\":80,\"length\":54,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7aqnl\",\"text\":\"Не істейсің:\\n• күнтізбе мен тапсырмаларды бақылау\\n• CRM жүйесін жүргізу\\n• клиенттермен байланыс жасау\\n• қарапайым бизнес тапсырмаларын орындау\\n• қызметкерлерді ұйымдастыру және бақылауға көмектесу\\n• есептер мен жұмыс процестерін реттеуге қатысу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"},{\"offset\":13,\"length\":36,\"style\":\"BOLD\"},{\"offset\":50,\"length\":21,\"style\":\"BOLD\"},{\"offset\":72,\"length\":29,\"style\":\"BOLD\"},{\"offset\":102,\"length\":40,\"style\":\"BOLD\"},{\"offset\":143,\"length\":53,\"style\":\"BOLD\"},{\"offset\":197,\"length\":47,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mut6\",\"text\":\"Біз не ұсынамыз:\\n• бастапқы жалақы: 50-80 000 тг + KPI + бонус\\n• кәсіби даму және бизнеске жақын жұмыс\\n• кәсіпкермен тікелей жұмыс істеу\\n• бизнес процестерді үйрену\\n• болашақта команда басқару мүмкіндігі\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"},{\"offset\":17,\"length\":45,\"style\":\"BOLD\"},{\"offset\":63,\"length\":39,\"style\":\"BOLD\"},{\"offset\":103,\"length\":33,\"style\":\"BOLD\"},{\"offset\":137,\"length\":27,\"style\":\"BOLD\"},{\"offset\":165,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhae8\",\"text\":\"Талаптар:\\n• жас: 18–25\\n• қазақ және орыс тілін білу\\n• жауапкершілік, тәртіп, жылдамдық\\n• ашықтық және аналитикалық ойлау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"},{\"offset\":10,\"length\":12,\"style\":\"BOLD\"},{\"offset\":23,\"length\":28,\"style\":\"BOLD\"},{\"offset\":52,\"length\":34,\"style\":\"BOLD\"},{\"offset\":87,\"length\":33,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2sbi2\",\"text\":\"Сұрақ:\\nБос уақытыңда немен айналысасың? Саған не қуаныш сыйлайды?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"},{\"offset\":7,\"length\":58,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6fus\",\"text\":\"Егер сен жылдам, жауапты және дамуға дайын болсаң — бізге жаз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":62,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cf65\",\"text\":\"WhatsApp-қа «Ассистент» деп жаз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YjU0NjIzMWNmY2NhMDBmOWFhNjlhNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69b546231cfcca00f9aa69a4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69b546231cfcca00f9aa69a4",
+          "position": "Ассистент руководителя",
+          "id": "Sm9iOjY5YjU0NjIzMWNmY2NhMDBmOWFhNjlhNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b544e3d8c54000217f2de0",
+    "description": "Бизнес ассистент\n\nЖеке бизнес-ассистент іздеймін\nМузыкалық «Жазира Дала» курсының кәсіпкеріне сенімді, белсенді ассистент қажет.\nЖұмыс қызықты, даму және тәжірибе алуға мүмкіндік бар.\nНе істейсің:\n• күнтізбе мен тапсырмаларды бақылау\n• CRM жүйесін жүргізу\n• клиенттермен байланыс жасау\n• қарапайым бизнес тапсырмаларын орындау\n• қызметкерлерді ұйымдастыру және бақылауға көмектесу\n• есептер мен жұмыс процестерін реттеуге қатысу\nБіз не ұсынамыз:\n• бастапқы жалақы: 50-80 000 тг + KPI + бонус\n• кәсіби даму және бизнеске жақын жұмыс\n• кәсіпкермен тікелей жұмыс істеу\n• бизнес процестерді үйрену\n• болашақта команда басқару мүмкіндігі\nТалаптар:\n• жас: 18–25\n• қазақ және орыс тілін білу\n• жауапкершілік, тәртіп, жылдамдық\n• ашықтық және аналитикалық ойлау\nСұрақ:\nБос уақытыңда немен айналысасың? Саған не қуаныш сыйлайды?\nЕгер сен жылдам, жауапты және дамуға дайын болсаң — бізге жаз.\nWhatsApp-қа «Ассистент» деп жаз.",
+    "createdAt": "2026-03-14T11:27:31.096Z",
+    "stats": {
+      "views": 62,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент руководителя",
+    "description": "Бизнес ассистент\n\nЖеке бизнес-ассистент іздеймін\nМузыкалық «Жазира Дала» курсының кәсіпкеріне сенімді, белсенді ассистент қажет.\nЖұмыс қызықты, даму және тәжірибе алуға мүмкіндік бар.\nНе істейсің:\n• күнтізбе мен тапсырмаларды бақылау\n• CRM жүйесін жүргізу\n• клиенттермен байланыс жасау\n• қарапайым бизнес тапсырмаларын орындау\n• қызметкерлерді ұйымдастыру және бақылауға көмектесу\n• есептер мен жұмыс процестерін реттеуге қатысу\nБіз не ұсынамыз:\n• бастапқы жалақы: 50-80 000 тг + KPI + бонус\n• кәсіби даму және бизнеске жақын жұмыс\n• кәсіпкермен тікелей жұмыс істеу\n• бизнес процестерді үйрену\n• болашақта команда басқару мүмкіндігі\nТалаптар:\n• жас: 18–25\n• қазақ және орыс тілін білу\n• жауапкершілік, тәртіп, жылдамдық\n• ашықтық және аналитикалық ойлау\nСұрақ:\nБос уақытыңда немен айналысасың? Саған не қуаныш сыйлайды?\nЕгер сен жылдам, жауапты және дамуға дайын болсаң — бізге жаз.\nWhatsApp-қа «Ассистент» деп жаз.",
+    "datePosted": "2026-03-14",
+    "validThrough": "2026-04-14T11:27:31+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Jazira Dala",
+      "sameAs": "https://rabota.kz/company/69b544e3d8c54000217f2de0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

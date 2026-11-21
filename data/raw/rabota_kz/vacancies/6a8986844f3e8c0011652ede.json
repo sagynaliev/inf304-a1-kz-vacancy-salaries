@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80/6a8986844f3e8c0011652ede",
+  "fetched_at": "2026-11-21T11:49:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODk4Njg0NGYzZThjMDAxMTY1MmVkZQ==",
+    "cabinetId": "6a8980a41476380045ec54bf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-22T11:22:44.840Z",
+    "position": "Водитель-экспедитор",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8984e5cb275d00ed9060aa",
+      "displayedName": "Stal PRO",
+      "name": "Сталь Про Прогресс",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-24T09:56:05.350Z",
+      "cabinetId": "6a8980a41476380045ec54bf",
+      "id": "Q29tcGFueTo2YTg5ODRlNWNiMjc1ZDAwZWQ5MDYwYWE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт вождения 10 лет",
+      "Опыт вождения праворульных машин",
+      "Опыт вождения МКПП"
+    ],
+    "_id": "6a8986844f3e8c0011652ede",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ba74o\",\"text\":\"В данный момент в наличии грузовик MAZDA TITAN ( аналог Газели) Выполнять работы по указанию Начальника производства связанные с доставкой готовой продукции, закупом и доставкой материалов. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODk4Njg0NGYzZThjMDAxMTY1MmVkZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8986844f3e8c0011652ede",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8986844f3e8c0011652ede",
+          "position": "Водитель-экспедитор",
+          "id": "Sm9iOjZhODk4Njg0NGYzZThjMDAxMTY1MmVkZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8984e5cb275d00ed9060aa",
+    "description": "В данный момент в наличии грузовик MAZDA TITAN ( аналог Газели) Выполнять работы по указанию Начальника производства связанные с доставкой готовой продукции, закупом и доставкой материалов. ",
+    "createdAt": "2026-08-22T11:22:44.839Z",
+    "stats": {
+      "views": 134,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-экспедитор",
+    "description": "В данный момент в наличии грузовик MAZDA TITAN ( аналог Газели) Выполнять работы по указанию Начальника производства связанные с доставкой готовой продукции, закупом и доставкой материалов. ",
+    "datePosted": "2026-08-22",
+    "validThrough": "2026-09-22T11:22:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Stal PRO",
+      "sameAs": "https://rabota.kz/company/6a8984e5cb275d00ed9060aa"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A1%D1%82%D0%B5%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%92%D0%B5%D0%B4%D1%83%D1%89%D0%B8%D0%B9%20%D1%8D%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%81%D1%82/6a6acaf37afaf3002d0f135c",
+  "fetched_at": "2026-11-21T11:52:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNmFjYWYzN2FmYWYzMDAyZDBmMTM1Yw==",
+    "cabinetId": "67f4e0393e5cb90011821160",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-30T03:59:34.057Z",
+    "position": "Ведущий экономист",
+    "status": "approved",
+    "salary": {
+      "from": 175500,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67f4e0c2039744002d3f3f07",
+      "displayedName": "ТОО \"СГХК\"",
+      "name": "Степногорский горно-химический комбинат",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-04-08T12:02:02.919Z",
+      "cabinetId": "67f4e0393e5cb90011821160",
+      "id": "Q29tcGFueTo2N2Y0ZTBjMjAzOTc0NDAwMmQzZjNmMDc=",
+      "location": {
+        "name": "Степногорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Степногорск"
+    },
+    "skills": [
+      "Организация и нормирование труда,   "
+    ],
+    "_id": "6a6acaf37afaf3002d0f135c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5agos\",\"text\":\"Организация примет на работу экономиста по инвестиционной деятельности, экономиста по планированию и анализу хозяйственной деятельности, экономиста по инвестиционной деятельности. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":32,\"length\":43,\"style\":\"BOLD\"},{\"offset\":76,\"length\":67,\"style\":\"BOLD\"},{\"offset\":145,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d40kf\",\"text\":\"Контакты для резюме:\\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"},{\"offset\":22,\"length\":1,\"style\":\"BOLD\"},{\"offset\":24,\"length\":15,\"style\":\"BOLD\"},{\"offset\":40,\"length\":1,\"style\":\"BOLD\"},{\"offset\":42,\"length\":17,\"style\":\"BOLD\"},{\"offset\":60,\"length\":1,\"style\":\"BOLD\"},{\"offset\":62,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[{\"offset\":24,\"length\":15,\"key\":0},{\"offset\":42,\"length\":17,\"key\":1},{\"offset\":62,\"length\":20,\"key\":2}],\"data\":{}},{\"key\":\"15osj\",\"text\":\"Телефон (WhasApp):\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a50rc\",\"text\":\"📞 +7 775 203 3957 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{\"0\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Serdyuk@sghk.kz\",\"url\":\"mailto:Serdyuk@sghk.kz\"}},\"1\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Nazarenko@sghk.kz\",\"url\":\"mailto:Nazarenko@sghk.kz\"}},\"2\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Shevchenko.V@sghk.kz\",\"url\":\"mailto:Shevchenko.V@sghk.kz\"}}}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNmFjYWYzN2FmYWYzMDAyZDBmMTM1Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a6acaf37afaf3002d0f135c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a6acaf37afaf3002d0f135c",
+          "position": "Ведущий экономист",
+          "id": "Sm9iOjZhNmFjYWYzN2FmYWYzMDAyZDBmMTM1Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67f4e0c2039744002d3f3f07",
+    "description": "Организация примет на работу экономиста по инвестиционной деятельности, экономиста по планированию и анализу хозяйственной деятельности, экономиста по инвестиционной деятельности. \nКонтакты для резюме:\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\nТелефон (WhasApp):\n📞 +7 775 203 3957 ",
+    "createdAt": "2026-07-30T03:54:27.474Z",
+    "stats": {
+      "views": 61,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ведущий экономист",
+    "description": "Организация примет на работу экономиста по инвестиционной деятельности, экономиста по планированию и анализу хозяйственной деятельности, экономиста по инвестиционной деятельности. \nКонтакты для резюме:\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\nТелефон (WhasApp):\n📞 +7 775 203 3957 ",
+    "datePosted": "2026-07-30",
+    "validThrough": "2026-08-30T03:54:27+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"СГХК\"",
+      "sameAs": "https://rabota.kz/company/67f4e0c2039744002d3f3f07"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Степногорск"
+      }
+    }
+  }
+}

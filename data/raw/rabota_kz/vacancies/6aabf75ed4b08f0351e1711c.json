@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20%D1%81%D0%BE%20%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%B0%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2/6aabf75ed4b08f0351e1711c",
+  "fetched_at": "2026-11-21T11:45:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYWJmNzVlZDRiMDhmMDM1MWUxNzExYw==",
+    "cabinetId": "6aabd72f619b3d0011d1b02e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-17T14:27:51.091Z",
+    "position": "Менеджер по продажам (со знанием китайского и английского языков)",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aabd815c42f510339bac695",
+      "displayedName": "Iberbanco Limited",
+      "name": "Iberbanco Limited",
+      "orgType": 27,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aabd72f619b3d0011d1b02e",
+      "id": "Q29tcGFueTo2YWFiZDgxNWM0MmY1MTAzMzliYWM2OTU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Communication"
+    ],
+    "_id": "6aabf75ed4b08f0351e1711c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"e56kp\",\"text\":\"О позиции\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"591gt\",\"text\":\"Мы ищем целеустремлённого, уверенного и организованного специалиста по развитию продаж (SDR) для расширяющейся команды продаж. Вы будете играть ключевую роль в наполнении воронки продаж — поиске, привлечении и квалификации лидов, с фокусом на направление, связанное с Китаем.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6n8rv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7aldu\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sjbf\",\"text\":\"Исследование потенциальных клиентов и определение целевых компаний в соответствии с профилем идеального клиента (ICP)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"con6l\",\"text\":\"Исходящие коммуникации через email и LinkedIn\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tkon\",\"text\":\"Уверенное совершение исходящих звонков для презентации услуг компании и формирования интереса\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ji17\",\"text\":\"Превращение холодных контактов в запланированные ознакомительные звонки и встречи\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"67n1p\",\"text\":\"Работа с входящими лидами и их сопровождение\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bt87j\",\"text\":\"Поддержание и управление отношениями с уже закрытыми сделками для обеспечения удовлетворённости клиентов и выявления возможностей роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bt4u\",\"text\":\"Точное ведение сделок, взаимодействий и активности по воронке продаж в CRM для поддержания актуальных данных\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"46hk2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7sl71\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"djkjl\",\"text\":\"Свободное владение китайским и английским языками (устно и письменно) обязательно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51ppm\",\"text\":\"Опыт работы от 2 лет в сфере развития продаж, телемаркетинга или на аналогичной должности с исходящими продажами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ol7a\",\"text\":\"Отличные устные и письменные коммуникативные навыки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ovv6\",\"text\":\"Готовность к работе с большим объёмом холодных звонков и писем\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYWJmNzVlZDRiMDhmMDM1MWUxNzExYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aabf75ed4b08f0351e1711c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aabf75ed4b08f0351e1711c",
+          "position": "Менеджер по продажам (со знанием китайского и английского языков)",
+          "id": "Sm9iOjZhYWJmNzVlZDRiMDhmMDM1MWUxNzExYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aabd815c42f510339bac695",
+    "description": "О позиции\nМы ищем целеустремлённого, уверенного и организованного специалиста по развитию продаж (SDR) для расширяющейся команды продаж. Вы будете играть ключевую роль в наполнении воронки продаж — поиске, привлечении и квалификации лидов, с фокусом на направление, связанное с Китаем.\n\nОбязанности\nИсследование потенциальных клиентов и определение целевых компаний в соответствии с профилем идеального клиента (ICP)\nИсходящие коммуникации через email и LinkedIn\nУверенное совершение исходящих звонков для презентации услуг компании и формирования интереса\nПревращение холодных контактов в запланированные ознакомительные звонки и встречи\nРабота с входящими лидами и их сопровождение\nПоддержание и управление отношениями с уже закрытыми сделками для обеспечения удовлетворённости клиентов и выявления возможностей роста\nТочное ведение сделок, взаимодействий и активности по воронке продаж в CRM для поддержания актуальных данных\n\nТребования\nСвободное владение китайским и английским языками (устно и письменно) обязательно\nОпыт работы от 2 лет в сфере развития продаж, телемаркетинга или на аналогичной должности с исходящими продажами\nОтличные устные и письменные коммуникативные навыки\nГотовность к работе с большим объёмом холодных звонков и писем",
+    "createdAt": "2026-09-17T14:21:18.603Z",
+    "stats": {
+      "views": 132,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам (со знанием китайского и английского языков)",
+    "description": "О позиции\nМы ищем целеустремлённого, уверенного и организованного специалиста по развитию продаж (SDR) для расширяющейся команды продаж. Вы будете играть ключевую роль в наполнении воронки продаж — поиске, привлечении и квалификации лидов, с фокусом на направление, связанное с Китаем.\n\nОбязанности\nИсследование потенциальных клиентов и определение целевых компаний в соответствии с профилем идеального клиента (ICP)\nИсходящие коммуникации через email и LinkedIn\nУверенное совершение исходящих звонков для презентации услуг компании и формирования интереса\nПревращение холодных контактов в запланированные ознакомительные звонки и встречи\nРабота с входящими лидами и их сопровождение\nПоддержание и управление отношениями с уже закрытыми сделками для обеспечения удовлетворённости клиентов и выявления возможностей роста\nТочное ведение сделок, взаимодействий и активности по воронке продаж в CRM для поддержания актуальных данных\n\nТребования\nСвободное владение китайским и английским языками (устно и письменно) обязательно\nОпыт работы от 2 лет в сфере развития продаж, телемаркетинга или на аналогичной должности с исходящими продажами\nОтличные устные и письменные коммуникативные навыки\nГотовность к работе с большим объёмом холодных звонков и писем",
+    "datePosted": "2026-09-17",
+    "validThrough": "2026-10-17T14:21:18+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Iberbanco Limited",
+      "sameAs": "https://rabota.kz/company/6aabd815c42f510339bac695"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

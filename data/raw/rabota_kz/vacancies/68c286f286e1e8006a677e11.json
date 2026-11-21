@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/68c286f286e1e8006a677e11",
+  "fetched_at": "2026-11-21T11:45:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY4YzI4NmYyODZlMWU4MDA2YTY3N2UxMQ==",
+    "cabinetId": "68c281f830dadb002125293a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-24T15:56:50.575Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 3000,
+      "to": null,
+      "currency": "EUR"
+    },
+    "info": [],
+    "company": {
+      "_id": "68c284b511cd680039e88fd6",
+      "displayedName": "VODÁREK TRANSPORT a.s.",
+      "name": "VODÁREK TRANSPORT",
+      "orgType": 4,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68c281f830dadb002125293a",
+      "id": "Q29tcGFueTo2OGMyODRiNTExY2Q2ODAwMzllODhmZDY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Опыт работы на грузовике",
+      "Комуникабельность"
+    ],
+    "_id": "68c286f286e1e8006a677e11",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cph6t\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cu7uh\",\"text\":\" опыт вождения грузового автомобиля - идеально опыт работы на автовозе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37cto\",\"text\":\"желание учиться новому\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dk246\",\"text\":\"ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cq8m4\",\"text\":\"права категории С+Е, карта в тахограф\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cfqt4\",\"text\":\"кандидаты которые находятся на территории Чехии и имеют разрешение на работу и проживание в приоритете\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lvr6\",\"text\":\"Где работать?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjlre\",\"text\":\"по всей Европе \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d5q74\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4t4cs\",\"text\":\"работа от понедельника до пятницы, выходные дома или работа на каденцию тогда зарплата выше\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bf4tq\",\"text\":\"официальное трудоустройство, прямой работодатель \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cn09e\",\"text\":\"оплачиваемый отпуск и больничный\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"817nl\",\"text\":\"жилье предоставляем\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ebq7\",\"text\":\"автопарк современный  EURO VI высокие/низкие кабины\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d2o\",\"text\":\"компенсация за оплату платных паркингов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6umb3\",\"text\":\"на начальном этапе предоставляем опытного инструктора \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ct56n\",\"text\":\"Предоставляем все необходимые документы для оформления чешской трудовой карты, мы не агентство а прямой работодатель. Вакансия бесплатна.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4YzI4NmYyODZlMWU4MDA2YTY3N2UxMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "68c286f286e1e8006a677e11",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "68c286f286e1e8006a677e11",
+          "position": "Водитель",
+          "id": "Sm9iOjY4YzI4NmYyODZlMWU4MDA2YTY3N2UxMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68c284b511cd680039e88fd6",
+    "description": "Требования:\n опыт вождения грузового автомобиля - идеально опыт работы на автовозе\nжелание учиться новому\nответственность\nправа категории С+Е, карта в тахограф\nкандидаты которые находятся на территории Чехии и имеют разрешение на работу и проживание в приоритете\nГде работать?\nпо всей Европе \nУсловия работы:\nработа от понедельника до пятницы, выходные дома или работа на каденцию тогда зарплата выше\nофициальное трудоустройство, прямой работодатель \nоплачиваемый отпуск и больничный\nжилье предоставляем\nавтопарк современный  EURO VI высокие/низкие кабины\nкомпенсация за оплату платных паркингов\nна начальном этапе предоставляем опытного инструктора \nПредоставляем все необходимые документы для оформления чешской трудовой карты, мы не агентство а прямой работодатель. Вакансия бесплатна.",
+    "createdAt": "2025-09-11T08:23:14.275Z",
+    "stats": {
+      "views": 303,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Требования:\n опыт вождения грузового автомобиля - идеально опыт работы на автовозе\nжелание учиться новому\nответственность\nправа категории С+Е, карта в тахограф\nкандидаты которые находятся на территории Чехии и имеют разрешение на работу и проживание в приоритете\nГде работать?\nпо всей Европе \nУсловия работы:\nработа от понедельника до пятницы, выходные дома или работа на каденцию тогда зарплата выше\nофициальное трудоустройство, прямой работодатель \nоплачиваемый отпуск и больничный\nжилье предоставляем\nавтопарк современный  EURO VI высокие/низкие кабины\nкомпенсация за оплату платных паркингов\nна начальном этапе предоставляем опытного инструктора \nПредоставляем все необходимые документы для оформления чешской трудовой карты, мы не агентство а прямой работодатель. Вакансия бесплатна.",
+    "datePosted": "2025-09-11",
+    "validThrough": "2025-10-11T08:23:14+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "VODÁREK TRANSPORT a.s.",
+      "sameAs": "https://rabota.kz/company/68c284b511cd680039e88fd6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": 3000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

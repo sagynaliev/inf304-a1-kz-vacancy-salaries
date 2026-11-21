@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69633e9113881f005d9d8ec7",
+  "fetched_at": "2026-11-21T12:12:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NjMzZTkxMTM4ODFmMDA1ZDlkOGVjNw==",
+    "cabinetId": "69633c208ae2a50069aa9bbc",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-11T06:09:21.732Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69633dd99e944f002d2d7bd1",
+      "displayedName": "Decoplit",
+      "name": "Unitrade SPD",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69633c208ae2a50069aa9bbc",
+      "id": "Q29tcGFueTo2OTYzM2RkOTllOTQ0ZjAwMmQyZDdiZDE=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Умение продавать",
+      "Коммуникабельность",
+      "Желание обучаться"
+    ],
+    "_id": "69633e9113881f005d9d8ec7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5g6jb\",\"text\":\"Поиск клиентов: Активный поиск потенциальных покупателей (лидов) через различные каналы (холодные звонки, соцсети, email) или обработка входящих заявок. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"49vt9\",\"text\":\"Взаимодействие с клиентами: Проведение встреч, презентаций, консультаций, выявление потребностей и предложение подходящих решений. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"92k26\",\"text\":\"Проведение продаж: Ведение переговоров, работа с возражениями, подготовка коммерческих предложений и заключение договоров. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9sc6c\",\"text\":\"Сопровождение сделки: Контроль оплаты, координация отгрузки, передача заказа в логистику, информирование клиента о статусе. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcfpf\",\"text\":\"CRM-систему: Ведение базы клиентов, фиксация истории взаимодействия и актуализация данных. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1beec\",\"text\":\"Отчетность: Составление планов продаж, отчетов о проделанной работе и аналитических материалов. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"49rt1\",\"text\":\"Маркетинг: Участие в выставках, промо-акциях для продвижения продукта. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qo42\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjMzZTkxMTM4ODFmMDA1ZDlkOGVjNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69633e9113881f005d9d8ec7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69633e9113881f005d9d8ec7",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5NjMzZTkxMTM4ODFmMDA1ZDlkOGVjNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69633dd99e944f002d2d7bd1",
+    "description": "Поиск клиентов: Активный поиск потенциальных покупателей (лидов) через различные каналы (холодные звонки, соцсети, email) или обработка входящих заявок. \nВзаимодействие с клиентами: Проведение встреч, презентаций, консультаций, выявление потребностей и предложение подходящих решений. \nПроведение продаж: Ведение переговоров, работа с возражениями, подготовка коммерческих предложений и заключение договоров. \nСопровождение сделки: Контроль оплаты, координация отгрузки, передача заказа в логистику, информирование клиента о статусе. \nCRM-систему: Ведение базы клиентов, фиксация истории взаимодействия и актуализация данных. \nОтчетность: Составление планов продаж, отчетов о проделанной работе и аналитических материалов. \nМаркетинг: Участие в выставках, промо-акциях для продвижения продукта. \n",
+    "createdAt": "2026-01-11T06:09:21.703Z",
+    "stats": {
+      "views": 106,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Поиск клиентов: Активный поиск потенциальных покупателей (лидов) через различные каналы (холодные звонки, соцсети, email) или обработка входящих заявок. \nВзаимодействие с клиентами: Проведение встреч, презентаций, консультаций, выявление потребностей и предложение подходящих решений. \nПроведение продаж: Ведение переговоров, работа с возражениями, подготовка коммерческих предложений и заключение договоров. \nСопровождение сделки: Контроль оплаты, координация отгрузки, передача заказа в логистику, информирование клиента о статусе. \nCRM-систему: Ведение базы клиентов, фиксация истории взаимодействия и актуализация данных. \nОтчетность: Составление планов продаж, отчетов о проделанной работе и аналитических материалов. \nМаркетинг: Участие в выставках, промо-акциях для продвижения продукта. \n",
+    "datePosted": "2026-01-11",
+    "validThrough": "2026-02-11T06:09:21+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Decoplit",
+      "sameAs": "https://rabota.kz/company/69633dd99e944f002d2d7bd1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

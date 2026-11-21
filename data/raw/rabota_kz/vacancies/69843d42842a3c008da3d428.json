@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B1%D0%BE%D0%B9%D1%89%D0%B8%D0%BA/69843d42842a3c008da3d428",
+  "fetched_at": "2026-11-21T12:09:14+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ODQzZDQyODQyYTNjMDA4ZGEzZDQyOA==",
+    "cabinetId": "636b665a16c12e3939a3ebb7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-05T06:52:07.011Z",
+    "position": "Дальнобойщик",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "646c71c7fc0fb83eb510136e",
+      "displayedName": "ТОО \" ТК Пищевик\"",
+      "name": "ТК Пищевик",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "636b665a16c12e3939a3ebb7",
+      "id": "Q29tcGFueTo2NDZjNzFjN2ZjMGZiODNlYjUxMDEzNmU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "watch",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69843d42842a3c008da3d428",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2k5nh\",\"text\":\"Опыт работы: более 6 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"m3cb\",\"text\":\"Полная занятость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dr972\",\"text\":\"Формат работы: разъездной\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55bd5\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8nhsg\",\"text\":\"- перевозка грузов по странам ЕС и СНГ;\\n- самостоятельная работа с документами;\\n- мелкий технический ремонт автомобиля;\\n- прохождение таможенных процедур.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1frhp\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7i35h\",\"text\":\"- права категории DЕ;\\n- свидетельство водителя-международника;\\n- знание правил дорожного движения в Европейских странах и СНГ;\\n- открытая Шенгенская виза (желательно);\\n- опыт таможенных процедур (TIR, CMR);\\n- стаж работы на грузовых автомобилях от 6 лет;\\n- обучение в КАЗАТО (желательно).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cfuch\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ee61\",\"text\":\"- суточные, оплата 50 тг за километр, простой;\\n- официальное трудоустройство;\\n- стабильная своевременная оплата труда;\\n- новые тягачи Scania + прицепы Шмитц 2019, 2020 и 2022 года. Рефрижераторы и тенты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODQzZDQyODQyYTNjMDA4ZGEzZDQyOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69843d42842a3c008da3d428",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69843d42842a3c008da3d428",
+          "position": "Дальнобойщик",
+          "id": "Sm9iOjY5ODQzZDQyODQyYTNjMDA4ZGEzZDQyOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "646c71c7fc0fb83eb510136e",
+    "description": "Опыт работы: более 6 лет\nПолная занятость\nФормат работы: разъездной\nОбязанности:\n- перевозка грузов по странам ЕС и СНГ;\n- самостоятельная работа с документами;\n- мелкий технический ремонт автомобиля;\n- прохождение таможенных процедур.\nТребования:\n- права категории DЕ;\n- свидетельство водителя-международника;\n- знание правил дорожного движения в Европейских странах и СНГ;\n- открытая Шенгенская виза (желательно);\n- опыт таможенных процедур (TIR, CMR);\n- стаж работы на грузовых автомобилях от 6 лет;\n- обучение в КАЗАТО (желательно).\nУсловия:\n- суточные, оплата 50 тг за километр, простой;\n- официальное трудоустройство;\n- стабильная своевременная оплата труда;\n- новые тягачи Scania + прицепы Шмитц 2019, 2020 и 2022 года. Рефрижераторы и тенты",
+    "createdAt": "2026-02-05T06:48:34.848Z",
+    "stats": {
+      "views": 106,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Дальнобойщик",
+    "description": "Опыт работы: более 6 лет\nПолная занятость\nФормат работы: разъездной\nОбязанности:\n- перевозка грузов по странам ЕС и СНГ;\n- самостоятельная работа с документами;\n- мелкий технический ремонт автомобиля;\n- прохождение таможенных процедур.\nТребования:\n- права категории DЕ;\n- свидетельство водителя-международника;\n- знание правил дорожного движения в Европейских странах и СНГ;\n- открытая Шенгенская виза (желательно);\n- опыт таможенных процедур (TIR, CMR);\n- стаж работы на грузовых автомобилях от 6 лет;\n- обучение в КАЗАТО (желательно).\nУсловия:\n- суточные, оплата 50 тг за километр, простой;\n- официальное трудоустройство;\n- стабильная своевременная оплата труда;\n- новые тягачи Scania + прицепы Шмитц 2019, 2020 и 2022 года. Рефрижераторы и тенты",
+    "datePosted": "2026-02-05",
+    "validThrough": "2026-03-05T06:48:34+00:00",
+    "employmentType": [
+      "watch",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \" ТК Пищевик\"",
+      "sameAs": "https://rabota.kz/company/646c71c7fc0fb83eb510136e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A4%D0%B0%D1%80%D0%BC%D0%B0%D1%86%D0%B5%D0%B2%D1%82/66c8598a2a719a0105baf9ed",
+  "fetched_at": "2026-11-21T12:06:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY2Yzg1OThhMmE3MTlhMDEwNWJhZjllZA==",
+    "cabinetId": "61fad3a71ea2bc000ffe5e74",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-12T03:31:00.218Z",
+    "position": "Фармацевт",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "621514f5b77ca0000f68b7f1",
+      "displayedName": "ТОО \"Мурат Фарм \"",
+      "name": "\"Мурат Фарм\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "61fad3a71ea2bc000ffe5e74",
+      "id": "Q29tcGFueTo2MjE1MTRmNWI3N2NhMDAwMGY2OGI3ZjE=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Хранении лекарств",
+      "Отпуск лекарственных средств",
+      "Консультирование покупателей "
+    ],
+    "_id": "66c8598a2a719a0105baf9ed",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9g2pc\",\"text\":\"Участвовать в приемке, распределении и хранении лекарственных средств, изделий медицинского назначения и медицинской техники;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vchg\",\"text\":\"Отпуск лекарственных средств, изделия медицинского назначения и медицинскую технику в соответствии с действующими правилами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY2Yzg1OThhMmE3MTlhMDEwNWJhZjllZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "66c8598a2a719a0105baf9ed",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "66c8598a2a719a0105baf9ed",
+          "position": "Фармацевт",
+          "id": "Sm9iOjY2Yzg1OThhMmE3MTlhMDEwNWJhZjllZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "621514f5b77ca0000f68b7f1",
+    "description": "Участвовать в приемке, распределении и хранении лекарственных средств, изделий медицинского назначения и медицинской техники;\nОтпуск лекарственных средств, изделия медицинского назначения и медицинскую технику в соответствии с действующими правилами;",
+    "createdAt": "2024-08-23T09:42:34.423Z",
+    "stats": {
+      "views": 64,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Фармацевт",
+    "description": "Участвовать в приемке, распределении и хранении лекарственных средств, изделий медицинского назначения и медицинской техники;\nОтпуск лекарственных средств, изделия медицинского назначения и медицинскую технику в соответствии с действующими правилами;",
+    "datePosted": "2024-08-23",
+    "validThrough": "2024-09-23T09:42:34+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Мурат Фарм \"",
+      "sameAs": "https://rabota.kz/company/621514f5b77ca0000f68b7f1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/691dceb638ca5f00692754dc",
+  "fetched_at": "2026-11-21T12:13:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5MWRjZWI2MzhjYTVmMDA2OTI3NTRkYw==",
+    "cabinetId": "691d833e5e2a26002df25675",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-05T12:46:45.526Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "691dce602a8733002199a008",
+      "displayedName": "WP Solutions",
+      "name": "WP solutions",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "691d833e5e2a26002df25675",
+      "id": "Q29tcGFueTo2OTFkY2U2MDJhODczMzAwMjE5OWEwMDg=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "СЕ категория"
+    ],
+    "_id": "691dceb638ca5f00692754dc",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"euit8\",\"text\":\"Транспортная компания Baltic Transline\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ovpv\",\"text\":\"проводит набор водителей по категории СЕ в Литовский парк. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":38,\"length\":21,\"style\":\"BOLD\"},{\"offset\":38,\"length\":21,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5t87m\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6acbe\",\"text\":\"Работа по Западной Европе( Германии, Италии, Франции, Бельгии и других странах Евросоюза.)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1j06k\",\"text\":\"· Полуприцепы TЕНТ, РЕФ \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a454r\",\"text\":\"· Оплата от 86- 92 евро для водителей с опытом по Европе + бонусы, без опыта работы по Европе стажировка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71ti9\",\"text\":\"· Машины DAF, VOLVO, MERCEDES евро 6, автомат. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"59o97\",\"text\":\"· Каденция 10 недель, отдых 5 недель;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7r8du\",\"text\":\"· Выезд бусами из Каунаса. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"78fn4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uk2v\",\"text\":\"- Работаем по режиму труда отдыха;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5dr5d\",\"text\":\"- Помогаем оформить все необходимые документы;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bgkm6\",\"text\":\"- Поддержка 24/7\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5q1qd\",\"text\":\"- Для работы предоставляем телефон, интернет, планшет служебный\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bguv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5MWRjZWI2MzhjYTVmMDA2OTI3NTRkYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "691dceb638ca5f00692754dc",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "691dceb638ca5f00692754dc",
+          "position": "Водитель",
+          "id": "Sm9iOjY5MWRjZWI2MzhjYTVmMDA2OTI3NTRkYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "691dce602a8733002199a008",
+    "description": "Транспортная компания Baltic Transline\nпроводит набор водителей по категории СЕ в Литовский парк. \n\nРабота по Западной Европе( Германии, Италии, Франции, Бельгии и других странах Евросоюза.)\n· Полуприцепы TЕНТ, РЕФ \n· Оплата от 86- 92 евро для водителей с опытом по Европе + бонусы, без опыта работы по Европе стажировка\n· Машины DAF, VOLVO, MERCEDES евро 6, автомат. \n· Каденция 10 недель, отдых 5 недель;\n· Выезд бусами из Каунаса. \n\n- Работаем по режиму труда отдыха;\n- Помогаем оформить все необходимые документы;\n- Поддержка 24/7\n- Для работы предоставляем телефон, интернет, планшет служебный\n",
+    "createdAt": "2025-11-19T14:05:42.817Z",
+    "stats": {
+      "views": 272,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Транспортная компания Baltic Transline\nпроводит набор водителей по категории СЕ в Литовский парк. \n\nРабота по Западной Европе( Германии, Италии, Франции, Бельгии и других странах Евросоюза.)\n· Полуприцепы TЕНТ, РЕФ \n· Оплата от 86- 92 евро для водителей с опытом по Европе + бонусы, без опыта работы по Европе стажировка\n· Машины DAF, VOLVO, MERCEDES евро 6, автомат. \n· Каденция 10 недель, отдых 5 недель;\n· Выезд бусами из Каунаса. \n\n- Работаем по режиму труда отдыха;\n- Помогаем оформить все необходимые документы;\n- Поддержка 24/7\n- Для работы предоставляем телефон, интернет, планшет служебный\n",
+    "datePosted": "2025-11-19",
+    "validThrough": "2025-12-19T14:05:42+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "WP Solutions",
+      "sameAs": "https://rabota.kz/company/691dce602a8733002199a008"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

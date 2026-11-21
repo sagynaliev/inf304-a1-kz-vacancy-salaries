@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%97%D0%B0%D0%B2%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%BE%D0%BC/6a4dffa47531a90039ab258f",
+  "fetched_at": "2026-11-21T11:54:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNGRmZmE0NzUzMWE5MDAzOWFiMjU4Zg==",
+    "cabinetId": "6a4ded72ef776c002d4a553b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-08T07:44:29.376Z",
+    "position": "Заведующий складом",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a4defe9ef776c002d4a5725",
+      "displayedName": null,
+      "name": "Сельхозтехника",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a4ded72ef776c002d4a553b",
+      "id": "Q29tcGFueTo2YTRkZWZlOWVmNzc2YzAwMmQ0YTU3MjU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работа с документами накладные итд",
+      "Организация погруз. разгр. работ ",
+      "Честность"
+    ],
+    "_id": "6a4dffa47531a90039ab258f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"51n5c\",\"text\":\"Вакансия: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"augof\",\"text\":\"Заведующий складом / Кладовщик \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":19,\"length\":3,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4gmc\",\"text\":\"/ Специалист по складской логистике (г. Алматы)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":36,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3s0fo\",\"text\":\"ТОО «Сельхозтехника» приглашает на работу сотрудника для филиала в Алматы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2pk1o\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"asa4q\",\"text\":\"Организация погрузки и разгрузки товара.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ergp5\",\"text\":\"Прием, размещение и хранение продукции на складе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ielp\",\"text\":\"Отпуск товара клиентам согласно накладным.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fbahg\",\"text\":\"Проверка комплектности и состояния товара перед выдачей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egm15\",\"text\":\"Участие в инвентаризациях.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3f2pf\",\"text\":\"Поддержание порядка на складе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r29\",\"text\":\"Взаимодействие с менеджерами по продажам и водителями.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9onug\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c0q07\",\"text\":\"Ответственность, дисциплинированность и внимательность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4p65t\",\"text\":\"Опыт работы на складе приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79pv5\",\"text\":\"Умение работать с документами (накладные, счета-фактуры) будет преимуществом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81uqp\",\"text\":\"Навыки управления погрузчиком приветствуются (при наличии удостоверения).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6q0j\",\"text\":\"Хорошая физическая подготовка.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bu5g7\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8h4ev\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcisb\",\"text\":\"Стабильная заработная плата.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c0der\",\"text\":\"График работы: полный рабочий день.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"mjh6\",\"text\":\"Возможность профессионального роста.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4i7t2\",\"text\":\"Дружный коллектив.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ltgm\",\"text\":\"Если вы ответственны, умеете организовать складскую работу и готовы работать в команде, будем рады видеть вас в нашей компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNGRmZmE0NzUzMWE5MDAzOWFiMjU4Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4dffa47531a90039ab258f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4dffa47531a90039ab258f",
+          "position": "Заведующий складом",
+          "id": "Sm9iOjZhNGRmZmE0NzUzMWE5MDAzOWFiMjU4Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a4defe9ef776c002d4a5725",
+    "description": "Вакансия: \nЗаведующий складом / Кладовщик \n/ Специалист по складской логистике (г. Алматы)\nТОО «Сельхозтехника» приглашает на работу сотрудника для филиала в Алматы.\nОбязанности:\nОрганизация погрузки и разгрузки товара.\nПрием, размещение и хранение продукции на складе.\nОтпуск товара клиентам согласно накладным.\nПроверка комплектности и состояния товара перед выдачей.\nУчастие в инвентаризациях.\nПоддержание порядка на складе.\nВзаимодействие с менеджерами по продажам и водителями.\nТребования:\nОтветственность, дисциплинированность и внимательность.\nОпыт работы на складе приветствуется.\nУмение работать с документами (накладные, счета-фактуры) будет преимуществом.\nНавыки управления погрузчиком приветствуются (при наличии удостоверения).\nХорошая физическая подготовка.\nУсловия:\nОфициальное трудоустройство.\nСтабильная заработная плата.\nГрафик работы: полный рабочий день.\nВозможность профессионального роста.\nДружный коллектив.\nЕсли вы ответственны, умеете организовать складскую работу и готовы работать в команде, будем рады видеть вас в нашей компании.",
+    "createdAt": "2026-07-08T07:43:32.280Z",
+    "stats": {
+      "views": 308,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Заведующий складом",
+    "description": "Вакансия: \nЗаведующий складом / Кладовщик \n/ Специалист по складской логистике (г. Алматы)\nТОО «Сельхозтехника» приглашает на работу сотрудника для филиала в Алматы.\nОбязанности:\nОрганизация погрузки и разгрузки товара.\nПрием, размещение и хранение продукции на складе.\nОтпуск товара клиентам согласно накладным.\nПроверка комплектности и состояния товара перед выдачей.\nУчастие в инвентаризациях.\nПоддержание порядка на складе.\nВзаимодействие с менеджерами по продажам и водителями.\nТребования:\nОтветственность, дисциплинированность и внимательность.\nОпыт работы на складе приветствуется.\nУмение работать с документами (накладные, счета-фактуры) будет преимуществом.\nНавыки управления погрузчиком приветствуются (при наличии удостоверения).\nХорошая физическая подготовка.\nУсловия:\nОфициальное трудоустройство.\nСтабильная заработная плата.\nГрафик работы: полный рабочий день.\nВозможность профессионального роста.\nДружный коллектив.\nЕсли вы ответственны, умеете организовать складскую работу и готовы работать в команде, будем рады видеть вас в нашей компании.",
+    "datePosted": "2026-07-08",
+    "validThrough": "2026-08-08T07:43:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Сельхозтехника",
+      "sameAs": "https://rabota.kz/company/6a4defe9ef776c002d4a5725"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3-%D0%BE%D1%80%D1%82%D0%BE%D0%BF%D0%B5%D0%B4/69cd4b1769d9450011e747d3",
+  "fetched_at": "2026-11-21T12:04:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5Y2Q0YjE3NjlkOTQ1MDAxMWU3NDdkMw==",
+    "cabinetId": "69cd469cdaae750011e48c0d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-01T16:47:14.409Z",
+    "position": "Стоматолог-ортопед",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69cd48dfeb4a6f018966530f",
+      "displayedName": "Viva Dent",
+      "name": "Viva Dent",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-02T12:14:33.098Z",
+      "cabinetId": "69cd469cdaae750011e48c0d",
+      "id": "Q29tcGFueTo2OWNkNDhkZmViNGE2ZjAxODk2NjUzMGY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт работы не менее 3 лет ",
+      "Коммуникабельность и ответственность ",
+      "Навык вести терапевтический приём "
+    ],
+    "_id": "69cd4b1769d9450011e747d3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"15i3r\",\"text\":\"Требуются врачи стоматологи на полный рабочий день. На терапевтический взрослый, детский и ортодонтический приём. Опыт работы обязательный не менее 3 лет. Клиники находятся:\\nмкр. Айнабулак 4, дом 175\\nпос. Боралдай, мкр. Водник 2, дом 72\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Y2Q0YjE3NjlkOTQ1MDAxMWU3NDdkMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69cd4b1769d9450011e747d3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69cd4b1769d9450011e747d3",
+          "position": "Стоматолог-ортопед",
+          "id": "Sm9iOjY5Y2Q0YjE3NjlkOTQ1MDAxMWU3NDdkMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69cd48dfeb4a6f018966530f",
+    "description": "Требуются врачи стоматологи на полный рабочий день. На терапевтический взрослый, детский и ортодонтический приём. Опыт работы обязательный не менее 3 лет. Клиники находятся:\nмкр. Айнабулак 4, дом 175\nпос. Боралдай, мкр. Водник 2, дом 72",
+    "createdAt": "2026-04-01T16:43:03.967Z",
+    "stats": {
+      "views": 58,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Стоматолог-ортопед",
+    "description": "Требуются врачи стоматологи на полный рабочий день. На терапевтический взрослый, детский и ортодонтический приём. Опыт работы обязательный не менее 3 лет. Клиники находятся:\nмкр. Айнабулак 4, дом 175\nпос. Боралдай, мкр. Водник 2, дом 72",
+    "datePosted": "2026-04-01",
+    "validThrough": "2026-05-01T16:43:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Viva Dent",
+      "sameAs": "https://rabota.kz/company/69cd48dfeb4a6f018966530f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

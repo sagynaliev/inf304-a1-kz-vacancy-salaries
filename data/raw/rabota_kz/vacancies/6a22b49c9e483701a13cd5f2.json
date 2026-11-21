@@ -1,0 +1,107 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Freelance%20Motion%20Designers%20-%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%20%D0%BE%D0%BF%D1%8B%D1%82%D0%BE%D0%BC%20%D0%B2%20%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D0%B8%D0%B3%D1%80%D0%B0%D1%85/6a22b49c9e483701a13cd5f2",
+  "fetched_at": "2026-11-21T11:58:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMjJiNDljOWU0ODM3MDFhMTNjZDVmMg==",
+    "cabinetId": "6a22afca9e483701a13cd39a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-05T13:29:00.598Z",
+    "position": "Freelance Motion Designers - только с опытом в мобильных играх",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a22b38bf60ecb00398ed774",
+      "displayedName": "Crada",
+      "name": "CRADA TECH CY",
+      "orgType": 27,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a22afca9e483701a13cd39a",
+      "id": "Q29tcGFueTo2YTIyYjM4YmY2MGVjYjAwMzk4ZWQ3NzQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "freelance",
+      "project"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Unreal Engine ",
+      "Blender",
+      "Adobe After Effects"
+    ],
+    "_id": "6a22b49c9e483701a13cd5f2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"lmg4\",\"text\":\"Компания: Crada \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuspv\",\"text\":\"Позиция 1: 2D Motion Designers \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"847v5\",\"text\":\"Позиция 2: 3D Motion Designers \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fl34k\",\"text\":\"Занятость: парт-тайм, фриланс \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ebo87\",\"text\":\"Зарплата: Исполнители сами называют сроки/стоимость для каждой задачи\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqpjn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a2aht\",\"text\":\"Мы - Crada, маркетплейс по производству UA/ASO креативов для мобильных игр и приложений. Ищем специалистов, готовых к сотрудничеству на проектной основе, для создания 2D и 3D видео креативов для мобильных игр и приложений.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9j1e3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cv2jm\",\"text\":\"Задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3i5cm\",\"text\":\"• Разработка рекламных видеороликов для мобильных игр или приложений\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ap8ep\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29npb\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5s584\",\"text\":\"• Опыт создания креативов для мобильных игр от 1 года + примеры работ/showreel\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":76,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"m5fi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8oplk\",\"text\":\"Для 2D задач\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9m43\",\"text\":\"• Отличное владение After Effects и понимание основ Photoshop\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p7em\",\"text\":\"• Базовые знания работы с персонажами (Duik, Spine - будет плюсом)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"absmc\",\"text\":\"• Навыки анимации игрового UI\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4427n\",\"text\":\"• Опыт работы со звуком (озвучка видеороликов с использованием готовых материалов и стоков)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dtngv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3v4h0\",\"text\":\"Для 3D задач\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cq27d\",\"text\":\"• Хорошие навыки работы с 3D софтом (Unreal Engine, Blender, Cinema4D, Unity - любым)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bercu\",\"text\":\"• Умение совмещать 2D и 3D графику для создания гибридных роликов (например 2D анимация игрового UI)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4cq7\",\"text\":\"• Навыки постобработки в Adobe After Effects и работы с текстурами в Adobe Photoshop\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5v5r1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ce5bo\",\"text\":\"➕Большой плюс, но не обязательно:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":33,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bf8k\",\"text\":\"• Базовые навыки симуляции физики, умение работать с персонажной анимацией (анимация рига, mixamo и аналоги) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1v5rl\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3iehd\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"l404\",\"text\":\"• Возможность работать по гибкому графику - выбирай время, когда тебе удобно: хоть ночью, хоть в выходные\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"94uti\",\"text\":\"• Удалённая работа: работай из любой точки мира, без ограничений\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8vc9\",\"text\":\"• Отсутствие обязательного количества заказов: ты самостоятельно выбираешь, сколько задач выполнять - от одного заказа в месяц до полноценной загрузки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7qc3\",\"text\":\"• Разноуровневые задачи: подходящие как для начинающих специалистов, так и для опытных профессионалов (джун - сеньор)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2v51e\",\"text\":\"• Своевременная оплата: выплаты производятся в течение 3 рабочих дней после завершения каждого заказа, разные способы оплаты в зависимости от гео\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfotd\",\"text\":\"• Возможность работы с разными заказчиками (компания работает с 60+ заказчиками, часть из которых входит в топ-20 мира)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"549js\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"92dff\",\"text\":\"📩 Как с нами связаться:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jlhq\",\"text\":\"Просьба не откликаться если не было релевантного опыта. Спасибо 💜\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":55,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjJiNDljOWU0ODM3MDFhMTNjZDVmMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a22b49c9e483701a13cd5f2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a22b49c9e483701a13cd5f2",
+          "position": "Freelance Motion Designers - только с опытом в мобильных играх",
+          "id": "Sm9iOjZhMjJiNDljOWU0ODM3MDFhMTNjZDVmMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a22b38bf60ecb00398ed774",
+    "description": "Компания: Crada \nПозиция 1: 2D Motion Designers \nПозиция 2: 3D Motion Designers \nЗанятость: парт-тайм, фриланс \nЗарплата: Исполнители сами называют сроки/стоимость для каждой задачи\n\nМы - Crada, маркетплейс по производству UA/ASO креативов для мобильных игр и приложений. Ищем специалистов, готовых к сотрудничеству на проектной основе, для создания 2D и 3D видео креативов для мобильных игр и приложений.\n\nЗадачи:\n• Разработка рекламных видеороликов для мобильных игр или приложений\n\nТребования:\n• Опыт создания креативов для мобильных игр от 1 года + примеры работ/showreel\n\nДля 2D задач\n• Отличное владение After Effects и понимание основ Photoshop\n• Базовые знания работы с персонажами (Duik, Spine - будет плюсом)\n• Навыки анимации игрового UI\n• Опыт работы со звуком (озвучка видеороликов с использованием готовых материалов и стоков)\n\nДля 3D задач\n• Хорошие навыки работы с 3D софтом (Unreal Engine, Blender, Cinema4D, Unity - любым)\n• Умение совмещать 2D и 3D графику для создания гибридных роликов (например 2D анимация игрового UI)\n• Навыки постобработки в Adobe After Effects и работы с текстурами в Adobe Photoshop\n\n➕Большой плюс, но не обязательно:\n• Базовые навыки симуляции физики, умение работать с персонажной анимацией (анимация рига, mixamo и аналоги) \n\nЧто мы предлагаем:\n• Возможность работать по гибкому графику - выбирай время, когда тебе удобно: хоть ночью, хоть в выходные\n• Удалённая работа: работай из любой точки мира, без ограничений\n• Отсутствие обязательного количества заказов: ты самостоятельно выбираешь, сколько задач выполнять - от одного заказа в месяц до полноценной загрузки\n• Разноуровневые задачи: подходящие как для начинающих специалистов, так и для опытных профессионалов (джун - сеньор)\n• Своевременная оплата: выплаты производятся в течение 3 рабочих дней после завершения каждого заказа, разные способы оплаты в зависимости от гео\n• Возможность работы с разными заказчиками (компания работает с 60+ заказчиками, часть из которых входит в топ-20 мира)\n\n📩 Как с нами связаться:\nПросьба не откликаться если не было релевантного опыта. Спасибо 💜",
+    "createdAt": "2026-06-05T11:35:56.207Z",
+    "stats": {
+      "views": 89,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Freelance Motion Designers - только с опытом в мобильных играх",
+    "description": "Компания: Crada \nПозиция 1: 2D Motion Designers \nПозиция 2: 3D Motion Designers \nЗанятость: парт-тайм, фриланс \nЗарплата: Исполнители сами называют сроки/стоимость для каждой задачи\n\nМы - Crada, маркетплейс по производству UA/ASO креативов для мобильных игр и приложений. Ищем специалистов, готовых к сотрудничеству на проектной основе, для создания 2D и 3D видео креативов для мобильных игр и приложений.\n\nЗадачи:\n• Разработка рекламных видеороликов для мобильных игр или приложений\n\nТребования:\n• Опыт создания креативов для мобильных игр от 1 года + примеры работ/showreel\n\nДля 2D задач\n• Отличное владение After Effects и понимание основ Photoshop\n• Базовые знания работы с персонажами (Duik, Spine - будет плюсом)\n• Навыки анимации игрового UI\n• Опыт работы со звуком (озвучка видеороликов с использованием готовых материалов и стоков)\n\nДля 3D задач\n• Хорошие навыки работы с 3D софтом (Unreal Engine, Blender, Cinema4D, Unity - любым)\n• Умение совмещать 2D и 3D графику для создания гибридных роликов (например 2D анимация игрового UI)\n• Навыки постобработки в Adobe After Effects и работы с текстурами в Adobe Photoshop\n\n➕Большой плюс, но не обязательно:\n• Базовые навыки симуляции физики, умение работать с персонажной анимацией (анимация рига, mixamo и аналоги) \n\nЧто мы предлагаем:\n• Возможность работать по гибкому графику - выбирай время, когда тебе удобно: хоть ночью, хоть в выходные\n• Удалённая работа: работай из любой точки мира, без ограничений\n• Отсутствие обязательного количества заказов: ты самостоятельно выбираешь, сколько задач выполнять - от одного заказа в месяц до полноценной загрузки\n• Разноуровневые задачи: подходящие как для начинающих специалистов, так и для опытных профессионалов (джун - сеньор)\n• Своевременная оплата: выплаты производятся в течение 3 рабочих дней после завершения каждого заказа, разные способы оплаты в зависимости от гео\n• Возможность работы с разными заказчиками (компания работает с 60+ заказчиками, часть из которых входит в топ-20 мира)\n\n📩 Как с нами связаться:\nПросьба не откликаться если не было релевантного опыта. Спасибо 💜",
+    "datePosted": "2026-06-05",
+    "validThrough": "2026-07-05T11:35:56+00:00",
+    "employmentType": [
+      "partial",
+      "freelance",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Crada",
+      "sameAs": "https://rabota.kz/company/6a22b38bf60ecb00398ed774"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

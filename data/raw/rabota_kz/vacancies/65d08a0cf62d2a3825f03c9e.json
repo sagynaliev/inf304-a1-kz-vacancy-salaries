@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/65d08a0cf62d2a3825f03c9e",
+  "fetched_at": "2026-11-21T12:04:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY1ZDA4YTBjZjYyZDJhMzgyNWYwM2M5ZQ==",
+    "cabinetId": "65cb22a29393d01f35ea70bd",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-01T13:35:02.094Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 360000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "65cb2381cc0e561ba59c2795",
+      "displayedName": "ТОО \"Строительные машины и трейлеры\"",
+      "name": "Строительные машины и трейлеры",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-02-13T11:02:40.546Z",
+      "cabinetId": "65cb22a29393d01f35ea70bd",
+      "id": "Q29tcGFueTo2NWNiMjM4MWNjMGU1NjFiYTU5YzI3OTU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Импорт экспорт",
+      "ЭСФ,  АВР , ГТД",
+      "Умение работать самостоятельно"
+    ],
+    "_id": "65d08a0cf62d2a3825f03c9e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2bs4a\",\"text\":\"сверка документов на наличие (по поступлениям, реализациям, авансовым отчетам);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3otr2\",\"text\":\"подготовка документов на подпись и на отправку;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ctc2\",\"text\":\"оформление и подготовка бух. документов для передачи в архив;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qf82\",\"text\":\"подготовка реестра недостающих документов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fj48p\",\"text\":\"работа с виртуальным складом: правильное отражение источников происхождения, сверка ТМЗ по данным бухгалтерского учёта и ВС, составление и отправка ЭДВС\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"lnip\",\"text\":\"отражения импорта из «третьих» стран на основании ГТД, \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5jh3p\",\"text\":\"контроль сроков выписки ЭСФ \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29pbi\",\"text\":\"выписка и распечатка СНТ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"221f8\",\"text\":\"предоставление в налоговый комитет комплект документов (СНТ, ЭСФ) для товаров, находящихся в перечни изъятия.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ri78\",\"text\":\"отправка документов курьером к месту нахождения грузов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aejch\",\"text\":\"представлять интересы работодателя в налоговом комитете, ЦОН, в бюро национальной статистике и. т. д. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d5jqp\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"15i97\",\"text\":\"внимательность, аккуратность, исполнительность, пунктуальность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3nh6b\",\"text\":\"наличие аналитических способностей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hem0\",\"text\":\"знание 1С бухгалтерия, 8.3;Знание Microsoft Word, Microsoft Excel;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2lo90\",\"text\":\"уверенный пользователь ПК, Office.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4b5ia\",\"text\":\"внимательность к деталям\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1g9nn\",\"text\":\"соблюдение трудовой дисциплины \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY1ZDA4YTBjZjYyZDJhMzgyNWYwM2M5ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "65d08a0cf62d2a3825f03c9e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "65d08a0cf62d2a3825f03c9e",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY1ZDA4YTBjZjYyZDJhMzgyNWYwM2M5ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "65cb2381cc0e561ba59c2795",
+    "description": "Сверка документов на наличие (по поступлениям, реализациям, авансовым отчетам);\nподготовка документов на подпись и на отправку;\nоформление и подготовка бух. документов для передачи в архив;\nподготовка реестра недостающих документов;\nработа с виртуальным складом: правильное отражение источников происхождения, сверка ТМЗ по данным бухгалтерского учёта и ВС, составление и отправка ЭДВС\nотражения импорта из «третьих» стран на основании ГТД, \nконтроль сроков выписки ЭСФ \nвыписка и распечатка СНТ\nпредоставление в налоговый комитет комплект документов (СНТ, ЭСФ) для товаров, находящихся в перечни изъятия.\nотправка документов курьером к месту нахождения грузов\nпредставлять интересы работодателя в налоговом комитете, ЦОН, в бюро национальной статистике и. т. д. \nТребования:\nвнимательность, аккуратность, исполнительность, пунктуальность;\nналичие аналитических способностей\nзнание 1С бухгалтерия, 8.3;Знание Microsoft Word, Microsoft Excel;\nуверенный пользователь ПК, Office.\nвнимательность к деталям\nсоблюдение трудовой дисциплины ",
+    "createdAt": "2024-02-17T10:27:24.610Z",
+    "stats": {
+      "views": 133,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Сверка документов на наличие (по поступлениям, реализациям, авансовым отчетам);\nподготовка документов на подпись и на отправку;\nоформление и подготовка бух. документов для передачи в архив;\nподготовка реестра недостающих документов;\nработа с виртуальным складом: правильное отражение источников происхождения, сверка ТМЗ по данным бухгалтерского учёта и ВС, составление и отправка ЭДВС\nотражения импорта из «третьих» стран на основании ГТД, \nконтроль сроков выписки ЭСФ \nвыписка и распечатка СНТ\nпредоставление в налоговый комитет комплект документов (СНТ, ЭСФ) для товаров, находящихся в перечни изъятия.\nотправка документов курьером к месту нахождения грузов\nпредставлять интересы работодателя в налоговом комитете, ЦОН, в бюро национальной статистике и. т. д. \nТребования:\nвнимательность, аккуратность, исполнительность, пунктуальность;\nналичие аналитических способностей\nзнание 1С бухгалтерия, 8.3;Знание Microsoft Word, Microsoft Excel;\nуверенный пользователь ПК, Office.\nвнимательность к деталям\nсоблюдение трудовой дисциплины ",
+    "datePosted": "2024-02-17",
+    "validThrough": "2024-03-17T10:27:24+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Строительные машины и трейлеры\"",
+      "sameAs": "https://rabota.kz/company/65cb2381cc0e561ba59c2795"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 360000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

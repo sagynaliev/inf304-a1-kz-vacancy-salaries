@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6948c7f71896eb005d7ecd26",
+  "fetched_at": "2026-11-21T12:14:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NDhjN2Y3MTg5NmViMDA1ZDdlY2QyNg==",
+    "cabinetId": "6948c4e437dcd3008df3ece5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-22T04:25:47.337Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6948c792bc4a190011bd1dd1",
+      "displayedName": null,
+      "name": "Актау Консалтинг Компани",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-12-22T12:38:32.317Z",
+      "cabinetId": "6948c4e437dcd3008df3ece5",
+      "id": "Q29tcGFueTo2OTQ4Yzc5MmJjNGExOTAwMTFiZDFkZDE=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [],
+    "_id": "6948c7f71896eb005d7ecd26",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eb5p3\",\"text\":\" Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2773l\",\"text\":\"Введение первичной документации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2e35j\",\"text\":\"Своевременное составление и сдача налоговых отчетов, предоставление ответов на уведомления, извещения и письма налоговых органов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"afan8\",\"text\":\"Обеспечение правильного и своевременного исчисления и перечисления всех видов налогов, сборов отчислений в местный бюджет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ptjt\",\"text\":\"Выписка ЭСФ и СНТ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qfvr\",\"text\":\"Составление налоговых регистров по всем видам налоговой отчетностиНужен бухгалтер с опытом работы \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hdlq\",\"text\":\" Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ep2d8\",\"text\":\"Опыта работы не менее 3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epg2a\",\"text\":\"Высшее/среднее оконченное образование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8pi\",\"text\":\"Пунктуальность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7d5o7\",\"text\":\"Ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c9etb\",\"text\":\"Трудолюбие\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2c9hh\",\"text\":\"Аккуратность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bup8e\",\"text\":\"Опытный пользователь ПК (MS Office, Excel, 1С 8.3/8.2)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqdpk\",\"text\":\"Исполнительность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"93arp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NDhjN2Y3MTg5NmViMDA1ZDdlY2QyNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6948c7f71896eb005d7ecd26",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6948c7f71896eb005d7ecd26",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5NDhjN2Y3MTg5NmViMDA1ZDdlY2QyNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6948c792bc4a190011bd1dd1",
+    "description": " Обязанности: \nВведение первичной документации\nСвоевременное составление и сдача налоговых отчетов, предоставление ответов на уведомления, извещения и письма налоговых органов\nОбеспечение правильного и своевременного исчисления и перечисления всех видов налогов, сборов отчислений в местный бюджет\nВыписка ЭСФ и СНТ\nСоставление налоговых регистров по всем видам налоговой отчетностиНужен бухгалтер с опытом работы \n Требования:\nОпыта работы не менее 3 лет\nВысшее/среднее оконченное образование\nПунктуальность\nОтветственность\nТрудолюбие\nАккуратность\nОпытный пользователь ПК (MS Office, Excel, 1С 8.3/8.2)\nИсполнительность\n",
+    "createdAt": "2025-12-22T04:24:23.568Z",
+    "stats": {
+      "views": 106,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": " Обязанности: \nВведение первичной документации\nСвоевременное составление и сдача налоговых отчетов, предоставление ответов на уведомления, извещения и письма налоговых органов\nОбеспечение правильного и своевременного исчисления и перечисления всех видов налогов, сборов отчислений в местный бюджет\nВыписка ЭСФ и СНТ\nСоставление налоговых регистров по всем видам налоговой отчетностиНужен бухгалтер с опытом работы \n Требования:\nОпыта работы не менее 3 лет\nВысшее/среднее оконченное образование\nПунктуальность\nОтветственность\nТрудолюбие\nАккуратность\nОпытный пользователь ПК (MS Office, Excel, 1С 8.3/8.2)\nИсполнительность\n",
+    "datePosted": "2025-12-22",
+    "validThrough": "2026-01-22T04:24:23+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Актау Консалтинг Компани",
+      "sameAs": "https://rabota.kz/company/6948c792bc4a190011bd1dd1"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

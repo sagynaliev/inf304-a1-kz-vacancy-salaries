@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/GSA%20Manager/6a7ad91eccbb16011d52ca05",
+  "fetched_at": "2026-11-21T11:51:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhN2FkOTFlY2NiYjE2MDExZDUyY2EwNQ==",
+    "cabinetId": "6a7ad5bcac714600bd23b260",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-11T08:11:10.960Z",
+    "position": "GSA Manager",
+    "status": "approved",
+    "salary": {
+      "from": 2000000,
+      "to": 2400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7ad765ea40d700bda269af",
+      "displayedName": null,
+      "name": "Bee Logistics Corporation",
+      "orgType": 5,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a7ad5bcac714600bd23b260",
+      "id": "Q29tcGFueTo2YTdhZDc2NWVhNDBkNzAwYmRhMjY5YWY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Air frieght Cargo",
+      "Aviation",
+      "English"
+    ],
+    "_id": "6a7ad91eccbb16011d52ca05",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1hic1\",\"text\":\"Position Summary\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cn9p1\",\"text\":\"The Station Manager is responsible for the overall commercial performance of the airline's cargo business within the market assigned. The role is primarily sales-driven, with responsibility for developing the local market, managing relationships with freight forwarders and logistics companies, maximising cargo revenue, yield and aircraft capacity utilisation, and representing the airline in the local market.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpsj7\",\"text\":\"Commercial Management\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"daqn5\",\"text\":\"· Develop and execute the local cargo sales strategy.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc81e\",\"text\":\"· Deliver agreed revenue, tonnage, yield and market share targets.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dijl5\",\"text\":\"· Maximise utilisation of available cargo capacity while maintaining profitable yields.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49k25\",\"text\":\"· Develop business across general cargo and specialised cargo segments.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fha77\",\"text\":\"· Identify new trade lanes and market opportunities.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1f0dq\",\"text\":\"· Support the launch of new routes and capacity.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ckbbs\",\"text\":\"Customer Relationship Management\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eh3vp\",\"text\":\"· Build and maintain strong relationships with freight forwarders, logistics providers, consolidators and major shippers.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ghmk\",\"text\":\"· Conduct regular customer visits and business reviews.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ueg3\",\"text\":\"· Negotiate commercial agreements within delegated authority.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3agh2\",\"text\":\"· Resolve commercial and service issues promptly.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hcho\",\"text\":\"Sales Leadership\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3o8np\",\"text\":\"· Lead and coach the local sales team.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3lk5\",\"text\":\"· Set sales targets and monitor performance.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpnt\",\"text\":\"· Develop account plans for strategic customers.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65q01\",\"text\":\"Revenue & Capacity Management\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aak0f\",\"text\":\"· Monitor booking trends and available capacity.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"585og\",\"text\":\"· Coordinate with airline revenue management.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nacc\",\"text\":\"· Promote higher-yield cargo.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gs5g\",\"text\":\"· Recommend pricing strategies.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44bv3\",\"text\":\"Market Intelligence\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"etof0\",\"text\":\"· Monitor competitor pricing and capacity.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6lm9\",\"text\":\"· Analyse cargo flows and trends.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frgvf\",\"text\":\"· Provide market reports and recommendations.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qr25\",\"text\":\"Operational Coordination\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8pj95\",\"text\":\"· Coordinate with GHAs, warehouses and trucking providers.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6v5b\",\"text\":\"· Ensure compliance with airline, IATA and local regulations.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ancgi\",\"text\":\"Key Performance Indicators\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7h2gp\",\"text\":\"· Cargo revenue\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ctld\",\"text\":\"· Gross margin\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rhbl\",\"text\":\"· Yield (Revenue/kg)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4srjs\",\"text\":\"· Tonnage\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctq05\",\"text\":\"· Capacity utilisation\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ci8tb\",\"text\":\"· Customer retention\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73et\",\"text\":\"· New freight forwarders\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9o5se\",\"text\":\"· Growth of strategic accounts\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7eii8\",\"text\":\"Qualifications\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8kmem\",\"text\":\"· Minimum 10 years' airline cargo, Cargo GSA or airfreight experience.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87npr\",\"text\":\"· Established network within the local freight forwarding community.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbvhi\",\"text\":\"· Strong negotiation, analytical and leadership skills.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3igtq\",\"text\":\"· Knowledge of IATA cargo procedures and airline cargo systems.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"civeo\",\"text\":\"· Fluent English and Russian.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2FkOTFlY2NiYjE2MDExZDUyY2EwNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7ad91eccbb16011d52ca05",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7ad91eccbb16011d52ca05",
+          "position": "GSA Manager",
+          "id": "Sm9iOjZhN2FkOTFlY2NiYjE2MDExZDUyY2EwNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7ad765ea40d700bda269af",
+    "description": "Position Summary\nThe Station Manager is responsible for the overall commercial performance of the airline's cargo business within the market assigned. The role is primarily sales-driven, with responsibility for developing the local market, managing relationships with freight forwarders and logistics companies, maximising cargo revenue, yield and aircraft capacity utilisation, and representing the airline in the local market.\nCommercial Management\n· Develop and execute the local cargo sales strategy.\n· Deliver agreed revenue, tonnage, yield and market share targets.\n· Maximise utilisation of available cargo capacity while maintaining profitable yields.\n· Develop business across general cargo and specialised cargo segments.\n· Identify new trade lanes and market opportunities.\n· Support the launch of new routes and capacity.\nCustomer Relationship Management\n· Build and maintain strong relationships with freight forwarders, logistics providers, consolidators and major shippers.\n· Conduct regular customer visits and business reviews.\n· Negotiate commercial agreements within delegated authority.\n· Resolve commercial and service issues promptly.\nSales Leadership\n· Lead and coach the local sales team.\n· Set sales targets and monitor performance.\n· Develop account plans for strategic customers.\nRevenue & Capacity Management\n· Monitor booking trends and available capacity.\n· Coordinate with airline revenue management.\n· Promote higher-yield cargo.\n· Recommend pricing strategies.\nMarket Intelligence\n· Monitor competitor pricing and capacity.\n· Analyse cargo flows and trends.\n· Provide market reports and recommendations.\nOperational Coordination\n· Coordinate with GHAs, warehouses and trucking providers.\n· Ensure compliance with airline, IATA and local regulations.\nKey Performance Indicators\n· Cargo revenue\n· Gross margin\n· Yield (Revenue/kg)\n· Tonnage\n· Capacity utilisation\n· Customer retention\n· New freight forwarders\n· Growth of strategic accounts\nQualifications\n· Minimum 10 years' airline cargo, Cargo GSA or airfreight experience.\n· Established network within the local freight forwarding community.\n· Strong negotiation, analytical and leadership skills.\n· Knowledge of IATA cargo procedures and airline cargo systems.\n· Fluent English and Russian.",
+    "createdAt": "2026-08-11T08:11:10.951Z",
+    "stats": {
+      "views": 155,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "GSA Manager",
+    "description": "Position Summary\nThe Station Manager is responsible for the overall commercial performance of the airline's cargo business within the market assigned. The role is primarily sales-driven, with responsibility for developing the local market, managing relationships with freight forwarders and logistics companies, maximising cargo revenue, yield and aircraft capacity utilisation, and representing the airline in the local market.\nCommercial Management\n· Develop and execute the local cargo sales strategy.\n· Deliver agreed revenue, tonnage, yield and market share targets.\n· Maximise utilisation of available cargo capacity while maintaining profitable yields.\n· Develop business across general cargo and specialised cargo segments.\n· Identify new trade lanes and market opportunities.\n· Support the launch of new routes and capacity.\nCustomer Relationship Management\n· Build and maintain strong relationships with freight forwarders, logistics providers, consolidators and major shippers.\n· Conduct regular customer visits and business reviews.\n· Negotiate commercial agreements within delegated authority.\n· Resolve commercial and service issues promptly.\nSales Leadership\n· Lead and coach the local sales team.\n· Set sales targets and monitor performance.\n· Develop account plans for strategic customers.\nRevenue & Capacity Management\n· Monitor booking trends and available capacity.\n· Coordinate with airline revenue management.\n· Promote higher-yield cargo.\n· Recommend pricing strategies.\nMarket Intelligence\n· Monitor competitor pricing and capacity.\n· Analyse cargo flows and trends.\n· Provide market reports and recommendations.\nOperational Coordination\n· Coordinate with GHAs, warehouses and trucking providers.\n· Ensure compliance with airline, IATA and local regulations.\nKey Performance Indicators\n· Cargo revenue\n· Gross margin\n· Yield (Revenue/kg)\n· Tonnage\n· Capacity utilisation\n· Customer retention\n· New freight forwarders\n· Growth of strategic accounts\nQualifications\n· Minimum 10 years' airline cargo, Cargo GSA or airfreight experience.\n· Established network within the local freight forwarding community.\n· Strong negotiation, analytical and leadership skills.\n· Knowledge of IATA cargo procedures and airline cargo systems.\n· Fluent English and Russian.",
+    "datePosted": "2026-08-11",
+    "validThrough": "2026-09-11T08:11:10+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Bee Logistics Corporation",
+      "sameAs": "https://rabota.kz/company/6a7ad765ea40d700bda269af"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 2400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

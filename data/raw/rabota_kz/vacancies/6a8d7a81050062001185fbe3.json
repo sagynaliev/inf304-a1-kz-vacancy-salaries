@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D1%8C/6a8d7a81050062001185fbe3",
+  "fetched_at": "2026-11-21T11:48:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhOGQ3YTgxMDUwMDYyMDAxMTg1ZmJlMw==",
+    "cabinetId": "6a8d796b8d3504009917b4b2",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-02T06:25:37.415Z",
+    "position": "Токарь",
+    "status": "approved",
+    "salary": {
+      "from": 360000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8d79f0a830390021038a41",
+      "displayedName": "Гидромаш-Модуль",
+      "name": "Гидромаш-Модуль",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-25T12:54:59.806Z",
+      "cabinetId": "6a8d796b8d3504009917b4b2",
+      "id": "Q29tcGFueTo2YThkNzlmMGE4MzAzOTAwMjEwMzhhNDE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Аккуратность",
+      "Точность",
+      "Опыт"
+    ],
+    "_id": "6a8d7a81050062001185fbe3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4nnq9\",\"text\":\"Требуется Токарь 5-6 разряда, на постоянную работу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7d0fj\",\"text\":\"От 360 000 на руки. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGQ3YTgxMDUwMDYyMDAxMTg1ZmJlMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8d7a81050062001185fbe3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8d7a81050062001185fbe3",
+          "position": "Токарь",
+          "id": "Sm9iOjZhOGQ3YTgxMDUwMDYyMDAxMTg1ZmJlMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8d79f0a830390021038a41",
+    "description": "Требуется Токарь 5-6 разряда, на постоянную работу.\nОт 360 000 на руки. ",
+    "createdAt": "2026-08-25T11:20:33.886Z",
+    "stats": {
+      "views": 157,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Токарь",
+    "description": "Требуется Токарь 5-6 разряда, на постоянную работу.\nОт 360 000 на руки. ",
+    "datePosted": "2026-08-25",
+    "validThrough": "2026-09-25T11:20:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Гидромаш-Модуль",
+      "sameAs": "https://rabota.kz/company/6a8d79f0a830390021038a41"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 360000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

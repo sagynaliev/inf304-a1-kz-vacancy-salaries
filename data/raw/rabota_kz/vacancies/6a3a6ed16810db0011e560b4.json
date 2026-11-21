@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Senior%20Domestic%20Worker/6a3a6ed16810db0011e560b4",
+  "fetched_at": "2026-11-21T11:56:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhM2E2ZWQxNjgxMGRiMDAxMWU1NjBiNA==",
+    "cabinetId": "6a3a6aa87977dc005183fec5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-23T11:32:33.107Z",
+    "position": "Senior Domestic Worker",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3a6cde992369014d66a060",
+      "displayedName": "Посольство ЮАР в РК",
+      "name": "Посольство ЮАР в РК",
+      "orgType": 5,
+      "bin": null,
+      "verified": "2026-06-23T12:23:23.102Z",
+      "cabinetId": "6a3a6aa87977dc005183fec5",
+      "id": "Q29tcGFueTo2YTNhNmNkZTk5MjM2OTAxNGQ2NmEwNjA=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a3a6ed16810db0011e560b4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7qo86\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atn4u\",\"text\":\"The South African Embassy in Astana invites applications for a position of a Senior Domestic Worker at Residence.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":113,\"style\":\"BOLD\"},{\"offset\":0,\"length\":113,\"style\":\"ITALIC\"},{\"offset\":0,\"length\":113,\"style\":\"UNDERLINE\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1i5lq\",\"text\":\"Position Overview\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4vkqi\",\"text\":\"The South African Embassy in Astana invites applications from qualified, high-calibre individuals for the position of Senior Domestic Worker. Operating from the Ambassador’s Official Residence, this dual-responsibility role requires an exceptional individual to manage high-profile culinary operations, formal diplomatic hospitality, and meticulous housekeeping.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dk2qt\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2f879\",\"text\":\"Key Responsibilities & Duties\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1n6dc\",\"text\":\"Preparation: Plan, prepare, and execute daily meals and formal multi-course dinners for the Ambassador, family, and high-level diplomatic guests.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8vh9t\",\"text\":\"Home Governance: Maintain the highest standards of hygiene, food safety, and organisation; ensure deep cleaning of cooking surfaces, utensils, and appliances daily.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2muvd\",\"text\":\"2. Housekeeping \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3o7gd\",\"text\":\"Cleaning: Execute flawless cleaning of all living areas, reception rooms, bedrooms, kitchens, bathrooms, shelves, and cupboards.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"and91\",\"text\":\"3. Laundry Services\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"79j6a\",\"text\":\"Provide comprehensive laundry services, including sorting, washing, stain treating, and precise ironing of delicate fabrics, formal wear, and linens.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"afeto\",\"text\":\"4. Diplomatic Protocol & Hospitality\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":36,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4q13p\",\"text\":\"Guest Relations: Serve the Ambassador’s family, dignitaries, and international VIPs with the highest level of politeness, discretion, and formal etiquette hosted at the residence.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5nrof\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bm4kr\",\"text\":\"Required Qualifications & Skills\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9mjdh\",\"text\":\"Education: An appropriate background of schooling, hospitality, or housekeeping management.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7h40t\",\"text\":\"Experience: Minimum of two (2) years of proven experience.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cj8u3\",\"text\":\"Language Proficiency: A workable knowledge of spoken English.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tmic\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8l8u6\",\"text\":\"Mandatory Application Requirements\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuqpi\",\"text\":\"A fully completed, official Z83 Application Form (written strictly in English). \",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":28,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"buchq\",\"text\":\"A valid, recent Medical Certificate confirming physical fitness for duties.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0vj6\",\"text\":\"An updated CV highlighting relevant work and hospitality experience.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cb871\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcj2l\",\"text\":\"Submission Details\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3srjm\",\"text\":\"Applications must be submitted in hard copy, enclosed within a sealed envelope, and explicitly addressed as follows:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":34,\"length\":9,\"style\":\"BOLD\"},{\"offset\":63,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"be5mk\",\"text\":\"Attention: Head of Administration, Mr SK Pillay\\n The South African Embassy\\n 7th Floor, Renco Business Centre\\n 62a Kosmonavtov Str, Astana\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":47,\"style\":\"BOLD\"},{\"offset\":49,\"length\":25,\"style\":\"BOLD\"},{\"offset\":76,\"length\":32,\"style\":\"BOLD\"},{\"offset\":110,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qutv\",\"text\":\"Please Note: Only short-listed candidates who meet all technical criteria will be contacted for interviews and practical testing.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1be6e\",\"text\":\"For Further Information: Please direct inquiries via telephone to +7 701 7587349.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":71,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4n5o4\",\"text\":\"Closing date for applications: 29 June 2026 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"},{\"offset\":32,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2E2ZWQxNjgxMGRiMDAxMWU1NjBiNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3a6ed16810db0011e560b4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3a6ed16810db0011e560b4",
+          "position": "Senior Domestic Worker",
+          "id": "Sm9iOjZhM2E2ZWQxNjgxMGRiMDAxMWU1NjBiNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3a6cde992369014d66a060",
+    "description": " \nThe South African Embassy in Astana invites applications for a position of a Senior Domestic Worker at Residence.\nPosition Overview\nThe South African Embassy in Astana invites applications from qualified, high-calibre individuals for the position of Senior Domestic Worker. Operating from the Ambassador’s Official Residence, this dual-responsibility role requires an exceptional individual to manage high-profile culinary operations, formal diplomatic hospitality, and meticulous housekeeping.\n \nKey Responsibilities & Duties\nPreparation: Plan, prepare, and execute daily meals and formal multi-course dinners for the Ambassador, family, and high-level diplomatic guests.\nHome Governance: Maintain the highest standards of hygiene, food safety, and organisation; ensure deep cleaning of cooking surfaces, utensils, and appliances daily.\n2. Housekeeping \nCleaning: Execute flawless cleaning of all living areas, reception rooms, bedrooms, kitchens, bathrooms, shelves, and cupboards.\n3. Laundry Services\nProvide comprehensive laundry services, including sorting, washing, stain treating, and precise ironing of delicate fabrics, formal wear, and linens.\n4. Diplomatic Protocol & Hospitality\nGuest Relations: Serve the Ambassador’s family, dignitaries, and international VIPs with the highest level of politeness, discretion, and formal etiquette hosted at the residence.\n \nRequired Qualifications & Skills\nEducation: An appropriate background of schooling, hospitality, or housekeeping management.\nExperience: Minimum of two (2) years of proven experience.\nLanguage Proficiency: A workable knowledge of spoken English.\n \nMandatory Application Requirements\nA fully completed, official Z83 Application Form (written strictly in English). \nA valid, recent Medical Certificate confirming physical fitness for duties.\nAn updated CV highlighting relevant work and hospitality experience.\n \nSubmission Details\nApplications must be submitted in hard copy, enclosed within a sealed envelope, and explicitly addressed as follows:\nAttention: Head of Administration, Mr SK Pillay\n The South African Embassy\n 7th Floor, Renco Business Centre\n 62a Kosmonavtov Str, Astana\nPlease Note: Only short-listed candidates who meet all technical criteria will be contacted for interviews and practical testing.\nFor Further Information: Please direct inquiries via telephone to +7 701 7587349.\nClosing date for applications: 29 June 2026 ",
+    "createdAt": "2026-06-23T11:32:33.064Z",
+    "stats": {
+      "views": 184,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Senior Domestic Worker",
+    "description": " \nThe South African Embassy in Astana invites applications for a position of a Senior Domestic Worker at Residence.\nPosition Overview\nThe South African Embassy in Astana invites applications from qualified, high-calibre individuals for the position of Senior Domestic Worker. Operating from the Ambassador’s Official Residence, this dual-responsibility role requires an exceptional individual to manage high-profile culinary operations, formal diplomatic hospitality, and meticulous housekeeping.\n \nKey Responsibilities & Duties\nPreparation: Plan, prepare, and execute daily meals and formal multi-course dinners for the Ambassador, family, and high-level diplomatic guests.\nHome Governance: Maintain the highest standards of hygiene, food safety, and organisation; ensure deep cleaning of cooking surfaces, utensils, and appliances daily.\n2. Housekeeping \nCleaning: Execute flawless cleaning of all living areas, reception rooms, bedrooms, kitchens, bathrooms, shelves, and cupboards.\n3. Laundry Services\nProvide comprehensive laundry services, including sorting, washing, stain treating, and precise ironing of delicate fabrics, formal wear, and linens.\n4. Diplomatic Protocol & Hospitality\nGuest Relations: Serve the Ambassador’s family, dignitaries, and international VIPs with the highest level of politeness, discretion, and formal etiquette hosted at the residence.\n \nRequired Qualifications & Skills\nEducation: An appropriate background of schooling, hospitality, or housekeeping management.\nExperience: Minimum of two (2) years of proven experience.\nLanguage Proficiency: A workable knowledge of spoken English.\n \nMandatory Application Requirements\nA fully completed, official Z83 Application Form (written strictly in English). \nA valid, recent Medical Certificate confirming physical fitness for duties.\nAn updated CV highlighting relevant work and hospitality experience.\n \nSubmission Details\nApplications must be submitted in hard copy, enclosed within a sealed envelope, and explicitly addressed as follows:\nAttention: Head of Administration, Mr SK Pillay\n The South African Embassy\n 7th Floor, Renco Business Centre\n 62a Kosmonavtov Str, Astana\nPlease Note: Only short-listed candidates who meet all technical criteria will be contacted for interviews and practical testing.\nFor Further Information: Please direct inquiries via telephone to +7 701 7587349.\nClosing date for applications: 29 June 2026 ",
+    "datePosted": "2026-06-23",
+    "validThrough": "2026-07-23T11:32:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Посольство ЮАР в РК",
+      "sameAs": "https://rabota.kz/company/6a3a6cde992369014d66a060"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

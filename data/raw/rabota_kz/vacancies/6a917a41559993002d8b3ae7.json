@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a917a41559993002d8b3ae7",
+  "fetched_at": "2026-11-21T11:48:33+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTE3YTQxNTU5OTkzMDAyZDhiM2FlNw==",
+    "cabinetId": "6a91771bb92a6f00212596f6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-28T12:08:33.135Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a91797546de370011b10f7d",
+      "displayedName": "ТОО Домино Групп",
+      "name": "Домино Групп",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-28T12:13:21.106Z",
+      "cabinetId": "6a91771bb92a6f00212596f6",
+      "id": "Q29tcGFueTo2YTkxNzk3NTQ2ZGUzNzAwMTFiMTBmN2Q=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Самостоятельность",
+      "Адаптивность",
+      "Стрессоустойчивость"
+    ],
+    "_id": "6a917a41559993002d8b3ae7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ah0qs\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vjf5\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d9dea\",\"text\":\"Консультирование клиентов по климатическому оборудованию.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":57,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2mebh\",\"text\":\"Подбор оборудования с учетом потребностей и бюджета клиента.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bfp9n\",\"text\":\"Расчет стоимости и подготовка коммерческих предложений.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":55,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6p13h\",\"text\":\"Проведение переговоров и заключение договоров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"99ihl\",\"text\":\"Работа с входящими заявками и поиск новых клиентов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":51,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9chca\",\"text\":\"Ведение клиентской базы и отчетности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":37,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"72e9v\",\"text\":\"Контроль сделки от первого обращения до оплаты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":47,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3i3i8\",\"text\":\"Взаимодействие с монтажниками, складом и другими подразделениями.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":65,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9pg7c\",\"text\":\"Выполнение планов продаж.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3q7m\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4bfs\",\"text\":\"Грамотная речь и хорошие коммуникативные навыки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":48,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"baure\",\"text\":\"Опыт работы в продажах приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3bsb3\",\"text\":\"Желание развиваться в сфере климатического оборудования.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":56,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5p8i0\",\"text\":\"Умение выявлять потребности клиента и работать с возражениями.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":62,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fokhm\",\"text\":\"Ответственность, активность и нацеленность на результат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":56,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tkjt\",\"text\":\"Уверенное владение ПК и офисными программами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":45,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ctkp\",\"text\":\"Готовность обучаться техническим характеристикам оборудования.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":62,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7btjq\",\"text\":\"Знание климатического оборудования будет преимуществом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":55,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5uad2\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8afgl\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ssbk\",\"text\":\"Обучение продукту и технологиям продаж.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":39,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b34mp\",\"text\":\"Стабильную работу и достойный доход.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":36,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6dnhc\",\"text\":\"Возможность профессионального и карьерного роста.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":49,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ou7i\",\"text\":\"Дружный коллектив и комфортные условия работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTE3YTQxNTU5OTkzMDAyZDhiM2FlNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a917a41559993002d8b3ae7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a917a41559993002d8b3ae7",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhOTE3YTQxNTU5OTkzMDAyZDhiM2FlNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a91797546de370011b10f7d",
+    "description": " \nОбязанности:\nКонсультирование клиентов по климатическому оборудованию.\nПодбор оборудования с учетом потребностей и бюджета клиента.\nРасчет стоимости и подготовка коммерческих предложений.\nПроведение переговоров и заключение договоров.\nРабота с входящими заявками и поиск новых клиентов.\nВедение клиентской базы и отчетности.\nКонтроль сделки от первого обращения до оплаты.\nВзаимодействие с монтажниками, складом и другими подразделениями.\nВыполнение планов продаж.\nТребования:\nГрамотная речь и хорошие коммуникативные навыки.\nОпыт работы в продажах приветствуется.\nЖелание развиваться в сфере климатического оборудования.\nУмение выявлять потребности клиента и работать с возражениями.\nОтветственность, активность и нацеленность на результат.\nУверенное владение ПК и офисными программами.\nГотовность обучаться техническим характеристикам оборудования.\nЗнание климатического оборудования будет преимуществом.\n \nМы предлагаем:\nОбучение продукту и технологиям продаж.\nСтабильную работу и достойный доход.\nВозможность профессионального и карьерного роста.\nДружный коллектив и комфортные условия работы.",
+    "createdAt": "2026-08-28T12:08:33.046Z",
+    "stats": {
+      "views": 142,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": " \nОбязанности:\nКонсультирование клиентов по климатическому оборудованию.\nПодбор оборудования с учетом потребностей и бюджета клиента.\nРасчет стоимости и подготовка коммерческих предложений.\nПроведение переговоров и заключение договоров.\nРабота с входящими заявками и поиск новых клиентов.\nВедение клиентской базы и отчетности.\nКонтроль сделки от первого обращения до оплаты.\nВзаимодействие с монтажниками, складом и другими подразделениями.\nВыполнение планов продаж.\nТребования:\nГрамотная речь и хорошие коммуникативные навыки.\nОпыт работы в продажах приветствуется.\nЖелание развиваться в сфере климатического оборудования.\nУмение выявлять потребности клиента и работать с возражениями.\nОтветственность, активность и нацеленность на результат.\nУверенное владение ПК и офисными программами.\nГотовность обучаться техническим характеристикам оборудования.\nЗнание климатического оборудования будет преимуществом.\n \nМы предлагаем:\nОбучение продукту и технологиям продаж.\nСтабильную работу и достойный доход.\nВозможность профессионального и карьерного роста.\nДружный коллектив и комфортные условия работы.",
+    "datePosted": "2026-08-28",
+    "validThrough": "2026-09-28T12:08:33+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Домино Групп",
+      "sameAs": "https://rabota.kz/company/6a91797546de370011b10f7d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

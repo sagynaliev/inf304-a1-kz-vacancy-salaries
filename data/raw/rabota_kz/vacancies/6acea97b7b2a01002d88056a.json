@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%94%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA/6acea97b7b2a01002d88056a",
+  "fetched_at": "2026-11-21T11:43:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhY2VhOTdiN2IyYTAxMDAyZDg4MDU2YQ==",
+    "cabinetId": "6acea765c9791300e1a144f6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-13T21:58:19.787Z",
+    "position": "Доставщик",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": null,
+    "jobEmployment": [
+      "partial",
+      "full",
+      "shift",
+      "piecework"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность",
+      "Пунктуальность ",
+      "Работа с клиентами"
+    ],
+    "_id": "6acea97b7b2a01002d88056a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9inap\",\"text\":\"Производится активный набор курьеров в команду 📦\\nЕсли ты сейчас ищешь работу с быстрым стартом — тебе точно может подойти этот вариант 🔥\\nОт 60 000 ₸ за смену в зависимости от графика 💸\\nДеньги приходят ежедневно 📲\\nНикакого жёсткого расписания ⏰\\nБерёшь столько смен, сколько тебе комфортно ⚡️\\nПредыдущий опыт не требуется 👌\\nС оформлением я помогу от и до 🚀\\nМожно выбрать удобный район 📍\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":137,\"length\":9,\"style\":\"BOLD\"},{\"offset\":147,\"length\":1,\"style\":\"BOLD\"},{\"offset\":149,\"length\":34,\"style\":\"BOLD\"},{\"offset\":186,\"length\":27,\"style\":\"CODE\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhY2VhOTdiN2IyYTAxMDAyZDg4MDU2YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6acea97b7b2a01002d88056a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6acea97b7b2a01002d88056a",
+          "position": "Доставщик",
+          "id": "Sm9iOjZhY2VhOTdiN2IyYTAxMDAyZDg4MDU2YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6acea86e2ff539005dfc5a8e",
+    "description": "Производится активный набор курьеров в команду 📦\nЕсли ты сейчас ищешь работу с быстрым стартом — тебе точно может подойти этот вариант 🔥\nОт 60 000 ₸ за смену в зависимости от графика 💸\nДеньги приходят ежедневно 📲\nНикакого жёсткого расписания ⏰\nБерёшь столько смен, сколько тебе комфортно ⚡️\nПредыдущий опыт не требуется 👌\nС оформлением я помогу от и до 🚀\nМожно выбрать удобный район 📍",
+    "createdAt": "2026-10-13T21:58:19.783Z",
+    "stats": {
+      "views": 154,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Доставщик",
+    "description": "Производится активный набор курьеров в команду 📦\nЕсли ты сейчас ищешь работу с быстрым стартом — тебе точно может подойти этот вариант 🔥\nОт 60 000 ₸ за смену в зависимости от графика 💸\nДеньги приходят ежедневно 📲\nНикакого жёсткого расписания ⏰\nБерёшь столько смен, сколько тебе комфортно ⚡️\nПредыдущий опыт не требуется 👌\nС оформлением я помогу от и до 🚀\nМожно выбрать удобный район 📍",
+    "datePosted": "2026-10-13",
+    "validThrough": "2026-11-13T21:58:19+00:00",
+    "employmentType": [
+      "partial",
+      "full",
+      "shift",
+      "piecework"
+    ],
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

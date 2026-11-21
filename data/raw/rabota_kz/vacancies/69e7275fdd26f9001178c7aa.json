@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69e7275fdd26f9001178c7aa",
+  "fetched_at": "2026-11-21T12:03:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5ZTcyNzVmZGQyNmY5MDAxMTc4YzdhYQ==",
+    "cabinetId": "69e72524dc044c0021dabbde",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-21T07:32:05.554Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e72619aac46e00697a1af6",
+      "displayedName": "ZPFood",
+      "name": "ZPFood",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-04-21T12:33:54.972Z",
+      "cabinetId": "69e72524dc044c0021dabbde",
+      "id": "Q29tcGFueTo2OWU3MjYxOWFhYzQ2ZTAwNjk3YTFhZjY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Выявление потребностей клиента",
+      "Умение закрывать на оплату",
+      "Работа с возражениями"
+    ],
+    "_id": "69e7275fdd26f9001178c7aa",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9vqqp\",\"text\":\"Вакансия: Менеджер отдела продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n0v6\",\"text\":\"В компанию требуется менеджер по продажам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsv4a\",\"text\":\"Условия:\\n — График: 6/1 с 09:00 до 18:00\\n — Фиксированный оклад + %\\n — Доход на руки: от 400 000 до 700 000 тг\\n — Работа с горячими лидами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"},{\"offset\":86,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"36kfv\",\"text\":\"Обязанности:\\n — Обработка входящих заявок\\n — Консультация клиентов\\n — Закрытие на оплату\\n — Ведение клиентов в CRM\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9mgaj\",\"text\":\"Требования:\\n — Опыт в продажах приветствуется\\n — Грамотная речь и коммуникация\\n — Ответственность и ориентация на результа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6f9th\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTcyNzVmZGQyNmY5MDAxMTc4YzdhYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e7275fdd26f9001178c7aa",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e7275fdd26f9001178c7aa",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5ZTcyNzVmZGQyNmY5MDAxMTc4YzdhYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e72619aac46e00697a1af6",
+    "description": "Вакансия: Менеджер отдела продаж\nВ компанию требуется менеджер по продажам.\nУсловия:\n — График: 6/1 с 09:00 до 18:00\n — Фиксированный оклад + %\n — Доход на руки: от 400 000 до 700 000 тг\n — Работа с горячими лидами\nОбязанности:\n — Обработка входящих заявок\n — Консультация клиентов\n — Закрытие на оплату\n — Ведение клиентов в CRM\nТребования:\n — Опыт в продажах приветствуется\n — Грамотная речь и коммуникация\n — Ответственность и ориентация на результа\n",
+    "createdAt": "2026-04-21T07:29:35.268Z",
+    "stats": {
+      "views": 223,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Вакансия: Менеджер отдела продаж\nВ компанию требуется менеджер по продажам.\nУсловия:\n — График: 6/1 с 09:00 до 18:00\n — Фиксированный оклад + %\n — Доход на руки: от 400 000 до 700 000 тг\n — Работа с горячими лидами\nОбязанности:\n — Обработка входящих заявок\n — Консультация клиентов\n — Закрытие на оплату\n — Ведение клиентов в CRM\nТребования:\n — Опыт в продажах приветствуется\n — Грамотная речь и коммуникация\n — Ответственность и ориентация на результа\n",
+    "datePosted": "2026-04-21",
+    "validThrough": "2026-05-21T07:29:35+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ZPFood",
+      "sameAs": "https://rabota.kz/company/69e72619aac46e00697a1af6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

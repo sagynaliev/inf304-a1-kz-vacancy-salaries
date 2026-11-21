@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a9150744d6fc70075007b4f",
+  "fetched_at": "2026-11-21T11:48:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTE1MDc0NGQ2ZmM3MDA3NTAwN2I0Zg==",
+    "cabinetId": "68dbd32d9fe2f70075240fe0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-28T09:10:12.832Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a914d4c6c5bbb00111ab49d",
+      "displayedName": "ИП Горохова",
+      "name": "Горохова",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-28T11:51:08.625Z",
+      "cabinetId": "68dbd32d9fe2f70075240fe0",
+      "id": "Q29tcGFueTo2YTkxNGQ0YzZjNWJiYjAwMTExYWI0OWQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Уверенный пользователь 1с ",
+      "Акт сверки с поставщиками",
+      "Умение работать с ОСВ"
+    ],
+    "_id": "6a9150744d6fc70075007b4f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cm9dn\",\"text\":\"требование: опыт работы 1 - 3 лет, уверенное знание 1С: Бухгалтерия и Microsoft Excel, внимательность к деталям, ответственность, аналитическое мышление, умение работать с большим объемом информации и соблюдать сроки. Обязанности: ежемесячно подписывать акт сверки с поставщиками, контроль дебиторской и кредиторской задолженности, деловая переписка с поставщиками. Условия: График работы: 5/2,с 8.00-17.00, и один раз в месяц субботу на пол дня, стабильная заработная плата ( (обсуждается по результатам собеседования)., первый месяц испытательный срок\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTE1MDc0NGQ2ZmM3MDA3NTAwN2I0Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9150744d6fc70075007b4f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9150744d6fc70075007b4f",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhOTE1MDc0NGQ2ZmM3MDA3NTAwN2I0Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a914d4c6c5bbb00111ab49d",
+    "description": "Требование: опыт работы 1 - 3 лет, уверенное знание 1С: Бухгалтерия и Microsoft Excel, внимательность к деталям, ответственность, аналитическое мышление, умение работать с большим объемом информации и соблюдать сроки. Обязанности: ежемесячно подписывать акт сверки с поставщиками, контроль дебиторской и кредиторской задолженности, деловая переписка с поставщиками. Условия: График работы: 5/2,с 8.00-17.00, и один раз в месяц субботу на пол дня, стабильная заработная плата ( (обсуждается по результатам собеседования)., первый месяц испытательный срок",
+    "createdAt": "2026-08-28T09:10:12.829Z",
+    "stats": {
+      "views": 128,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Требование: опыт работы 1 - 3 лет, уверенное знание 1С: Бухгалтерия и Microsoft Excel, внимательность к деталям, ответственность, аналитическое мышление, умение работать с большим объемом информации и соблюдать сроки. Обязанности: ежемесячно подписывать акт сверки с поставщиками, контроль дебиторской и кредиторской задолженности, деловая переписка с поставщиками. Условия: График работы: 5/2,с 8.00-17.00, и один раз в месяц субботу на пол дня, стабильная заработная плата ( (обсуждается по результатам собеседования)., первый месяц испытательный срок",
+    "datePosted": "2026-08-28",
+    "validThrough": "2026-09-28T09:10:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Горохова",
+      "sameAs": "https://rabota.kz/company/6a914d4c6c5bbb00111ab49d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

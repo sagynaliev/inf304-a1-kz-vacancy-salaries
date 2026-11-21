@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6ac8d2abd96e1201a1f8dd18",
+  "fetched_at": "2026-11-21T11:43:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYzhkMmFiZDk2ZTEyMDFhMWY4ZGQxOA==",
+    "cabinetId": "6ac8c0dbf2e51d0df569a0d0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-09T11:47:54.325Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 2000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ac8c1abb29cc9090950ad83",
+      "displayedName": "STS Prom",
+      "name": "STS Prom",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ac8c0dbf2e51d0df569a0d0",
+      "id": "Q29tcGFueTo2YWM4YzFhYmIyOWNjOTA5MDk1MGFkODM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Инициативность ",
+      "Ответственность ",
+      "Исполнительность "
+    ],
+    "_id": "6ac8d2abd96e1201a1f8dd18",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9176m\",\"text\":\"МЕНЕДЖЕР ПО РАЗВИТИЮ ПРОДАЖ B2B\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15j5h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tt1n\",\"text\":\"STS Prom — компания, специализирующаяся на комплексных поставках промышленного оборудования, металлопродукции, комплектующих и других материалов для строительных, производственных и промышленных предприятий Казахстана.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8an6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hetq\",\"text\":\"Мы работаем с крупными компаниями и промышленными предприятиями, среди которых BI Group, КазМунайГаз, БАЗИС, Тенгизшевройл, ОзенМунайГаз, Alageum Electric и другие.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctamm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"59uq1\",\"text\":\"В связи с развитием отдела продаж мы ищем амбициозного менеджера по развитию продаж, который хочет развиваться в сфере B2B и напрямую влиять на свой доход.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7er3o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cacc6\",\"text\":\"Рассматриваем кандидатов без опыта в продажах промышленной продукции. Главное — желание учиться, развиваться и добиваться результата.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fej8n\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ap8u9\",\"text\":\"ЧЕМ ПРЕДСТОИТ ЗАНИМАТЬСЯ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"auujg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbjhv\",\"text\":\"•⁠ ⁠Поиск и развитие новых клиентов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vg2c\",\"text\":\"•⁠ ⁠Холодные звонки и работа с клиентской базой;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8cet\",\"text\":\"•⁠ ⁠Обработка входящих заявок и определение потребностей клиента;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bkjv\",\"text\":\"•⁠ ⁠Поиск производителей и поставщиков под запрос клиента;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10hdg\",\"text\":\"•⁠ ⁠Подбор продукции и подготовка коммерческих\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t73c\",\"text\":\"предложений;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rl1u\",\"text\":\"•⁠ ⁠Проведение переговоров и согласование условий;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rvcj\",\"text\":\"•⁠ ⁠Расчёт стоимости и формирование маржи;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6napq\",\"text\":\"•⁠ ⁠Полное сопровождение сделки от запроса до поставки;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dq996\",\"text\":\"•⁠ ⁠Контроль сроков и взаимодействие с поставщиками, логистикой и клиентом;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp58m\",\"text\":\"•⁠ ⁠Ведение CRM и рабочей отчётности;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rtvc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cn5nl\",\"text\":\"ЧТО МЫ ЦЕНИМ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6mp2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adjo\",\"text\":\"•⁠ ⁠Грамотную речь и развитые коммуникативные навыки;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bnko7\",\"text\":\"•⁠ ⁠Умение вести переговоры и убеждать;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fgbl0\",\"text\":\"•⁠ ⁠Аналитическое мышление;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6nupc\",\"text\":\"•⁠ ⁠Готовность работать с большим объёмом информации;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f5jhf\",\"text\":\"•⁠ ⁠Ответственность за результат;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"14tgs\",\"text\":\"•⁠ ⁠Инициативность и самостоятельность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"efnpa\",\"text\":\"•⁠ ⁠Уверенное владение ПК;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d350o\",\"text\":\"•⁠ ⁠Желание развиваться именно в сфере B2B-продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"14dnh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3h12t\",\"text\":\"Опыт в B2B-продажах, промышленной сфере или металлоторговле будет преимуществом, но не является обязательным.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"br7u4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dl25\",\"text\":\"МЫ ПРЕДЛАГАЕМ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"co3o8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fl1mb\",\"text\":\"•⁠ ⁠Фиксированный оклад ₸ + высокий % от маржи сделки;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6na0\",\"text\":\"•⁠ ⁠Возможность существенно увеличивать доход за счёт собственных продаж;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccbf9\",\"text\":\"•⁠ ⁠Обучение продукту, специфике B2B-продаж и внутренним процессам;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"19fte\",\"text\":\"•⁠ ⁠Системную адаптацию и поддержку на этапе входа в должность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnfku\",\"text\":\"•⁠ ⁠CRM и готовые рабочие инструменты;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ad1h6\",\"text\":\"•⁠ ⁠Работу с реальными промышленными и корпоративными клиентами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2db2l\",\"text\":\"•⁠ ⁠Возможность профессионального и карьерного роста;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rrtd\",\"text\":\"•⁠ ⁠Современный офис на левом берегу \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ki7c\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcpob\",\"text\":\"ПОЧЕМУ STS PROM?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1f27q\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44cpb\",\"text\":\"Здесь вы не просто продаёте готовый товар.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6p2h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jmvg\",\"text\":\"Вы получаете запрос от клиента, находите подходящее решение, работаете с производителями и поставщиками, рассчитываете предложение, формируете маржу и сопровождаете поставку до результата.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tbgf\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6n0t\",\"text\":\"Это полноценные B2B-продажи, где ваш доход напрямую зависит от вашего результата.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dm00i\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vdva\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzhkMmFiZDk2ZTEyMDFhMWY4ZGQxOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac8d2abd96e1201a1f8dd18",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac8d2abd96e1201a1f8dd18",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYzhkMmFiZDk2ZTEyMDFhMWY4ZGQxOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ac8c1abb29cc9090950ad83",
+    "description": "МЕНЕДЖЕР ПО РАЗВИТИЮ ПРОДАЖ B2B\n\nSTS Prom — компания, специализирующаяся на комплексных поставках промышленного оборудования, металлопродукции, комплектующих и других материалов для строительных, производственных и промышленных предприятий Казахстана.\n\nМы работаем с крупными компаниями и промышленными предприятиями, среди которых BI Group, КазМунайГаз, БАЗИС, Тенгизшевройл, ОзенМунайГаз, Alageum Electric и другие.\n\nВ связи с развитием отдела продаж мы ищем амбициозного менеджера по развитию продаж, который хочет развиваться в сфере B2B и напрямую влиять на свой доход.\n\nРассматриваем кандидатов без опыта в продажах промышленной продукции. Главное — желание учиться, развиваться и добиваться результата.\n\nЧЕМ ПРЕДСТОИТ ЗАНИМАТЬСЯ:\n\n•⁠ ⁠Поиск и развитие новых клиентов;\n•⁠ ⁠Холодные звонки и работа с клиентской базой;\n•⁠ ⁠Обработка входящих заявок и определение потребностей клиента;\n•⁠ ⁠Поиск производителей и поставщиков под запрос клиента;\n•⁠ ⁠Подбор продукции и подготовка коммерческих\nпредложений;\n•⁠ ⁠Проведение переговоров и согласование условий;\n•⁠ ⁠Расчёт стоимости и формирование маржи;\n•⁠ ⁠Полное сопровождение сделки от запроса до поставки;\n•⁠ ⁠Контроль сроков и взаимодействие с поставщиками, логистикой и клиентом;\n•⁠ ⁠Ведение CRM и рабочей отчётности;\n\nЧТО МЫ ЦЕНИМ:\n\n•⁠ ⁠Грамотную речь и развитые коммуникативные навыки;\n•⁠ ⁠Умение вести переговоры и убеждать;\n•⁠ ⁠Аналитическое мышление;\n•⁠ ⁠Готовность работать с большим объёмом информации;\n•⁠ ⁠Ответственность за результат;\n•⁠ ⁠Инициативность и самостоятельность;\n•⁠ ⁠Уверенное владение ПК;\n•⁠ ⁠Желание развиваться именно в сфере B2B-продаж.\n\nОпыт в B2B-продажах, промышленной сфере или металлоторговле будет преимуществом, но не является обязательным.\n\nМЫ ПРЕДЛАГАЕМ:\n\n•⁠ ⁠Фиксированный оклад ₸ + высокий % от маржи сделки;\n•⁠ ⁠Возможность существенно увеличивать доход за счёт собственных продаж;\n•⁠ ⁠Обучение продукту, специфике B2B-продаж и внутренним процессам;\n•⁠ ⁠Системную адаптацию и поддержку на этапе входа в должность;\n•⁠ ⁠CRM и готовые рабочие инструменты;\n•⁠ ⁠Работу с реальными промышленными и корпоративными клиентами;\n•⁠ ⁠Возможность профессионального и карьерного роста;\n•⁠ ⁠Современный офис на левом берегу \n\nПОЧЕМУ STS PROM?\n\nЗдесь вы не просто продаёте готовый товар.\n\nВы получаете запрос от клиента, находите подходящее решение, работаете с производителями и поставщиками, рассчитываете предложение, формируете маржу и сопровождаете поставку до результата.\n\nЭто полноценные B2B-продажи, где ваш доход напрямую зависит от вашего результата.\n\n",
+    "createdAt": "2026-10-09T11:40:27.141Z",
+    "stats": {
+      "views": 186,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "МЕНЕДЖЕР ПО РАЗВИТИЮ ПРОДАЖ B2B\n\nSTS Prom — компания, специализирующаяся на комплексных поставках промышленного оборудования, металлопродукции, комплектующих и других материалов для строительных, производственных и промышленных предприятий Казахстана.\n\nМы работаем с крупными компаниями и промышленными предприятиями, среди которых BI Group, КазМунайГаз, БАЗИС, Тенгизшевройл, ОзенМунайГаз, Alageum Electric и другие.\n\nВ связи с развитием отдела продаж мы ищем амбициозного менеджера по развитию продаж, который хочет развиваться в сфере B2B и напрямую влиять на свой доход.\n\nРассматриваем кандидатов без опыта в продажах промышленной продукции. Главное — желание учиться, развиваться и добиваться результата.\n\nЧЕМ ПРЕДСТОИТ ЗАНИМАТЬСЯ:\n\n•⁠ ⁠Поиск и развитие новых клиентов;\n•⁠ ⁠Холодные звонки и работа с клиентской базой;\n•⁠ ⁠Обработка входящих заявок и определение потребностей клиента;\n•⁠ ⁠Поиск производителей и поставщиков под запрос клиента;\n•⁠ ⁠Подбор продукции и подготовка коммерческих\nпредложений;\n•⁠ ⁠Проведение переговоров и согласование условий;\n•⁠ ⁠Расчёт стоимости и формирование маржи;\n•⁠ ⁠Полное сопровождение сделки от запроса до поставки;\n•⁠ ⁠Контроль сроков и взаимодействие с поставщиками, логистикой и клиентом;\n•⁠ ⁠Ведение CRM и рабочей отчётности;\n\nЧТО МЫ ЦЕНИМ:\n\n•⁠ ⁠Грамотную речь и развитые коммуникативные навыки;\n•⁠ ⁠Умение вести переговоры и убеждать;\n•⁠ ⁠Аналитическое мышление;\n•⁠ ⁠Готовность работать с большим объёмом информации;\n•⁠ ⁠Ответственность за результат;\n•⁠ ⁠Инициативность и самостоятельность;\n•⁠ ⁠Уверенное владение ПК;\n•⁠ ⁠Желание развиваться именно в сфере B2B-продаж.\n\nОпыт в B2B-продажах, промышленной сфере или металлоторговле будет преимуществом, но не является обязательным.\n\nМЫ ПРЕДЛАГАЕМ:\n\n•⁠ ⁠Фиксированный оклад ₸ + высокий % от маржи сделки;\n•⁠ ⁠Возможность существенно увеличивать доход за счёт собственных продаж;\n•⁠ ⁠Обучение продукту, специфике B2B-продаж и внутренним процессам;\n•⁠ ⁠Системную адаптацию и поддержку на этапе входа в должность;\n•⁠ ⁠CRM и готовые рабочие инструменты;\n•⁠ ⁠Работу с реальными промышленными и корпоративными клиентами;\n•⁠ ⁠Возможность профессионального и карьерного роста;\n•⁠ ⁠Современный офис на левом берегу \n\nПОЧЕМУ STS PROM?\n\nЗдесь вы не просто продаёте готовый товар.\n\nВы получаете запрос от клиента, находите подходящее решение, работаете с производителями и поставщиками, рассчитываете предложение, формируете маржу и сопровождаете поставку до результата.\n\nЭто полноценные B2B-продажи, где ваш доход напрямую зависит от вашего результата.\n\n",
+    "datePosted": "2026-10-09",
+    "validThrough": "2026-11-09T11:40:27+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "STS Prom",
+      "sameAs": "https://rabota.kz/company/6ac8c1abb29cc9090950ad83"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 2000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

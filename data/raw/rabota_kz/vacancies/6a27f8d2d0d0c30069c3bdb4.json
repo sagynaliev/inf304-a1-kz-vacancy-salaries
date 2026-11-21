@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Support%20Manager%20%D0%A3%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE%20%2F%20%D0%B1%D0%B5%D0%B7%20%D0%BE%D0%BF%D1%8B%D1%82%D0%B0/6a27f8d2d0d0c30069c3bdb4",
+  "fetched_at": "2026-11-21T11:58:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMjdmOGQyZDBkMGMzMDA2OWMzYmRiNA==",
+    "cabinetId": "6a27f1945c8c1600210e72aa",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-09T11:28:18.368Z",
+    "position": "Support Manager (Удалённо / без опыта)",
+    "status": "approved",
+    "salary": {
+      "from": 800,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a27f30af92e0801ad5ca099",
+      "displayedName": "ТОО СОВМЕСТНОЕ ПРЕДПРИЯТИЕ \"КОКА-КОЛА АЛМАТЫ БОТТЛЕРС\"",
+      "name": "Динчель Вели",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-09T12:21:33.721Z",
+      "cabinetId": "6a27f1945c8c1600210e72aa",
+      "id": "Q29tcGFueTo2YTI3ZjMwYWY5MmUwODAxYWQ1Y2EwOTk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Желание учиться",
+      "Наличие ПК",
+      "Адаптивность"
+    ],
+    "_id": "6a27f8d2d0d0c30069c3bdb4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3h8il\",\"text\":\" «Кока-Кола Алматы Боттлерс» -- мы занимается оптовой торговлей напитками и продуктами питания. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8oeee\",\"text\":\"Часть нашей работы связана с обработкой обращений от клиентов: запросы, уточнения, вопросы по заказам и поставкам. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rhr7\",\"text\":\"Для этого направления нам нужен Support Manager.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":32,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"anahl\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9aagm\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahhls\",\"text\":\"Заработная плата от 800$;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":20,\"length\":4,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lnee\",\"text\":\"Оплачиваемая стажировка перед началом работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcung\",\"text\":\"Бонусная система: за качество коммуникации, своевременную обработку обращений;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1htld\",\"text\":\"С накоплением опыта открывается возможность расширять функционал и увеличивать доход;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8dmdr\",\"text\":\"Поддержка на этапе адаптации и чётко организованная система взаимодействия;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0v47\",\"text\":\"Начать можно без предыдущего опыта.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ftg1\",\"text\":\"Чем будете заниматься на этой позиции:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"365k0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cp0oe\",\"text\":\"— Отвечать на запросы клиентов в текстовых каналах связи; — Помогать с вопросами по продукции и условиям сотрудничества; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7n4vu\",\"text\":\"— Уточнять информацию по мере необходимости; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvmnv\",\"text\":\"— Поддерживать качественное взаимодействие с клиентами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlr4l\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"77pe0\",\"text\":\"Как пройти отбор:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"12ghh\",\"text\":\"Общение с рекрутером.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lqja\",\"text\":\"Короткое собеседование с HR.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cmo6v\",\"text\":\"Выход на обучение.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6kh6\",\"text\":\"Это позиция, где за конкретные результаты вы получаете вознаграждение — без размытых обещаний.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":94,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ee101\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2o4l\",\"text\":\"Отправьте отклик, и мы свяжемся с вами, чтобы пригласить на собеседование.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":74,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjdmOGQyZDBkMGMzMDA2OWMzYmRiNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a27f8d2d0d0c30069c3bdb4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a27f8d2d0d0c30069c3bdb4",
+          "position": "Support Manager (Удалённо / без опыта)",
+          "id": "Sm9iOjZhMjdmOGQyZDBkMGMzMDA2OWMzYmRiNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a27f30af92e0801ad5ca099",
+    "description": " «Кока-Кола Алматы Боттлерс» -- мы занимается оптовой торговлей напитками и продуктами питания. \nЧасть нашей работы связана с обработкой обращений от клиентов: запросы, уточнения, вопросы по заказам и поставкам. \nДля этого направления нам нужен Support Manager.\n\nУсловия работы:\nЗаработная плата от 800$;\nОплачиваемая стажировка перед началом работы;\nБонусная система: за качество коммуникации, своевременную обработку обращений;\nС накоплением опыта открывается возможность расширять функционал и увеличивать доход;\nПоддержка на этапе адаптации и чётко организованная система взаимодействия;\nНачать можно без предыдущего опыта.\nЧем будете заниматься на этой позиции:\n\n— Отвечать на запросы клиентов в текстовых каналах связи; — Помогать с вопросами по продукции и условиям сотрудничества; \n— Уточнять информацию по мере необходимости; \n— Поддерживать качественное взаимодействие с клиентами.\n\nКак пройти отбор:\nОбщение с рекрутером.\nКороткое собеседование с HR.\nВыход на обучение.\nЭто позиция, где за конкретные результаты вы получаете вознаграждение — без размытых обещаний.\n\nОтправьте отклик, и мы свяжемся с вами, чтобы пригласить на собеседование.",
+    "createdAt": "2026-06-09T11:28:18.360Z",
+    "stats": {
+      "views": 840,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Support Manager (Удалённо / без опыта)",
+    "description": " «Кока-Кола Алматы Боттлерс» -- мы занимается оптовой торговлей напитками и продуктами питания. \nЧасть нашей работы связана с обработкой обращений от клиентов: запросы, уточнения, вопросы по заказам и поставкам. \nДля этого направления нам нужен Support Manager.\n\nУсловия работы:\nЗаработная плата от 800$;\nОплачиваемая стажировка перед началом работы;\nБонусная система: за качество коммуникации, своевременную обработку обращений;\nС накоплением опыта открывается возможность расширять функционал и увеличивать доход;\nПоддержка на этапе адаптации и чётко организованная система взаимодействия;\nНачать можно без предыдущего опыта.\nЧем будете заниматься на этой позиции:\n\n— Отвечать на запросы клиентов в текстовых каналах связи; — Помогать с вопросами по продукции и условиям сотрудничества; \n— Уточнять информацию по мере необходимости; \n— Поддерживать качественное взаимодействие с клиентами.\n\nКак пройти отбор:\nОбщение с рекрутером.\nКороткое собеседование с HR.\nВыход на обучение.\nЭто позиция, где за конкретные результаты вы получаете вознаграждение — без размытых обещаний.\n\nОтправьте отклик, и мы свяжемся с вами, чтобы пригласить на собеседование.",
+    "datePosted": "2026-06-09",
+    "validThrough": "2026-07-09T11:28:18+00:00",
+    "employmentType": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО СОВМЕСТНОЕ ПРЕДПРИЯТИЕ \"КОКА-КОЛА АЛМАТЫ БОТТЛЕРС\"",
+      "sameAs": "https://rabota.kz/company/6a27f30af92e0801ad5ca099"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 800
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

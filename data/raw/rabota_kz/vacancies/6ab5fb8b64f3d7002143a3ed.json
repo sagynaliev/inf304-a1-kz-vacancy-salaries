@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D1%83%20%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D0%BE%D0%B2/6ab5fb8b64f3d7002143a3ed",
+  "fetched_at": "2026-11-21T11:45:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYjVmYjhiNjRmM2Q3MDAyMTQzYTNlZA==",
+    "cabinetId": "68e36d06acf1c4008d91535f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-25T04:41:47.782Z",
+    "position": "Специалист по монтажу кондиционеров",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68e36e09543e7100bd562e62",
+      "displayedName": null,
+      "name": "АЛТАЙПРОЕКТ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-10-06T11:27:33.826Z",
+      "cabinetId": "68e36d06acf1c4008d91535f",
+      "id": "Q29tcGFueTo2OGUzNmUwOTU0M2U3MTAwYmQ1NjJlNjI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Монтаж кондиционеров"
+    ],
+    "_id": "6ab5fb8b64f3d7002143a3ed",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"astrg\",\"text\":\"Ищем опытного, ответственного монтажника по установке кондиционеров. График 5/2, с 8.00 до 17.00. Возможны командировки по области. Официальное трудоустройство, полный соц. пакет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjVmYjhiNjRmM2Q3MDAyMTQzYTNlZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab5fb8b64f3d7002143a3ed",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab5fb8b64f3d7002143a3ed",
+          "position": "Специалист по монтажу кондиционеров",
+          "id": "Sm9iOjZhYjVmYjhiNjRmM2Q3MDAyMTQzYTNlZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68e36e09543e7100bd562e62",
+    "description": "Ищем опытного, ответственного монтажника по установке кондиционеров. График 5/2, с 8.00 до 17.00. Возможны командировки по области. Официальное трудоустройство, полный соц. пакет.",
+    "createdAt": "2026-09-25T04:41:47.781Z",
+    "stats": {
+      "views": 128,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по монтажу кондиционеров",
+    "description": "Ищем опытного, ответственного монтажника по установке кондиционеров. График 5/2, с 8.00 до 17.00. Возможны командировки по области. Официальное трудоустройство, полный соц. пакет.",
+    "datePosted": "2026-09-25",
+    "validThrough": "2026-10-25T04:41:47+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛТАЙПРОЕКТ",
+      "sameAs": "https://rabota.kz/company/68e36e09543e7100bd562e62"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

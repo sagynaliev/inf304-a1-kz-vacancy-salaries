@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D0%BD%D0%B0%D0%B5%D0%B2/%D0%9A%D1%83%D1%85%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6a7d59ac7f955b001115b512",
+  "fetched_at": "2026-11-21T11:50:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhN2Q1OWFjN2Y5NTViMDAxMTE1YjUxMg==",
+    "cabinetId": "6a7d57105e904e0011efa11e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-13T05:45:05.332Z",
+    "position": "Кухонный рабочий",
+    "status": "approved",
+    "salary": {
+      "from": 165000,
+      "to": 175000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7d58b6b33bb100113424e1",
+      "displayedName": "Каз Нью Электроникс",
+      "name": "Каз Нью Электроникс",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a7d57105e904e0011efa11e",
+      "id": "Q29tcGFueTo2YTdkNThiNmIzM2JiMTAwMTEzNDI0ZTE=",
+      "location": {
+        "name": "Конаев"
+      }
+    },
+    "jobEmployment": [
+      "shift",
+      "full"
+    ],
+    "location": {
+      "name": "Конаев"
+    },
+    "skills": [
+      "Выносливость",
+      "Трудолюбие",
+      "Умение работать в команде"
+    ],
+    "_id": "6a7d59ac7f955b001115b512",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"86bu2\",\"text\":\"Мойка столовой, кухонной посуды, приборов и инвентаря.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"am48i\",\"text\":\"Поддержание чистоты на рабочем месте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"88iee\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nhps\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2Q1OWFjN2Y5NTViMDAxMTE1YjUxMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7d59ac7f955b001115b512",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7d59ac7f955b001115b512",
+          "position": "Кухонный рабочий",
+          "id": "Sm9iOjZhN2Q1OWFjN2Y5NTViMDAxMTE1YjUxMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7d58b6b33bb100113424e1",
+    "description": "Мойка столовой, кухонной посуды, приборов и инвентаря.\nПоддержание чистоты на рабочем месте\n\n",
+    "createdAt": "2026-08-13T05:44:12.506Z",
+    "stats": {
+      "views": 73,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кухонный рабочий",
+    "description": "Мойка столовой, кухонной посуды, приборов и инвентаря.\nПоддержание чистоты на рабочем месте\n\n",
+    "datePosted": "2026-08-13",
+    "validThrough": "2026-09-13T05:44:12+00:00",
+    "employmentType": [
+      "shift",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Каз Нью Электроникс",
+      "sameAs": "https://rabota.kz/company/6a7d58b6b33bb100113424e1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 175000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Конаев"
+      }
+    }
+  }
+}

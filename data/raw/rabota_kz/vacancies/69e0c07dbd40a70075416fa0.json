@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA/69e0c07dbd40a70075416fa0",
+  "fetched_at": "2026-11-21T12:02:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZTBjMDdkYmQ0MGE3MDA3NTQxNmZhMA==",
+    "cabinetId": "69de285d8aace80039f93b9f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-30T05:26:56.585Z",
+    "position": "Инженер-электрик",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 550000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69de29998c629f01d1578d62",
+      "displayedName": "Беккер и К",
+      "name": "Беккер и К",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-14T12:52:44.250Z",
+      "cabinetId": "69de285d8aace80039f93b9f",
+      "id": "Q29tcGFueTo2OWRlMjk5OThjNjI5ZjAxZDE1NzhkNjI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      " Контроль за измерительными приборами ",
+      "Обеспечение бесперебойной работы приборов ",
+      "Юстировка и тарировка "
+    ],
+    "_id": "69e0c07dbd40a70075416fa0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"38rvk\",\"text\":\" Основные обязанности КИП и А\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"920ar\",\"text\":\"Ремонт и обслуживание: Ремонт, регулировка, испытание, юстировка и тарировка контрольно-измерительных приборов, средств автоматики, аппаратуры.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eoreq\",\"text\":\"Монтаж и наладка: Участие в монтаже, наладке и вводе в эксплуатацию новых приборов и систем.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a24u\",\"text\":\"Техническое обслуживание (ТО): Проведение регулярных проверок (профилактический ремонт), поиск неисправностей и их оперативное устранение.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8iop3\",\"text\":\"Метрологическое обеспечение: Обеспечение единства измерений, поверка и калибровка измерительных приборов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kcba\",\"text\":\"Документация: Ведение технической документации, журналов учета работ, составление отчетов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTBjMDdkYmQ0MGE3MDA3NTQxNmZhMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e0c07dbd40a70075416fa0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e0c07dbd40a70075416fa0",
+          "position": "Инженер-электрик",
+          "id": "Sm9iOjY5ZTBjMDdkYmQ0MGE3MDA3NTQxNmZhMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69de29998c629f01d1578d62",
+    "description": " Основные обязанности КИП и А\nРемонт и обслуживание: Ремонт, регулировка, испытание, юстировка и тарировка контрольно-измерительных приборов, средств автоматики, аппаратуры.\nМонтаж и наладка: Участие в монтаже, наладке и вводе в эксплуатацию новых приборов и систем.\nТехническое обслуживание (ТО): Проведение регулярных проверок (профилактический ремонт), поиск неисправностей и их оперативное устранение.\nМетрологическое обеспечение: Обеспечение единства измерений, поверка и калибровка измерительных приборов.\nДокументация: Ведение технической документации, журналов учета работ, составление отчетов.",
+    "createdAt": "2026-04-16T10:57:01.780Z",
+    "stats": {
+      "views": 172,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер-электрик",
+    "description": " Основные обязанности КИП и А\nРемонт и обслуживание: Ремонт, регулировка, испытание, юстировка и тарировка контрольно-измерительных приборов, средств автоматики, аппаратуры.\nМонтаж и наладка: Участие в монтаже, наладке и вводе в эксплуатацию новых приборов и систем.\nТехническое обслуживание (ТО): Проведение регулярных проверок (профилактический ремонт), поиск неисправностей и их оперативное устранение.\nМетрологическое обеспечение: Обеспечение единства измерений, поверка и калибровка измерительных приборов.\nДокументация: Ведение технической документации, журналов учета работ, составление отчетов.",
+    "datePosted": "2026-04-16",
+    "validThrough": "2026-05-16T10:57:01+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Беккер и К",
+      "sameAs": "https://rabota.kz/company/69de29998c629f01d1578d62"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 550000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

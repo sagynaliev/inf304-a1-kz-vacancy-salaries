@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA/6a70c6c6a31b6a00117e4e09",
+  "fetched_at": "2026-11-21T11:51:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNzBjNmM2YTMxYjZhMDAxMTdlNGUwOQ==",
+    "cabinetId": "6a6d8b52a2012c0021a0c19d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-03T16:50:14.879Z",
+    "position": "Электрик",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a6f5f371d7d0d00997aa5cb",
+      "displayedName": "ПК \"Кристал\"",
+      "name": "Кристал",
+      "orgType": 3,
+      "bin": null,
+      "verified": "2026-08-03T09:50:59.445Z",
+      "cabinetId": "6a6d8b52a2012c0021a0c19d",
+      "id": "Q29tcGFueTo2YTZmNWYzNzFkN2QwZDAwOTk3YWE1Y2I=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность ",
+      "Исполнительность ",
+      "Опыт работы приветствуется "
+    ],
+    "_id": "6a70c6c6a31b6a00117e4e09",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bldqi\",\"text\":\" В управляющую компанию требуется Электрик. Заработная плата - от 200000 тг до 250000 тг (в зависимости от количества обслуживаемых домов). График работы: 5/2, с 9:00 до 18:00. Возможность дополнительного заработка \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzBjNmM2YTMxYjZhMDAxMTdlNGUwOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a70c6c6a31b6a00117e4e09",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a70c6c6a31b6a00117e4e09",
+          "position": "Электрик",
+          "id": "Sm9iOjZhNzBjNmM2YTMxYjZhMDAxMTdlNGUwOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a6f5f371d7d0d00997aa5cb",
+    "description": " В управляющую компанию требуется Электрик. Заработная плата - от 200000 тг до 250000 тг (в зависимости от количества обслуживаемых домов). График работы: 5/2, с 9:00 до 18:00. Возможность дополнительного заработка ",
+    "createdAt": "2026-08-03T16:50:14.877Z",
+    "stats": {
+      "views": 84,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электрик",
+    "description": " В управляющую компанию требуется Электрик. Заработная плата - от 200000 тг до 250000 тг (в зависимости от количества обслуживаемых домов). График работы: 5/2, с 9:00 до 18:00. Возможность дополнительного заработка ",
+    "datePosted": "2026-08-03",
+    "validThrough": "2026-09-03T16:50:14+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ПК \"Кристал\"",
+      "sameAs": "https://rabota.kz/company/6a6f5f371d7d0d00997aa5cb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/6a30d1887522ed0021e15ec3",
+  "fetched_at": "2026-11-21T11:56:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMzBkMTg4NzUyMmVkMDAyMWUxNWVjMw==",
+    "cabinetId": "6a211d6f03f47a005d510a31",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-16T04:31:59.301Z",
+    "position": "Сварщик",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a215da42c38c6001163dab2",
+      "displayedName": "ТОО «Астанинский электротехнический завод»  ",
+      "name": "«Астанинский электротехнический завод»",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-04T12:28:27.148Z",
+      "cabinetId": "6a211d6f03f47a005d510a31",
+      "id": "Q29tcGFueTo2YTIxNWRhNDJjMzhjNjAwMTE2M2RhYjI=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      ":MMA, MIG/MAG, TIG, газосварка",
+      "Выполнение контрольного сварочного шва"
+    ],
+    "_id": "6a30d1887522ed0021e15ec3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6it83\",\"text\":\"ЗАРАБОТНАЯ ПЛАТА И УСЛОВИЯ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlerg\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff2fa\",\"text\":\"Система оплаты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ba7nv\",\"text\":\"Сдельная — чем больше сделал, тем больше заработал\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7veiq\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpq15\",\"text\":\"Минимальный доход\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"53nbk\",\"text\":\"от 400 000 ₸/мес (при нормальной выработке)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cva5a\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3lro\",\"text\":\"Средний доход\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjfl3\",\"text\":\"450 000 – 700 000 ₸/мес\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ad36t\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4o8l2\",\"text\":\"График\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ro2i\",\"text\":\"5/2, с 08:00 до 17:30 (возможны переработки до 20:00 и работа в выходные)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7o07\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8i8kq\",\"text\":\"Формат работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o7eo\",\"text\":\"Производство — на территории предприятия, г. Астана\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6e60s\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aroar\",\"text\":\"Испытательный срок\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5l2ga\",\"text\":\"3 месяца\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bhes\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6c8qk\",\"text\":\"Командировки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o29\",\"text\":\"Редко — краткосрочные выезды на объекты заказчика по Казахстану\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eoc7v\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8q5jq\",\"text\":\"ЧТО МЫ ПРЕДЛАГАЕМ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bep9n\",\"text\":\"• Официальное трудоустройство — полный соц. пакет, оплачиваемый отпуск и больничный\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"etiu8\",\"text\":\"• Питание: компания компенсирует 50% стоимости обедов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31kdh\",\"text\":\"• Общежитие: 40 000–50 000 ₸/мес — в несколько раз дешевле аренды квартиры в Астане\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ih0p\",\"text\":\"• Бесплатный ежегодный медицинский осмотр за счёт работодателя\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ench8\",\"text\":\"• Молоко 3 литра в неделю (за вредность)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fb76s\",\"text\":\"• Обучение на производстве: особенности сварки изделий предприятия, стандарты качества, ТБ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9rbrq\",\"text\":\"• Карьерный рост: перспективы повышения по результатам работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6prib\",\"text\":\"• Стабильное предприятие с 14-летней историей\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4dj0o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pj3m\",\"text\":\"ВАШИ ЗАДАЧИ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3h45\",\"text\":\"• Выполнение сварочных работ металлических конструкций, узлов и деталей согласно чертежам и технической документации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3vjjf\",\"text\":\"• Подготовка деталей и заготовок к сварке: зачистка, сборка, прихватка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7isf1\",\"text\":\"• Контроль качества сварных соединений, выявление и устранение дефектов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"efnas\",\"text\":\"• Резка, наплавка и ремонт металлических изделий и конструкций\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2918\",\"text\":\"• Обслуживание и поддержание в исправном состоянии сварочного оборудования и инструмента\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4osft\",\"text\":\"• Соблюдение технологических процессов, требований охраны труда, промышленной и пожарной безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35tg7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed7uh\",\"text\":\"ТРЕБОВАНИЯ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7vibp\",\"text\":\"Обязательно:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cngqd\",\"text\":\"• Среднее специальное образование по специальности «Сварочное дело» или аналогичное\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fko3v\",\"text\":\"• Опыт работы сварщиком — от 3 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d6g\",\"text\":\"• Навыки ручной дуговой (MMA) и полуавтоматической сварки (MIG/MAG)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4hp7r\",\"text\":\"• Умение читать чертежи и техническую документацию\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"budng\",\"text\":\"• Навыки работы с УШМ (болгаркой), газорезательным и измерительным инструментом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ek1gq\",\"text\":\"• Знание требований охраны труда и техники безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"614ug\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cit7u\",\"text\":\"Будет плюсом:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fmjf\",\"text\":\"• Опыт аргонодуговой сварки (TIG) и газосварки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6sigp\",\"text\":\"• Опыт сборки металлоконструкций перед сваркой\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81q0d\",\"text\":\"• Удостоверение сварщика установленного образца и действующие допуски\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74nof\",\"text\":\"• Опыт сварки нержавеющей стали, алюминия и специальных материалов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hduc\",\"text\":\"• Навыки работы с грузоподъёмными механизмами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6dpqs\",\"text\":\"• Опыт на производстве металлоконструкций любой отрасли\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8u9t\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30sad\",\"text\":\"КТО НАМ ПОДОЙДЁТ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cph42\",\"text\":\"Мы ищем человека, для которого важны:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":37,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"il24\",\"text\":\"• Качество работы — отвечаете за каждый сварной шов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dofui\",\"text\":\"• Ответственность — соблюдаете технологию и технику безопасности без напоминаний\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fmd72\",\"text\":\"• Дисциплина — работаете по графику, без опозданий и прогулов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7pbnr\",\"text\":\"• Умение работать в команде — взаимодействуете с коллегами на участке\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atmif\",\"text\":\"• Обучаемость — готовы освоить особенности и стандарты производства\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzBkMTg4NzUyMmVkMDAyMWUxNWVjMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a30d1887522ed0021e15ec3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a30d1887522ed0021e15ec3",
+          "position": "Сварщик",
+          "id": "Sm9iOjZhMzBkMTg4NzUyMmVkMDAyMWUxNWVjMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a215da42c38c6001163dab2",
+    "description": "ЗАРАБОТНАЯ ПЛАТА И УСЛОВИЯ\n \nСистема оплаты\nСдельная — чем больше сделал, тем больше заработал\n \nМинимальный доход\nот 400 000 ₸/мес (при нормальной выработке)\n \nСредний доход\n450 000 – 700 000 ₸/мес\n \nГрафик\n5/2, с 08:00 до 17:30 (возможны переработки до 20:00 и работа в выходные)\n \nФормат работы\nПроизводство — на территории предприятия, г. Астана\n \nИспытательный срок\n3 месяца\n \nКомандировки\nРедко — краткосрочные выезды на объекты заказчика по Казахстану\n\nЧТО МЫ ПРЕДЛАГАЕМ\n• Официальное трудоустройство — полный соц. пакет, оплачиваемый отпуск и больничный\n• Питание: компания компенсирует 50% стоимости обедов\n• Общежитие: 40 000–50 000 ₸/мес — в несколько раз дешевле аренды квартиры в Астане\n• Бесплатный ежегодный медицинский осмотр за счёт работодателя\n• Молоко 3 литра в неделю (за вредность)\n• Обучение на производстве: особенности сварки изделий предприятия, стандарты качества, ТБ\n• Карьерный рост: перспективы повышения по результатам работы\n• Стабильное предприятие с 14-летней историей\n\nВАШИ ЗАДАЧИ\n• Выполнение сварочных работ металлических конструкций, узлов и деталей согласно чертежам и технической документации\n• Подготовка деталей и заготовок к сварке: зачистка, сборка, прихватка\n• Контроль качества сварных соединений, выявление и устранение дефектов\n• Резка, наплавка и ремонт металлических изделий и конструкций\n• Обслуживание и поддержание в исправном состоянии сварочного оборудования и инструмента\n• Соблюдение технологических процессов, требований охраны труда, промышленной и пожарной безопасности\n\nТРЕБОВАНИЯ\nОбязательно:\n• Среднее специальное образование по специальности «Сварочное дело» или аналогичное\n• Опыт работы сварщиком — от 3 лет\n• Навыки ручной дуговой (MMA) и полуавтоматической сварки (MIG/MAG)\n• Умение читать чертежи и техническую документацию\n• Навыки работы с УШМ (болгаркой), газорезательным и измерительным инструментом\n• Знание требований охраны труда и техники безопасности\n\nБудет плюсом:\n• Опыт аргонодуговой сварки (TIG) и газосварки\n• Опыт сборки металлоконструкций перед сваркой\n• Удостоверение сварщика установленного образца и действующие допуски\n• Опыт сварки нержавеющей стали, алюминия и специальных материалов\n• Навыки работы с грузоподъёмными механизмами\n• Опыт на производстве металлоконструкций любой отрасли\n\nКТО НАМ ПОДОЙДЁТ\nМы ищем человека, для которого важны:\n• Качество работы — отвечаете за каждый сварной шов\n• Ответственность — соблюдаете технологию и технику безопасности без напоминаний\n• Дисциплина — работаете по графику, без опозданий и прогулов\n• Умение работать в команде — взаимодействуете с коллегами на участке\n• Обучаемость — готовы освоить особенности и стандарты производства",
+    "createdAt": "2026-06-16T04:31:04.682Z",
+    "stats": {
+      "views": 123,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сварщик",
+    "description": "ЗАРАБОТНАЯ ПЛАТА И УСЛОВИЯ\n \nСистема оплаты\nСдельная — чем больше сделал, тем больше заработал\n \nМинимальный доход\nот 400 000 ₸/мес (при нормальной выработке)\n \nСредний доход\n450 000 – 700 000 ₸/мес\n \nГрафик\n5/2, с 08:00 до 17:30 (возможны переработки до 20:00 и работа в выходные)\n \nФормат работы\nПроизводство — на территории предприятия, г. Астана\n \nИспытательный срок\n3 месяца\n \nКомандировки\nРедко — краткосрочные выезды на объекты заказчика по Казахстану\n\nЧТО МЫ ПРЕДЛАГАЕМ\n• Официальное трудоустройство — полный соц. пакет, оплачиваемый отпуск и больничный\n• Питание: компания компенсирует 50% стоимости обедов\n• Общежитие: 40 000–50 000 ₸/мес — в несколько раз дешевле аренды квартиры в Астане\n• Бесплатный ежегодный медицинский осмотр за счёт работодателя\n• Молоко 3 литра в неделю (за вредность)\n• Обучение на производстве: особенности сварки изделий предприятия, стандарты качества, ТБ\n• Карьерный рост: перспективы повышения по результатам работы\n• Стабильное предприятие с 14-летней историей\n\nВАШИ ЗАДАЧИ\n• Выполнение сварочных работ металлических конструкций, узлов и деталей согласно чертежам и технической документации\n• Подготовка деталей и заготовок к сварке: зачистка, сборка, прихватка\n• Контроль качества сварных соединений, выявление и устранение дефектов\n• Резка, наплавка и ремонт металлических изделий и конструкций\n• Обслуживание и поддержание в исправном состоянии сварочного оборудования и инструмента\n• Соблюдение технологических процессов, требований охраны труда, промышленной и пожарной безопасности\n\nТРЕБОВАНИЯ\nОбязательно:\n• Среднее специальное образование по специальности «Сварочное дело» или аналогичное\n• Опыт работы сварщиком — от 3 лет\n• Навыки ручной дуговой (MMA) и полуавтоматической сварки (MIG/MAG)\n• Умение читать чертежи и техническую документацию\n• Навыки работы с УШМ (болгаркой), газорезательным и измерительным инструментом\n• Знание требований охраны труда и техники безопасности\n\nБудет плюсом:\n• Опыт аргонодуговой сварки (TIG) и газосварки\n• Опыт сборки металлоконструкций перед сваркой\n• Удостоверение сварщика установленного образца и действующие допуски\n• Опыт сварки нержавеющей стали, алюминия и специальных материалов\n• Навыки работы с грузоподъёмными механизмами\n• Опыт на производстве металлоконструкций любой отрасли\n\nКТО НАМ ПОДОЙДЁТ\nМы ищем человека, для которого важны:\n• Качество работы — отвечаете за каждый сварной шов\n• Ответственность — соблюдаете технологию и технику безопасности без напоминаний\n• Дисциплина — работаете по графику, без опозданий и прогулов\n• Умение работать в команде — взаимодействуете с коллегами на участке\n• Обучаемость — готовы освоить особенности и стандарты производства",
+    "datePosted": "2026-06-16",
+    "validThrough": "2026-07-16T04:31:04+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «Астанинский электротехнический завод»  ",
+      "sameAs": "https://rabota.kz/company/6a215da42c38c6001163dab2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

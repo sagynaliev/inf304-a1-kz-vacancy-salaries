@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C-%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D0%B8%D0%BA/6a05ce237612b20051c69e9b",
+  "fetched_at": "2026-11-21T12:00:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMDVjZTIzNzYxMmIyMDA1MWM2OWU5Yg==",
+    "cabinetId": "6242ce9a4aad6f000f88e9b7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-14T13:29:07.914Z",
+    "position": "Слесарь-ремонтник",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6242cf59c47514000f219ec3",
+      "displayedName": "ТОО \"КАПИТАЛПРОФСНАБ\"",
+      "name": "КАПИТАЛПРОФСНАБ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2022-03-30T10:11:37.484Z",
+      "cabinetId": "6242ce9a4aad6f000f88e9b7",
+      "id": "Q29tcGFueTo2MjQyY2Y1OWM0NzUxNDAwMGYyMTllYzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Диагностика неисправностей",
+      "Ремонт оборудования и станков",
+      "Регулировка и настройка механизмов"
+    ],
+    "_id": "6a05ce237612b20051c69e9b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"33euo\",\"text\":\"В производственный цех (салфетки, туалетная бумага, бумажные полотенца) требуется\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6pp10\",\"text\":\"Слесарь по обслуживанию и ремонту оборудования (станков)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15gp0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"209it\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8eou\",\"text\":\"Заработная плата: от 300 000 до 400 000 тенге в месяц (на руки, обсуждается по результатам собеседования)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5aaf0\",\"text\":\"Компенсация дорожных расходов: 600 тенге в день\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37oa9\",\"text\":\"График работы: 5/2, 8:00–17:00 (суббота по необходимости, оплачивается дополнительно)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44t88\",\"text\":\"Официальное трудоустройство: полный соц. пакет (отпуск, больничный, медстраховка)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aq8sp\",\"text\":\"Комфортные условия: тёплое помещение, весь необходимый инструмент\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jdh\",\"text\":\"Скидки на продукцию компании \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1rsl\",\"text\":\"Местоположение: ориентировочно Рыскулова-Казыбаева.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc6g0\",\"text\":\"Автобусы № 58 (возле офиса), 38, 77, 208 (с пр. Рыскулова).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mi7l\",\"text\":\"Автобусы № 17, 18, 30, 34, 56, 72, 123, 129 (с пр. Сейфуллина).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2vkg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ni8s\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7osv\",\"text\":\"* Техническое обслуживание и ремонт оборудования и станков\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bg20\",\"text\":\"* Диагностика неисправностей и устранение поломок\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8l0v\",\"text\":\"* Планово-предупредительные ремонты (ППР)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54v95\",\"text\":\"* Замена деталей, регулировка и настройка механизмов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b92s0\",\"text\":\"* Ведение технической документации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cak16\",\"text\":\"* Соблюдение техники безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"iicj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5p0qt\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7pur\",\"text\":\"* Опыт работы слесарем по ремонту оборудования / станков — от 1 года\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1njr9\",\"text\":\"* Знание работы механического оборудования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fl94s\",\"text\":\"* Умение читать схемы и чертежи\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sv6h\",\"text\":\"* Ответственность, аккуратность, дисциплинированность, бесконфликтность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctp91\",\"text\":\"* Профильное техническое образование — приветствуется\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"kpbf\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7a1ih\",\"text\":\"По всем вопросам писать на WhatsApp:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"djtbn\",\"text\":\"+7 707 81 000 65\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftrt1\",\"text\":\"+7 771 790 20 43\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqgcq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"77arn\",\"text\":\"Будем благодарны за рекомендации знакомым, которые ищут работу!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDVjZTIzNzYxMmIyMDA1MWM2OWU5Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a05ce237612b20051c69e9b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a05ce237612b20051c69e9b",
+          "position": "Слесарь-ремонтник",
+          "id": "Sm9iOjZhMDVjZTIzNzYxMmIyMDA1MWM2OWU5Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6242cf59c47514000f219ec3",
+    "description": "В производственный цех (салфетки, туалетная бумага, бумажные полотенца) требуется\nСлесарь по обслуживанию и ремонту оборудования (станков)\n\nМы предлагаем:\nЗаработная плата: от 300 000 до 400 000 тенге в месяц (на руки, обсуждается по результатам собеседования)\nКомпенсация дорожных расходов: 600 тенге в день\nГрафик работы: 5/2, 8:00–17:00 (суббота по необходимости, оплачивается дополнительно)\nОфициальное трудоустройство: полный соц. пакет (отпуск, больничный, медстраховка)\nКомфортные условия: тёплое помещение, весь необходимый инструмент\nСкидки на продукцию компании \nМестоположение: ориентировочно Рыскулова-Казыбаева.\nАвтобусы № 58 (возле офиса), 38, 77, 208 (с пр. Рыскулова).\nАвтобусы № 17, 18, 30, 34, 56, 72, 123, 129 (с пр. Сейфуллина).\n\nОбязанности:\n* Техническое обслуживание и ремонт оборудования и станков\n* Диагностика неисправностей и устранение поломок\n* Планово-предупредительные ремонты (ППР)\n* Замена деталей, регулировка и настройка механизмов\n* Ведение технической документации\n* Соблюдение техники безопасности\n\nТребования:\n* Опыт работы слесарем по ремонту оборудования / станков — от 1 года\n* Знание работы механического оборудования\n* Умение читать схемы и чертежи\n* Ответственность, аккуратность, дисциплинированность, бесконфликтность\n* Профильное техническое образование — приветствуется\n\nПо всем вопросам писать на WhatsApp:\n+7 707 81 000 65\n+7 771 790 20 43\n\nБудем благодарны за рекомендации знакомым, которые ищут работу!",
+    "createdAt": "2026-05-14T13:29:07.893Z",
+    "stats": {
+      "views": 63,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь-ремонтник",
+    "description": "В производственный цех (салфетки, туалетная бумага, бумажные полотенца) требуется\nСлесарь по обслуживанию и ремонту оборудования (станков)\n\nМы предлагаем:\nЗаработная плата: от 300 000 до 400 000 тенге в месяц (на руки, обсуждается по результатам собеседования)\nКомпенсация дорожных расходов: 600 тенге в день\nГрафик работы: 5/2, 8:00–17:00 (суббота по необходимости, оплачивается дополнительно)\nОфициальное трудоустройство: полный соц. пакет (отпуск, больничный, медстраховка)\nКомфортные условия: тёплое помещение, весь необходимый инструмент\nСкидки на продукцию компании \nМестоположение: ориентировочно Рыскулова-Казыбаева.\nАвтобусы № 58 (возле офиса), 38, 77, 208 (с пр. Рыскулова).\nАвтобусы № 17, 18, 30, 34, 56, 72, 123, 129 (с пр. Сейфуллина).\n\nОбязанности:\n* Техническое обслуживание и ремонт оборудования и станков\n* Диагностика неисправностей и устранение поломок\n* Планово-предупредительные ремонты (ППР)\n* Замена деталей, регулировка и настройка механизмов\n* Ведение технической документации\n* Соблюдение техники безопасности\n\nТребования:\n* Опыт работы слесарем по ремонту оборудования / станков — от 1 года\n* Знание работы механического оборудования\n* Умение читать схемы и чертежи\n* Ответственность, аккуратность, дисциплинированность, бесконфликтность\n* Профильное техническое образование — приветствуется\n\nПо всем вопросам писать на WhatsApp:\n+7 707 81 000 65\n+7 771 790 20 43\n\nБудем благодарны за рекомендации знакомым, которые ищут работу!",
+    "datePosted": "2026-05-14",
+    "validThrough": "2026-06-14T13:29:07+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"КАПИТАЛПРОФСНАБ\"",
+      "sameAs": "https://rabota.kz/company/6242cf59c47514000f219ec3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

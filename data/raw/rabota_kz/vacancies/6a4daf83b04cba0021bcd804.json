@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86%20%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D0%B0/6a4daf83b04cba0021bcd804",
+  "fetched_at": "2026-11-21T11:54:41+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNGRhZjgzYjA0Y2JhMDAyMWJjZDgwNA==",
+    "cabinetId": "6a414201435ad201410af135",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-08T02:01:39.968Z",
+    "position": "Продавец магазина",
+    "status": "approved",
+    "salary": {
+      "from": 270000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a4daf30a6ecc00021eb5d4e",
+      "displayedName": "Армада",
+      "name": "Армада",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-07-08T12:31:52.677Z",
+      "cabinetId": "6a414201435ad201410af135",
+      "id": "Q29tcGFueTo2YTRkYWYzMGE2ZWNjMDAwMjFlYjVkNGU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность, вежливость, коммуникабельно"
+    ],
+    "_id": "6a4daf83b04cba0021bcd804",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f60p\",\"text\":\"Требуется продавец-консультант в строительный магазин \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aujhs\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"t27u\",\"text\":\"- З/п: 150 000 тенге оклад + % от продаж. В среднем 270 000 тенге/мес\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"260q5\",\"text\":\"- График: 3/3, с 9:00 до 19:00, с 13.00 до 14.00 обед\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1234m\",\"text\":\"- Бонусы: скидки для сотрудников на весь товар, обучение\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73e3i\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2r8lt\",\"text\":\"- Консультация покупателей и помощь в выборе стройматериалов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fd7bj\",\"text\":\"- Работа с кассой и терминалом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vkse\",\"text\":\"- Выкладка товара, поддержание порядка в зале\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"405du\",\"text\":\"- Приемка товара\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3levj\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0bi6\",\"text\":\"- Коммуникабельность и желание продавать\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"22t7a\",\"text\":\"- Ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dp7hl\",\"text\":\"- Опыт в продажах приветствуется. Новичков обучаем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"20lhg\",\"text\":\"Адрес: с. Кабанбай батыра, магазин Армада \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8aq0o\",\"text\":\"Телефон: +7 707 129 59 63 Пишите в WhatsApp\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNGRhZjgzYjA0Y2JhMDAyMWJjZDgwNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4daf83b04cba0021bcd804",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4daf83b04cba0021bcd804",
+          "position": "Продавец магазина",
+          "id": "Sm9iOjZhNGRhZjgzYjA0Y2JhMDAyMWJjZDgwNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a4daf30a6ecc00021eb5d4e",
+    "description": "Требуется продавец-консультант в строительный магазин \nУсловия:\n- З/п: 150 000 тенге оклад + % от продаж. В среднем 270 000 тенге/мес\n- График: 3/3, с 9:00 до 19:00, с 13.00 до 14.00 обед\n- Бонусы: скидки для сотрудников на весь товар, обучение\nОбязанности:\n- Консультация покупателей и помощь в выборе стройматериалов\n- Работа с кассой и терминалом\n- Выкладка товара, поддержание порядка в зале\n- Приемка товара\nТребования:\n- Коммуникабельность и желание продавать\n- Ответственность\n- Опыт в продажах приветствуется. Новичков обучаем\nАдрес: с. Кабанбай батыра, магазин Армада \nТелефон: +7 707 129 59 63 Пишите в WhatsApp",
+    "createdAt": "2026-07-08T02:01:39.965Z",
+    "stats": {
+      "views": 219,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец магазина",
+    "description": "Требуется продавец-консультант в строительный магазин \nУсловия:\n- З/п: 150 000 тенге оклад + % от продаж. В среднем 270 000 тенге/мес\n- График: 3/3, с 9:00 до 19:00, с 13.00 до 14.00 обед\n- Бонусы: скидки для сотрудников на весь товар, обучение\nОбязанности:\n- Консультация покупателей и помощь в выборе стройматериалов\n- Работа с кассой и терминалом\n- Выкладка товара, поддержание порядка в зале\n- Приемка товара\nТребования:\n- Коммуникабельность и желание продавать\n- Ответственность\n- Опыт в продажах приветствуется. Новичков обучаем\nАдрес: с. Кабанбай батыра, магазин Армада \nТелефон: +7 707 129 59 63 Пишите в WhatsApp",
+    "datePosted": "2026-07-08",
+    "validThrough": "2026-08-08T02:01:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Армада",
+      "sameAs": "https://rabota.kz/company/6a4daf30a6ecc00021eb5d4e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

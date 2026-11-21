@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B5/6a38eaa2f9f1b00011f5318e",
+  "fetched_at": "2026-11-21T11:56:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMzhlYWEyZjlmMWIwMDAxMWY1MzE4ZQ==",
+    "cabinetId": "6a38e851079e0a00c9fd1d9c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-22T07:56:18.572Z",
+    "position": "Менеджер по рекламе",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 280000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a38e9c35d6d710045646d77",
+      "displayedName": "ТОО \"Авторадио Казахстан\"",
+      "name": "Панорама 21",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-22T09:21:18.950Z",
+      "cabinetId": "6a38e851079e0a00c9fd1d9c",
+      "id": "Q29tcGFueTo2YTM4ZTljMzVkNmQ3MTAwNDU2NDZkNzc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Внимательность",
+      "Ответственность"
+    ],
+    "_id": "6a38eaa2f9f1b00011f5318e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3cqa9\",\"text\":\"Мы ищем человека, который готов работать. Опыт в продажах приветствуется, но ключевое-это заинтересованность, инициативность и потенциал. Основная работа, заключается в поиске клиентов по размещению рекламы на Авторадио Казахстан и дальнейшее сопровождение.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":257,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1m3q2\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rfte\",\"text\":\"-Поиск клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3k3g9\",\"text\":\"-Назначение и проведение встреч\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"antof\",\"text\":\"-Медиапланирование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6k9vn\",\"text\":\"-Заключение Договоров\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"su75\",\"text\":\"-Ведение клиента весь цикл размещения \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"euhf9\",\"text\":\"-Поддержание долгосрочных взаимоотношений с клиентами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":53,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"48fj4\",\"text\":\"График работы: с 9:00 до 18:00, 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzhlYWEyZjlmMWIwMDAxMWY1MzE4ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a38eaa2f9f1b00011f5318e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a38eaa2f9f1b00011f5318e",
+          "position": "Менеджер по рекламе",
+          "id": "Sm9iOjZhMzhlYWEyZjlmMWIwMDAxMWY1MzE4ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a38e9c35d6d710045646d77",
+    "description": "Мы ищем человека, который готов работать. Опыт в продажах приветствуется, но ключевое-это заинтересованность, инициативность и потенциал. Основная работа, заключается в поиске клиентов по размещению рекламы на Авторадио Казахстан и дальнейшее сопровождение.\nОбязанности:\n-Поиск клиентов\n-Назначение и проведение встреч\n-Медиапланирование\n-Заключение Договоров\n-Ведение клиента весь цикл размещения \n-Поддержание долгосрочных взаимоотношений с клиентами\nГрафик работы: с 9:00 до 18:00, 5/2",
+    "createdAt": "2026-06-22T07:56:18.547Z",
+    "stats": {
+      "views": 116,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по рекламе",
+    "description": "Мы ищем человека, который готов работать. Опыт в продажах приветствуется, но ключевое-это заинтересованность, инициативность и потенциал. Основная работа, заключается в поиске клиентов по размещению рекламы на Авторадио Казахстан и дальнейшее сопровождение.\nОбязанности:\n-Поиск клиентов\n-Назначение и проведение встреч\n-Медиапланирование\n-Заключение Договоров\n-Ведение клиента весь цикл размещения \n-Поддержание долгосрочных взаимоотношений с клиентами\nГрафик работы: с 9:00 до 18:00, 5/2",
+    "datePosted": "2026-06-22",
+    "validThrough": "2026-07-22T07:56:18+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Авторадио Казахстан\"",
+      "sameAs": "https://rabota.kz/company/6a38e9c35d6d710045646d77"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 280000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

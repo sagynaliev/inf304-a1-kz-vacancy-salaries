@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA/6a883c708c22d300b13b9d91",
+  "fetched_at": "2026-11-21T11:49:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhODgzYzcwOGMyMmQzMDBiMTNiOWQ5MQ==",
+    "cabinetId": "6a883b67598ae70011a619f3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-21T11:54:24.048Z",
+    "position": "Электрик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a883be2348bc50021cf8986",
+      "displayedName": "ТОО Иностранное предприятие Компания Маолин",
+      "name": "ИП Компания Маолин",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-21T12:13:06.172Z",
+      "cabinetId": "6a883b67598ae70011a619f3",
+      "id": "Q29tcGFueTo2YTg4M2JlMjM0OGJjNTAwMjFjZjg5ODY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a883c708c22d300b13b9d91",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"c4tuu\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"99cs6\",\"text\":\"Электромонтажные работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eghib\",\"text\":\"Монтаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7v8gp\",\"text\":\"установка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2rjp\",\"text\":\"диагностика\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvjgg\",\"text\":\"выявления неисправности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5skv3\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"39m36\",\"text\":\"диплом соответствия\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"85h9t\",\"text\":\"устройство и назначение сложных электромашин, электроаппаратов и электроприборов, сложные электромонтажные схемы соединений деталей и узлов, технические условия на испытание отремонтированных электромашин, электроаппаратов и электроприборов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4fqjo\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmoi5\",\"text\":\"шестидневка / сменный график\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chl10\",\"text\":\"официальное трудоустройство ТК РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODgzYzcwOGMyMmQzMDBiMTNiOWQ5MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a883c708c22d300b13b9d91",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a883c708c22d300b13b9d91",
+          "position": "Электрик",
+          "id": "Sm9iOjZhODgzYzcwOGMyMmQzMDBiMTNiOWQ5MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a883be2348bc50021cf8986",
+    "description": " Обязанности:\nЭлектромонтажные работы\nМонтаж\nустановка\nдиагностика\nвыявления неисправности\nТребования:\nдиплом соответствия\nустройство и назначение сложных электромашин, электроаппаратов и электроприборов, сложные электромонтажные схемы соединений деталей и узлов, технические условия на испытание отремонтированных электромашин, электроаппаратов и электроприборов.\nУсловия:\nшестидневка / сменный график\nофициальное трудоустройство ТК РК",
+    "createdAt": "2026-08-21T11:54:24.043Z",
+    "stats": {
+      "views": 138,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электрик",
+    "description": " Обязанности:\nЭлектромонтажные работы\nМонтаж\nустановка\nдиагностика\nвыявления неисправности\nТребования:\nдиплом соответствия\nустройство и назначение сложных электромашин, электроаппаратов и электроприборов, сложные электромонтажные схемы соединений деталей и узлов, технические условия на испытание отремонтированных электромашин, электроаппаратов и электроприборов.\nУсловия:\nшестидневка / сменный график\nофициальное трудоустройство ТК РК",
+    "datePosted": "2026-08-21",
+    "validThrough": "2026-09-21T11:54:24+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Иностранное предприятие Компания Маолин",
+      "sameAs": "https://rabota.kz/company/6a883be2348bc50021cf8986"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

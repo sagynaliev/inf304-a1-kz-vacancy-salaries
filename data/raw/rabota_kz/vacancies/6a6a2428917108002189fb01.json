@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/6a6a2428917108002189fb01",
+  "fetched_at": "2026-11-21T11:52:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNmEyNDI4OTE3MTA4MDAyMTg5ZmIwMQ==",
+    "cabinetId": "6a6a21b0917108002189f909",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-29T16:02:48.666Z",
+    "position": "Помощник",
+    "status": "approved",
+    "salary": {
+      "from": 500,
+      "to": 1000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a6a22b9917108002189f9df",
+      "displayedName": "Алтын",
+      "name": "Ип асанов",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a6a21b0917108002189f909",
+      "id": "Q29tcGFueTo2YTZhMjJiOTkxNzEwODAwMjE4OWY5ZGY=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Опыт",
+      "До20лет",
+      "Онлайн робота"
+    ],
+    "_id": "6a6a2428917108002189fb01",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"nc9c\",\"text\":\"Обязанности:\\n- Обработка заявок с сайта и Instagram\\n- Консультация клиентов по телефону и WhatsApp\\n- Ведение базы клиентов в CRM\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fg9kj\",\"text\":\"Требования:\\n- Грамотная речь, ответственность\\n- Умение работать с телефоном и ПК\\n- Опыт в продажах приветствуется\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3l3nt\",\"text\":\"Условия:\\n- Удаленная работа, график 5/2\\n- Оклад + % с продаж\\n- Оплата 2 раза в месяц\\n- Город: Кызылорда\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNmEyNDI4OTE3MTA4MDAyMTg5ZmIwMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a6a2428917108002189fb01",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a6a2428917108002189fb01",
+          "position": "Помощник",
+          "id": "Sm9iOjZhNmEyNDI4OTE3MTA4MDAyMTg5ZmIwMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a6a22b9917108002189f9df",
+    "description": "Обязанности:\n- Обработка заявок с сайта и Instagram\n- Консультация клиентов по телефону и WhatsApp\n- Ведение базы клиентов в CRM\n\nТребования:\n- Грамотная речь, ответственность\n- Умение работать с телефоном и ПК\n- Опыт в продажах приветствуется\n\nУсловия:\n- Удаленная работа, график 5/2\n- Оклад + % с продаж\n- Оплата 2 раза в месяц\n- Город: Кызылорда\n",
+    "createdAt": "2026-07-29T16:02:48.666Z",
+    "stats": {
+      "views": 86,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник",
+    "description": "Обязанности:\n- Обработка заявок с сайта и Instagram\n- Консультация клиентов по телефону и WhatsApp\n- Ведение базы клиентов в CRM\n\nТребования:\n- Грамотная речь, ответственность\n- Умение работать с телефоном и ПК\n- Опыт в продажах приветствуется\n\nУсловия:\n- Удаленная работа, график 5/2\n- Оклад + % с продаж\n- Оплата 2 раза в месяц\n- Город: Кызылорда\n",
+    "datePosted": "2026-07-29",
+    "validThrough": "2026-08-29T16:02:48+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Алтын",
+      "sameAs": "https://rabota.kz/company/6a6a22b9917108002189f9df"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

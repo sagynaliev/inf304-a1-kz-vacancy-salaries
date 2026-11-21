@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D0%B2%D1%80%D0%B0%D1%87%D0%B0%20%D1%81%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B0%20/6a0abc3bfc6d5200751cb541",
+  "fetched_at": "2026-11-21T12:00:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMGFiYzNiZmM2ZDUyMDA3NTFjYjU0MQ==",
+    "cabinetId": "6a0ab8b34c3c9d0020a38d9c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-18T07:14:03.115Z",
+    "position": "Ассистент врача стоматолога ",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0aba37b7a3cb005d9f832c",
+      "displayedName": "ТОО Well Aura",
+      "name": "Well Aura",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0ab8b34c3c9d0020a38d9c",
+      "id": "Q29tcGFueTo2YTBhYmEzN2I3YTNjYjAwNWQ5ZjgzMmM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность ",
+      "Пунктуальность ",
+      "Оперативность "
+    ],
+    "_id": "6a0abc3bfc6d5200751cb541",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"c1efe\",\"text\":\"Подготовка к приёму, Помощь в проведении лечения, Обеспечение безопасности и комфорта пациента, \\nПоддержание порядка в кабинете. \\nОсмотр кабинета, его подготовка к приему больных.\\nПодготовка медицинского оборудования к работе, проверка его стерильности и исправности.\\nКонтроль соблюдения техники безопасности во время приема.\\nОбучение пациентов, как правильно проводить гигиенические процедуры.\\nПодготовка пациентов к лечению и различным манипуляциям.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGFiYzNiZmM2ZDUyMDA3NTFjYjU0MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0abc3bfc6d5200751cb541",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0abc3bfc6d5200751cb541",
+          "position": "Ассистент врача стоматолога ",
+          "id": "Sm9iOjZhMGFiYzNiZmM2ZDUyMDA3NTFjYjU0MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0aba37b7a3cb005d9f832c",
+    "description": "Подготовка к приёму, Помощь в проведении лечения, Обеспечение безопасности и комфорта пациента, \nПоддержание порядка в кабинете. \nОсмотр кабинета, его подготовка к приему больных.\nПодготовка медицинского оборудования к работе, проверка его стерильности и исправности.\nКонтроль соблюдения техники безопасности во время приема.\nОбучение пациентов, как правильно проводить гигиенические процедуры.\nПодготовка пациентов к лечению и различным манипуляциям.",
+    "createdAt": "2026-05-18T07:14:03.114Z",
+    "stats": {
+      "views": 73,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент врача стоматолога ",
+    "description": "Подготовка к приёму, Помощь в проведении лечения, Обеспечение безопасности и комфорта пациента, \nПоддержание порядка в кабинете. \nОсмотр кабинета, его подготовка к приему больных.\nПодготовка медицинского оборудования к работе, проверка его стерильности и исправности.\nКонтроль соблюдения техники безопасности во время приема.\nОбучение пациентов, как правильно проводить гигиенические процедуры.\nПодготовка пациентов к лечению и различным манипуляциям.",
+    "datePosted": "2026-05-18",
+    "validThrough": "2026-06-18T07:14:03+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Well Aura",
+      "sameAs": "https://rabota.kz/company/6a0aba37b7a3cb005d9f832c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

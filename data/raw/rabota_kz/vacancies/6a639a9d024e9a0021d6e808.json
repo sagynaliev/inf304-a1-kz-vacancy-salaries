@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%201%D1%81/6a639a9d024e9a0021d6e808",
+  "fetched_at": "2026-11-21T11:53:06+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjM5YTlkMDI0ZTlhMDAyMWQ2ZTgwOA==",
+    "cabinetId": "6a6399bc3bfb0c001151cad6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-24T17:02:21.435Z",
+    "position": "Оператор 1с",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 190000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a639a1979c1e60021aef1f2",
+      "displayedName": "МРА",
+      "name": "МРА",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a6399bc3bfb0c001151cad6",
+      "id": "Q29tcGFueTo2YTYzOWExOTc5YzFlNjAwMjFhZWYxZjI=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [],
+    "_id": "6a639a9d024e9a0021d6e808",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7cj5e\",\"text\":\"Требуется оператор 1с с опытом работы в торговой компании. Нужно забивать накладные по заявкам от менеджеров и клиентов, контролировать цены по клиентам в накладных. Быть на связи всегда в рабочее время и находиться в офисе с 9:00 до 18:00 часов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjM5YTlkMDI0ZTlhMDAyMWQ2ZTgwOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a639a9d024e9a0021d6e808",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a639a9d024e9a0021d6e808",
+          "position": "Оператор 1с",
+          "id": "Sm9iOjZhNjM5YTlkMDI0ZTlhMDAyMWQ2ZTgwOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a639a1979c1e60021aef1f2",
+    "description": "Требуется оператор 1с с опытом работы в торговой компании. Нужно забивать накладные по заявкам от менеджеров и клиентов, контролировать цены по клиентам в накладных. Быть на связи всегда в рабочее время и находиться в офисе с 9:00 до 18:00 часов.",
+    "createdAt": "2026-07-24T17:02:21.434Z",
+    "stats": {
+      "views": 205,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор 1с",
+    "description": "Требуется оператор 1с с опытом работы в торговой компании. Нужно забивать накладные по заявкам от менеджеров и клиентов, контролировать цены по клиентам в накладных. Быть на связи всегда в рабочее время и находиться в офисе с 9:00 до 18:00 часов.",
+    "datePosted": "2026-07-24",
+    "validThrough": "2026-08-24T17:02:21+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "МРА",
+      "sameAs": "https://rabota.kz/company/6a639a1979c1e60021aef1f2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 190000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

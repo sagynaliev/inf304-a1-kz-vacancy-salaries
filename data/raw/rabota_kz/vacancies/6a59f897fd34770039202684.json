@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6a59f897fd34770039202684",
+  "fetched_at": "2026-11-21T11:53:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNTlmODk3ZmQzNDc3MDAzOTIwMjY4NA==",
+    "cabinetId": "6a59f66ea2f0950135e043b6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-17T09:41:19.782Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 850000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a59f8263a2f710039e2b4cc",
+      "displayedName": "ООО \"МДО\"",
+      "name": "МДО",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a59f66ea2f0950135e043b6",
+      "id": "Q29tcGFueTo2YTU5ZjgyNjNhMmY3MTAwMzllMmI0Y2M=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность. ",
+      "Трудолюбие. ",
+      "Пунктуальность. "
+    ],
+    "_id": "6a59f897fd34770039202684",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"nvig\",\"text\":\"Требуются сотрудники на производственное предприятие.\\nОбязанности:\\n• Выполнение вспомогательных производственных работ.\\nУсловия:\\n• Длительный период занятости.\\n• График работы: 6/1.\\n• Рабочее время: с 08:00 до 20:00.\\n• Перерыв на обед предусмотрен.\\nОплата:\\n• Доход от 22 000 до 25 000 тенге за рабочий день.\\n• Выплата заработной платы ежемесячно.\\n• Еженедельное авансирование.\\nДополнительные преимущества:\\n• Предоставляется место проживания.\\n• Организовано питание.\\n• Транспорт до рабочего объекта и обратно.\\nТребования:\\n• Возраст от 18 до 55 лет.\\n• Ответственность и готовность к работе.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":54,\"length\":12,\"style\":\"BOLD\"},{\"offset\":120,\"length\":8,\"style\":\"BOLD\"},{\"offset\":249,\"length\":7,\"style\":\"BOLD\"},{\"offset\":377,\"length\":28,\"style\":\"BOLD\"},{\"offset\":509,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTlmODk3ZmQzNDc3MDAzOTIwMjY4NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a59f897fd34770039202684",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a59f897fd34770039202684",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhNTlmODk3ZmQzNDc3MDAzOTIwMjY4NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a59f8263a2f710039e2b4cc",
+    "description": "Требуются сотрудники на производственное предприятие.\nОбязанности:\n• Выполнение вспомогательных производственных работ.\nУсловия:\n• Длительный период занятости.\n• График работы: 6/1.\n• Рабочее время: с 08:00 до 20:00.\n• Перерыв на обед предусмотрен.\nОплата:\n• Доход от 22 000 до 25 000 тенге за рабочий день.\n• Выплата заработной платы ежемесячно.\n• Еженедельное авансирование.\nДополнительные преимущества:\n• Предоставляется место проживания.\n• Организовано питание.\n• Транспорт до рабочего объекта и обратно.\nТребования:\n• Возраст от 18 до 55 лет.\n• Ответственность и готовность к работе.\n",
+    "createdAt": "2026-07-17T09:40:39.839Z",
+    "stats": {
+      "views": 453,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "Требуются сотрудники на производственное предприятие.\nОбязанности:\n• Выполнение вспомогательных производственных работ.\nУсловия:\n• Длительный период занятости.\n• График работы: 6/1.\n• Рабочее время: с 08:00 до 20:00.\n• Перерыв на обед предусмотрен.\nОплата:\n• Доход от 22 000 до 25 000 тенге за рабочий день.\n• Выплата заработной платы ежемесячно.\n• Еженедельное авансирование.\nДополнительные преимущества:\n• Предоставляется место проживания.\n• Организовано питание.\n• Транспорт до рабочего объекта и обратно.\nТребования:\n• Возраст от 18 до 55 лет.\n• Ответственность и готовность к работе.\n",
+    "datePosted": "2026-07-17",
+    "validThrough": "2026-08-17T09:40:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ООО \"МДО\"",
+      "sameAs": "https://rabota.kz/company/6a59f8263a2f710039e2b4cc"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 850000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

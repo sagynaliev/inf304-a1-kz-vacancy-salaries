@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80/6a860c688f8b0f0011773788",
+  "fetched_at": "2026-11-21T11:49:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODYwYzY4OGY4YjBmMDAxMTc3Mzc4OA==",
+    "cabinetId": "6a860984343a9000695142e8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-19T20:06:02.537Z",
+    "position": "Курьер",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 910000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a860bef343a900069514471",
+      "displayedName": "Yandex Go Eda",
+      "name": "Харидусс",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a860984343a9000695142e8",
+      "id": "Q29tcGFueTo2YTg2MGJlZjM0M2E5MDAwNjk1MTQ0NzE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "piecework",
+      "shift",
+      "partial",
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a860c688f8b0f0011773788",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2pm66\",\"text\":\"Приглашаем курьеров в Яндекс Go Еда!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":36,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bj1b\",\"text\":\"Работайте пешком, на велосипеде, мотоцикле или автомобиле — выбирайте удобный для вас формат.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3r6pa\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fs4fu\",\"text\":\"Доставка заказов из ресторанов клиентам в удобном радиусе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ald9h\",\"text\":\"Возможность работать вблизи дома: вы сами выбираете 1–2 района для доставки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sk6\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"daqrm\",\"text\":\"Гибкий график: слоты на 2, 4, 6, 8, 10 или 12 часов (утренние, дневные, вечерние).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bdchq\",\"text\":\"Минимальная длительность — от 1 часа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fo6f\",\"text\":\"Свободный график: работайте 2 и более дней в неделю — легко совмещать с учёбой или основной работой.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ao87b\",\"text\":\"Выплаты — еженедельно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4icph\",\"text\":\"Доход:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3va5e\",\"text\":\"Пешие и велокурьеры: до 511 000 тг в месяц.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4iflf\",\"text\":\"Автокурьеры: до 930 000 тг в месяц.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1gsec\",\"text\":\"Доплаты в часы пик, чаевые от клиентов и бонусы за выполнение заказов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kfqs\",\"text\":\"Преимущества:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"13o47\",\"text\":\"Бесплатная форма, курьерская сумка и средства защиты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehsi\",\"text\":\"Максимальный вес заказа — не более 5 кг.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72lia\",\"text\":\"Нет испытательного срока: приступайте к работе сразу после инструктажа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rdoa\",\"text\":\"Регулярные акции и бонусы для увеличения дохода.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"em3pk\",\"text\":\"Удобные локации и гибкое распределение времени.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hp1n\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6mg2\",\"text\":\"Смартфон на базе Android 7.0 и выше или iOS 13 и выше.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"col88\",\"text\":\"Присоединяйтесь к команде Яндекс Go Еда — начните зарабатывать уже сегодня, совмещая работу с учёбой или основной деятельностью!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":128,\"style\":\"BOLD\"},{\"offset\":0,\"length\":128,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODYwYzY4OGY4YjBmMDAxMTc3Mzc4OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a860c688f8b0f0011773788",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a860c688f8b0f0011773788",
+          "position": "Курьер",
+          "id": "Sm9iOjZhODYwYzY4OGY4YjBmMDAxMTc3Mzc4OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a860bef343a900069514471",
+    "description": "Приглашаем курьеров в Яндекс Go Еда!\nРаботайте пешком, на велосипеде, мотоцикле или автомобиле — выбирайте удобный для вас формат.\nОбязанности:\nДоставка заказов из ресторанов клиентам в удобном радиусе.\nВозможность работать вблизи дома: вы сами выбираете 1–2 района для доставки.\nУсловия работы:\nГибкий график: слоты на 2, 4, 6, 8, 10 или 12 часов (утренние, дневные, вечерние).\nМинимальная длительность — от 1 часа.\nСвободный график: работайте 2 и более дней в неделю — легко совмещать с учёбой или основной работой.\nВыплаты — еженедельно.\nДоход:\nПешие и велокурьеры: до 511 000 тг в месяц.\nАвтокурьеры: до 930 000 тг в месяц.\nДоплаты в часы пик, чаевые от клиентов и бонусы за выполнение заказов.\nПреимущества:\nБесплатная форма, курьерская сумка и средства защиты.\nМаксимальный вес заказа — не более 5 кг.\nНет испытательного срока: приступайте к работе сразу после инструктажа.\nРегулярные акции и бонусы для увеличения дохода.\nУдобные локации и гибкое распределение времени.\nТребования:\nСмартфон на базе Android 7.0 и выше или iOS 13 и выше.\nПрисоединяйтесь к команде Яндекс Go Еда — начните зарабатывать уже сегодня, совмещая работу с учёбой или основной деятельностью!",
+    "createdAt": "2026-08-19T20:04:56.928Z",
+    "stats": {
+      "views": 161,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер",
+    "description": "Приглашаем курьеров в Яндекс Go Еда!\nРаботайте пешком, на велосипеде, мотоцикле или автомобиле — выбирайте удобный для вас формат.\nОбязанности:\nДоставка заказов из ресторанов клиентам в удобном радиусе.\nВозможность работать вблизи дома: вы сами выбираете 1–2 района для доставки.\nУсловия работы:\nГибкий график: слоты на 2, 4, 6, 8, 10 или 12 часов (утренние, дневные, вечерние).\nМинимальная длительность — от 1 часа.\nСвободный график: работайте 2 и более дней в неделю — легко совмещать с учёбой или основной работой.\nВыплаты — еженедельно.\nДоход:\nПешие и велокурьеры: до 511 000 тг в месяц.\nАвтокурьеры: до 930 000 тг в месяц.\nДоплаты в часы пик, чаевые от клиентов и бонусы за выполнение заказов.\nПреимущества:\nБесплатная форма, курьерская сумка и средства защиты.\nМаксимальный вес заказа — не более 5 кг.\nНет испытательного срока: приступайте к работе сразу после инструктажа.\nРегулярные акции и бонусы для увеличения дохода.\nУдобные локации и гибкое распределение времени.\nТребования:\nСмартфон на базе Android 7.0 и выше или iOS 13 и выше.\nПрисоединяйтесь к команде Яндекс Go Еда — начните зарабатывать уже сегодня, совмещая работу с учёбой или основной деятельностью!",
+    "datePosted": "2026-08-19",
+    "validThrough": "2026-09-19T20:04:56+00:00",
+    "employmentType": [
+      "piecework",
+      "shift",
+      "partial",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Yandex Go Eda",
+      "sameAs": "https://rabota.kz/company/6a860bef343a900069514471"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 910000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

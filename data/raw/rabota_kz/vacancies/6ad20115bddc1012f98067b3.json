@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86/6ad20115bddc1012f98067b3",
+  "fetched_at": "2026-11-21T11:43:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhZDIwMTE1YmRkYzEwMTJmOTgwNjdiMw==",
+    "cabinetId": "6ad1fe6af6080904c53fbb47",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-16T10:48:53.650Z",
+    "position": "Продавец",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 214000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ad1ff5645e9840675095dd9",
+      "displayedName": "Сеть мини маркетов М -Март ",
+      "name": "Food Retail PRO",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-16T12:22:25.424Z",
+      "cabinetId": "6ad1fe6af6080904c53fbb47",
+      "id": "Q29tcGFueTo2YWQxZmY1NjQ1ZTk4NDA2NzUwOTVkZDk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Работа с покупателями ",
+      "Выкладка товара ",
+      "Кассовая дисциплина "
+    ],
+    "_id": "6ad20115bddc1012f98067b3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8hamm\",\"text\":\"ПРОДАВЕЦ-КАССИР | АСТАНА\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ut2r\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5hi2\",\"text\":\"M Mart — сеть минимаркетов, работающая на рынке Астаны с 2018 года. На сегодняшний день сеть насчитывает более 34 магазинов по городу и продолжает развиваться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3n2c5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5cp7\",\"text\":\"В связи с расширением приглашаем в команду продавцов-кассиров.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eit5q\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsf9f\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62udq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"58dvh\",\"text\":\"- Заработная плата: от 180 000 до 214 000 ₸ на руки;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1eiac\",\"text\":\"- График работы: 2/2, с 08:00 до 23:00;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bo98\",\"text\":\"- Официальное трудоустройство;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"da6u0\",\"text\":\"- Оплачиваемое обучение;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7bti\",\"text\":\"- Возможность профессионального и карьерного роста;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1l587\",\"text\":\"- Такси после окончания вечерней смены за счет компании — до 3 500 ₸;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7h351\",\"text\":\"- Возможность выбрать магазин, расположенный ближе к месту проживания.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"75ocv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qv2i\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29n5u\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3hhu3\",\"text\":\"- Обслуживание покупателей и проведение расчетов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gedj\",\"text\":\"- Работа с наличными и безналичными платежами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8b2i5\",\"text\":\"- Работа с кассовым оборудованием;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cd06q\",\"text\":\"- Выкладка товара в торговом зале;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5bjq\",\"text\":\"- Прием и размещение товара;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t1fo\",\"text\":\"- Контроль сроков годности и наличия ценников;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ri5l\",\"text\":\"- Поддержание порядка и чистоты в торговом зале;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4vg5a\",\"text\":\"- Участие в инвентаризациях;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpacf\",\"text\":\"- Соблюдение стандартов обслуживания и кассовой дисциплины.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1m6pq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bcfmd\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1i9vk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ab95\",\"text\":\"- Ответственность и внимательность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5t3if\",\"text\":\"- Доброжелательное отношение к покупателям;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cnj2e\",\"text\":\"- Грамотная речь;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42kjq\",\"text\":\"- Умение работать в команде;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dm7pc\",\"text\":\"- Пунктуальность и исполнительность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9496\",\"text\":\"- Готовность работать в активном темпе;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dmcj\",\"text\":\"- Опыт работы продавцом или кассиром будет преимуществом, но не является обязательным.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8qc0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"etgn5\",\"text\":\"Мы готовы обучить кандидатов без опыта работы. На период адаптации сотруднику предоставляется необходимая поддержка и обучение рабочим процессам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed0e3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"csqb\",\"text\":\"Если вы ищете стабильную официальную работу с понятным графиком и возможностью дальнейшего развития, будем рады видеть вас в команде M Mart.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a12ab\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1afi0\",\"text\":\"Для отклика и получения дополнительной информации:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ealn4\",\"text\":\"Ясмин, HR\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4udjq\",\"text\":\"8 777 828 88 72\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDIwMTE1YmRkYzEwMTJmOTgwNjdiMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad20115bddc1012f98067b3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad20115bddc1012f98067b3",
+          "position": "Продавец",
+          "id": "Sm9iOjZhZDIwMTE1YmRkYzEwMTJmOTgwNjdiMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ad1ff5645e9840675095dd9",
+    "description": "ПРОДАВЕЦ-КАССИР | АСТАНА\n\nM Mart — сеть минимаркетов, работающая на рынке Астаны с 2018 года. На сегодняшний день сеть насчитывает более 34 магазинов по городу и продолжает развиваться.\n\nВ связи с расширением приглашаем в команду продавцов-кассиров.\n\nУсловия работы:\n\n- Заработная плата: от 180 000 до 214 000 ₸ на руки;\n- График работы: 2/2, с 08:00 до 23:00;\n- Официальное трудоустройство;\n- Оплачиваемое обучение;\n- Возможность профессионального и карьерного роста;\n- Такси после окончания вечерней смены за счет компании — до 3 500 ₸;\n- Возможность выбрать магазин, расположенный ближе к месту проживания.\n\nОбязанности:\n\n- Обслуживание покупателей и проведение расчетов;\n- Работа с наличными и безналичными платежами;\n- Работа с кассовым оборудованием;\n- Выкладка товара в торговом зале;\n- Прием и размещение товара;\n- Контроль сроков годности и наличия ценников;\n- Поддержание порядка и чистоты в торговом зале;\n- Участие в инвентаризациях;\n- Соблюдение стандартов обслуживания и кассовой дисциплины.\n\nТребования:\n\n- Ответственность и внимательность;\n- Доброжелательное отношение к покупателям;\n- Грамотная речь;\n- Умение работать в команде;\n- Пунктуальность и исполнительность;\n- Готовность работать в активном темпе;\n- Опыт работы продавцом или кассиром будет преимуществом, но не является обязательным.\n\nМы готовы обучить кандидатов без опыта работы. На период адаптации сотруднику предоставляется необходимая поддержка и обучение рабочим процессам.\n\nЕсли вы ищете стабильную официальную работу с понятным графиком и возможностью дальнейшего развития, будем рады видеть вас в команде M Mart.\n\nДля отклика и получения дополнительной информации:\nЯсмин, HR\n8 777 828 88 72",
+    "createdAt": "2026-10-16T10:48:53.640Z",
+    "stats": {
+      "views": 92,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец",
+    "description": "ПРОДАВЕЦ-КАССИР | АСТАНА\n\nM Mart — сеть минимаркетов, работающая на рынке Астаны с 2018 года. На сегодняшний день сеть насчитывает более 34 магазинов по городу и продолжает развиваться.\n\nВ связи с расширением приглашаем в команду продавцов-кассиров.\n\nУсловия работы:\n\n- Заработная плата: от 180 000 до 214 000 ₸ на руки;\n- График работы: 2/2, с 08:00 до 23:00;\n- Официальное трудоустройство;\n- Оплачиваемое обучение;\n- Возможность профессионального и карьерного роста;\n- Такси после окончания вечерней смены за счет компании — до 3 500 ₸;\n- Возможность выбрать магазин, расположенный ближе к месту проживания.\n\nОбязанности:\n\n- Обслуживание покупателей и проведение расчетов;\n- Работа с наличными и безналичными платежами;\n- Работа с кассовым оборудованием;\n- Выкладка товара в торговом зале;\n- Прием и размещение товара;\n- Контроль сроков годности и наличия ценников;\n- Поддержание порядка и чистоты в торговом зале;\n- Участие в инвентаризациях;\n- Соблюдение стандартов обслуживания и кассовой дисциплины.\n\nТребования:\n\n- Ответственность и внимательность;\n- Доброжелательное отношение к покупателям;\n- Грамотная речь;\n- Умение работать в команде;\n- Пунктуальность и исполнительность;\n- Готовность работать в активном темпе;\n- Опыт работы продавцом или кассиром будет преимуществом, но не является обязательным.\n\nМы готовы обучить кандидатов без опыта работы. На период адаптации сотруднику предоставляется необходимая поддержка и обучение рабочим процессам.\n\nЕсли вы ищете стабильную официальную работу с понятным графиком и возможностью дальнейшего развития, будем рады видеть вас в команде M Mart.\n\nДля отклика и получения дополнительной информации:\nЯсмин, HR\n8 777 828 88 72",
+    "datePosted": "2026-10-16",
+    "validThrough": "2026-11-16T10:48:53+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Сеть мини маркетов М -Март ",
+      "sameAs": "https://rabota.kz/company/6ad1ff5645e9840675095dd9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 214000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

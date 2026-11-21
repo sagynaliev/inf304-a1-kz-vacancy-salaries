@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A1%D1%82%D0%B5%D0%BF%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%90%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D1%87%D0%B8%D0%BA%20-%20%D0%B3%D0%B8%D0%B4%D1%80%D0%BE%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3/6a6acfd2bcf6d900ed943960",
+  "fetched_at": "2026-11-21T11:52:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNmFjZmQyYmNmNmQ5MDBlZDk0Mzk2MA==",
+    "cabinetId": "67f4e0393e5cb90011821160",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-30T04:21:39.373Z",
+    "position": "Аппаратчик - гидрометаллург",
+    "status": "approved",
+    "salary": {
+      "from": 175000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67f4e0c2039744002d3f3f07",
+      "displayedName": "ТОО \"СГХК\"",
+      "name": "Степногорский горно-химический комбинат",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-04-08T12:02:02.919Z",
+      "cabinetId": "67f4e0393e5cb90011821160",
+      "id": "Q29tcGFueTo2N2Y0ZTBjMjAzOTc0NDAwMmQzZjNmMDc=",
+      "location": {
+        "name": "Степногорск"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Степногорск"
+    },
+    "skills": [
+      "Рабочие горнообогатители"
+    ],
+    "_id": "6a6acfd2bcf6d900ed943960",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"btl43\",\"text\":\"В ТОО \\\"Степногорский горно-химический комбинат\\\" требуются: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":59,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"caq4m\",\"text\":\" - Аппаратчик – гидрометаллург\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c88\",\"text\":\"- Дробильщик\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qgmr\",\"text\":\"- Дозировщик реагентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aof5e\",\"text\":\"- Машинист мельниц\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"90pn0\",\"text\":\"- Машинист конвейера\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c411c\",\"text\":\"- Машинист вагоноопрокидывателя\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nk2k\",\"text\":\"- Машинист компрессорных установок\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"at450\",\"text\":\" - Электромонтер по ремонту и обслуживанию электрооборудования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dj7s\",\"text\":\"- Слесарь-ремонтник\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a5fpm\",\"text\":\"- Слесарь и наладчик по КИПиА\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2oj1h\",\"text\":\"- Токарь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aiav0\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"944ta\",\"text\":\"Контакты для резюме:\\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"},{\"offset\":22,\"length\":1,\"style\":\"BOLD\"},{\"offset\":24,\"length\":15,\"style\":\"BOLD\"},{\"offset\":40,\"length\":1,\"style\":\"BOLD\"},{\"offset\":42,\"length\":17,\"style\":\"BOLD\"},{\"offset\":60,\"length\":1,\"style\":\"BOLD\"},{\"offset\":62,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[{\"offset\":24,\"length\":15,\"key\":0},{\"offset\":42,\"length\":17,\"key\":1},{\"offset\":62,\"length\":20,\"key\":2}],\"data\":{}},{\"key\":\"1al9l\",\"text\":\"Телефон (WhasApp):\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0c1k\",\"text\":\"📞 +7 775 203 3957\\n \\n \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{\"0\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Serdyuk@sghk.kz\",\"url\":\"mailto:Serdyuk@sghk.kz\"}},\"1\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Nazarenko@sghk.kz\",\"url\":\"mailto:Nazarenko@sghk.kz\"}},\"2\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:Shevchenko.V@sghk.kz\",\"url\":\"mailto:Shevchenko.V@sghk.kz\"}}}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNmFjZmQyYmNmNmQ5MDBlZDk0Mzk2MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a6acfd2bcf6d900ed943960",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a6acfd2bcf6d900ed943960",
+          "position": "Аппаратчик - гидрометаллург",
+          "id": "Sm9iOjZhNmFjZmQyYmNmNmQ5MDBlZDk0Mzk2MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67f4e0c2039744002d3f3f07",
+    "description": "В ТОО \"Степногорский горно-химический комбинат\" требуются: \n - Аппаратчик – гидрометаллург\n- Дробильщик\n- Дозировщик реагентов\n- Машинист мельниц\n- Машинист конвейера\n- Машинист вагоноопрокидывателя\n- Машинист компрессорных установок\n - Электромонтер по ремонту и обслуживанию электрооборудования\n- Слесарь-ремонтник\n- Слесарь и наладчик по КИПиА\n- Токарь.\n \nКонтакты для резюме:\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\nТелефон (WhasApp):\n📞 +7 775 203 3957\n \n ",
+    "createdAt": "2026-07-30T04:15:14.861Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Аппаратчик - гидрометаллург",
+    "description": "В ТОО \"Степногорский горно-химический комбинат\" требуются: \n - Аппаратчик – гидрометаллург\n- Дробильщик\n- Дозировщик реагентов\n- Машинист мельниц\n- Машинист конвейера\n- Машинист вагоноопрокидывателя\n- Машинист компрессорных установок\n - Электромонтер по ремонту и обслуживанию электрооборудования\n- Слесарь-ремонтник\n- Слесарь и наладчик по КИПиА\n- Токарь.\n \nКонтакты для резюме:\n 📧 Serdyuk@sghk.kz 📧 Nazarenko@sghk.kz 📧 Shevchenko.V@sghk.kz\nТелефон (WhasApp):\n📞 +7 775 203 3957\n \n ",
+    "datePosted": "2026-07-30",
+    "validThrough": "2026-08-30T04:15:14+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"СГХК\"",
+      "sameAs": "https://rabota.kz/company/67f4e0c2039744002d3f3f07"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Степногорск"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69d4cbe943f80d0011f1d3d0",
+  "fetched_at": "2026-11-21T12:04:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZDRjYmU5NDNmODBkMDAxMWYxZDNkMA==",
+    "cabinetId": "69d4c76acb2145002d4964b7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-07T09:18:33.801Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69d4c9c7432366023d9ff965",
+      "displayedName": "Costera",
+      "name": "HUMANGO LIMITED",
+      "orgType": 4,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69d4c76acb2145002d4964b7",
+      "id": "Q29tcGFueTo2OWQ0YzljNzQzMjM2NjAyM2Q5ZmY5NjU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность",
+      "Профессиональность",
+      "Коммуникабельность"
+    ],
+    "_id": "69d4cbe943f80d0011f1d3d0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a8akh\",\"text\":\"Требуется менеджер (клоузер) по продажам на полную занятость, с опытом продажи франшиз и работе с большими чеками (5000$+).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5u4dk\",\"text\":\"Продукт в сфере розничного ритейла, запускаем автоматизированные магазины без сотрудников под ключ. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cf3rj\",\"text\":\"Оплата сдельная, в среднем выходит 200-500$ с одной сделки, потолка в доходе нет. Задачи: проводить сделки с клиентами и доводить их до оплаты; при необходимости выполнять самостоятельный поиск клиентов. Условия максимально лояльные, свободный график и удалённая работа, необходимые для дела материалы наша компания предоставляет. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"150v4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3le59\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZDRjYmU5NDNmODBkMDAxMWYxZDNkMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69d4cbe943f80d0011f1d3d0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69d4cbe943f80d0011f1d3d0",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5ZDRjYmU5NDNmODBkMDAxMWYxZDNkMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69d4c9c7432366023d9ff965",
+    "description": "Требуется менеджер (клоузер) по продажам на полную занятость, с опытом продажи франшиз и работе с большими чеками (5000$+).\nПродукт в сфере розничного ритейла, запускаем автоматизированные магазины без сотрудников под ключ. \nОплата сдельная, в среднем выходит 200-500$ с одной сделки, потолка в доходе нет. Задачи: проводить сделки с клиентами и доводить их до оплаты; при необходимости выполнять самостоятельный поиск клиентов. Условия максимально лояльные, свободный график и удалённая работа, необходимые для дела материалы наша компания предоставляет. \n\n",
+    "createdAt": "2026-04-07T09:18:33.795Z",
+    "stats": {
+      "views": 154,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Требуется менеджер (клоузер) по продажам на полную занятость, с опытом продажи франшиз и работе с большими чеками (5000$+).\nПродукт в сфере розничного ритейла, запускаем автоматизированные магазины без сотрудников под ключ. \nОплата сдельная, в среднем выходит 200-500$ с одной сделки, потолка в доходе нет. Задачи: проводить сделки с клиентами и доводить их до оплаты; при необходимости выполнять самостоятельный поиск клиентов. Условия максимально лояльные, свободный график и удалённая работа, необходимые для дела материалы наша компания предоставляет. \n\n",
+    "datePosted": "2026-04-07",
+    "validThrough": "2026-05-07T09:18:33+00:00",
+    "employmentType": [
+      "remote",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Costera",
+      "sameAs": "https://rabota.kz/company/69d4c9c7432366023d9ff965"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A3%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a22f15863d3cb0011b1b985",
+  "fetched_at": "2026-11-21T11:58:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMjJmMTU4NjNkM2NiMDAxMWIxYjk4NQ==",
+    "cabinetId": "6a22ed8dc96d070011b83ce3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-05T15:55:04.979Z",
+    "position": "Упаковщик",
+    "status": "approved",
+    "salary": {
+      "from": 430000,
+      "to": 1600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a22eeb0adc03401d17f8d2d",
+      "displayedName": "ООО МДО",
+      "name": "МДО",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a22ed8dc96d070011b83ce3",
+      "id": "Q29tcGFueTo2YTIyZWViMGFkYzAzNDAxZDE3ZjhkMmQ=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Ответственность ",
+      "Пунктуальность ",
+      "Стрессоустойчивость "
+    ],
+    "_id": "6a22f15863d3cb0011b1b985",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6fo87\",\"text\":\"НАБОР СОТРУДНИКОВ НА НОВЫЙ СОВРЕМЕННЫЙ МЯСОКОМБИНАТ!\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15k1d\",\"text\":\"Россия, г. Сафоново, Смоленская область.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9a7ou\",\"text\":\"Мы предлагаем вам: \\n— Переезд за счёт компании, на комфортных автобусах компании.\\n— Официальное трудоустройство.\\n— Проживание, питание бесплатное.\\n— Развозка от общежития до производства.\\n— Авансы каждую неделю. \\n— Заработная плата за смену 20.000. \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"abcmo\",\"text\":\"График работы: 6/1; с 08:00 до 20:00. ( Можно брать дополнительные смены)\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2eb8\",\"text\":\"Ваша задача: Фасовать, упаковывать и сортировать готовую мясную продукцию.\\n\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjJmMTU4NjNkM2NiMDAxMWIxYjk4NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a22f15863d3cb0011b1b985",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a22f15863d3cb0011b1b985",
+          "position": "Упаковщик",
+          "id": "Sm9iOjZhMjJmMTU4NjNkM2NiMDAxMWIxYjk4NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a22eeb0adc03401d17f8d2d",
+    "description": "НАБОР СОТРУДНИКОВ НА НОВЫЙ СОВРЕМЕННЫЙ МЯСОКОМБИНАТ!\n\nРоссия, г. Сафоново, Смоленская область.\n\nМы предлагаем вам: \n— Переезд за счёт компании, на комфортных автобусах компании.\n— Официальное трудоустройство.\n— Проживание, питание бесплатное.\n— Развозка от общежития до производства.\n— Авансы каждую неделю. \n— Заработная плата за смену 20.000. \n\nГрафик работы: 6/1; с 08:00 до 20:00. ( Можно брать дополнительные смены)\n\nВаша задача: Фасовать, упаковывать и сортировать готовую мясную продукцию.\n\n",
+    "createdAt": "2026-06-05T15:55:04.979Z",
+    "stats": {
+      "views": 414,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Упаковщик",
+    "description": "НАБОР СОТРУДНИКОВ НА НОВЫЙ СОВРЕМЕННЫЙ МЯСОКОМБИНАТ!\n\nРоссия, г. Сафоново, Смоленская область.\n\nМы предлагаем вам: \n— Переезд за счёт компании, на комфортных автобусах компании.\n— Официальное трудоустройство.\n— Проживание, питание бесплатное.\n— Развозка от общежития до производства.\n— Авансы каждую неделю. \n— Заработная плата за смену 20.000. \n\nГрафик работы: 6/1; с 08:00 до 20:00. ( Можно брать дополнительные смены)\n\nВаша задача: Фасовать, упаковывать и сортировать готовую мясную продукцию.\n\n",
+    "datePosted": "2026-06-05",
+    "validThrough": "2026-07-05T15:55:04+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ООО МДО",
+      "sameAs": "https://rabota.kz/company/6a22eeb0adc03401d17f8d2d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

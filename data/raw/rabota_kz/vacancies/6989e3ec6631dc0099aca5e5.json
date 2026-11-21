@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%B8%D0%B4%D0%B5%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D1%80/6989e3ec6631dc0099aca5e5",
+  "fetched_at": "2026-11-21T12:08:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ODllM2VjNjYzMWRjMDA5OWFjYTVlNQ==",
+    "cabinetId": "6989e07bd3986e012961c69d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-09T13:41:00.574Z",
+    "position": "Видеомонтажер",
+    "status": "approved",
+    "salary": {
+      "from": 800,
+      "to": 1200,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6989e190d3986e012961c769",
+      "displayedName": "Refleqt Digital",
+      "name": "Refleqt Digital",
+      "orgType": 30,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6989e07bd3986e012961c69d",
+      "id": "Q29tcGFueTo2OTg5ZTE5MGQzOTg2ZTAxMjk2MWM3Njk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Монтаж рекламных видео для соцсетей",
+      "Работа с Reels / Stories / Shorts",
+      "Adobe Premiere / DaVinci / CapCut"
+    ],
+    "_id": "6989e3ec6631dc0099aca5e5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1squh\",\"text\":\"О нас:\\nМы — агентство Refleqt Digital, которое специализируется на performance-маркетинге. Работаем с международными рынками, в частности с ОАЭ, где показываем сильные результаты. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"},{\"offset\":22,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"r06g\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"mhpf\",\"text\":\"Сейчас мы активно масштабируемся, поэтому ищем видеомейкера, который поможет нам создавать эффективный видеоконтент для рекламы и социальных сетей.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0ou5\",\"text\":\"Формат работы — удалённый, поэтому ты сможешь легко интегрировать задачи в свой ритм жизни.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"beo2i\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpe5v\",\"text\":\"Основные задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1j71d\",\"text\":\"Монтаж видео для рекламы и социальных сетей (Facebook Ads, Instagram, TikTok и др.);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fald\",\"text\":\"Подбор музыки и других звуковых эффектов для видео;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3bc6s\",\"text\":\"Создание видео на основе готовых брифов или с минимальным ТЗ разной сложности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mtgd\",\"text\":\"Работа с видеоархивами, стоками и клиентскими материалами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fkat\",\"text\":\"Добавление субтитров, анимаций и других эффектов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eirq2\",\"text\":\"Участие в генерации идей для новых креативов совместно с командой маркетинга.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bt4b4\",\"text\":\"От кандидата ожидаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ae7p\",\"text\":\"Опыт монтажа рекламных видео — от 1 года;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4dgm2\",\"text\":\"Понимание специфики разных форматов для соцсетей (Reels, Stories, Shorts и т. д.);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eovfq\",\"text\":\"Базовые навыки работы в Adobe Premiere / Final Cut / DaVinci / CapCut (любой удобный инструмент);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vl8r\",\"text\":\"Чувство ритма, композиции, навыки видеосторителлинга;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"89am5\",\"text\":\"Умение быстро адаптироваться к обратной связи и соблюдать дедлайны;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"iejq\",\"text\":\"Английский — базовый уровень или выше (желательно, но не обязательно).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"djao3\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fg3fa\",\"text\":\"Удалённое сотрудничество с гибким графиком;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ai8mq\",\"text\":\"Доступ к лицензированным версиям профессиональных программ, стокам, ChatGPT Plus и другим инструментам, которые помогают в работе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgda3\",\"text\":\"Чёткие ТЗ и регулярную обратную связь от команды маркетологов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jbvi\",\"text\":\"Конкурентную оплату (ставка + бонусы за эффективность).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jc6h\",\"text\":\"А также:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dn5j8\",\"text\":\"Возможность роста до креативного продюсера или лидера направления видеопродакшена;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2f7ka\",\"text\":\"Работу с креативными проектами на международном рынке (ОАЭ, Европа).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1lisb\",\"text\":\"Как откликнуться:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"71v1m\",\"text\":\"Отправьте портфолио и/или ссылки на видео, которые вы делали;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gdh0\",\"text\":\"Ваш карьерный опыт (желательно в формате CV);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6s9s1\",\"text\":\"Указание программы, в которой вы работаете, и средний срок выполнения одного видео.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODllM2VjNjYzMWRjMDA5OWFjYTVlNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6989e3ec6631dc0099aca5e5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6989e3ec6631dc0099aca5e5",
+          "position": "Видеомонтажер",
+          "id": "Sm9iOjY5ODllM2VjNjYzMWRjMDA5OWFjYTVlNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6989e190d3986e012961c769",
+    "description": "О нас:\nМы — агентство Refleqt Digital, которое специализируется на performance-маркетинге. Работаем с международными рынками, в частности с ОАЭ, где показываем сильные результаты. \n\nСейчас мы активно масштабируемся, поэтому ищем видеомейкера, который поможет нам создавать эффективный видеоконтент для рекламы и социальных сетей.\nФормат работы — удалённый, поэтому ты сможешь легко интегрировать задачи в свой ритм жизни.\n\nОсновные задачи:\nМонтаж видео для рекламы и социальных сетей (Facebook Ads, Instagram, TikTok и др.);\nПодбор музыки и других звуковых эффектов для видео;\nСоздание видео на основе готовых брифов или с минимальным ТЗ разной сложности;\nРабота с видеоархивами, стоками и клиентскими материалами;\nДобавление субтитров, анимаций и других эффектов;\nУчастие в генерации идей для новых креативов совместно с командой маркетинга.\nОт кандидата ожидаем:\nОпыт монтажа рекламных видео — от 1 года;\nПонимание специфики разных форматов для соцсетей (Reels, Stories, Shorts и т. д.);\nБазовые навыки работы в Adobe Premiere / Final Cut / DaVinci / CapCut (любой удобный инструмент);\nЧувство ритма, композиции, навыки видеосторителлинга;\nУмение быстро адаптироваться к обратной связи и соблюдать дедлайны;\nАнглийский — базовый уровень или выше (желательно, но не обязательно).\nЧто мы предлагаем:\nУдалённое сотрудничество с гибким графиком;\nДоступ к лицензированным версиям профессиональных программ, стокам, ChatGPT Plus и другим инструментам, которые помогают в работе;\nЧёткие ТЗ и регулярную обратную связь от команды маркетологов;\nКонкурентную оплату (ставка + бонусы за эффективность).\nА также:\nВозможность роста до креативного продюсера или лидера направления видеопродакшена;\nРаботу с креативными проектами на международном рынке (ОАЭ, Европа).\nКак откликнуться:\nОтправьте портфолио и/или ссылки на видео, которые вы делали;\nВаш карьерный опыт (желательно в формате CV);\nУказание программы, в которой вы работаете, и средний срок выполнения одного видео.",
+    "createdAt": "2026-02-09T13:41:00.555Z",
+    "stats": {
+      "views": 203,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Видеомонтажер",
+    "description": "О нас:\nМы — агентство Refleqt Digital, которое специализируется на performance-маркетинге. Работаем с международными рынками, в частности с ОАЭ, где показываем сильные результаты. \n\nСейчас мы активно масштабируемся, поэтому ищем видеомейкера, который поможет нам создавать эффективный видеоконтент для рекламы и социальных сетей.\nФормат работы — удалённый, поэтому ты сможешь легко интегрировать задачи в свой ритм жизни.\n\nОсновные задачи:\nМонтаж видео для рекламы и социальных сетей (Facebook Ads, Instagram, TikTok и др.);\nПодбор музыки и других звуковых эффектов для видео;\nСоздание видео на основе готовых брифов или с минимальным ТЗ разной сложности;\nРабота с видеоархивами, стоками и клиентскими материалами;\nДобавление субтитров, анимаций и других эффектов;\nУчастие в генерации идей для новых креативов совместно с командой маркетинга.\nОт кандидата ожидаем:\nОпыт монтажа рекламных видео — от 1 года;\nПонимание специфики разных форматов для соцсетей (Reels, Stories, Shorts и т. д.);\nБазовые навыки работы в Adobe Premiere / Final Cut / DaVinci / CapCut (любой удобный инструмент);\nЧувство ритма, композиции, навыки видеосторителлинга;\nУмение быстро адаптироваться к обратной связи и соблюдать дедлайны;\nАнглийский — базовый уровень или выше (желательно, но не обязательно).\nЧто мы предлагаем:\nУдалённое сотрудничество с гибким графиком;\nДоступ к лицензированным версиям профессиональных программ, стокам, ChatGPT Plus и другим инструментам, которые помогают в работе;\nЧёткие ТЗ и регулярную обратную связь от команды маркетологов;\nКонкурентную оплату (ставка + бонусы за эффективность).\nА также:\nВозможность роста до креативного продюсера или лидера направления видеопродакшена;\nРаботу с креативными проектами на международном рынке (ОАЭ, Европа).\nКак откликнуться:\nОтправьте портфолио и/или ссылки на видео, которые вы делали;\nВаш карьерный опыт (желательно в формате CV);\nУказание программы, в которой вы работаете, и средний срок выполнения одного видео.",
+    "datePosted": "2026-02-09",
+    "validThrough": "2026-03-09T13:41:00+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Refleqt Digital",
+      "sameAs": "https://rabota.kz/company/6989e190d3986e012961c769"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1200
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

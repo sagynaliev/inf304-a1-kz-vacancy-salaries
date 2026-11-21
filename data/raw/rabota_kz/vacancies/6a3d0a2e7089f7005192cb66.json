@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/6a3d0a2e7089f7005192cb66",
+  "fetched_at": "2026-11-21T11:55:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhM2QwYTJlNzA4OWY3MDA1MTkyY2I2Ng==",
+    "cabinetId": "6a3d08887089f7005192ca87",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-25T11:01:23.167Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3d09b095994c004579f67c",
+      "displayedName": "Батыс Ағын",
+      "name": "Батыс Ағын",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a3d08887089f7005192ca87",
+      "id": "Q29tcGFueTo2YTNkMDliMDk1OTk0YzAwNDU3OWY2N2M=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [],
+    "_id": "6a3d0a2e7089f7005192cb66",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ei22d\",\"text\":\"Требуется грузчики. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dodpp\",\"text\":\"Погрузка/разгрузка жд вагонов и грузовых автомашин масличной культурой (зерно, пшеница). График 5/2. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37d4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2QwYTJlNzA4OWY3MDA1MTkyY2I2Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3d0a2e7089f7005192cb66",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3d0a2e7089f7005192cb66",
+          "position": "Грузчик",
+          "id": "Sm9iOjZhM2QwYTJlNzA4OWY3MDA1MTkyY2I2Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3d09b095994c004579f67c",
+    "description": "Требуется грузчики. \nПогрузка/разгрузка жд вагонов и грузовых автомашин масличной культурой (зерно, пшеница). График 5/2. \n",
+    "createdAt": "2026-06-25T10:59:58.813Z",
+    "stats": {
+      "views": 108,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": "Требуется грузчики. \nПогрузка/разгрузка жд вагонов и грузовых автомашин масличной культурой (зерно, пшеница). График 5/2. \n",
+    "datePosted": "2026-06-25",
+    "validThrough": "2026-07-25T10:59:58+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Батыс Ағын",
+      "sameAs": "https://rabota.kz/company/6a3d09b095994c004579f67c"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

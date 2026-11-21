@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/69baa070c79e1c00c9120d5b",
+  "fetched_at": "2026-11-21T12:05:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YmFhMDcwYzc5ZTFjMDBjOTEyMGQ1Yg==",
+    "cabinetId": "69ba9dafc79e1c00c9120baf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-18T12:54:08.853Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 550000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ba9f86681867002100a6db",
+      "displayedName": "TOO \"TGR LOGISTICS\"",
+      "name": "\"TGR LOGISTICS\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69ba9dafc79e1c00c9120baf",
+      "id": "Q29tcGFueTo2OWJhOWY4NjY4MTg2NzAwMjEwMGE2ZGI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность и внимательность",
+      "Желание зарабатывать",
+      "Трудолюбие "
+    ],
+    "_id": "69baa070c79e1c00c9120d5b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"23in1\",\"text\":\"В компанию “ТОО TGR Company”\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4hdla\",\"text\":\"Требуется:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8o2p\",\"text\":\"Работник склада\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vau9\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8tscd\",\"text\":\"-График: 5/2 (обсуждается на собеседовании)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eniv9\",\"text\":\"-Оплата зависит от количества отработанных часов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1eim\",\"text\":\"-Средняя заработная плата на руки: 400 000 – 550 000 тг\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":35,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"667f\",\"text\":\"-Своевременные еженедельные выплаты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qnje\",\"text\":\"-Возможность брать дополнительные смены\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vh04\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8maa\",\"text\":\"1.Приём и размещение товара на складе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mg0m\",\"text\":\"2.Сбор и комплектование заказов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"12bp4\",\"text\":\"3.Погрузка и разгрузка продукции\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qlec\",\"text\":\"4.Поддержание порядка на складе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1gqfd\",\"text\":\"Количество мест ограничено.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YmFhMDcwYzc5ZTFjMDBjOTEyMGQ1Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69baa070c79e1c00c9120d5b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69baa070c79e1c00c9120d5b",
+          "position": "Грузчик",
+          "id": "Sm9iOjY5YmFhMDcwYzc5ZTFjMDBjOTEyMGQ1Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ba9f86681867002100a6db",
+    "description": "В компанию “ТОО TGR Company”\nТребуется:\nРаботник склада\nУсловия:\n-График: 5/2 (обсуждается на собеседовании)\n-Оплата зависит от количества отработанных часов\n-Средняя заработная плата на руки: 400 000 – 550 000 тг\n-Своевременные еженедельные выплаты\n-Возможность брать дополнительные смены\nОбязанности:\n1.Приём и размещение товара на складе\n2.Сбор и комплектование заказов\n3.Погрузка и разгрузка продукции\n4.Поддержание порядка на складе\nКоличество мест ограничено.",
+    "createdAt": "2026-03-18T12:54:08.848Z",
+    "stats": {
+      "views": 369,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": "В компанию “ТОО TGR Company”\nТребуется:\nРаботник склада\nУсловия:\n-График: 5/2 (обсуждается на собеседовании)\n-Оплата зависит от количества отработанных часов\n-Средняя заработная плата на руки: 400 000 – 550 000 тг\n-Своевременные еженедельные выплаты\n-Возможность брать дополнительные смены\nОбязанности:\n1.Приём и размещение товара на складе\n2.Сбор и комплектование заказов\n3.Погрузка и разгрузка продукции\n4.Поддержание порядка на складе\nКоличество мест ограничено.",
+    "datePosted": "2026-03-18",
+    "validThrough": "2026-04-18T12:54:08+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO \"TGR LOGISTICS\"",
+      "sameAs": "https://rabota.kz/company/69ba9f86681867002100a6db"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 550000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

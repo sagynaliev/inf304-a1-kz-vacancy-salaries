@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/6a7584afd7654e0011e4fcf0",
+  "fetched_at": "2026-11-21T11:51:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNzU4NGFmZDc2NTRlMDAxMWU0ZmNmMA==",
+    "cabinetId": "6a75703d8afa8600219c13f6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-07T07:11:54.003Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": 14000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a758268d7654e0011e4fc1a",
+      "displayedName": "Astana Best Hostel",
+      "name": "Astana Best Hostel",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a75703d8afa8600219c13f6",
+      "id": "Q29tcGFueTo2YTc1ODI2OGQ3NjU0ZTAwMTFlNGZjMWE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Компьютерная грамотность",
+      "Административные навыки",
+      "Стрессоустойчивость"
+    ],
+    "_id": "6a7584afd7654e0011e4fcf0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ecvk0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6s843\",\"text\":\"В Astana Best Hostel требуется администратор. \",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":31,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"96a0b\",\"text\":\"Нам нужен ответственный, шустрый и вежливый человек, который умеет находить общий язык с людьми и поддерживать порядок. В обязанности входит встреча и заселение гостей, прием входящих звонков, быстрая обработка сообщений в мессенджерах, а также четкое ведение базы бронирований на компьютере. \",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2gln\",\"text\":\"График работы суточный: с 09:00 утра до 09:00 следующего дня. Оплата составляет 14 000 тенге за смену (за сутки). \",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"},{\"offset\":80,\"length\":13,\"style\":\"BOLD\"},{\"offset\":23,\"length\":39,\"style\":\"ITALIC\"},{\"offset\":80,\"length\":34,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhrop\",\"text\":\" По всем вопросам, а также для записи на собеседование, пожалуйста, звоните или пишите на WhatsApp по номеру: +7 702 622 2099\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":109,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzU4NGFmZDc2NTRlMDAxMWU0ZmNmMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7584afd7654e0011e4fcf0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7584afd7654e0011e4fcf0",
+          "position": "Администратор",
+          "id": "Sm9iOjZhNzU4NGFmZDc2NTRlMDAxMWU0ZmNmMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a758268d7654e0011e4fc1a",
+    "description": "\nВ Astana Best Hostel требуется администратор. \nНам нужен ответственный, шустрый и вежливый человек, который умеет находить общий язык с людьми и поддерживать порядок. В обязанности входит встреча и заселение гостей, прием входящих звонков, быстрая обработка сообщений в мессенджерах, а также четкое ведение базы бронирований на компьютере. \nГрафик работы суточный: с 09:00 утра до 09:00 следующего дня. Оплата составляет 14 000 тенге за смену (за сутки). \n По всем вопросам, а также для записи на собеседование, пожалуйста, звоните или пишите на WhatsApp по номеру: +7 702 622 2099",
+    "createdAt": "2026-08-07T07:09:35.803Z",
+    "stats": {
+      "views": 100,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": "\nВ Astana Best Hostel требуется администратор. \nНам нужен ответственный, шустрый и вежливый человек, который умеет находить общий язык с людьми и поддерживать порядок. В обязанности входит встреча и заселение гостей, прием входящих звонков, быстрая обработка сообщений в мессенджерах, а также четкое ведение базы бронирований на компьютере. \nГрафик работы суточный: с 09:00 утра до 09:00 следующего дня. Оплата составляет 14 000 тенге за смену (за сутки). \n По всем вопросам, а также для записи на собеседование, пожалуйста, звоните или пишите на WhatsApp по номеру: +7 702 622 2099",
+    "datePosted": "2026-08-07",
+    "validThrough": "2026-09-07T07:09:35+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Astana Best Hostel",
+      "sameAs": "https://rabota.kz/company/6a758268d7654e0011e4fc1a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 14000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

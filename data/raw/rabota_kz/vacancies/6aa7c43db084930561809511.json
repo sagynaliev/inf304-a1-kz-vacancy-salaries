@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D1%87%D0%BF%D1%83/6aa7c43db084930561809511",
+  "fetched_at": "2026-11-21T11:46:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYTdjNDNkYjA4NDkzMDU2MTgwOTUxMQ==",
+    "cabinetId": "6aa7c03a5f407c055530bb32",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-14T09:54:29.757Z",
+    "position": "Оператор чпу",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa7c307f5f67700513b95c7",
+      "displayedName": "Руслан Аликович Нурлыбаев",
+      "name": "Нурлыбаев",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-09-14T11:15:53.437Z",
+      "cabinetId": "6aa7c03a5f407c055530bb32",
+      "id": "Q29tcGFueTo2YWE3YzMwN2Y1ZjY3NzAwNTEzYjk1Yzc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание работы на ЧПУ и лазерном станках",
+      "Читать чертежи и  подготовка файлов"
+    ],
+    "_id": "6aa7c43db084930561809511",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"agsuq\",\"text\":\"Резка листовых материалов пластика, ЛДСП, МДФ на ЧПУ станках, гравировка и раскрой декоративных листовых материалов на лазерном станке\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTdjNDNkYjA4NDkzMDU2MTgwOTUxMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa7c43db084930561809511",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa7c43db084930561809511",
+          "position": "Оператор чпу",
+          "id": "Sm9iOjZhYTdjNDNkYjA4NDkzMDU2MTgwOTUxMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa7c307f5f67700513b95c7",
+    "description": "Резка листовых материалов пластика, ЛДСП, МДФ на ЧПУ станках, гравировка и раскрой декоративных листовых материалов на лазерном станке",
+    "createdAt": "2026-09-14T09:54:05.629Z",
+    "stats": {
+      "views": 84,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор чпу",
+    "description": "Резка листовых материалов пластика, ЛДСП, МДФ на ЧПУ станках, гравировка и раскрой декоративных листовых материалов на лазерном станке",
+    "datePosted": "2026-09-14",
+    "validThrough": "2026-10-14T09:54:05+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Руслан Аликович Нурлыбаев",
+      "sameAs": "https://rabota.kz/company/6aa7c307f5f67700513b95c7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

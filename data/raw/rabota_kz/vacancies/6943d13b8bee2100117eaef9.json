@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BD%D1%82/6943d13b8bee2100117eaef9",
+  "fetched_at": "2026-11-21T11:54:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NDNkMTNiOGJlZTIxMDAxMTdlYWVmOQ==",
+    "cabinetId": "6943ce192f934700996c71c4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-03T06:38:24.899Z",
+    "position": "Официант",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6943cf548bee2100117eadb4",
+      "displayedName": "The Menu",
+      "name": "\"Атчибаев Нуржан\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-12-19T07:11:19.700Z",
+      "cabinetId": "6943ce192f934700996c71c4",
+      "id": "Q29tcGFueTo2OTQzY2Y1NDhiZWUyMTAwMTE3ZWFkYjQ=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "shift",
+      "intern"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Ответственность",
+      "Коммуникабельность",
+      "Пунктуальность"
+    ],
+    "_id": "6943d13b8bee2100117eaef9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a4odt\",\"text\":\"Ночной клуб Montana Blanca требуются ОФИЦИАНТЫ 20+\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8k3cg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fusl7\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4dtge\",\"text\":\"Опыт работы не менее 1 года\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gjpc\",\"text\":\"Знание русского и казахского языков\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"esk6s\",\"text\":\"Опрятный внешний вид\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tauv\",\"text\":\"Вежливость и коммуникабельность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aamfc\",\"text\":\"Желание работать и зарабатывать\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bggo\",\"text\":\"Ответственность и активность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6loq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drq0m\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a5a8b\",\"text\":\"Зарплата: 5–7% от общей продажи\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f5req\",\"text\":\"Оплата ЗП производится 2 раза в месяц 15 и 30 числа \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dnfou\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g2uq\",\"text\":\"🕐 График работы: 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cil2b\",\"text\":\"Пн– Чт: 19:00–05:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"444cu\",\"text\":\"Пт– Вс: 19:00–06:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"768sr\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rou1\",\"text\":\"тел 8 775 172 30 60\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fabjn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NDNkMTNiOGJlZTIxMDAxMTdlYWVmOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6943d13b8bee2100117eaef9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6943d13b8bee2100117eaef9",
+          "position": "Официант",
+          "id": "Sm9iOjY5NDNkMTNiOGJlZTIxMDAxMTdlYWVmOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6943cf548bee2100117eadb4",
+    "description": "Ночной клуб Montana Blanca требуются ОФИЦИАНТЫ 20+\n\nТребования:\nОпыт работы не менее 1 года\nЗнание русского и казахского языков\nОпрятный внешний вид\nВежливость и коммуникабельность\nЖелание работать и зарабатывать\nОтветственность и активность\n\nУсловия:\nЗарплата: 5–7% от общей продажи\nОплата ЗП производится 2 раза в месяц 15 и 30 числа \n\n🕐 График работы: 5/2\nПн– Чт: 19:00–05:00\nПт– Вс: 19:00–06:00\n\nтел 8 775 172 30 60\n",
+    "createdAt": "2025-12-18T10:02:35.269Z",
+    "stats": {
+      "views": 178,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Официант",
+    "description": "Ночной клуб Montana Blanca требуются ОФИЦИАНТЫ 20+\n\nТребования:\nОпыт работы не менее 1 года\nЗнание русского и казахского языков\nОпрятный внешний вид\nВежливость и коммуникабельность\nЖелание работать и зарабатывать\nОтветственность и активность\n\nУсловия:\nЗарплата: 5–7% от общей продажи\nОплата ЗП производится 2 раза в месяц 15 и 30 числа \n\n🕐 График работы: 5/2\nПн– Чт: 19:00–05:00\nПт– Вс: 19:00–06:00\n\nтел 8 775 172 30 60\n",
+    "datePosted": "2025-12-18",
+    "validThrough": "2026-01-18T10:02:35+00:00",
+    "employmentType": [
+      "shift",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "The Menu",
+      "sameAs": "https://rabota.kz/company/6943cf548bee2100117eadb4"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

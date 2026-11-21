@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%B1%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a2bdfc2d7a86d0159cfa56c",
+  "fetched_at": "2026-11-21T11:57:32+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhMmJkZmMyZDdhODZkMDE1OWNmYTU2Yw==",
+    "cabinetId": "5c5d00a4e4c7da002a0b1e0b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-12T10:30:26.400Z",
+    "position": "Главный бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a9380a96149700bd9dfe67",
+      "displayedName": "ТОО \"Бисквит Сауда\"",
+      "name": "ТОО \"Бисквит Сауда\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-05T13:28:17.906Z",
+      "cabinetId": "5c5d00a4e4c7da002a0b1e0b",
+      "id": "Q29tcGFueTo2OWE5MzgwYTk2MTQ5NzAwYmQ5ZGZlNjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Организация работы бухгалтерии ",
+      "Ведение бухгалтерского и налогового учета",
+      "Импорт, ГТД, валютные операции и тд "
+    ],
+    "_id": "6a2bdfc2d7a86d0159cfa56c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6ii31\",\"text\":\"Руководство бухгалтерией (12 чел.) контроль и эффективное распределение работы сотрудников отдела.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dm0ff\",\"text\":\"Организация бухгалтерского, налогового учета и другие отчетности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"78ir3\",\"text\":\"Взаимодействие с государственными органами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1n97q\",\"text\":\"Импорт прочих стран, учет в рамках ТС, ЭСФ, СНТ, ВС \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9i45p\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7brtr\",\"text\":\"Требование:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9joj1\",\"text\":\"Высшее образование по специальности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nj4a\",\"text\":\"Опыт работы в торговой сфере (дистрибьюторской) более 6 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmJkZmMyZDdhODZkMDE1OWNmYTU2Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2bdfc2d7a86d0159cfa56c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2bdfc2d7a86d0159cfa56c",
+          "position": "Главный бухгалтер",
+          "id": "Sm9iOjZhMmJkZmMyZDdhODZkMDE1OWNmYTU2Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a9380a96149700bd9dfe67",
+    "description": "Руководство бухгалтерией (12 чел.) контроль и эффективное распределение работы сотрудников отдела.\nОрганизация бухгалтерского, налогового учета и другие отчетности.\nВзаимодействие с государственными органами.\nИмпорт прочих стран, учет в рамках ТС, ЭСФ, СНТ, ВС \n\nТребование:\nВысшее образование по специальности\nОпыт работы в торговой сфере (дистрибьюторской) более 6 лет",
+    "createdAt": "2026-06-12T10:30:26.398Z",
+    "stats": {
+      "views": 104,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Главный бухгалтер",
+    "description": "Руководство бухгалтерией (12 чел.) контроль и эффективное распределение работы сотрудников отдела.\nОрганизация бухгалтерского, налогового учета и другие отчетности.\nВзаимодействие с государственными органами.\nИмпорт прочих стран, учет в рамках ТС, ЭСФ, СНТ, ВС \n\nТребование:\nВысшее образование по специальности\nОпыт работы в торговой сфере (дистрибьюторской) более 6 лет",
+    "datePosted": "2026-06-12",
+    "validThrough": "2026-07-12T10:30:26+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Бисквит Сауда\"",
+      "sameAs": "https://rabota.kz/company/69a9380a96149700bd9dfe67"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

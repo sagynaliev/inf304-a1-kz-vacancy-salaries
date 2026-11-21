@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA/699585ae01a1030021aab0e5",
+  "fetched_at": "2026-11-21T12:08:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OTU4NWFlMDFhMTAzMDAyMWFhYjBlNQ==",
+    "cabinetId": "698bf01ed9befc00112e88be",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-18T09:26:06.386Z",
+    "position": "График",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "698c03b98f3ce90081a89cbc",
+      "displayedName": "ТОО Галерея Центр",
+      "name": "Галерея Центр",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-11T12:43:33.028Z",
+      "cabinetId": "698bf01ed9befc00112e88be",
+      "id": "Q29tcGFueTo2OThjMDNiOThmM2NlOTAwODFhODljYmM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание графических программ",
+      "Опыт работы с клиентами",
+      "Полиграфический дизайн"
+    ],
+    "_id": "699585ae01a1030021aab0e5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2blnk\",\"text\":\"Компания «Happy Home» г. Алматы, в поисках коммуникабельного, ответственного и креативного графического дизайнера, прямая работа с клиентами в салоне, знание графических программ: СorelDraw, Adobe Photoshop, Adobe Illustrator, AutoCAD, умение подготовки макета для печати, график 5/2, выходные плавающие с 10:00-19:00. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTU4NWFlMDFhMTAzMDAyMWFhYjBlNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699585ae01a1030021aab0e5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699585ae01a1030021aab0e5",
+          "position": "График",
+          "id": "Sm9iOjY5OTU4NWFlMDFhMTAzMDAyMWFhYjBlNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "698c03b98f3ce90081a89cbc",
+    "description": "Компания «Happy Home» г. Алматы, в поисках коммуникабельного, ответственного и креативного графического дизайнера, прямая работа с клиентами в салоне, знание графических программ: СorelDraw, Adobe Photoshop, Adobe Illustrator, AutoCAD, умение подготовки макета для печати, график 5/2, выходные плавающие с 10:00-19:00. ",
+    "createdAt": "2026-02-18T09:26:06.384Z",
+    "stats": {
+      "views": 431,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "График",
+    "description": "Компания «Happy Home» г. Алматы, в поисках коммуникабельного, ответственного и креативного графического дизайнера, прямая работа с клиентами в салоне, знание графических программ: СorelDraw, Adobe Photoshop, Adobe Illustrator, AutoCAD, умение подготовки макета для печати, график 5/2, выходные плавающие с 10:00-19:00. ",
+    "datePosted": "2026-02-18",
+    "validThrough": "2026-03-18T09:26:06+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Галерея Центр",
+      "sameAs": "https://rabota.kz/company/698c03b98f3ce90081a89cbc"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

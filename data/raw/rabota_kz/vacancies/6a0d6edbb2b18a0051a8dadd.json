@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%2F%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%A7%D0%9F%D0%A3/6a0d6edbb2b18a0051a8dadd",
+  "fetched_at": "2026-11-21T12:00:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMGQ2ZWRiYjJiMThhMDA1MWE4ZGFkZA==",
+    "cabinetId": "6a0d69b27f55c600a5472d31",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-20T08:21:14.003Z",
+    "position": "Технолог/Оператор ЧПУ",
+    "status": "approved",
+    "salary": {
+      "from": 1500,
+      "to": null,
+      "currency": "EUR"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0d6c1c1426a700114eab5c",
+      "displayedName": "Gevorkyan",
+      "name": "Gevorkyan",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0d69b27f55c600a5472d31",
+      "id": "Q29tcGFueTo2YTBkNmMxYzE0MjZhNzAwMTE0ZWFiNWM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Желание приехать в Словакию и работать",
+      "Усли знаете FANUC, то прекрасно",
+      "Остальному научим, язык поймем и русский"
+    ],
+    "_id": "6a0d6edbb2b18a0051a8dadd",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5l6pp\",\"text\":\"Полностью официальное трудоустройство, !не через агентство!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ech1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dpf1\",\"text\":\"Условия оплаты труда (брутто)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"93tu3\",\"text\":\"2700–3500 евро/месяц, возможность предоставления жилья — заработная плата состоит из нескольких составляющих: базовая заработная плата, премии, квалификационные категории в зависимости от уровня знаний, надбавки к заработной плате за работу в праздничные дни, выходные и ночные смены.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnree\",\"text\":\"Заработная плата является многокомпонентной, и ее размер зависит от квалификации, знаний и навыков. 4-сменный график работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fikm4\",\"text\":\"Обязанности, полномочия и ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cn4h\",\"text\":\"Обслуживание, программирование, настройка токарных станков с ЧПУ или фрезерных станков с ЧПУ. Программирование в ОС FANUC, на токарных и фрезерных станках \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8r1tf\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fc08t\",\"text\":\"Жилье предоставляем, с документами помогаем.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dobgr\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGQ2ZWRiYjJiMThhMDA1MWE4ZGFkZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0d6edbb2b18a0051a8dadd",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0d6edbb2b18a0051a8dadd",
+          "position": "Технолог/Оператор ЧПУ",
+          "id": "Sm9iOjZhMGQ2ZWRiYjJiMThhMDA1MWE4ZGFkZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0d6c1c1426a700114eab5c",
+    "description": "Полностью официальное трудоустройство, !не через агентство!\n\nУсловия оплаты труда (брутто)\n2700–3500 евро/месяц, возможность предоставления жилья — заработная плата состоит из нескольких составляющих: базовая заработная плата, премии, квалификационные категории в зависимости от уровня знаний, надбавки к заработной плате за работу в праздничные дни, выходные и ночные смены.\nЗаработная плата является многокомпонентной, и ее размер зависит от квалификации, знаний и навыков. 4-сменный график работы\nОбязанности, полномочия и ответственность\nОбслуживание, программирование, настройка токарных станков с ЧПУ или фрезерных станков с ЧПУ. Программирование в ОС FANUC, на токарных и фрезерных станках \n\nЖилье предоставляем, с документами помогаем.\n",
+    "createdAt": "2026-05-20T08:20:43.921Z",
+    "stats": {
+      "views": 207,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Технолог/Оператор ЧПУ",
+    "description": "Полностью официальное трудоустройство, !не через агентство!\n\nУсловия оплаты труда (брутто)\n2700–3500 евро/месяц, возможность предоставления жилья — заработная плата состоит из нескольких составляющих: базовая заработная плата, премии, квалификационные категории в зависимости от уровня знаний, надбавки к заработной плате за работу в праздничные дни, выходные и ночные смены.\nЗаработная плата является многокомпонентной, и ее размер зависит от квалификации, знаний и навыков. 4-сменный график работы\nОбязанности, полномочия и ответственность\nОбслуживание, программирование, настройка токарных станков с ЧПУ или фрезерных станков с ЧПУ. Программирование в ОС FANUC, на токарных и фрезерных станках \n\nЖилье предоставляем, с документами помогаем.\n",
+    "datePosted": "2026-05-20",
+    "validThrough": "2026-06-20T08:20:43+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Gevorkyan",
+      "sameAs": "https://rabota.kz/company/6a0d6c1c1426a700114eab5c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": 1500
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a562d181934e80011637d32",
+  "fetched_at": "2026-11-21T11:54:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNTYyZDE4MTkzNGU4MDAxMTYzN2QzMg==",
+    "cabinetId": "6a562acae6cfcf0051389151",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-14T12:35:37.013Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a562c23a6fdd6005d99f090",
+      "displayedName": "Yqylas films",
+      "name": "Yqylas films",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-07-15T13:24:32.161Z",
+      "cabinetId": "6a562acae6cfcf0051389151",
+      "id": "Q29tcGFueTo2YTU2MmMyM2E2ZmRkNjAwNWQ5OWYwOTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Развитие продаж",
+      "Холодные продажи",
+      "Деловое общение"
+    ],
+    "_id": "6a562d181934e80011637d32",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"915v3\",\"text\":\"Полная занятость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n1tm\",\"text\":\"Оформление: Трудовой договор\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3njnp\",\"text\":\"График: 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9it7\",\"text\":\"Рабочие часы: 8\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a279t\",\"text\":\"Формат работы: на месте работодателя\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3orne\",\"text\":\"Мы профессиональный фото и видеопродакшн с 10-летним опытом работы. Компания оказывает полный спектр услуги в сфере визуального контента:\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3akm\",\"text\":\"фото- и видеосъёмка свадеб\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"598cq\",\"text\":\"love story и персональные фотосессии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"baml5\",\"text\":\"студийные и выездные съёмки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epqfq\",\"text\":\"создание рекламных видеороликов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuc3c\",\"text\":\"запись и монтаж подкастов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cg620\",\"text\":\"За годы работы мы выстроили устойчивый поток входящих тёплых заявок за счёт высокого качества услуг, репутации и индивидуального подхода к каждому клиенту.\\nЗадачи\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":156,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"49pvl\",\"text\":\"Обработка входящих заявок от клиентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"616jr\",\"text\":\"Консультирование и назначение консультаций\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4i1f\",\"text\":\"Предоставление клиентам актуальной информации по запросу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqrgm\",\"text\":\"Ведение клиентов и сделок\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49c4m\",\"text\":\"Ежедневная отчётность по обработанным заявкам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dug3g\",\"text\":\"Кому подойдёт эта работа\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f240r\",\"text\":\"Специалисту с опытом в продажах или клиентском сервисе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51svj\",\"text\":\"Тому, кто умеет выстраивать диалог и доводить клиента до решения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbiei\",\"text\":\"Человеку, ориентированному на результат и рост дохода\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"91qli\",\"text\":\"Тем, кто умеет или готов быстро научиться работать в CRM\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7grb2\",\"text\":\"Соискателю с грамотной устной и письменной речью\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7e55b\",\"text\":\"Ответственному и организованному человеку\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6nms\",\"text\":\"Условия\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"306rg\",\"text\":\"Официальное трудоустройство по ТК РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"donh8\",\"text\":\"Стабильная и своевременная оплата труда\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72qb\",\"text\":\"Оклад 100 000 тг + до 6% от продаж + премиальные\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"39k7q\",\"text\":\"График работы: 11:00 – 20:00, (можно на гибкую) 5 рабочих дней\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ub3v\",\"text\":\"Обучение и поддержка на этапе адаптации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4burq\",\"text\":\"Возможность профессионального и карьерного роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"48sd5\",\"text\":\"Комфортная рабочая атмосфера и дружная команда\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTYyZDE4MTkzNGU4MDAxMTYzN2QzMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a562d181934e80011637d32",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a562d181934e80011637d32",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhNTYyZDE4MTkzNGU4MDAxMTYzN2QzMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a562c23a6fdd6005d99f090",
+    "description": "Полная занятость\nОформление: Трудовой договор\nГрафик: 5/2\nРабочие часы: 8\nФормат работы: на месте работодателя\nМы профессиональный фото и видеопродакшн с 10-летним опытом работы. Компания оказывает полный спектр услуги в сфере визуального контента:\n\nфото- и видеосъёмка свадеб\nlove story и персональные фотосессии\nстудийные и выездные съёмки\nсоздание рекламных видеороликов\nзапись и монтаж подкастов\nЗа годы работы мы выстроили устойчивый поток входящих тёплых заявок за счёт высокого качества услуг, репутации и индивидуального подхода к каждому клиенту.\nЗадачи\n\nОбработка входящих заявок от клиентов\nКонсультирование и назначение консультаций\nПредоставление клиентам актуальной информации по запросу\nВедение клиентов и сделок\nЕжедневная отчётность по обработанным заявкам\nКому подойдёт эта работа\n\nСпециалисту с опытом в продажах или клиентском сервисе\nТому, кто умеет выстраивать диалог и доводить клиента до решения\nЧеловеку, ориентированному на результат и рост дохода\nТем, кто умеет или готов быстро научиться работать в CRM\nСоискателю с грамотной устной и письменной речью\nОтветственному и организованному человеку\nУсловия\n\nОфициальное трудоустройство по ТК РК\nСтабильная и своевременная оплата труда\nОклад 100 000 тг + до 6% от продаж + премиальные\nГрафик работы: 11:00 – 20:00, (можно на гибкую) 5 рабочих дней\nОбучение и поддержка на этапе адаптации\nВозможность профессионального и карьерного роста\nКомфортная рабочая атмосфера и дружная команда",
+    "createdAt": "2026-07-14T12:35:37.004Z",
+    "stats": {
+      "views": 143,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Полная занятость\nОформление: Трудовой договор\nГрафик: 5/2\nРабочие часы: 8\nФормат работы: на месте работодателя\nМы профессиональный фото и видеопродакшн с 10-летним опытом работы. Компания оказывает полный спектр услуги в сфере визуального контента:\n\nфото- и видеосъёмка свадеб\nlove story и персональные фотосессии\nстудийные и выездные съёмки\nсоздание рекламных видеороликов\nзапись и монтаж подкастов\nЗа годы работы мы выстроили устойчивый поток входящих тёплых заявок за счёт высокого качества услуг, репутации и индивидуального подхода к каждому клиенту.\nЗадачи\n\nОбработка входящих заявок от клиентов\nКонсультирование и назначение консультаций\nПредоставление клиентам актуальной информации по запросу\nВедение клиентов и сделок\nЕжедневная отчётность по обработанным заявкам\nКому подойдёт эта работа\n\nСпециалисту с опытом в продажах или клиентском сервисе\nТому, кто умеет выстраивать диалог и доводить клиента до решения\nЧеловеку, ориентированному на результат и рост дохода\nТем, кто умеет или готов быстро научиться работать в CRM\nСоискателю с грамотной устной и письменной речью\nОтветственному и организованному человеку\nУсловия\n\nОфициальное трудоустройство по ТК РК\nСтабильная и своевременная оплата труда\nОклад 100 000 тг + до 6% от продаж + премиальные\nГрафик работы: 11:00 – 20:00, (можно на гибкую) 5 рабочих дней\nОбучение и поддержка на этапе адаптации\nВозможность профессионального и карьерного роста\nКомфортная рабочая атмосфера и дружная команда",
+    "datePosted": "2026-07-14",
+    "validThrough": "2026-08-14T12:35:37+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Yqylas films",
+      "sameAs": "https://rabota.kz/company/6a562c23a6fdd6005d99f090"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

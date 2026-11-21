@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/69e06b735df31a0011d73796",
+  "fetched_at": "2026-11-21T12:03:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZTA2YjczNWRmMzFhMDAxMWQ3Mzc5Ng==",
+    "cabinetId": "69e0673015a5880021a90136",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-16T04:54:41.084Z",
+    "position": "Электросварщик",
+    "status": "approved",
+    "salary": {
+      "from": 270000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e068eed4e53a00115c895e",
+      "displayedName": null,
+      "name": "Бейбіт Строй Сервис",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-16T12:38:50.125Z",
+      "cabinetId": "69e0673015a5880021a90136",
+      "id": "Q29tcGFueTo2OWUwNjhlZWQ0ZTUzYTAwMTE1Yzg5NWU=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Ручная сварка",
+      "Контактная сварка"
+    ],
+    "_id": "69e06b735df31a0011d73796",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2im6h\",\"text\":\" - устройство различной электросварочной аппаратуры;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6olq\",\"text\":\" - особенности сварки и дуговой резки на переменном и постоянном токе;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f3e04\",\"text\":\" - технологию сварки изделий в камерах с контролируемой атмосферой;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ld2d\",\"text\":\" - основы электротехники;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"641i4\",\"text\":\" - способы испытания сварных швов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3kfv\",\"text\":\"- марки и типы электродов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekom9\",\"text\":\" - механические свойства свариваемых металлов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTA2YjczNWRmMzFhMDAxMWQ3Mzc5Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e06b735df31a0011d73796",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e06b735df31a0011d73796",
+          "position": "Электросварщик",
+          "id": "Sm9iOjY5ZTA2YjczNWRmMzFhMDAxMWQ3Mzc5Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e068eed4e53a00115c895e",
+    "description": " - устройство различной электросварочной аппаратуры;\n - особенности сварки и дуговой резки на переменном и постоянном токе;\n - технологию сварки изделий в камерах с контролируемой атмосферой;\n - основы электротехники;\n - способы испытания сварных швов;\n- марки и типы электродов;\n - механические свойства свариваемых металлов ",
+    "createdAt": "2026-04-16T04:54:11.615Z",
+    "stats": {
+      "views": 53,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электросварщик",
+    "description": " - устройство различной электросварочной аппаратуры;\n - особенности сварки и дуговой резки на переменном и постоянном токе;\n - технологию сварки изделий в камерах с контролируемой атмосферой;\n - основы электротехники;\n - способы испытания сварных швов;\n- марки и типы электродов;\n - механические свойства свариваемых металлов ",
+    "datePosted": "2026-04-16",
+    "validThrough": "2026-05-16T04:54:11+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Бейбіт Строй Сервис",
+      "sameAs": "https://rabota.kz/company/69e068eed4e53a00115c895e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 270000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

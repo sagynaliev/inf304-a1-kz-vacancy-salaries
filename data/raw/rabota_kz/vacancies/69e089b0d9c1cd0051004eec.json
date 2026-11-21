@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/69e089b0d9c1cd0051004eec",
+  "fetched_at": "2026-11-21T12:03:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZTA4OWIwZDljMWNkMDA1MTAwNGVlYw==",
+    "cabinetId": "650bb9518bbe362c85bb68af",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-16T07:03:12.540Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "650bba2b8bbe362c85bb69f3",
+      "displayedName": "ТОО ВетЗащитаАзия",
+      "name": "ВетЗащитаАзия",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-16T12:39:19.390Z",
+      "cabinetId": "650bb9518bbe362c85bb68af",
+      "id": "Q29tcGFueTo2NTBiYmEyYjhiYmUzNjJjODViYjY5ZjM=",
+      "location": {
+        "name": "Костанай"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [
+      "Ответственность",
+      "Коммуникабельность"
+    ],
+    "_id": "69e089b0d9c1cd0051004eec",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"aut5s\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6avi0\",\"text\":\"Работа с постоянной клиентской базой\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4jmg\",\"text\":\"Оформление продаж в 1С\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlnl\",\"text\":\"Продажи, продвижение продуктов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vu0u\",\"text\":\"Поиск потенциальных покупателей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTA4OWIwZDljMWNkMDA1MTAwNGVlYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e089b0d9c1cd0051004eec",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e089b0d9c1cd0051004eec",
+          "position": "Менеджер",
+          "id": "Sm9iOjY5ZTA4OWIwZDljMWNkMDA1MTAwNGVlYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "650bba2b8bbe362c85bb69f3",
+    "description": " Обязанности:\nРабота с постоянной клиентской базой\nОформление продаж в 1С\nПродажи, продвижение продуктов\nПоиск потенциальных покупателей",
+    "createdAt": "2026-04-16T07:03:12.534Z",
+    "stats": {
+      "views": 61,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": " Обязанности:\nРабота с постоянной клиентской базой\nОформление продаж в 1С\nПродажи, продвижение продуктов\nПоиск потенциальных покупателей",
+    "datePosted": "2026-04-16",
+    "validThrough": "2026-05-16T07:03:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО ВетЗащитаАзия",
+      "sameAs": "https://rabota.kz/company/650bba2b8bbe362c85bb69f3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

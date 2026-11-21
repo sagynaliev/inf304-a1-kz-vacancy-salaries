@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D3%99%D1%80%D0%B1%D0%B8%D0%B5%D1%88%D1%96%20%D0%BA%D3%A9%D0%BC%D0%B5%D0%BA%D1%88%D1%96%D1%81%D1%96/699559423be54600510c6d6d",
+  "fetched_at": "2026-11-21T12:08:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OTU1OTQyM2JlNTQ2MDA1MTBjNmQ2ZA==",
+    "cabinetId": "6995583c78645e002d5ef7f4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-18T06:16:34.503Z",
+    "position": "Тәрбиеші көмекшісі",
+    "status": "approved",
+    "salary": {
+      "from": 190000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699558f8dc29980081d7f719",
+      "displayedName": "MARYLAND",
+      "name": "MARYLAND",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6995583c78645e002d5ef7f4",
+      "id": "Q29tcGFueTo2OTk1NThmOGRjMjk5ODAwODFkN2Y3MTk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "699559423be54600510c6d6d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"t0ho\",\"text\":\"Балалар орталығына тәрбиеші көмекшісі қажет!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dv8nd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84con\",\"text\":\"Наурызбай ауданы, Абая – Лапина\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgtor\",\"text\":\"Жұмыс уақыты: 08:00 – 18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4em3j\",\"text\":\"Кесте: 5/2 (дүйсенбі–жұма)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"880io\",\"text\":\"Жұмыс түрі: толық күн\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fkbt\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2kdcq\",\"text\":\"Міндеттері:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2i2f\",\"text\":\"– Тәрбиешіге күнделікті жұмыстарда көмектесу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"br1r7\",\"text\":\"– Балалардың жеке гигиенасын бақылау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9lli3\",\"text\":\"– Орталықтың тазалығын сақтау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbfpt\",\"text\":\"– Ылғалды тазалық жүргізу (дәретхана, горшок, жатын бөлме, класс)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ep895\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pjvq\",\"text\":\"Бізден:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vece\",\"text\":\"– Тәжірибе міндетті емес, барлығын үйретеміз\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"kvmf\",\"text\":\"– 5 реттік тамақтану қарастырылған\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmln2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5muln\",\"text\":\"Талаптар:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9sdjk\",\"text\":\"– Қазақ тілін білу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hegd\",\"text\":\"– Жауапкершілік, ұқыптылық, балаларды жақсы көру\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eobss\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTU1OTQyM2JlNTQ2MDA1MTBjNmQ2ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699559423be54600510c6d6d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699559423be54600510c6d6d",
+          "position": "Тәрбиеші көмекшісі",
+          "id": "Sm9iOjY5OTU1OTQyM2JlNTQ2MDA1MTBjNmQ2ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699558f8dc29980081d7f719",
+    "description": "Балалар орталығына тәрбиеші көмекшісі қажет!\n\nНаурызбай ауданы, Абая – Лапина\nЖұмыс уақыты: 08:00 – 18:00\nКесте: 5/2 (дүйсенбі–жұма)\nЖұмыс түрі: толық күн\n\nМіндеттері:\n– Тәрбиешіге күнделікті жұмыстарда көмектесу\n– Балалардың жеке гигиенасын бақылау\n– Орталықтың тазалығын сақтау\n– Ылғалды тазалық жүргізу (дәретхана, горшок, жатын бөлме, класс)\n\nБізден:\n– Тәжірибе міндетті емес, барлығын үйретеміз\n– 5 реттік тамақтану қарастырылған\n\nТалаптар:\n– Қазақ тілін білу\n– Жауапкершілік, ұқыптылық, балаларды жақсы көру\n",
+    "createdAt": "2026-02-18T06:16:34.497Z",
+    "stats": {
+      "views": 121,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Тәрбиеші көмекшісі",
+    "description": "Балалар орталығына тәрбиеші көмекшісі қажет!\n\nНаурызбай ауданы, Абая – Лапина\nЖұмыс уақыты: 08:00 – 18:00\nКесте: 5/2 (дүйсенбі–жұма)\nЖұмыс түрі: толық күн\n\nМіндеттері:\n– Тәрбиешіге күнделікті жұмыстарда көмектесу\n– Балалардың жеке гигиенасын бақылау\n– Орталықтың тазалығын сақтау\n– Ылғалды тазалық жүргізу (дәретхана, горшок, жатын бөлме, класс)\n\nБізден:\n– Тәжірибе міндетті емес, барлығын үйретеміз\n– 5 реттік тамақтану қарастырылған\n\nТалаптар:\n– Қазақ тілін білу\n– Жауапкершілік, ұқыптылық, балаларды жақсы көру\n",
+    "datePosted": "2026-02-18",
+    "validThrough": "2026-03-18T06:16:34+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "MARYLAND",
+      "sameAs": "https://rabota.kz/company/699558f8dc29980081d7f719"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 190000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D1%82%20%D0%9A%D1%80%D0%B5%D0%B0%D1%82%D0%BE%D1%80/6acbcd704f2ac801e9043e92",
+  "fetched_at": "2026-11-21T11:43:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhY2JjZDcwNGYyYWM4MDFlOTA0M2U5Mg==",
+    "cabinetId": "6acbcc924f2ac801e9043e03",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-11T17:54:56.489Z",
+    "position": "Контент Креатор",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": 3000,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6acbcce2b810680011917f4a",
+      "displayedName": "Care'bout",
+      "name": "Care'bout",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6acbcc924f2ac801e9043e03",
+      "id": "Q29tcGFueTo2YWNiY2NlMmI4MTA2ODAwMTE5MTdmNGE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6acbcd704f2ac801e9043e92",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"15juq\",\"text\":\"Мы сейчас ищем Контент Креаторов на постоянную основу. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":15,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7c2h2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vq6p\",\"text\":\"Что нужно будет делать: регулярно создавать контент и вести прямые трансляции, следуя рекомендациям команды. Вы получите полное обучение, поэтому предыдущий опыт не требуется. Темы контента могут включать общение, игры, путешествия и lifestyle. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8fm8b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4kr43\",\"text\":\"График: около 30 часов в неделю. График гибкий, но предполагается регулярная занятость. Это скорее полноценная постоянная работа, а не подработка. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"359vf\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74kg9\",\"text\":\"Доход: $1,000–$3,000+ в месяц. Доход зависит от количества часов, которые вы работаете в течение месяца. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2efd6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ni0j\",\"text\":\"Формат: полностью удалённо.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"23rb7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84g93\",\"text\":\"Это вакансия наших партнёров, мы занимаемся только поиском и передачей кандидатов. Вот наш сайт: http://carebout.tech. Сайт наших партнёров и дополнительную информацию о вакансии вы сможете получить во время первого интервью.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[{\"offset\":97,\"length\":20,\"key\":0}],\"data\":{}}],\"entityMap\":{\"0\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"http://carebout.tech\",\"url\":\"http://carebout.tech/\"}}}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhY2JjZDcwNGYyYWM4MDFlOTA0M2U5Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6acbcd704f2ac801e9043e92",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6acbcd704f2ac801e9043e92",
+          "position": "Контент Креатор",
+          "id": "Sm9iOjZhY2JjZDcwNGYyYWM4MDFlOTA0M2U5Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6acbcce2b810680011917f4a",
+    "description": "Мы сейчас ищем Контент Креаторов на постоянную основу. \n\nЧто нужно будет делать: регулярно создавать контент и вести прямые трансляции, следуя рекомендациям команды. Вы получите полное обучение, поэтому предыдущий опыт не требуется. Темы контента могут включать общение, игры, путешествия и lifestyle. \n\nГрафик: около 30 часов в неделю. График гибкий, но предполагается регулярная занятость. Это скорее полноценная постоянная работа, а не подработка. \n\nДоход: $1,000–$3,000+ в месяц. Доход зависит от количества часов, которые вы работаете в течение месяца. \n\nФормат: полностью удалённо.\n\nЭто вакансия наших партнёров, мы занимаемся только поиском и передачей кандидатов. Вот наш сайт: http://carebout.tech. Сайт наших партнёров и дополнительную информацию о вакансии вы сможете получить во время первого интервью.",
+    "createdAt": "2026-10-11T17:54:56.478Z",
+    "stats": {
+      "views": 239,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Контент Креатор",
+    "description": "Мы сейчас ищем Контент Креаторов на постоянную основу. \n\nЧто нужно будет делать: регулярно создавать контент и вести прямые трансляции, следуя рекомендациям команды. Вы получите полное обучение, поэтому предыдущий опыт не требуется. Темы контента могут включать общение, игры, путешествия и lifestyle. \n\nГрафик: около 30 часов в неделю. График гибкий, но предполагается регулярная занятость. Это скорее полноценная постоянная работа, а не подработка. \n\nДоход: $1,000–$3,000+ в месяц. Доход зависит от количества часов, которые вы работаете в течение месяца. \n\nФормат: полностью удалённо.\n\nЭто вакансия наших партнёров, мы занимаемся только поиском и передачей кандидатов. Вот наш сайт: http://carebout.tech. Сайт наших партнёров и дополнительную информацию о вакансии вы сможете получить во время первого интервью.",
+    "datePosted": "2026-10-11",
+    "validThrough": "2026-11-11T17:54:56+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Care'bout",
+      "sameAs": "https://rabota.kz/company/6acbcce2b810680011917f4a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 3000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

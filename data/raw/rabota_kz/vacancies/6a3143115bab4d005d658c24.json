@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%8B%20%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F/6a3143115bab4d005d658c24",
+  "fetched_at": "2026-11-21T11:56:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMzE0MzExNWJhYjRkMDA1ZDY1OGMyNA==",
+    "cabinetId": "690481e4a2af840011ea5f3f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-16T12:39:54.247Z",
+    "position": "Торговый представитель (продукты питания)",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699ea55df77f3d0039a3ee80",
+      "displayedName": "Aitas KZ",
+      "name": "AITAS",
+      "orgType": 4,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "690481e4a2af840011ea5f3f",
+      "id": "Q29tcGFueTo2OTllYTU1ZGY3N2YzZDAwMzlhM2VlODA=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Развитие продаж",
+      "Поиск и привлечение клиентов",
+      "Навыки продаж"
+    ],
+    "_id": "6a3143115bab4d005d658c24",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"43niu\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b73ib\",\"text\":\"Развитие клиентской базы и расширение территории;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pn8r\",\"text\":\"Искать новых клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e47as\",\"text\":\"Выполнять план продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1l8u\",\"text\":\"Контролировать выкладку продукции;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86qd\",\"text\":\"Вести переговоры с торговыми точками;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1qqb\",\"text\":\"Контролировать дебиторскую задолженность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3lq4o\",\"text\":\"Работать с сопроводительными документами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"91tk2\",\"text\":\"Контроль размещения и состояния холодильного оборудования в торговых точках.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rsbs\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5edv8\",\"text\":\"Опыт в продажах или торговым представителем приветствуется;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmnvc\",\"text\":\"Навыки ведения переговоров и продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa24q\",\"text\":\"Готовность к разъездной работе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aii2d\",\"text\":\"Знание русского и казахского языков.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fvbm\",\"text\":\"Наличие автомобиля - обязательно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6icf\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4i8e4\",\"text\":\"Оклад + бонусы за результаты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52pii\",\"text\":\"График: 5/2, с 08:00 до 17:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cnhk\",\"text\":\"Локация: Алматы ул. Первомайская промзона 21;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8p1st\",\"text\":\"Возможность развития в продажах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dd1ng\",\"text\":\"компенсация ГСМ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"26ud2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzE0MzExNWJhYjRkMDA1ZDY1OGMyNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3143115bab4d005d658c24",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3143115bab4d005d658c24",
+          "position": "Торговый представитель (продукты питания)",
+          "id": "Sm9iOjZhMzE0MzExNWJhYjRkMDA1ZDY1OGMyNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699ea55df77f3d0039a3ee80",
+    "description": "Обязанности:\nРазвитие клиентской базы и расширение территории;\nИскать новых клиентов;\nВыполнять план продаж;\nКонтролировать выкладку продукции;\nВести переговоры с торговыми точками;\nКонтролировать дебиторскую задолженность;\nРаботать с сопроводительными документами;\nКонтроль размещения и состояния холодильного оборудования в торговых точках.\nТребования:\nОпыт в продажах или торговым представителем приветствуется;\nНавыки ведения переговоров и продаж;\nГотовность к разъездной работе;\nЗнание русского и казахского языков.\nНаличие автомобиля - обязательно.\nУсловия:\nОклад + бонусы за результаты;\nГрафик: 5/2, с 08:00 до 17:00\nЛокация: Алматы ул. Первомайская промзона 21;\nВозможность развития в продажах;\nкомпенсация ГСМ.\n",
+    "createdAt": "2026-06-16T12:35:29.400Z",
+    "stats": {
+      "views": 100,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель (продукты питания)",
+    "description": "Обязанности:\nРазвитие клиентской базы и расширение территории;\nИскать новых клиентов;\nВыполнять план продаж;\nКонтролировать выкладку продукции;\nВести переговоры с торговыми точками;\nКонтролировать дебиторскую задолженность;\nРаботать с сопроводительными документами;\nКонтроль размещения и состояния холодильного оборудования в торговых точках.\nТребования:\nОпыт в продажах или торговым представителем приветствуется;\nНавыки ведения переговоров и продаж;\nГотовность к разъездной работе;\nЗнание русского и казахского языков.\nНаличие автомобиля - обязательно.\nУсловия:\nОклад + бонусы за результаты;\nГрафик: 5/2, с 08:00 до 17:00\nЛокация: Алматы ул. Первомайская промзона 21;\nВозможность развития в продажах;\nкомпенсация ГСМ.\n",
+    "datePosted": "2026-06-16",
+    "validThrough": "2026-07-16T12:35:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Aitas KZ",
+      "sameAs": "https://rabota.kz/company/699ea55df77f3d0039a3ee80"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

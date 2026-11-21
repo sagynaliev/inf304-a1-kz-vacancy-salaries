@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69a9210781a3790011fbb6f0",
+  "fetched_at": "2026-11-21T12:06:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YTkyMTA3ODFhMzc5MDAxMWZiYjZmMA==",
+    "cabinetId": "670f57d32ba08901293b08cb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-05T06:21:59.134Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67bead43f0727402491a19bd",
+      "displayedName": "BI MODA",
+      "name": "BI MODA",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "670f57d32ba08901293b08cb",
+      "id": "Q29tcGFueTo2N2JlYWQ0M2YwNzI3NDAyNDkxYTE5YmQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Консультация покупателей",
+      "Работа с кассой",
+      "Желание продавать"
+    ],
+    "_id": "69a9210781a3790011fbb6f0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"drv95\",\"text\":\"Компания BI MODA уже более 10-лет на рынке Казахстана является крупным дистрибьютером оптовой реализации детской одежды. Мы сотрудничаем с известными брендами детской одежды Польши, Турции, России, Беларуси.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d70gs\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fn2r\",\"text\":\"На постоянную основу в нашу команду требуется МЕНЕДЖЕР ПО ПРОДАЖАМ!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9qegn\",\"text\":\" Рассмотрим девушек в том числе без опыта работы, но с желанием продавать и разбираться в ассортименте товара!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4df9l\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ml4b\",\"text\":\"Обязанности: консультирование покупателей по ассортименту товаров, продажа товара, работа с кассой.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d76v0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftvep\",\"text\":\"Условия: график работы с 9 до 18, 5/2 (суббота, воскресенье, все праздники выходные).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"45c0e\",\"text\":\" Мы находимся по адресу: г. Астана, ул. Дукенулы, 31 (ТД \\\"Асем\\\"), район Сарыарка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t4kp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fapgm\",\"text\":\"Заработная плата: первый месяц 250 000 на руки, далее от 300 000 с бонусами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hnho\",\"text\":\"Официальное трудоустройство, все социальные гарантии.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTkyMTA3ODFhMzc5MDAxMWZiYjZmMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a9210781a3790011fbb6f0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a9210781a3790011fbb6f0",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5YTkyMTA3ODFhMzc5MDAxMWZiYjZmMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67bead43f0727402491a19bd",
+    "description": "Компания BI MODA уже более 10-лет на рынке Казахстана является крупным дистрибьютером оптовой реализации детской одежды. Мы сотрудничаем с известными брендами детской одежды Польши, Турции, России, Беларуси.\n\nНа постоянную основу в нашу команду требуется МЕНЕДЖЕР ПО ПРОДАЖАМ!\n Рассмотрим девушек в том числе без опыта работы, но с желанием продавать и разбираться в ассортименте товара!\n\nОбязанности: консультирование покупателей по ассортименту товаров, продажа товара, работа с кассой.\n\nУсловия: график работы с 9 до 18, 5/2 (суббота, воскресенье, все праздники выходные).\n Мы находимся по адресу: г. Астана, ул. Дукенулы, 31 (ТД \"Асем\"), район Сарыарка.\n\nЗаработная плата: первый месяц 250 000 на руки, далее от 300 000 с бонусами.\nОфициальное трудоустройство, все социальные гарантии.",
+    "createdAt": "2026-03-05T06:21:59.125Z",
+    "stats": {
+      "views": 108,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Компания BI MODA уже более 10-лет на рынке Казахстана является крупным дистрибьютером оптовой реализации детской одежды. Мы сотрудничаем с известными брендами детской одежды Польши, Турции, России, Беларуси.\n\nНа постоянную основу в нашу команду требуется МЕНЕДЖЕР ПО ПРОДАЖАМ!\n Рассмотрим девушек в том числе без опыта работы, но с желанием продавать и разбираться в ассортименте товара!\n\nОбязанности: консультирование покупателей по ассортименту товаров, продажа товара, работа с кассой.\n\nУсловия: график работы с 9 до 18, 5/2 (суббота, воскресенье, все праздники выходные).\n Мы находимся по адресу: г. Астана, ул. Дукенулы, 31 (ТД \"Асем\"), район Сарыарка.\n\nЗаработная плата: первый месяц 250 000 на руки, далее от 300 000 с бонусами.\nОфициальное трудоустройство, все социальные гарантии.",
+    "datePosted": "2026-03-05",
+    "validThrough": "2026-04-05T06:21:59+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "BI MODA",
+      "sameAs": "https://rabota.kz/company/67bead43f0727402491a19bd"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

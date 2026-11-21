@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A4%D0%B0%D1%80%D0%BC%D0%B0%D1%86%D0%B5%D0%B2%D1%82/6ab1005e18ab4000114b3d39",
+  "fetched_at": "2026-11-21T11:45:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYjEwMDVlMThhYjQwMDAxMTRiM2QzOQ==",
+    "cabinetId": "6901f51a6f2e350099340a87",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T10:01:02.483Z",
+    "position": "Фармацевт",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6901f81e6f2e350099340c9e",
+      "displayedName": "продуктовый магазин \"Family Market\"",
+      "name": " \"Family Market Company\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-14T12:54:50.732Z",
+      "cabinetId": "6901f51a6f2e350099340a87",
+      "id": "Q29tcGFueTo2OTAxZjgxZTZmMmUzNTAwOTkzNDBjOWU=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Продажа лекарственных медикаментов",
+      "Консультирование клиентов по ассортименту",
+      "Грамотно поставленная речь"
+    ],
+    "_id": "6ab1005e18ab4000114b3d39",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1ljm0\",\"text\":\"В аптеку \\\"Family pharm\\\" на КШТ требуется ФАРМАЦЕВТ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bfml\",\"text\":\"Обязанности: Реализация лекарственных средств и изделий медицинского назначения. Консультирование клиентов по ассортименту и рекомендации по применению медикаментов в пределах своей компетенции. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2oc7\",\"text\":\"Работа с программой 1с, провизор. У нас открытая выкладка медицинского товара, красивая аптека, хорошая проходимость.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"v251\",\"text\":\"Требования: Высшее, среднее специальное Фармацевтическое образование; Грамотно поставленная речь. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"p10s\",\"text\":\"Умение работать с людьми\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29ink\",\"text\":\"Мы предлагаем: Оформление согласно ТК РК; График работы 2/2, время с 8.00-22.00 вечерний развоз от предприятия. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a4ef\",\"text\":\"З/п 250 000 тг на руки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7lv1f\",\"text\":\"Место аптеки по адресу Казыбек би, 40\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"60e6s\",\"text\":\"Отправляйте ваше резюме +7 7059682869\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nhb5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjEwMDVlMThhYjQwMDAxMTRiM2QzOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab1005e18ab4000114b3d39",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab1005e18ab4000114b3d39",
+          "position": "Фармацевт",
+          "id": "Sm9iOjZhYjEwMDVlMThhYjQwMDAxMTRiM2QzOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6901f81e6f2e350099340c9e",
+    "description": "В аптеку \"Family pharm\" на КШТ требуется ФАРМАЦЕВТ\nОбязанности: Реализация лекарственных средств и изделий медицинского назначения. Консультирование клиентов по ассортименту и рекомендации по применению медикаментов в пределах своей компетенции. \nРабота с программой 1с, провизор. У нас открытая выкладка медицинского товара, красивая аптека, хорошая проходимость.\nТребования: Высшее, среднее специальное Фармацевтическое образование; Грамотно поставленная речь. \nУмение работать с людьми\nМы предлагаем: Оформление согласно ТК РК; График работы 2/2, время с 8.00-22.00 вечерний развоз от предприятия. \nЗ/п 250 000 тг на руки\nМесто аптеки по адресу Казыбек би, 40\nОтправляйте ваше резюме +7 7059682869\n",
+    "createdAt": "2026-09-21T10:01:02.480Z",
+    "stats": {
+      "views": 64,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Фармацевт",
+    "description": "В аптеку \"Family pharm\" на КШТ требуется ФАРМАЦЕВТ\nОбязанности: Реализация лекарственных средств и изделий медицинского назначения. Консультирование клиентов по ассортименту и рекомендации по применению медикаментов в пределах своей компетенции. \nРабота с программой 1с, провизор. У нас открытая выкладка медицинского товара, красивая аптека, хорошая проходимость.\nТребования: Высшее, среднее специальное Фармацевтическое образование; Грамотно поставленная речь. \nУмение работать с людьми\nМы предлагаем: Оформление согласно ТК РК; График работы 2/2, время с 8.00-22.00 вечерний развоз от предприятия. \nЗ/п 250 000 тг на руки\nМесто аптеки по адресу Казыбек би, 40\nОтправляйте ваше резюме +7 7059682869\n",
+    "datePosted": "2026-09-21",
+    "validThrough": "2026-10-21T10:01:02+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "продуктовый магазин \"Family Market\"",
+      "sameAs": "https://rabota.kz/company/6901f81e6f2e350099340c9e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

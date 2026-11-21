@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A1%D0%B0%D0%BD%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA/6a7ebb19c41dc8002dd1ef9c",
+  "fetched_at": "2026-11-21T11:50:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhN2ViYjE5YzQxZGM4MDAyZGQxZWY5Yw==",
+    "cabinetId": "6a7eb82ad4b8cf00212c8a62",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-14T06:54:52.009Z",
+    "position": "Сантехник",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7eb930d72b4c0021dfb639",
+      "displayedName": "ИП Шуменов",
+      "name": "Шуменов",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-14T12:31:03.340Z",
+      "cabinetId": "6a7eb82ad4b8cf00212c8a62",
+      "id": "Q29tcGFueTo2YTdlYjkzMGQ3MmI0YzAwMjFkZmI2Mzk=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Пунктуальность",
+      "Надёжность",
+      "Креативность"
+    ],
+    "_id": "6a7ebb19c41dc8002dd1ef9c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"63nis\",\"text\":\"Требуется сантехник\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"430s5\",\"text\":\"В нашу компанию требуется квалифицированный сантехник!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8mb\",\"text\":\"Работа в объектах ТРК Бекжан и Сайрамсу (от города 80 км, с проживанием и питанием).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4aal8\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3m0nr\",\"text\":\"Установка, ремонт и обслуживание сантехнического оборудования.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e50tr\",\"text\":\"Обеспечение бесперебойной работы водопроводных и канализационных систем.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1la76\",\"text\":\"Диагностика и устранение неисправностей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ttc\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9gt8\",\"text\":\"Опыт работы в сфере сантехники от 2 лет.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62k9i\",\"text\":\"Знание современных технологий и материалов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3cn86\",\"text\":\"Умение работать с инструментами и оборудованием.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9p6tc\",\"text\":\"Ответственность, аккуратность и желание развиваться в профессии.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3925h\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1g0iv\",\"text\":\"Конкурентоспособную заработную плату.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3hr7\",\"text\":\"Дружный коллектив и комфортные условия труда.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3u8mt\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2ViYjE5YzQxZGM4MDAyZGQxZWY5Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7ebb19c41dc8002dd1ef9c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7ebb19c41dc8002dd1ef9c",
+          "position": "Сантехник",
+          "id": "Sm9iOjZhN2ViYjE5YzQxZGM4MDAyZGQxZWY5Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7eb930d72b4c0021dfb639",
+    "description": "Требуется сантехник\nВ нашу компанию требуется квалифицированный сантехник!\nРабота в объектах ТРК Бекжан и Сайрамсу (от города 80 км, с проживанием и питанием).\nОбязанности:\nУстановка, ремонт и обслуживание сантехнического оборудования.\nОбеспечение бесперебойной работы водопроводных и канализационных систем.\nДиагностика и устранение неисправностей.\nТребования:\nОпыт работы в сфере сантехники от 2 лет.\nЗнание современных технологий и материалов.\nУмение работать с инструментами и оборудованием.\nОтветственность, аккуратность и желание развиваться в профессии.\nМы предлагаем:\nКонкурентоспособную заработную плату.\nДружный коллектив и комфортные условия труда.\n",
+    "createdAt": "2026-08-14T06:52:09.537Z",
+    "stats": {
+      "views": 98,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сантехник",
+    "description": "Требуется сантехник\nВ нашу компанию требуется квалифицированный сантехник!\nРабота в объектах ТРК Бекжан и Сайрамсу (от города 80 км, с проживанием и питанием).\nОбязанности:\nУстановка, ремонт и обслуживание сантехнического оборудования.\nОбеспечение бесперебойной работы водопроводных и канализационных систем.\nДиагностика и устранение неисправностей.\nТребования:\nОпыт работы в сфере сантехники от 2 лет.\nЗнание современных технологий и материалов.\nУмение работать с инструментами и оборудованием.\nОтветственность, аккуратность и желание развиваться в профессии.\nМы предлагаем:\nКонкурентоспособную заработную плату.\nДружный коллектив и комфортные условия труда.\n",
+    "datePosted": "2026-08-14",
+    "validThrough": "2026-09-14T06:52:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Шуменов",
+      "sameAs": "https://rabota.kz/company/6a7eb930d72b4c0021dfb639"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

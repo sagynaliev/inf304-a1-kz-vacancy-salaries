@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80/69f3200bcc4c8f01c52865c0",
+  "fetched_at": "2026-11-21T12:01:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5ZjMyMDBiY2M0YzhmMDFjNTI4NjVjMA==",
+    "cabinetId": "69de285d8aace80039f93b9f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-30T09:25:31.417Z",
+    "position": "Продавец-кассир",
+    "status": "approved",
+    "salary": {
+      "from": 190000,
+      "to": 196000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69de29998c629f01d1578d62",
+      "displayedName": "Беккер и К",
+      "name": "Беккер и К",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-14T12:52:44.250Z",
+      "cabinetId": "69de285d8aace80039f93b9f",
+      "id": "Q29tcGFueTo2OWRlMjk5OThjNjI5ZjAxZDE1NzhkNjI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работа с залом ",
+      "Кассовый аппарат",
+      "7/7"
+    ],
+    "_id": "69f3200bcc4c8f01c52865c0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2144n\",\"text\":\"Требуется продавец-кассир в продуктовый магазин, опыт не обязателен. Обязанности, ведение кассы и обслуживание кассовая зона зоны. График 7/7 с 8:00 до 20:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjMyMDBiY2M0YzhmMDFjNTI4NjVjMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f3200bcc4c8f01c52865c0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f3200bcc4c8f01c52865c0",
+          "position": "Продавец-кассир",
+          "id": "Sm9iOjY5ZjMyMDBiY2M0YzhmMDFjNTI4NjVjMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69de29998c629f01d1578d62",
+    "description": "Требуется продавец-кассир в продуктовый магазин, опыт не обязателен. Обязанности, ведение кассы и обслуживание кассовая зона зоны. График 7/7 с 8:00 до 20:00",
+    "createdAt": "2026-04-30T09:25:31.415Z",
+    "stats": {
+      "views": 88,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-кассир",
+    "description": "Требуется продавец-кассир в продуктовый магазин, опыт не обязателен. Обязанности, ведение кассы и обслуживание кассовая зона зоны. График 7/7 с 8:00 до 20:00",
+    "datePosted": "2026-04-30",
+    "validThrough": "2026-05-30T09:25:31+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Беккер и К",
+      "sameAs": "https://rabota.kz/company/69de29998c629f01d1578d62"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 196000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

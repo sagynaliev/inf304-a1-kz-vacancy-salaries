@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69afb3485a3e3f0099ebe2f7",
+  "fetched_at": "2026-11-21T12:06:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YWZiMzQ4NWEzZTNmMDA5OWViZTJmNw==",
+    "cabinetId": "69afb18580b0120011ee1d02",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-10T05:59:36.123Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69afb2c45a3e3f0099ebe2c9",
+      "displayedName": "Руки.кз",
+      "name": "Иргашева",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69afb18580b0120011ee1d02",
+      "id": "Q29tcGFueTo2OWFmYjJjNDVhM2UzZjAwOTllYmUyYzk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Комуникация ",
+      "Знание русского, казахского",
+      "Ответственость"
+    ],
+    "_id": "69afb3485a3e3f0099ebe2f7",
+    "jobVisibility": "published",
+    "descriptionRaw": "Менеджер по продажам",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YWZiMzQ4NWEzZTNmMDA5OWViZTJmNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69afb3485a3e3f0099ebe2f7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69afb3485a3e3f0099ebe2f7",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5YWZiMzQ4NWEzZTNmMDA5OWViZTJmNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69afb2c45a3e3f0099ebe2c9",
+    "description": "Менеджер по продажам",
+    "createdAt": "2026-03-10T05:59:36.123Z",
+    "stats": {
+      "views": 68,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Менеджер по продажам",
+    "datePosted": "2026-03-10",
+    "validThrough": "2026-04-10T05:59:36+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Руки.кз",
+      "sameAs": "https://rabota.kz/company/69afb2c45a3e3f0099ebe2c9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

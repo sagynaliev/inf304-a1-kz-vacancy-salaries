@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D1%83%D1%80%D0%BA%D0%B5%D1%81%D1%82%D0%B0%D0%BD/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%B2%D1%80%D0%B0%D1%87/6a82bc9cac624c001139e135",
+  "fetched_at": "2026-11-21T11:50:43+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhODJiYzljYWM2MjRjMDAxMTM5ZTEzNQ==",
+    "cabinetId": "6a82b8c11dde5701c5b7f1ed",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-17T07:47:40.747Z",
+    "position": "Главный врач",
+    "status": "approved",
+    "salary": {
+      "from": 1000000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a82baf3bf1ba4008161deda",
+      "displayedName": "Амина клиника",
+      "name": "\"Амина медицина орталығы\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-17T13:05:22.874Z",
+      "cabinetId": "6a82b8c11dde5701c5b7f1ed",
+      "id": "Q29tcGFueTo2YTgyYmFmM2JmMWJhNDAwODE2MWRlZGE=",
+      "location": {
+        "name": "Туркестан"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Туркестан"
+    },
+    "skills": [
+      "Ответственность, стрессоустойчивость",
+      "Высокий уровень коммуникативных навыков",
+      "Знание законодательства РК в сфере здрав."
+    ],
+    "_id": "6a82bc9cac624c001139e135",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4dk9a\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adk4a\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"as3ll\",\"text\":\"Высшее медицинское образование.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bg8i\",\"text\":\"Опыт работы на руководящей должности в сфере здравоохранения не менее 3 лет.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":66,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tlch\",\"text\":\"Знание законодательства Республики Казахстан в сфере здравоохранения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bk8a\",\"text\":\"Знание и умение применять клинические протоколы и стандарты оказания медицинской помощи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ivf7\",\"text\":\"Высокий уровень коммуникативных навыков.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dvcho\",\"text\":\"Умение эффективно взаимодействовать с людьми различных возрастов, социальных групп и профессиональных уровней.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"97vn5\",\"text\":\"Лидерские и организаторские качества.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73nte\",\"text\":\"Ответственность, стрессоустойчивость и умение принимать самостоятельные решения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dg9dk\",\"text\":\"Навыки управления медицинским персоналом и организации работы коллектива.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d58qi\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t5v6\",\"text\":\"Организация и контроль лечебно-профилактической деятельности медицинского учреждения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74t45\",\"text\":\"Руководство медицинским персоналом и контроль качества работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa26p\",\"text\":\"Контроль соблюдения медицинских стандартов, протоколов и нормативных требований.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ijn9\",\"text\":\"Организация эффективного взаимодействия между подразделениями.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"uetf\",\"text\":\"Контроль качества и безопасности медицинской помощи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8i32n\",\"text\":\"Ведение и контроль медицинской документации и отчетности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cupdi\",\"text\":\"Обеспечение соблюдения санитарно-эпидемиологических требований.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODJiYzljYWM2MjRjMDAxMTM5ZTEzNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a82bc9cac624c001139e135",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a82bc9cac624c001139e135",
+          "position": "Главный врач",
+          "id": "Sm9iOjZhODJiYzljYWM2MjRjMDAxMTM5ZTEzNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a82baf3bf1ba4008161deda",
+    "description": " \nТребования:\nВысшее медицинское образование.\nОпыт работы на руководящей должности в сфере здравоохранения не менее 3 лет.\nЗнание законодательства Республики Казахстан в сфере здравоохранения.\nЗнание и умение применять клинические протоколы и стандарты оказания медицинской помощи.\nВысокий уровень коммуникативных навыков.\nУмение эффективно взаимодействовать с людьми различных возрастов, социальных групп и профессиональных уровней.\nЛидерские и организаторские качества.\nОтветственность, стрессоустойчивость и умение принимать самостоятельные решения.\nНавыки управления медицинским персоналом и организации работы коллектива.\nОбязанности:\nОрганизация и контроль лечебно-профилактической деятельности медицинского учреждения.\nРуководство медицинским персоналом и контроль качества работы.\nКонтроль соблюдения медицинских стандартов, протоколов и нормативных требований.\nОрганизация эффективного взаимодействия между подразделениями.\nКонтроль качества и безопасности медицинской помощи.\nВедение и контроль медицинской документации и отчетности.\nОбеспечение соблюдения санитарно-эпидемиологических требований.",
+    "createdAt": "2026-08-17T07:47:40.703Z",
+    "stats": {
+      "views": 170,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Главный врач",
+    "description": " \nТребования:\nВысшее медицинское образование.\nОпыт работы на руководящей должности в сфере здравоохранения не менее 3 лет.\nЗнание законодательства Республики Казахстан в сфере здравоохранения.\nЗнание и умение применять клинические протоколы и стандарты оказания медицинской помощи.\nВысокий уровень коммуникативных навыков.\nУмение эффективно взаимодействовать с людьми различных возрастов, социальных групп и профессиональных уровней.\nЛидерские и организаторские качества.\nОтветственность, стрессоустойчивость и умение принимать самостоятельные решения.\nНавыки управления медицинским персоналом и организации работы коллектива.\nОбязанности:\nОрганизация и контроль лечебно-профилактической деятельности медицинского учреждения.\nРуководство медицинским персоналом и контроль качества работы.\nКонтроль соблюдения медицинских стандартов, протоколов и нормативных требований.\nОрганизация эффективного взаимодействия между подразделениями.\nКонтроль качества и безопасности медицинской помощи.\nВедение и контроль медицинской документации и отчетности.\nОбеспечение соблюдения санитарно-эпидемиологических требований.",
+    "datePosted": "2026-08-17",
+    "validThrough": "2026-09-17T07:47:40+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Амина клиника",
+      "sameAs": "https://rabota.kz/company/6a82baf3bf1ba4008161deda"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Туркестан"
+      }
+    }
+  }
+}

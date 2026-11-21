@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6ad603db0642310aa1f9e0f9",
+  "fetched_at": "2026-11-21T11:43:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZDYwM2RiMDY0MjMxMGFhMWY5ZTBmOQ==",
+    "cabinetId": "6ad5ea38160bba05010fee19",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-19T11:50:44.646Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ad602e28e4c4e053da0b5c1",
+      "displayedName": "JAS EDUCATION",
+      "name": "JAS EDUCATION",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ad5ea38160bba05010fee19",
+      "id": "Q29tcGFueTo2YWQ2MDJlMjhlNGM0ZTA1M2RhMGI1YzE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6ad603db0642310aa1f9e0f9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7qu3j\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adte3\",\"text\":\"🔥 Менеджер по продажам| JAS Education\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fgqg7\",\"text\":\"JAS Education — образовательный центр, который готовит школьников к ЕНТ и прокачивает математическое мышление.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1peb\",\"text\":\"Мы растём. Лидов много. Нам нужны не “попробовать”, а зарабатывать.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4u20m\",\"text\":\"Если ты хочешь сидеть “на окладе” — это не к нам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k1b7\",\"text\":\"Если ты хочешь влиять на свой доход — читай дальше.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7mf1a\",\"text\":\"💰 Доход: 200 000 – 600 000 тг и выше\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4q5e8\",\"text\":\"• Оклад + %\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ibhs\",\"text\":\"• Без потолка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6eeh6\",\"text\":\"• Всё зависит от твоего результата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9li9r\",\"text\":\"📅 Формат работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"633mn\",\"text\":\"• в офисе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9b7k2\",\"text\":\"• 6/1\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7lfvs\",\"text\":\"• 12:00–20:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"caskn\",\"text\":\"Возраст 17-24 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1kp0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"58dmv\",\"text\":\"Мы ценим дисциплину и системность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1u6ph\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jmuu\",\"text\":\"• Общаться с родителями (каз/рус — язык выбираешь сам)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m8g8\",\"text\":\"• Закрывать входящие и исходящие заявки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adp4o\",\"text\":\"• Вести переписку в \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3f8as\",\"text\":\"• Проводить звонки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dli9n\",\"text\":\"• Выполнять план\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j213\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atb3\",\"text\":\"Нам нужен человек, который:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ceijk\",\"text\":\"• Не боится продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2u4f\",\"text\":\"• Умеет доводить до оплаты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1b371\",\"text\":\"• Хочет зарабатывать, а не “просто работать”\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9l1d8\",\"text\":\"• Готов работать по графику, а не “когда удобно”\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cds61\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fud6\",\"text\":\"Почему с нами выгодно:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bk8ag\",\"text\":\"• Сильное обучение и скрипты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7lo2o\",\"text\":\"• Поддержка руководителя\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9joa8\",\"text\":\"• Работа с реальным, нужным продуктом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"esg4p\",\"text\":\"• Ты помогаешь детям поступать в лучшие школы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3s6t2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aq3us\",\"text\":\"Если ты уверен, что умеешь продавать —\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"448nh\",\"text\":\"отправь сообщение: «Готов закрывать»\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vdoo\",\"text\":\"Номер: 8 708 548 5671\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDYwM2RiMDY0MjMxMGFhMWY5ZTBmOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad603db0642310aa1f9e0f9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad603db0642310aa1f9e0f9",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhZDYwM2RiMDY0MjMxMGFhMWY5ZTBmOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ad602e28e4c4e053da0b5c1",
+    "description": "\n🔥 Менеджер по продажам| JAS Education\nJAS Education — образовательный центр, который готовит школьников к ЕНТ и прокачивает математическое мышление.\nМы растём. Лидов много. Нам нужны не “попробовать”, а зарабатывать.\nЕсли ты хочешь сидеть “на окладе” — это не к нам.\nЕсли ты хочешь влиять на свой доход — читай дальше.\n💰 Доход: 200 000 – 600 000 тг и выше\n• Оклад + %\n• Без потолка\n• Всё зависит от твоего результата\n📅 Формат работы:\n• в офисе\n• 6/1\n• 12:00–20:00\nВозраст 17-24 лет\n\nМы ценим дисциплину и системность.\nЧто нужно делать:\n• Общаться с родителями (каз/рус — язык выбираешь сам)\n• Закрывать входящие и исходящие заявки\n• Вести переписку в \n• Проводить звонки\n• Выполнять план\n\nНам нужен человек, который:\n• Не боится продаж\n• Умеет доводить до оплаты\n• Хочет зарабатывать, а не “просто работать”\n• Готов работать по графику, а не “когда удобно”\n\nПочему с нами выгодно:\n• Сильное обучение и скрипты\n• Поддержка руководителя\n• Работа с реальным, нужным продуктом\n• Ты помогаешь детям поступать в лучшие школы\n\nЕсли ты уверен, что умеешь продавать —\nотправь сообщение: «Готов закрывать»\nНомер: 8 708 548 5671",
+    "createdAt": "2026-10-19T11:49:47.598Z",
+    "stats": {
+      "views": 127,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "\n🔥 Менеджер по продажам| JAS Education\nJAS Education — образовательный центр, который готовит школьников к ЕНТ и прокачивает математическое мышление.\nМы растём. Лидов много. Нам нужны не “попробовать”, а зарабатывать.\nЕсли ты хочешь сидеть “на окладе” — это не к нам.\nЕсли ты хочешь влиять на свой доход — читай дальше.\n💰 Доход: 200 000 – 600 000 тг и выше\n• Оклад + %\n• Без потолка\n• Всё зависит от твоего результата\n📅 Формат работы:\n• в офисе\n• 6/1\n• 12:00–20:00\nВозраст 17-24 лет\n\nМы ценим дисциплину и системность.\nЧто нужно делать:\n• Общаться с родителями (каз/рус — язык выбираешь сам)\n• Закрывать входящие и исходящие заявки\n• Вести переписку в \n• Проводить звонки\n• Выполнять план\n\nНам нужен человек, который:\n• Не боится продаж\n• Умеет доводить до оплаты\n• Хочет зарабатывать, а не “просто работать”\n• Готов работать по графику, а не “когда удобно”\n\nПочему с нами выгодно:\n• Сильное обучение и скрипты\n• Поддержка руководителя\n• Работа с реальным, нужным продуктом\n• Ты помогаешь детям поступать в лучшие школы\n\nЕсли ты уверен, что умеешь продавать —\nотправь сообщение: «Готов закрывать»\nНомер: 8 708 548 5671",
+    "datePosted": "2026-10-19",
+    "validThrough": "2026-11-19T11:49:47+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "JAS EDUCATION",
+      "sameAs": "https://rabota.kz/company/6ad602e28e4c4e053da0b5c1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

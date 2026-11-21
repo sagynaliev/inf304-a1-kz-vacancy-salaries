@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/6a8c11f465343e009954e639",
+  "fetched_at": "2026-11-21T11:49:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOGMxMWY0NjUzNDNlMDA5OTU0ZTYzOQ==",
+    "cabinetId": "6a8c0e84a7b53000ed1c3dc7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-24T09:42:12.040Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8c1170a7b53000ed1c3f2f",
+      "displayedName": "ТД Особняк",
+      "name": "Фортаур",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-24T09:54:01.881Z",
+      "cabinetId": "6a8c0e84a7b53000ed1c3dc7",
+      "id": "Q29tcGFueTo2YThjMTE3MGE3YjUzMDAwZWQxYzNmMmY=",
+      "location": {
+        "name": "Костанай"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [],
+    "_id": "6a8c11f465343e009954e639",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"aqqel\",\"text\":\"Требуются грузчики в магазин стройматериалов и дверей, без опыта работы, в возрасте от 18 лет до 50 лет, на полный день, на постоянную работу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k7j8\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f53t2\",\"text\":\"Соц. пакет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGMxMWY0NjUzNDNlMDA5OTU0ZTYzOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8c11f465343e009954e639",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8c11f465343e009954e639",
+          "position": "Грузчик",
+          "id": "Sm9iOjZhOGMxMWY0NjUzNDNlMDA5OTU0ZTYzOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8c1170a7b53000ed1c3f2f",
+    "description": "Требуются грузчики в магазин стройматериалов и дверей, без опыта работы, в возрасте от 18 лет до 50 лет, на полный день, на постоянную работу.\nОфициальное трудоустройство.\nСоц. пакет",
+    "createdAt": "2026-08-24T09:42:12.035Z",
+    "stats": {
+      "views": 76,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": "Требуются грузчики в магазин стройматериалов и дверей, без опыта работы, в возрасте от 18 лет до 50 лет, на полный день, на постоянную работу.\nОфициальное трудоустройство.\nСоц. пакет",
+    "datePosted": "2026-08-24",
+    "validThrough": "2026-09-24T09:42:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТД Особняк",
+      "sameAs": "https://rabota.kz/company/6a8c1170a7b53000ed1c3f2f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

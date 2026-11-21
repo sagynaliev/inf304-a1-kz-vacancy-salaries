@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a393bef32414f002deb34f6",
+  "fetched_at": "2026-11-21T11:56:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMzkzYmVmMzI0MTRmMDAyZGViMzRmNg==",
+    "cabinetId": "6a393ad132414f002deb346c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-22T13:43:11.642Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a393b42e9896c00b1257577",
+      "displayedName": null,
+      "name": "ЕвроПлита",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a393ad132414f002deb346c",
+      "id": "Q29tcGFueTo2YTM5M2I0MmU5ODk2YzAwYjEyNTc1Nzc=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "B2b-продажи",
+      "Английский язык желательно",
+      "Умение вести переговоры с заказчиками"
+    ],
+    "_id": "6a393bef32414f002deb34f6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"elpfv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftf2p\",\"text\":\"На ТОО «ЕвроПлита» срочно нужен сильный менеджер по продажам с перспективой повышения на должность директора отдела продаж, который сможет:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":3,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6h85o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"hkji\",\"text\":\"* самостоятельно искать клиентов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bdgiv\",\"text\":\"* вести переговоры;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"357em\",\"text\":\"* готовить коммерческие предложения;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fmp7\",\"text\":\"* сопровождать контракты;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1002c\",\"text\":\"* развивать новые направления бизнеса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nli4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31fqs\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d06l1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lqp1\",\"text\":\"* Высшее образование желательно.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f89b\",\"text\":\"* Знание английского языка будет большим преимуществом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41dab\",\"text\":\"* Грамотная устная и письменная речь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3epqi\",\"text\":\"* Умение вести переговоры с крупными заказчиками.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlun3\",\"text\":\"* Воспитанность, культура общения, ответственность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"i2rk\",\"text\":\"* Желательно, чтобы специалист умел анализировать и самостоятельно принимать решения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"83vmr\",\"text\":\"* Опыт работы в B2B-продажах, особенно с нефтегазовыми, промышленными или строительными компаниями.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsh07\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uj0g\",\"text\":\"Направление работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qllk\",\"text\":\"* NDT-контроль;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3d24a\",\"text\":\"* лабораторные услуги;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ueiq\",\"text\":\"* взрывные работы;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5e9d1\",\"text\":\"* строительное направление;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4e9a\",\"text\":\"* работа с нефтегазовыми заказчиками.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"auoal\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vsfp\",\"text\":\"По оплате готовы обсуждать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"990ms\",\"text\":\"* фиксированный оклад;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4v6d\",\"text\":\"* бонусы от продаж;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7su29\",\"text\":\"* процент от привлеченных контрактов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzkzYmVmMzI0MTRmMDAyZGViMzRmNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a393bef32414f002deb34f6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a393bef32414f002deb34f6",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMzkzYmVmMzI0MTRmMDAyZGViMzRmNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a393b42e9896c00b1257577",
+    "description": "\nНа ТОО «ЕвроПлита» срочно нужен сильный менеджер по продажам с перспективой повышения на должность директора отдела продаж, который сможет:\n\n* самостоятельно искать клиентов;\n* вести переговоры;\n* готовить коммерческие предложения;\n* сопровождать контракты;\n* развивать новые направления бизнеса.\n\nТребования:\n\n* Высшее образование желательно.\n* Знание английского языка будет большим преимуществом.\n* Грамотная устная и письменная речь.\n* Умение вести переговоры с крупными заказчиками.\n* Воспитанность, культура общения, ответственность.\n* Желательно, чтобы специалист умел анализировать и самостоятельно принимать решения.\n* Опыт работы в B2B-продажах, особенно с нефтегазовыми, промышленными или строительными компаниями.\n\nНаправление работы:\n* NDT-контроль;\n* лабораторные услуги;\n* взрывные работы;\n* строительное направление;\n* работа с нефтегазовыми заказчиками.\n\nПо оплате готовы обсуждать:\n* фиксированный оклад;\n* бонусы от продаж;\n* процент от привлеченных контрактов.",
+    "createdAt": "2026-06-22T13:43:11.635Z",
+    "stats": {
+      "views": 97,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "\nНа ТОО «ЕвроПлита» срочно нужен сильный менеджер по продажам с перспективой повышения на должность директора отдела продаж, который сможет:\n\n* самостоятельно искать клиентов;\n* вести переговоры;\n* готовить коммерческие предложения;\n* сопровождать контракты;\n* развивать новые направления бизнеса.\n\nТребования:\n\n* Высшее образование желательно.\n* Знание английского языка будет большим преимуществом.\n* Грамотная устная и письменная речь.\n* Умение вести переговоры с крупными заказчиками.\n* Воспитанность, культура общения, ответственность.\n* Желательно, чтобы специалист умел анализировать и самостоятельно принимать решения.\n* Опыт работы в B2B-продажах, особенно с нефтегазовыми, промышленными или строительными компаниями.\n\nНаправление работы:\n* NDT-контроль;\n* лабораторные услуги;\n* взрывные работы;\n* строительное направление;\n* работа с нефтегазовыми заказчиками.\n\nПо оплате готовы обсуждать:\n* фиксированный оклад;\n* бонусы от продаж;\n* процент от привлеченных контрактов.",
+    "datePosted": "2026-06-22",
+    "validThrough": "2026-07-22T13:43:11+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ЕвроПлита",
+      "sameAs": "https://rabota.kz/company/6a393b42e9896c00b1257577"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

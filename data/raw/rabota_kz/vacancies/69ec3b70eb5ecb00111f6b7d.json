@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D1%83%D1%80%D0%BA%D0%B5%D1%81%D1%82%D0%B0%D0%BD/%D0%A2%D0%B0%D1%83%D0%B0%D1%80%D0%BB%D0%B0%D1%80%D0%B4%D1%8B%20%D0%91%D0%B0%D1%81%D2%9B%D0%B0%D1%80%D1%83%20%D0%96%D3%A9%D0%BD%D1%96%D0%BD%D0%B4%D0%B5%D0%B3%D1%96%20%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/69ec3b70eb5ecb00111f6b7d",
+  "fetched_at": "2026-11-21T12:02:43+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZWMzYjcwZWI1ZWNiMDAxMTFmNmI3ZA==",
+    "cabinetId": "69e7c1ae2c5de2001183c0b6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-25T04:35:36.089Z",
+    "position": "Тауарларды Басқару Жөніндегі Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e844759312e00441066f18",
+      "displayedName": "Turkistan Onelee Cultural Tourism Invesments Co.Ltd.",
+      "name": "Turkistan Onelee Cultural Tourism InvesmentsCo.Ltd",
+      "orgType": 30,
+      "bin": null,
+      "verified": "2026-04-22T12:59:03.630Z",
+      "cabinetId": "69e7c1ae2c5de2001183c0b6",
+      "id": "Q29tcGFueTo2OWU4NDQ3NTkzMTJlMDA0NDEwNjZmMTg=",
+      "location": {
+        "name": "Туркестан"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Туркестан"
+    },
+    "skills": [
+      "Саябақтағы қайталама тұтыну кірісін ұлғайту ",
+      "Туристердің сауда тәжірибесін жақсарту"
+    ],
+    "_id": "69ec3b70eb5ecb00111f6b7d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"60gae\",\"text\":\"1. 招商与商家管理：负责园内所有餐饮、零售、租赁等商铺的招商谈判、合同签订；对入驻商家进行日常服务、食品安全、价格合规监督，处理违约。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":3,\"length\":65,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"60plg\",\"text\":\"2. 自营商品开发：围绕乐园IP（如海啸怪兽、图尔克斯坦古城元素等）设计开发自营商品（泳装、防水袋、毛巾、玩具等），控制采购成本与库存周转。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":3,\"length\":67,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kvqp\",\"text\":\"3. 商品陈列与促销：制定自营及联营商品的陈列标准，设计动线；策划商品促销活动（如满减、套餐、限时折扣），与市场营销活动联动。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":3,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1g6ip\",\"text\":\"4. 异业合作商业开发：拓展园内广告位（灯箱、LED屏）、品牌冠名（如“XX饮料漂流河”）、赞助（防晒霜、运动饮料）等非店铺类商业收入。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":3,\"length\":65,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ih8s\",\"text\":\"5. 供应链与库存：管理自营商品采购、仓储、补货、盘点流程；协同财务部进行销售对账与结算。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":3,\"length\":42,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e33f0\",\"text\":\"6. 游客满意度：定期收集游客对商品、餐饮价格的反馈；优化品类结构，确保价格合理、品质优良。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":3,\"length\":43,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5v94l\",\"text\":\"7. 团队管理：领导招商主管、自营店长、运营专员，完成二消收入KPI。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":3,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZWMzYjcwZWI1ZWNiMDAxMTFmNmI3ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ec3b70eb5ecb00111f6b7d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ec3b70eb5ecb00111f6b7d",
+          "position": "Тауарларды Басқару Жөніндегі Менеджер",
+          "id": "Sm9iOjY5ZWMzYjcwZWI1ZWNiMDAxMTFmNmI3ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e844759312e00441066f18",
+    "description": "1. 招商与商家管理：负责园内所有餐饮、零售、租赁等商铺的招商谈判、合同签订；对入驻商家进行日常服务、食品安全、价格合规监督，处理违约。\n2. 自营商品开发：围绕乐园IP（如海啸怪兽、图尔克斯坦古城元素等）设计开发自营商品（泳装、防水袋、毛巾、玩具等），控制采购成本与库存周转。\n3. 商品陈列与促销：制定自营及联营商品的陈列标准，设计动线；策划商品促销活动（如满减、套餐、限时折扣），与市场营销活动联动。\n4. 异业合作商业开发：拓展园内广告位（灯箱、LED屏）、品牌冠名（如“XX饮料漂流河”）、赞助（防晒霜、运动饮料）等非店铺类商业收入。\n5. 供应链与库存：管理自营商品采购、仓储、补货、盘点流程；协同财务部进行销售对账与结算。\n6. 游客满意度：定期收集游客对商品、餐饮价格的反馈；优化品类结构，确保价格合理、品质优良。\n7. 团队管理：领导招商主管、自营店长、运营专员，完成二消收入KPI。",
+    "createdAt": "2026-04-25T03:56:32.617Z",
+    "stats": {
+      "views": 55,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Тауарларды Басқару Жөніндегі Менеджер",
+    "description": "1. 招商与商家管理：负责园内所有餐饮、零售、租赁等商铺的招商谈判、合同签订；对入驻商家进行日常服务、食品安全、价格合规监督，处理违约。\n2. 自营商品开发：围绕乐园IP（如海啸怪兽、图尔克斯坦古城元素等）设计开发自营商品（泳装、防水袋、毛巾、玩具等），控制采购成本与库存周转。\n3. 商品陈列与促销：制定自营及联营商品的陈列标准，设计动线；策划商品促销活动（如满减、套餐、限时折扣），与市场营销活动联动。\n4. 异业合作商业开发：拓展园内广告位（灯箱、LED屏）、品牌冠名（如“XX饮料漂流河”）、赞助（防晒霜、运动饮料）等非店铺类商业收入。\n5. 供应链与库存：管理自营商品采购、仓储、补货、盘点流程；协同财务部进行销售对账与结算。\n6. 游客满意度：定期收集游客对商品、餐饮价格的反馈；优化品类结构，确保价格合理、品质优良。\n7. 团队管理：领导招商主管、自营店长、运营专员，完成二消收入KPI。",
+    "datePosted": "2026-04-25",
+    "validThrough": "2026-05-25T03:56:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Turkistan Onelee Cultural Tourism Invesments Co.Ltd.",
+      "sameAs": "https://rabota.kz/company/69e844759312e00441066f18"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Туркестан"
+      }
+    }
+  }
+}

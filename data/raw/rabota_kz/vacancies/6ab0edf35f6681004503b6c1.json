@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/6ab0edf35f6681004503b6c1",
+  "fetched_at": "2026-11-21T11:45:43+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYjBlZGYzNWY2NjgxMDA0NTAzYjZjMQ==",
+    "cabinetId": "6ab0da948148d9007549f22b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T08:49:15.293Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab0dc478a480e0081bb47e5",
+      "displayedName": null,
+      "name": "EXPERT CLEAN",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ab0da948148d9007549f22b",
+      "id": "Q29tcGFueTo2YWIwZGM0NzhhNDgwZTAwODFiYjQ3ZTU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Профессиональна уборка помещений",
+      "Работа с моющими средствами",
+      "Соблюдение санитарных норм"
+    ],
+    "_id": "6ab0edf35f6681004503b6c1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"28s8l\",\"text\":\"Требуется тех. персонал в клининговую компанию\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5205\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mkk5\",\"text\":\"* Ежедневная поддерживающая уборка помещений;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9lonq\",\"text\":\"* Влажная и сухая уборка;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kvkk\",\"text\":\"* Уборка и дезинфекция санитарных зон;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1o2q6\",\"text\":\"* Поддержание чистоты на закреплённом участке.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fbas\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecnaf\",\"text\":\"* Ответственность и аккуратность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bkdic\",\"text\":\"* Исполнительность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4ttl\",\"text\":\"* Опыт работы приветствуется, но не обязателен.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"676q4\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72iff\",\"text\":\"* Официальное трудоустройство;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1he4f\",\"text\":\"* Стабильная заработная плата;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rr7u\",\"text\":\"* Предоставляем спецодежду и весь необходимый инвентарь;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed7iq\",\"text\":\"* Работа на крупных спортивных и культурных объектах г. Астана. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7k1ch\",\"text\":\"Контакты:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8r6sj\",\"text\":\"Барыс Арена: +77028914267\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64mrd\",\"text\":\"Астана Арена: +77789404590\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"557tp\",\"text\":\"Алау: +77028914267\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjBlZGYzNWY2NjgxMDA0NTAzYjZjMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab0edf35f6681004503b6c1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab0edf35f6681004503b6c1",
+          "position": "Уборщица",
+          "id": "Sm9iOjZhYjBlZGYzNWY2NjgxMDA0NTAzYjZjMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab0dc478a480e0081bb47e5",
+    "description": "Требуется тех. персонал в клининговую компанию\nОбязанности:\n* Ежедневная поддерживающая уборка помещений;\n* Влажная и сухая уборка;\n* Уборка и дезинфекция санитарных зон;\n* Поддержание чистоты на закреплённом участке.\nТребования:\n* Ответственность и аккуратность;\n* Исполнительность;\n* Опыт работы приветствуется, но не обязателен.\nУсловия:\n* Официальное трудоустройство;\n* Стабильная заработная плата;\n* Предоставляем спецодежду и весь необходимый инвентарь;\n* Работа на крупных спортивных и культурных объектах г. Астана. \nКонтакты:\nБарыс Арена: +77028914267\nАстана Арена: +77789404590\nАлау: +77028914267",
+    "createdAt": "2026-09-21T08:42:27.084Z",
+    "stats": {
+      "views": 97,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "Требуется тех. персонал в клининговую компанию\nОбязанности:\n* Ежедневная поддерживающая уборка помещений;\n* Влажная и сухая уборка;\n* Уборка и дезинфекция санитарных зон;\n* Поддержание чистоты на закреплённом участке.\nТребования:\n* Ответственность и аккуратность;\n* Исполнительность;\n* Опыт работы приветствуется, но не обязателен.\nУсловия:\n* Официальное трудоустройство;\n* Стабильная заработная плата;\n* Предоставляем спецодежду и весь необходимый инвентарь;\n* Работа на крупных спортивных и культурных объектах г. Астана. \nКонтакты:\nБарыс Арена: +77028914267\nАстана Арена: +77789404590\nАлау: +77028914267",
+    "datePosted": "2026-09-21",
+    "validThrough": "2026-10-21T08:42:27+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "EXPERT CLEAN",
+      "sameAs": "https://rabota.kz/company/6ab0dc478a480e0081bb47e5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

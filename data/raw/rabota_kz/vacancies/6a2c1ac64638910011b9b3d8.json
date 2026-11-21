@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%94%D0%B8%D1%80%D0%B5%D0%BA%D1%82-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20Remote/6a2c1ac64638910011b9b3d8",
+  "fetched_at": "2026-11-21T11:57:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMmMxYWM2NDYzODkxMDAxMWI5YjNkOA==",
+    "cabinetId": "6a202cbeb5170e00c966e195",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-12T14:42:14.210Z",
+    "position": "Директ-менеджер (Remote)",
+    "status": "approved",
+    "salary": {
+      "from": 900,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a202df29afebf0021e27d8a",
+      "displayedName": null,
+      "name": "SUN TRAVEL AVIA",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-04T12:28:05.577Z",
+      "cabinetId": "6a202cbeb5170e00c966e195",
+      "id": "Q29tcGFueTo2YTIwMmRmMjlhZmViZjAwMjFlMjdkOGE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Адаптивность",
+      "Наличие ПК/ноутбука",
+      "Желание учится"
+    ],
+    "_id": "6a2c1ac64638910011b9b3d8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9rj82\",\"text\":\" SUN TRAVEL AVIA — динамично развивающаяся компания в сфере туризма и авиационных услуг, специализирующаяся на организации путешествий, бронировании авиабилетов, туристическом сопровождении и клиентском сервисе. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0tft\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fopjk\",\"text\":\"Мы ищем именно Вас! Директ-менеджера, который будет общаться с нашими клиентами в соцсетях и помогать им находить нужную информацию.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":20,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7o4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cba8\",\"text\":\"Условия, которые мы создали:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"esscn\",\"text\":\"Полностью удаленный формат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f3fhb\",\"text\":\"Заработная плата от 900$.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":20,\"length\":4,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"51bqs\",\"text\":\"Бонусная часть за результат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47bqe\",\"text\":\"Этап обучения, который оплачивается с первого дня.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"94a3r\",\"text\":\"Пространство для собственных идей и подходов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9es8a\",\"text\":\"Опыт работы не является обязательным, у нас есть четкие процессы обучения и адаптации именно для вас.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":101,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5l2m5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5haha\",\"text\":\"Чем вы будете заниматься:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gk7v\",\"text\":\"Вести переписку с клиентами относительно доступных направлений, наличия авиабилетов и особенностей туров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"12fr\",\"text\":\"Поддерживать актуальность информации на платформах и в карточках туристических услуг.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"48a46\",\"text\":\"Фиксировать обращения и передавать их в нужный отдел.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"am5rl\",\"text\":\"Развернутого резюме не требуется — достаточно короткого отклика, чтобы мы с вами связались.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":91,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmMxYWM2NDYzODkxMDAxMWI5YjNkOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2c1ac64638910011b9b3d8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2c1ac64638910011b9b3d8",
+          "position": "Директ-менеджер (Remote)",
+          "id": "Sm9iOjZhMmMxYWM2NDYzODkxMDAxMWI5YjNkOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a202df29afebf0021e27d8a",
+    "description": " SUN TRAVEL AVIA — динамично развивающаяся компания в сфере туризма и авиационных услуг, специализирующаяся на организации путешествий, бронировании авиабилетов, туристическом сопровождении и клиентском сервисе. \n\nМы ищем именно Вас! Директ-менеджера, который будет общаться с нашими клиентами в соцсетях и помогать им находить нужную информацию.\n\nУсловия, которые мы создали:\nПолностью удаленный формат.\nЗаработная плата от 900$.\nБонусная часть за результат.\nЭтап обучения, который оплачивается с первого дня.\nПространство для собственных идей и подходов.\nОпыт работы не является обязательным, у нас есть четкие процессы обучения и адаптации именно для вас.\n\nЧем вы будете заниматься:\nВести переписку с клиентами относительно доступных направлений, наличия авиабилетов и особенностей туров.\nПоддерживать актуальность информации на платформах и в карточках туристических услуг.\nФиксировать обращения и передавать их в нужный отдел.\nРазвернутого резюме не требуется — достаточно короткого отклика, чтобы мы с вами связались.",
+    "createdAt": "2026-06-12T14:42:14.201Z",
+    "stats": {
+      "views": 308,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Директ-менеджер (Remote)",
+    "description": " SUN TRAVEL AVIA — динамично развивающаяся компания в сфере туризма и авиационных услуг, специализирующаяся на организации путешествий, бронировании авиабилетов, туристическом сопровождении и клиентском сервисе. \n\nМы ищем именно Вас! Директ-менеджера, который будет общаться с нашими клиентами в соцсетях и помогать им находить нужную информацию.\n\nУсловия, которые мы создали:\nПолностью удаленный формат.\nЗаработная плата от 900$.\nБонусная часть за результат.\nЭтап обучения, который оплачивается с первого дня.\nПространство для собственных идей и подходов.\nОпыт работы не является обязательным, у нас есть четкие процессы обучения и адаптации именно для вас.\n\nЧем вы будете заниматься:\nВести переписку с клиентами относительно доступных направлений, наличия авиабилетов и особенностей туров.\nПоддерживать актуальность информации на платформах и в карточках туристических услуг.\nФиксировать обращения и передавать их в нужный отдел.\nРазвернутого резюме не требуется — достаточно короткого отклика, чтобы мы с вами связались.",
+    "datePosted": "2026-06-12",
+    "validThrough": "2026-07-12T14:42:14+00:00",
+    "employmentType": [
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SUN TRAVEL AVIA",
+      "sameAs": "https://rabota.kz/company/6a202df29afebf0021e27d8a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 900
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

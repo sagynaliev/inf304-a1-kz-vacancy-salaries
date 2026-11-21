@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a2c4d9cf97d8e0011895bea",
+  "fetched_at": "2026-11-21T11:57:22+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMmM0ZDljZjk3ZDhlMDAxMTg5NWJlYQ==",
+    "cabinetId": "6a2c4b10f5c2840099450a60",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-12T18:19:08.793Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2c4c76d2d2190039b67b44",
+      "displayedName": "Green interior",
+      "name": "Green interior",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-15T09:27:36.356Z",
+      "cabinetId": "6a2c4b10f5c2840099450a60",
+      "id": "Q29tcGFueTo2YTJjNGM3NmQyZDIxOTAwMzliNjdiNDQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность ",
+      "Коммуникабельность ",
+      "Нацеленность на результат "
+    ],
+    "_id": "6a2c4d9cf97d8e0011895bea",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"93gmq\",\"text\":\"Активные продажи кашпо и искусственных деревьев премиального качества\\nКонсультирование клиентов по ассортименту \\nСоставление КП, оформление и выдача заказов\\nПоддержание презентабельного вида шоу-рума\\nВыполнение планов продаж\\nРабота с дизайнерами, физ и юр. лицами по подбору продукции\\nЗаработная оплата от 200000 тенге плюс проценты от продаж.\\nГрафик работы с 9:30 до 17:30, 5/2\\nРабочий адрес: Орманова, 31\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmM0ZDljZjk3ZDhlMDAxMTg5NWJlYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2c4d9cf97d8e0011895bea",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2c4d9cf97d8e0011895bea",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMmM0ZDljZjk3ZDhlMDAxMTg5NWJlYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2c4c76d2d2190039b67b44",
+    "description": "Активные продажи кашпо и искусственных деревьев премиального качества\nКонсультирование клиентов по ассортименту \nСоставление КП, оформление и выдача заказов\nПоддержание презентабельного вида шоу-рума\nВыполнение планов продаж\nРабота с дизайнерами, физ и юр. лицами по подбору продукции\nЗаработная оплата от 200000 тенге плюс проценты от продаж.\nГрафик работы с 9:30 до 17:30, 5/2\nРабочий адрес: Орманова, 31",
+    "createdAt": "2026-06-12T18:19:08.793Z",
+    "stats": {
+      "views": 148,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Активные продажи кашпо и искусственных деревьев премиального качества\nКонсультирование клиентов по ассортименту \nСоставление КП, оформление и выдача заказов\nПоддержание презентабельного вида шоу-рума\nВыполнение планов продаж\nРабота с дизайнерами, физ и юр. лицами по подбору продукции\nЗаработная оплата от 200000 тенге плюс проценты от продаж.\nГрафик работы с 9:30 до 17:30, 5/2\nРабочий адрес: Орманова, 31",
+    "datePosted": "2026-06-12",
+    "validThrough": "2026-07-12T18:19:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Green interior",
+      "sameAs": "https://rabota.kz/company/6a2c4c76d2d2190039b67b44"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

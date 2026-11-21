@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/6a3b85df01ac69002d8b0de1",
+  "fetched_at": "2026-11-21T11:55:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhM2I4NWRmMDFhYzY5MDAyZDhiMGRlMQ==",
+    "cabinetId": "6a3b84c201ac69002d8b0d52",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-24T07:23:11.854Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3b854c26095e0011dbd5c4",
+      "displayedName": "Techno",
+      "name": "Жарылкасынова",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a3b84c201ac69002d8b0d52",
+      "id": "Q29tcGFueTo2YTNiODU0YzI2MDk1ZTAwMTFkYmQ1YzQ=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [],
+    "_id": "6a3b85df01ac69002d8b0de1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fs0g4\",\"text\":\"Ай сайын біздің клиенттеріміз көбеюде. Компаниямыздың қарқынды дамуына байланысты біз \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":86,\"style\":\"BOLD\"},{\"offset\":0,\"length\":86,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gflh\",\"text\":\"жүк көтеруші маман іздейміз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"},{\"offset\":0,\"length\":28,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2I4NWRmMDFhYzY5MDAyZDhiMGRlMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3b85df01ac69002d8b0de1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3b85df01ac69002d8b0de1",
+          "position": "Грузчик",
+          "id": "Sm9iOjZhM2I4NWRmMDFhYzY5MDAyZDhiMGRlMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3b854c26095e0011dbd5c4",
+    "description": "Ай сайын біздің клиенттеріміз көбеюде. Компаниямыздың қарқынды дамуына байланысты біз \nжүк көтеруші маман іздейміз.",
+    "createdAt": "2026-06-24T07:23:11.851Z",
+    "stats": {
+      "views": 273,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": "Ай сайын біздің клиенттеріміз көбеюде. Компаниямыздың қарқынды дамуына байланысты біз \nжүк көтеруші маман іздейміз.",
+    "datePosted": "2026-06-24",
+    "validThrough": "2026-07-24T07:23:11+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Techno",
+      "sameAs": "https://rabota.kz/company/6a3b854c26095e0011dbd5c4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

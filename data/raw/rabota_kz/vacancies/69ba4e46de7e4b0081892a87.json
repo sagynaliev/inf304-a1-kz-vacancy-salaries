@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%9B%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/69ba4e46de7e4b0081892a87",
+  "fetched_at": "2026-11-21T12:05:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YmE0ZTQ2ZGU3ZTRiMDA4MTg5MmE4Nw==",
+    "cabinetId": "69ba4bdbde7e4b0081892906",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-18T07:03:34.380Z",
+    "position": "Личный помощник",
+    "status": "approved",
+    "salary": {
+      "from": 50000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ba4ccf8c5eb20011b849f0",
+      "displayedName": "Жангабыл",
+      "name": "Жангабыл",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-03-18T12:47:57.732Z",
+      "cabinetId": "69ba4bdbde7e4b0081892906",
+      "id": "Q29tcGFueTo2OWJhNGNjZjhjNWViMjAwMTFiODQ5ZjA=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "* “The one system” курсы бойынша үй",
+      "Тапсырмасын орындау, жоспарлау, сұрақтарға",
+      "Тиімді жауап беру."
+    ],
+    "_id": "69ba4e46de7e4b0081892a87",
+    "jobVisibility": "published",
+    "descriptionRaw": "Өмірлік тапсырмаларды (тауарларды сатып алу және жеткізу)\nКез келген сұрақтарды тез және тиімді шешу\nКез келген уақытта көмектесуге дайын болу\nЖауапты, ұқыпты, еңбекқор болу\nҚарапайым онлайн жұмыстарды орындау\nУақытында есеп беріп отыру\n\" The one system сабағына қатысты: 1. «The One System» сабақтарын көру және конспектілеу \n 2. Үй тапсырмаларын орындауға техникалық көмек (кесте толтыру) \n 3. Оқуға қажетті ақпараттарды терең іздеу және өңдеу \n 4. Сабақ кестесі мен дедлайндарды бақылау \n 5. Басшылардың сұранысы бойынша есептерді безендіру\"\n",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YmE0ZTQ2ZGU3ZTRiMDA4MTg5MmE4Nw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ba4e46de7e4b0081892a87",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ba4e46de7e4b0081892a87",
+          "position": "Личный помощник",
+          "id": "Sm9iOjY5YmE0ZTQ2ZGU3ZTRiMDA4MTg5MmE4Nw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ba4ccf8c5eb20011b849f0",
+    "description": "Өмірлік тапсырмаларды (тауарларды сатып алу және жеткізу)\nКез келген сұрақтарды тез және тиімді шешу\nКез келген уақытта көмектесуге дайын болу\nЖауапты, ұқыпты, еңбекқор болу\nҚарапайым онлайн жұмыстарды орындау\nУақытында есеп беріп отыру\n\" The one system сабағына қатысты: 1. «The One System» сабақтарын көру және конспектілеу \n 2. Үй тапсырмаларын орындауға техникалық көмек (кесте толтыру) \n 3. Оқуға қажетті ақпараттарды терең іздеу және өңдеу \n 4. Сабақ кестесі мен дедлайндарды бақылау \n 5. Басшылардың сұранысы бойынша есептерді безендіру\"\n",
+    "createdAt": "2026-03-18T07:03:34.380Z",
+    "stats": {
+      "views": 79,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Личный помощник",
+    "description": "Өмірлік тапсырмаларды (тауарларды сатып алу және жеткізу)\nКез келген сұрақтарды тез және тиімді шешу\nКез келген уақытта көмектесуге дайын болу\nЖауапты, ұқыпты, еңбекқор болу\nҚарапайым онлайн жұмыстарды орындау\nУақытында есеп беріп отыру\n\" The one system сабағына қатысты: 1. «The One System» сабақтарын көру және конспектілеу \n 2. Үй тапсырмаларын орындауға техникалық көмек (кесте толтыру) \n 3. Оқуға қажетті ақпараттарды терең іздеу және өңдеу \n 4. Сабақ кестесі мен дедлайндарды бақылау \n 5. Басшылардың сұранысы бойынша есептерді безендіру\"\n",
+    "datePosted": "2026-03-18",
+    "validThrough": "2026-04-18T07:03:34+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Жангабыл",
+      "sameAs": "https://rabota.kz/company/69ba4ccf8c5eb20011b849f0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 50000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

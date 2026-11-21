@@ -1,0 +1,109 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80/694d26ec84ea56005dc2c20f",
+  "fetched_at": "2026-11-21T12:14:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NGQyNmVjODRlYTU2MDA1ZGMyYzIwZg==",
+    "cabinetId": "694d23a3b43fb800110678df",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-25T11:58:36.738Z",
+    "position": "Графический дизайнер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "694d251c11e736001164ed63",
+      "displayedName": null,
+      "name": "Smart Head",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-12-25T12:42:19.677Z",
+      "cabinetId": "694d23a3b43fb800110678df",
+      "id": "Q29tcGFueTo2OTRkMjUxYzExZTczNjAwMTE2NGVkNjM=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Знание Photoshop, Figma",
+      "Понимание симметрии и адаптивного дизайна"
+    ],
+    "_id": "694d26ec84ea56005dc2c20f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"doll5\",\"text\":\"Smart Head ищет талантливого дизайнера, который готов создавать современные интерфейсы и визуальные решения для проектов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp56\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6k6ld\",\"text\":\"Коммерческий опыт работы от 3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3kb9\",\"text\":\"Знание Photoshop, Figma\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65urf\",\"text\":\"Понимание принципов UX/UI, симметрии и адаптивного дизайна\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4p2u\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3l33e\",\"text\":\"Разработка UX/UI-дизайна веб-проектов, интерфейсов, презентаций, баннеров \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7pp2\",\"text\":\"Подготовка макетов и дизайн-концепций в Figma и Photoshop\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2h656\",\"text\":\"Участие в проектировании интерфейсов \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8iee5\",\"text\":\"Взаимодействие с командой разработчиков \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bckcc\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"53hdg\",\"text\":\"Интересные задачи, реальные кейсы и развитие\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ml5b\",\"text\":\"Полная занятость на удаленке\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tc7g\",\"text\":\"Оплата от 500-1000$\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NGQyNmVjODRlYTU2MDA1ZGMyYzIwZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "694d26ec84ea56005dc2c20f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "694d26ec84ea56005dc2c20f",
+          "position": "Графический дизайнер",
+          "id": "Sm9iOjY5NGQyNmVjODRlYTU2MDA1ZGMyYzIwZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "694d251c11e736001164ed63",
+    "description": "Smart Head ищет талантливого дизайнера, который готов создавать современные интерфейсы и визуальные решения для проектов\nТребования:\nКоммерческий опыт работы от 3 лет\nЗнание Photoshop, Figma\nПонимание принципов UX/UI, симметрии и адаптивного дизайна\nОбязанности:\nРазработка UX/UI-дизайна веб-проектов, интерфейсов, презентаций, баннеров \nПодготовка макетов и дизайн-концепций в Figma и Photoshop\nУчастие в проектировании интерфейсов \nВзаимодействие с командой разработчиков \nМы предлагаем:\nИнтересные задачи, реальные кейсы и развитие\nПолная занятость на удаленке\nОплата от 500-1000$",
+    "createdAt": "2025-12-25T11:58:36.732Z",
+    "stats": {
+      "views": 234,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Графический дизайнер",
+    "description": "Smart Head ищет талантливого дизайнера, который готов создавать современные интерфейсы и визуальные решения для проектов\nТребования:\nКоммерческий опыт работы от 3 лет\nЗнание Photoshop, Figma\nПонимание принципов UX/UI, симметрии и адаптивного дизайна\nОбязанности:\nРазработка UX/UI-дизайна веб-проектов, интерфейсов, презентаций, баннеров \nПодготовка макетов и дизайн-концепций в Figma и Photoshop\nУчастие в проектировании интерфейсов \nВзаимодействие с командой разработчиков \nМы предлагаем:\nИнтересные задачи, реальные кейсы и развитие\nПолная занятость на удаленке\nОплата от 500-1000$",
+    "datePosted": "2025-12-25",
+    "validThrough": "2026-01-25T11:58:36+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Smart Head",
+      "sameAs": "https://rabota.kz/company/694d251c11e736001164ed63"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

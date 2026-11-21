@@ -1,0 +1,113 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%94%D0%B8%D1%80%D0%B5%D0%BA%D1%82-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20Instagram%20%D0%A3%D0%94%D0%90%D0%9B%D0%81%D0%9D%D0%9D%D0%9E/6a22d4c1194fb700114e35c8",
+  "fetched_at": "2026-11-21T11:58:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMjJkNGMxMTk0ZmI3MDAxMTRlMzVjOA==",
+    "cabinetId": "6a22d07650ab0901b988ddc5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-05T13:53:49.339Z",
+    "position": "Директ-менеджер Instagram (УДАЛЁННО)",
+    "status": "approved",
+    "salary": {
+      "from": 950,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a22d1e615b6500189aa0339",
+      "displayedName": "ТОО \"ТРАНСКОМ\"",
+      "name": "Кашаганов Ердос",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-08T12:26:14.819Z",
+      "cabinetId": "6a22d07650ab0901b988ddc5",
+      "id": "Q29tcGFueTo2YTIyZDFlNjE1YjY1MDAxODlhYTAzMzk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote",
+      "intern",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Желание учиться",
+      "Ответственность"
+    ],
+    "_id": "6a22d4c1194fb700114e35c8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"94f85\",\"text\":\"«Транском» — компания транспортно-экспедиционных услуг. Мы ищем менеджера в Instagram. Вы умеете быстро и качественно общаться в чате? Тогда Вы нам подойдете!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f7b1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bitvt\",\"text\":\"Ваши задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3feid\",\"text\":\"ответы на сообщения в Instagram Direct;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rr4h\",\"text\":\"консультации по услугам компании и актуальным предложениям;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bigio\",\"text\":\"уточнение деталей обращения клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"689s9\",\"text\":\"поддержание качественной коммуникации с клиентами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dnln8\",\"text\":\"Предыдущий опыт работы будет плюсом, но мы готовы рассмотреть без опыта, ведь у нас есть этап стажировки, который Вам будет оплачиваться с первого дня!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":151,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cem1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvf2c\",\"text\":\"Что предлагается:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"v37s\",\"text\":\"заработная плата от 950$;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86e6n\",\"text\":\"полностью дистанционный формат работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a28se\",\"text\":\"поддержка в период адаптации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7v3m\",\"text\":\"бонусы за скорость обработки сообщений;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d9bup\",\"text\":\"карьерный рост, который поможет выйти на более высокий уровень заработной платы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bquj9\",\"text\":\"Отправьте ответ, и мы обязательно с вами свяжемся!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":50,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjJkNGMxMTk0ZmI3MDAxMTRlMzVjOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a22d4c1194fb700114e35c8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a22d4c1194fb700114e35c8",
+          "position": "Директ-менеджер Instagram (УДАЛЁННО)",
+          "id": "Sm9iOjZhMjJkNGMxMTk0ZmI3MDAxMTRlMzVjOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a22d1e615b6500189aa0339",
+    "description": "«Транском» — компания транспортно-экспедиционных услуг. Мы ищем менеджера в Instagram. Вы умеете быстро и качественно общаться в чате? Тогда Вы нам подойдете!\n\nВаши задачи:\nответы на сообщения в Instagram Direct;\nконсультации по услугам компании и актуальным предложениям;\nуточнение деталей обращения клиентов;\nподдержание качественной коммуникации с клиентами.\nПредыдущий опыт работы будет плюсом, но мы готовы рассмотреть без опыта, ведь у нас есть этап стажировки, который Вам будет оплачиваться с первого дня!\n\nЧто предлагается:\nзаработная плата от 950$;\nполностью дистанционный формат работы;\nподдержка в период адаптации;\nбонусы за скорость обработки сообщений;\nкарьерный рост, который поможет выйти на более высокий уровень заработной платы.\nОтправьте ответ, и мы обязательно с вами свяжемся!",
+    "createdAt": "2026-06-05T13:53:05.293Z",
+    "stats": {
+      "views": 701,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Директ-менеджер Instagram (УДАЛЁННО)",
+    "description": "«Транском» — компания транспортно-экспедиционных услуг. Мы ищем менеджера в Instagram. Вы умеете быстро и качественно общаться в чате? Тогда Вы нам подойдете!\n\nВаши задачи:\nответы на сообщения в Instagram Direct;\nконсультации по услугам компании и актуальным предложениям;\nуточнение деталей обращения клиентов;\nподдержание качественной коммуникации с клиентами.\nПредыдущий опыт работы будет плюсом, но мы готовы рассмотреть без опыта, ведь у нас есть этап стажировки, который Вам будет оплачиваться с первого дня!\n\nЧто предлагается:\nзаработная плата от 950$;\nполностью дистанционный формат работы;\nподдержка в период адаптации;\nбонусы за скорость обработки сообщений;\nкарьерный рост, который поможет выйти на более высокий уровень заработной платы.\nОтправьте ответ, и мы обязательно с вами свяжемся!",
+    "datePosted": "2026-06-05",
+    "validThrough": "2026-07-05T13:53:05+00:00",
+    "employmentType": [
+      "full",
+      "remote",
+      "intern",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ТРАНСКОМ\"",
+      "sameAs": "https://rabota.kz/company/6a22d1e615b6500189aa0339"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 950
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20call-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0/69f18a5861ec830011eea545",
+  "fetched_at": "2026-11-21T12:02:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5ZjE4YTU4NjFlYzgzMDAxMWVlYTU0NQ==",
+    "cabinetId": "68f5d171959b03005dda6e3c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-29T04:34:44.449Z",
+    "position": "Оператор call-центра",
+    "status": "approved",
+    "salary": {
+      "from": 259000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68f5d2f676ec040021e008b7",
+      "displayedName": "М-Ломбард ",
+      "name": "М-Ломбард",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-10-20T12:30:24.927Z",
+      "cabinetId": "68f5d171959b03005dda6e3c",
+      "id": "Q29tcGFueTo2OGY1ZDJmNjc2ZWMwNDAwMjFlMDA4Yjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69f18a5861ec830011eea545",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"92bd9\",\"text\":\"Мы в поиске оператора в колл-центр \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1feus\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3bm3\",\"text\":\"г. Алматы, район Атакент \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ejdb\",\"text\":\"4/2 с 08:30 до 20:00 (плавающие выходные, гибкого графика нет) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"filjv\",\"text\":\"ЗП - 259 000 - 300 000 тг. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cr9rp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5og8l\",\"text\":\"Обязанности: Консультирование клиентов по услугам компании (входящая линия), обработка письменных обращений (email, чат, мессенджеры) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1041o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbh8t\",\"text\":\"Продаж нет, только входящая линия \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"445j0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8s15b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjE4YTU4NjFlYzgzMDAxMWVlYTU0NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f18a5861ec830011eea545",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f18a5861ec830011eea545",
+          "position": "Оператор call-центра",
+          "id": "Sm9iOjY5ZjE4YTU4NjFlYzgzMDAxMWVlYTU0NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68f5d2f676ec040021e008b7",
+    "description": "Мы в поиске оператора в колл-центр \n\nг. Алматы, район Атакент \n4/2 с 08:30 до 20:00 (плавающие выходные, гибкого графика нет) \nЗП - 259 000 - 300 000 тг. \n\nОбязанности: Консультирование клиентов по услугам компании (входящая линия), обработка письменных обращений (email, чат, мессенджеры) \n\nПродаж нет, только входящая линия \n\n",
+    "createdAt": "2026-04-29T04:34:32.037Z",
+    "stats": {
+      "views": 291,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор call-центра",
+    "description": "Мы в поиске оператора в колл-центр \n\nг. Алматы, район Атакент \n4/2 с 08:30 до 20:00 (плавающие выходные, гибкого графика нет) \nЗП - 259 000 - 300 000 тг. \n\nОбязанности: Консультирование клиентов по услугам компании (входящая линия), обработка письменных обращений (email, чат, мессенджеры) \n\nПродаж нет, только входящая линия \n\n",
+    "datePosted": "2026-04-29",
+    "validThrough": "2026-05-29T04:34:32+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "М-Ломбард ",
+      "sameAs": "https://rabota.kz/company/68f5d2f676ec040021e008b7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

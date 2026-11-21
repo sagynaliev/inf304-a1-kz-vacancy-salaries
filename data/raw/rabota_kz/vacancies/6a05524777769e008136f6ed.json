@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80/6a05524777769e008136f6ed",
+  "fetched_at": "2026-11-21T12:01:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDU1MjQ3Nzc3NjllMDA4MTM2ZjZlZA==",
+    "cabinetId": "6a054e17fc9ba700b1bba534",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-14T04:40:39.414Z",
+    "position": "Оператор",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a055174fc9ba700b1bba6fd",
+      "displayedName": "ТОО Коллекторское агентство \"Кредит Коллекшн Груп\"",
+      "name": "Коллекторское агентство \"Кредит Коллекшн Груп\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-14T12:41:56.734Z",
+      "cabinetId": "6a054e17fc9ba700b1bba534",
+      "id": "Q29tcGFueTo2YTA1NTE3NGZjOWJhNzAwYjFiYmE2ZmQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Стрессоустойчивость ",
+      "Выполнение плана ",
+      "Ответственность "
+    ],
+    "_id": "6a05524777769e008136f6ed",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fogrp\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6tie3\",\"text\":\"* взаимодействие с клиентами по вопросам задолженности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpqd\",\"text\":\"* консультирование по условиям погашения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"869f6\",\"text\":\"* ведение телефонных переговоров\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hegm\",\"text\":\"* отправка информационных сообщений\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c82r3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"af0rv\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"he50\",\"text\":\"* ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a9gqt\",\"text\":\"* стрессоустойчивость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"19vvb\",\"text\":\"* коммуникабельность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6ih5\",\"text\":\"* выполнение рабочих задач\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"12d9q\",\"text\":\"* наличие документа об образовании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2aoun\",\"text\":\"* возраст от 18 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejr53\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b25rr\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ajr7\",\"text\":\"* официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"iosm\",\"text\":\"* график работы: 4, 6 или 8 часов в день\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2d5im\",\"text\":\"* стабильная заработная плата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4b15a\",\"text\":\"* оклад + бонусная система\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2pti6\",\"text\":\"* постоянная занятость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84md4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1gd7\",\"text\":\"Адрес:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vu7c\",\"text\":\"г. Алматы, ул. Шайкенова, 24\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nmf3\",\"text\":\"(мкр. Таугул, ориентир Саина– Жандосова)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ciib\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDU1MjQ3Nzc3NjllMDA4MTM2ZjZlZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a05524777769e008136f6ed",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a05524777769e008136f6ed",
+          "position": "Оператор",
+          "id": "Sm9iOjZhMDU1MjQ3Nzc3NjllMDA4MTM2ZjZlZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a055174fc9ba700b1bba6fd",
+    "description": "Обязанности:\n* взаимодействие с клиентами по вопросам задолженности\n* консультирование по условиям погашения\n* ведение телефонных переговоров\n* отправка информационных сообщений\n\nТребования:\n* ответственность\n* стрессоустойчивость\n* коммуникабельность\n* выполнение рабочих задач\n* наличие документа об образовании\n* возраст от 18 лет\n\nУсловия:\n* официальное трудоустройство\n* график работы: 4, 6 или 8 часов в день\n* стабильная заработная плата\n* оклад + бонусная система\n* постоянная занятость\n\nАдрес:\nг. Алматы, ул. Шайкенова, 24\n(мкр. Таугул, ориентир Саина– Жандосова)\n",
+    "createdAt": "2026-05-14T04:40:39.394Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор",
+    "description": "Обязанности:\n* взаимодействие с клиентами по вопросам задолженности\n* консультирование по условиям погашения\n* ведение телефонных переговоров\n* отправка информационных сообщений\n\nТребования:\n* ответственность\n* стрессоустойчивость\n* коммуникабельность\n* выполнение рабочих задач\n* наличие документа об образовании\n* возраст от 18 лет\n\nУсловия:\n* официальное трудоустройство\n* график работы: 4, 6 или 8 часов в день\n* стабильная заработная плата\n* оклад + бонусная система\n* постоянная занятость\n\nАдрес:\nг. Алматы, ул. Шайкенова, 24\n(мкр. Таугул, ориентир Саина– Жандосова)\n",
+    "datePosted": "2026-05-14",
+    "validThrough": "2026-06-14T04:40:39+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Коллекторское агентство \"Кредит Коллекшн Груп\"",
+      "sameAs": "https://rabota.kz/company/6a055174fc9ba700b1bba6fd"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

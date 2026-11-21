@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80/6a5f189d0efbd00099399e1d",
+  "fetched_at": "2026-11-21T11:53:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNWYxODlkMGVmYmQwMDA5OTM5OWUxZA==",
+    "cabinetId": "65af46f24feb162799df08bb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-21T06:58:37.443Z",
+    "position": "Водитель-экспедитор",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 390000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "65af47ba308d880fbd5c1884",
+      "displayedName": "ТОО Мета-Астана",
+      "name": "Мета-Астана",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-01-23T11:05:44.813Z",
+      "cabinetId": "65af46f24feb162799df08bb",
+      "id": "Q29tcGFueTo2NWFmNDdiYTMwOGQ4ODBmYmQ1YzE4ODQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Опыт работы в торговой компании",
+      "Знание ПДД",
+      "Знание города"
+    ],
+    "_id": "6a5f189d0efbd00099399e1d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"b9mad\",\"text\":\"В ТОО Мета-Астана требуется водитель-экспедитор с опытом работы в торговой компании по доставке товаров в торговые точки города.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8eauu\",\"text\":\"Официальное трудоустройство, зарплата через БЦК\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kj7o\",\"text\":\"График работы: 5/2. С 08:00 - 18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3ifc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNWYxODlkMGVmYmQwMDA5OTM5OWUxZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a5f189d0efbd00099399e1d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a5f189d0efbd00099399e1d",
+          "position": "Водитель-экспедитор",
+          "id": "Sm9iOjZhNWYxODlkMGVmYmQwMDA5OTM5OWUxZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "65af47ba308d880fbd5c1884",
+    "description": "В ТОО Мета-Астана требуется водитель-экспедитор с опытом работы в торговой компании по доставке товаров в торговые точки города.\nОфициальное трудоустройство, зарплата через БЦК\nГрафик работы: 5/2. С 08:00 - 18:00\n",
+    "createdAt": "2026-07-21T06:58:37.441Z",
+    "stats": {
+      "views": 133,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-экспедитор",
+    "description": "В ТОО Мета-Астана требуется водитель-экспедитор с опытом работы в торговой компании по доставке товаров в торговые точки города.\nОфициальное трудоустройство, зарплата через БЦК\nГрафик работы: 5/2. С 08:00 - 18:00\n",
+    "datePosted": "2026-07-21",
+    "validThrough": "2026-08-21T06:58:37+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Мета-Астана",
+      "sameAs": "https://rabota.kz/company/65af47ba308d880fbd5c1884"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 390000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

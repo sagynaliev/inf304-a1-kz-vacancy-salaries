@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/6aa2c700d9d46f0099511925",
+  "fetched_at": "2026-11-21T11:46:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYTJjNzAwZDlkNDZmMDA5OTUxMTkyNQ==",
+    "cabinetId": "6aa2b3eaea47f20011a95d18",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-10T15:05:05.646Z",
+    "position": "Сварщик",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa2c159374d9c001107589f",
+      "displayedName": "ТОО «ВИТАКОМ»",
+      "name": "ВИТАКОМ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-11T11:08:16.183Z",
+      "cabinetId": "6aa2b3eaea47f20011a95d18",
+      "id": "Q29tcGFueTo2YWEyYzE1OTM3NGQ5YzAwMTEwNzU4OWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Умение работать самостоятельно,решительность",
+      "Строгое соблюдение техники безопасности",
+      "Выполнение сварочных работ по тех. докум."
+    ],
+    "_id": "6aa2c700d9d46f0099511925",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9s0v\",\"text\":\"Требуется сварщик для работы в Алматы (Медеуский район). \\nЗанятость по договорённости, объёмы обсуждаются индивидуально.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"rp2k\",\"text\":\"Условия оплаты: \\nОплата сдельная — от 250 000 тенге в месяц на руки и выше в зависимости от квалификации и производительности.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ihva\",\"text\":\"Обязанности:\\n- Выполнение сварочных работ по технической документации;\\n- Соблюдение требований по качеству и срокам;\\n- Строгое соблюдение техники безопасности.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlie4\",\"text\":\"Требования:\\n- Решительность, инициативность и ответственность;\\n- Умение работать самостоятельно;\\n- Опыт чтения и работы с технической документацией;\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"efbo7\",\"text\":\"Приветствуется наличие личного транспорта (расходы на топливо обсуждаются отдельно).\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTJjNzAwZDlkNDZmMDA5OTUxMTkyNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa2c700d9d46f0099511925",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa2c700d9d46f0099511925",
+          "position": "Сварщик",
+          "id": "Sm9iOjZhYTJjNzAwZDlkNDZmMDA5OTUxMTkyNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa2c159374d9c001107589f",
+    "description": "Требуется сварщик для работы в Алматы (Медеуский район). \nЗанятость по договорённости, объёмы обсуждаются индивидуально.\n\nУсловия оплаты: \nОплата сдельная — от 250 000 тенге в месяц на руки и выше в зависимости от квалификации и производительности.\n\nОбязанности:\n- Выполнение сварочных работ по технической документации;\n- Соблюдение требований по качеству и срокам;\n- Строгое соблюдение техники безопасности.\n\nТребования:\n- Решительность, инициативность и ответственность;\n- Умение работать самостоятельно;\n- Опыт чтения и работы с технической документацией;\n\nПриветствуется наличие личного транспорта (расходы на топливо обсуждаются отдельно).\n",
+    "createdAt": "2026-09-10T15:04:32.109Z",
+    "stats": {
+      "views": 209,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сварщик",
+    "description": "Требуется сварщик для работы в Алматы (Медеуский район). \nЗанятость по договорённости, объёмы обсуждаются индивидуально.\n\nУсловия оплаты: \nОплата сдельная — от 250 000 тенге в месяц на руки и выше в зависимости от квалификации и производительности.\n\nОбязанности:\n- Выполнение сварочных работ по технической документации;\n- Соблюдение требований по качеству и срокам;\n- Строгое соблюдение техники безопасности.\n\nТребования:\n- Решительность, инициативность и ответственность;\n- Умение работать самостоятельно;\n- Опыт чтения и работы с технической документацией;\n\nПриветствуется наличие личного транспорта (расходы на топливо обсуждаются отдельно).\n",
+    "datePosted": "2026-09-10",
+    "validThrough": "2026-10-10T15:04:32+00:00",
+    "employmentType": [
+      "partial",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «ВИТАКОМ»",
+      "sameAs": "https://rabota.kz/company/6aa2c159374d9c001107589f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%BA%D1%83%D1%80%D1%8C%D0%B5%D1%80/69fd8c60a6a0cf001169fc10",
+  "fetched_at": "2026-11-21T12:01:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZmQ4YzYwYTZhMGNmMDAxMTY5ZmMxMA==",
+    "cabinetId": "69e1b7f56cb3e10135b92fd4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-08T07:10:24.068Z",
+    "position": "Водитель-курьер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e70a1e3d9ce30351054929",
+      "displayedName": "POSCENTER.KZ",
+      "name": "\"SMART COMMERCE KAZAKHSTAN\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-21T12:35:35.444Z",
+      "cabinetId": "69e1b7f56cb3e10135b92fd4",
+      "id": "Q29tcGFueTo2OWU3MGExZTNkOWNlMzAzNTEwNTQ5Mjk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Вождение",
+      "Личный автомобиль "
+    ],
+    "_id": "69fd8c60a6a0cf001169fc10",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"29s8j\",\"text\":\" Ищем водителя-курьера С ЛИЧНЫМ АВТО в POSCENTER (Астана)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":56,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"pe10\",\"text\":\"О компании POSCENTER — лидер автоматизации торговли в Казахстане с 2009 года. Мы помогаем магазинам, аптекам, кафе, АЗС и другим бизнесам успешно работать. Поставляем кассовое оборудование, сканеры, принтеры этикеток, ТСД, POS-системы, фискальные регистраторы, расходники, а также свои программы 1С (One, Retail, Pro). Всё интегрируем с Kaspi, банками и WhatsApp. У нас свой склад, сервис и команда внедрения.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8g3vr\",\"text\":\"Что ты будешь делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"clq37\",\"text\":\"Доставка товара от офиса по адресам;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1albn\",\"text\":\"Доставка и подпись договоров и актов выполненных работ и сдача возвратных документов логисту, также чеков от покупок;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bfhh\",\"text\":\"Доставка специалистов из офиса с оборудованием или без / и обратно в офис;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bchpv\",\"text\":\"Забор груза с транспортных компаний и доставка груза на основной склад;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42l08\",\"text\":\"Выезды на закуп как самостоятельно, так и со специалистом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epqkn\",\"text\":\"Выполнение личных поручений от руководителя.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bomu\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bp35d\",\"text\":\"График 5/2 9:00-18:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5blh2\",\"text\":\"Зарплата 200 000-250 000 тенге в месяц;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4uo7a\",\"text\":\"Оплата бензина ежедневно;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nv0g\",\"text\":\"Дружная команда и стабильная компания.\\n\\nОставляй отклик и мы свяжемся с тобой в ближайшее время!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":40,\"length\":56,\"style\":\"ITALIC\"},{\"offset\":40,\"length\":56,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZmQ4YzYwYTZhMGNmMDAxMTY5ZmMxMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69fd8c60a6a0cf001169fc10",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69fd8c60a6a0cf001169fc10",
+          "position": "Водитель-курьер",
+          "id": "Sm9iOjY5ZmQ4YzYwYTZhMGNmMDAxMTY5ZmMxMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e70a1e3d9ce30351054929",
+    "description": " Ищем водителя-курьера С ЛИЧНЫМ АВТО в POSCENTER (Астана)\nО компании POSCENTER — лидер автоматизации торговли в Казахстане с 2009 года. Мы помогаем магазинам, аптекам, кафе, АЗС и другим бизнесам успешно работать. Поставляем кассовое оборудование, сканеры, принтеры этикеток, ТСД, POS-системы, фискальные регистраторы, расходники, а также свои программы 1С (One, Retail, Pro). Всё интегрируем с Kaspi, банками и WhatsApp. У нас свой склад, сервис и команда внедрения.\n\nЧто ты будешь делать:\nДоставка товара от офиса по адресам;\nДоставка и подпись договоров и актов выполненных работ и сдача возвратных документов логисту, также чеков от покупок;\nДоставка специалистов из офиса с оборудованием или без / и обратно в офис;\nЗабор груза с транспортных компаний и доставка груза на основной склад;\nВыезды на закуп как самостоятельно, так и со специалистом;\nВыполнение личных поручений от руководителя.\nЧто мы предлагаем:\nГрафик 5/2 9:00-18:00;\nЗарплата 200 000-250 000 тенге в месяц;\nОплата бензина ежедневно;\nДружная команда и стабильная компания.\n\nОставляй отклик и мы свяжемся с тобой в ближайшее время!",
+    "createdAt": "2026-05-08T07:10:24.058Z",
+    "stats": {
+      "views": 130,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-курьер",
+    "description": " Ищем водителя-курьера С ЛИЧНЫМ АВТО в POSCENTER (Астана)\nО компании POSCENTER — лидер автоматизации торговли в Казахстане с 2009 года. Мы помогаем магазинам, аптекам, кафе, АЗС и другим бизнесам успешно работать. Поставляем кассовое оборудование, сканеры, принтеры этикеток, ТСД, POS-системы, фискальные регистраторы, расходники, а также свои программы 1С (One, Retail, Pro). Всё интегрируем с Kaspi, банками и WhatsApp. У нас свой склад, сервис и команда внедрения.\n\nЧто ты будешь делать:\nДоставка товара от офиса по адресам;\nДоставка и подпись договоров и актов выполненных работ и сдача возвратных документов логисту, также чеков от покупок;\nДоставка специалистов из офиса с оборудованием или без / и обратно в офис;\nЗабор груза с транспортных компаний и доставка груза на основной склад;\nВыезды на закуп как самостоятельно, так и со специалистом;\nВыполнение личных поручений от руководителя.\nЧто мы предлагаем:\nГрафик 5/2 9:00-18:00;\nЗарплата 200 000-250 000 тенге в месяц;\nОплата бензина ежедневно;\nДружная команда и стабильная компания.\n\nОставляй отклик и мы свяжемся с тобой в ближайшее время!",
+    "datePosted": "2026-05-08",
+    "validThrough": "2026-06-08T07:10:24+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "POSCENTER.KZ",
+      "sameAs": "https://rabota.kz/company/69e70a1e3d9ce30351054929"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

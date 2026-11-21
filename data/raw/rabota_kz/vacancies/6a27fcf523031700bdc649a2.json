@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6a27fcf523031700bdc649a2",
+  "fetched_at": "2026-11-21T11:58:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMjdmY2Y1MjMwMzE3MDBiZGM2NDlhMg==",
+    "cabinetId": "6a27fb73d0d0c30069c3bee4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-09T11:45:57.550Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a27fbe321bcbc001110d630",
+      "displayedName": "ИП Еренчиева ",
+      "name": "Еренчиева",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-09T12:20:12.093Z",
+      "cabinetId": "6a27fb73d0d0c30069c3bee4",
+      "id": "Q29tcGFueTo2YTI3ZmJlMzIxYmNiYzAwMTExMGQ2MzA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a27fcf523031700bdc649a2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"b53u6\",\"text\":\"Разнорабочий в магазин овощей. \\nРазгрузка и раскладку товара, работа с клиентами.\\nГрафик с 8:00 до 17:00ч. \\nСуббота с 8ч до 13ч\\nВоскресенье выходной \\nОклад 250 000тг\\nАдрес пр. Рыскулова уг. Саина\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjdmY2Y1MjMwMzE3MDBiZGM2NDlhMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a27fcf523031700bdc649a2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a27fcf523031700bdc649a2",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhMjdmY2Y1MjMwMzE3MDBiZGM2NDlhMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a27fbe321bcbc001110d630",
+    "description": "Разнорабочий в магазин овощей. \nРазгрузка и раскладку товара, работа с клиентами.\nГрафик с 8:00 до 17:00ч. \nСуббота с 8ч до 13ч\nВоскресенье выходной \nОклад 250 000тг\nАдрес пр. Рыскулова уг. Саина",
+    "createdAt": "2026-06-09T11:45:57.550Z",
+    "stats": {
+      "views": 92,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "Разнорабочий в магазин овощей. \nРазгрузка и раскладку товара, работа с клиентами.\nГрафик с 8:00 до 17:00ч. \nСуббота с 8ч до 13ч\nВоскресенье выходной \nОклад 250 000тг\nАдрес пр. Рыскулова уг. Саина",
+    "datePosted": "2026-06-09",
+    "validThrough": "2026-07-09T11:45:57+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Еренчиева ",
+      "sameAs": "https://rabota.kz/company/6a27fbe321bcbc001110d630"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

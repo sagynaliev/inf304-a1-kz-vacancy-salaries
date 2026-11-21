@@ -1,0 +1,100 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Senior%20Accountant%20/6a897719dd672b01055f6593",
+  "fetched_at": "2026-11-21T11:49:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhODk3NzE5ZGQ2NzJiMDEwNTVmNjU5Mw==",
+    "cabinetId": "6a841238b2cf5400213bdfe5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-22T10:16:57.420Z",
+    "position": "Senior Accountant ",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8415de19b8450022b55c7f",
+      "displayedName": "Advanced Integrated Tech Solution LLP",
+      "name": "Advanced Integrated Tech Solution",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-19T13:35:39.502Z",
+      "cabinetId": "6a841238b2cf5400213bdfe5",
+      "id": "Q29tcGFueTo2YTg0MTVkZTE5Yjg0NTAwMjJiNTVjN2Y=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Corporate Income Tax",
+      "VAT"
+    ],
+    "_id": "6a897719dd672b01055f6593",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4p1hl\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"as92t\",\"text\":\"Job Purpose:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mio5\",\"text\":\"We are seeking an experienced Senior Accountant to manage the accounting, tax compliance, banking, and day-to-day financial operations of our Kazakhstan entity.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2a2v8\",\"text\":\"The role will serve as the key local Finance contact in Kazakhstan, working closely with Finance Team in UAE while coordinating with local banks, auditors, tax advisors, customers, vendors, and relevant authorities.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ej1gt\",\"text\":\"The ideal candidate will combine strong knowledge of Kazakhstan accounting, commercial and tax regulations with hands-on accounting experience and strong communication skills.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rufk\",\"text\":\"Key Responsibilities\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8hsl\",\"text\":\"· Manage day-to-day accounting activities and maintain accurate and complete accounting records in accordance with Kazakhstan regulations and company policies.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4s8fp\",\"text\":\"· Perform monthly bank, customer, vendor, and balance sheet reconciliations.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64a5s\",\"text\":\"· Ensure compliance with applicable Kazakhstan accounting, tax, and commercial regulations.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8eg0h\",\"text\":\"· Prepare and coordinate Corporate Income Tax, VAT, withholding tax, payroll-related taxes, and other applicable statutory filings.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bhl1\",\"text\":\"· Coordinate with external tax advisors and relevant local authorities when required.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d2jrc\",\"text\":\"· Manage day-to-day relationships with local Kazakhstan banks.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cd2ki\",\"text\":\"· Issue and monitor customer invoices and maintain accurate accounts receivable records.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"180n1\",\"text\":\"· Follow up directly with customers on outstanding payments and overdue balances.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81ce5\",\"text\":\"· Review supplier invoices and supporting documents before processing.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"83o1o\",\"text\":\"· Communicate directly with vendors regarding invoices, statements, payments, and reconciliation issues.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3i24r\",\"text\":\"· Maintain strong working relationships with local auditors, banks, advisors, and relevant authorities.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1187v\",\"text\":\"· Support with documentation related to intercompany charges, cost allocations, transfer pricing, and cross-border transactions.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ngdr\",\"text\":\"Qualifications & Experience\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jd9r\",\"text\":\"Bachelor’s degree in accounting, Finance, or a related field.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"lrfh\",\"text\":\"5+ years of relevant accounting experience, preferably including experience at Senior Accountant level.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ard4f\",\"text\":\"Strong practical knowledge of Kazakhstan accounting, tax, and commercial legislation.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9t9bf\",\"text\":\"Strong knowledge of local statutory reporting and compliance requirements.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15bdu\",\"text\":\"Hands-on experience with VAT, Corporate Income Tax, payroll taxation, withholding tax, and other Kazakhstan tax requirements.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8138\",\"text\":\"Proven experience dealing with Kazakhstan banks and banking procedures.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hs3p\",\"text\":\"Experience working with local external auditors and tax advisors.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rtv1\",\"text\":\"Experience communicating and reconciling accounts directly with vendors/Customers\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hob4\",\"text\":\"Experience with foreign-currency and international transactions is preferred.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10tei\",\"text\":\"Good knowledge of IFRS.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3pr4q\",\"text\":\"Strong Microsoft Excel skills and experience with ERP/accounting systems.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sfob\",\"text\":\"Language Requirement:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"101fr\",\"text\":\"English – Fluent\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6obt9\",\"text\":\"Russian – Fluent\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6g2m\",\"text\":\"Kazakh – Fluent\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODk3NzE5ZGQ2NzJiMDEwNTVmNjU5Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a897719dd672b01055f6593",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a897719dd672b01055f6593",
+          "position": "Senior Accountant ",
+          "id": "Sm9iOjZhODk3NzE5ZGQ2NzJiMDEwNTVmNjU5Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8415de19b8450022b55c7f",
+    "description": " \nJob Purpose:\nWe are seeking an experienced Senior Accountant to manage the accounting, tax compliance, banking, and day-to-day financial operations of our Kazakhstan entity.\nThe role will serve as the key local Finance contact in Kazakhstan, working closely with Finance Team in UAE while coordinating with local banks, auditors, tax advisors, customers, vendors, and relevant authorities.\nThe ideal candidate will combine strong knowledge of Kazakhstan accounting, commercial and tax regulations with hands-on accounting experience and strong communication skills.\nKey Responsibilities\n· Manage day-to-day accounting activities and maintain accurate and complete accounting records in accordance with Kazakhstan regulations and company policies.\n· Perform monthly bank, customer, vendor, and balance sheet reconciliations.\n· Ensure compliance with applicable Kazakhstan accounting, tax, and commercial regulations.\n· Prepare and coordinate Corporate Income Tax, VAT, withholding tax, payroll-related taxes, and other applicable statutory filings.\n· Coordinate with external tax advisors and relevant local authorities when required.\n· Manage day-to-day relationships with local Kazakhstan banks.\n· Issue and monitor customer invoices and maintain accurate accounts receivable records.\n· Follow up directly with customers on outstanding payments and overdue balances.\n· Review supplier invoices and supporting documents before processing.\n· Communicate directly with vendors regarding invoices, statements, payments, and reconciliation issues.\n· Maintain strong working relationships with local auditors, banks, advisors, and relevant authorities.\n· Support with documentation related to intercompany charges, cost allocations, transfer pricing, and cross-border transactions.\nQualifications & Experience\nBachelor’s degree in accounting, Finance, or a related field.\n5+ years of relevant accounting experience, preferably including experience at Senior Accountant level.\nStrong practical knowledge of Kazakhstan accounting, tax, and commercial legislation.\nStrong knowledge of local statutory reporting and compliance requirements.\nHands-on experience with VAT, Corporate Income Tax, payroll taxation, withholding tax, and other Kazakhstan tax requirements.\nProven experience dealing with Kazakhstan banks and banking procedures.\nExperience working with local external auditors and tax advisors.\nExperience communicating and reconciling accounts directly with vendors/Customers\nExperience with foreign-currency and international transactions is preferred.\nGood knowledge of IFRS.\nStrong Microsoft Excel skills and experience with ERP/accounting systems.\nLanguage Requirement:\nEnglish – Fluent\nRussian – Fluent\nKazakh – Fluent",
+    "createdAt": "2026-08-22T10:16:57.392Z",
+    "stats": {
+      "views": 95,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Senior Accountant ",
+    "description": " \nJob Purpose:\nWe are seeking an experienced Senior Accountant to manage the accounting, tax compliance, banking, and day-to-day financial operations of our Kazakhstan entity.\nThe role will serve as the key local Finance contact in Kazakhstan, working closely with Finance Team in UAE while coordinating with local banks, auditors, tax advisors, customers, vendors, and relevant authorities.\nThe ideal candidate will combine strong knowledge of Kazakhstan accounting, commercial and tax regulations with hands-on accounting experience and strong communication skills.\nKey Responsibilities\n· Manage day-to-day accounting activities and maintain accurate and complete accounting records in accordance with Kazakhstan regulations and company policies.\n· Perform monthly bank, customer, vendor, and balance sheet reconciliations.\n· Ensure compliance with applicable Kazakhstan accounting, tax, and commercial regulations.\n· Prepare and coordinate Corporate Income Tax, VAT, withholding tax, payroll-related taxes, and other applicable statutory filings.\n· Coordinate with external tax advisors and relevant local authorities when required.\n· Manage day-to-day relationships with local Kazakhstan banks.\n· Issue and monitor customer invoices and maintain accurate accounts receivable records.\n· Follow up directly with customers on outstanding payments and overdue balances.\n· Review supplier invoices and supporting documents before processing.\n· Communicate directly with vendors regarding invoices, statements, payments, and reconciliation issues.\n· Maintain strong working relationships with local auditors, banks, advisors, and relevant authorities.\n· Support with documentation related to intercompany charges, cost allocations, transfer pricing, and cross-border transactions.\nQualifications & Experience\nBachelor’s degree in accounting, Finance, or a related field.\n5+ years of relevant accounting experience, preferably including experience at Senior Accountant level.\nStrong practical knowledge of Kazakhstan accounting, tax, and commercial legislation.\nStrong knowledge of local statutory reporting and compliance requirements.\nHands-on experience with VAT, Corporate Income Tax, payroll taxation, withholding tax, and other Kazakhstan tax requirements.\nProven experience dealing with Kazakhstan banks and banking procedures.\nExperience working with local external auditors and tax advisors.\nExperience communicating and reconciling accounts directly with vendors/Customers\nExperience with foreign-currency and international transactions is preferred.\nGood knowledge of IFRS.\nStrong Microsoft Excel skills and experience with ERP/accounting systems.\nLanguage Requirement:\nEnglish – Fluent\nRussian – Fluent\nKazakh – Fluent",
+    "datePosted": "2026-08-22",
+    "validThrough": "2026-09-22T10:16:57+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Advanced Integrated Tech Solution LLP",
+      "sameAs": "https://rabota.kz/company/6a8415de19b8450022b55c7f"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

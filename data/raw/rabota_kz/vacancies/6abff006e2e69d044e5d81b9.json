@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Head%20of%20Marketing%20%E2%80%94%20HealthTech%20AI-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82/6abff006e2e69d044e5d81b9",
+  "fetched_at": "2026-11-21T11:44:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhYmZmMDA2ZTJlNjlkMDQ0ZTVkODFiOQ==",
+    "cabinetId": "6abfe7ac009b30044d03202f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-02T17:57:05.361Z",
+    "position": "Head of Marketing — HealthTech AI-продукт",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abfee6da42abf005df2dd6b",
+      "displayedName": "BricsProf",
+      "name": "Сулейманова И.A.",
+      "orgType": 13,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6abfe7ac009b30044d03202f",
+      "id": "Q29tcGFueTo2YWJmZWU2ZGE0MmFiZjAwNWRmMmRkNmI=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Performance-маркетинг",
+      "Продуктовая аналитика",
+      "Стратегия маркетинга"
+    ],
+    "_id": "6abff006e2e69d044e5d81b9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5lspj\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bcdo2\",\"text\":\"Мы находимся в поиске Head of Marketing для технологического проекта в сфере HealthTech, искусственного интеллекта и профилактического здоровья.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6s02b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bi869\",\"text\":\"Команда создаёт ИИ-ассистента здоровья, который помогает пользователю лучше понимать своё состояние, отслеживать динамику показателей и получать персональные рекомендации. На одной технологической базе развиваются два направления: продукт для азиатских рынков и подписочное mobile-first приложение для глобальной аудитории.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmm7f\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3eq3b\",\"text\":\"Чем предстоит заниматься:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f53gc\",\"text\":\"- Сформировать маркетинговую стратегию и позиционирование двух продуктовых направлений.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d10t3\",\"text\":\"- Определить ключевые сегменты, JTBD, ICP и сценарии использования продукта.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ba7lr\",\"text\":\"- Выстроить и масштабировать performance-маркетинг и end-to-end воронку: acquisition → activation → paid conversion → retention → referral.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3e6u1\",\"text\":\"- Совместно с Product и Data улучшать onboarding, paywall, конверсию в оплату и удержание.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kbct\",\"text\":\"- Развивать retention/lifecycle marketing, CRM и персонализированные коммуникации.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c0pca\",\"text\":\"- Сформировать контент- и бренд-стратегию, развивать партнёрства с экспертами, врачами, инфлюенсерами и тематическими сообществами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mqq3\",\"text\":\"- Собрать и возглавить маркетинговую команду.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5utsq\",\"text\":\"- Управлять маркетинговым бюджетом и аналитикой: CAC, LTV, payback, ARPU, retention, churn, ROI/ROMI.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cv51\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsjjn\",\"text\":\"Что ждём от кандидата:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eku1l\",\"text\":\"- От 7 лет опыта в маркетинге, из них от 3 лет на позиции Head of Marketing, Marketing Director, Growth Lead, CMO или аналогичной.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fk6vs\",\"text\":\"- Опыт в B2C digital-продуктах с подписочной моделью.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3n5hu\",\"text\":\"- Подтверждённый опыт масштабирования mobile-продуктов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"92a2t\",\"text\":\"- Сильная экспертиза в performance-маркетинге, mobile marketing и продуктовой аналитике.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f38d1\",\"text\":\"- Опыт работы с полной воронкой: от привлечения до удержания и повторной оплаты.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c0a2h\",\"text\":\"- Опыт построения маркетинговой стратегии и команды с нуля или на ранней стадии роста.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7sdno\",\"text\":\"- Свободный английский для работы с международными рынками.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31tbk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4vp0\",\"text\":\"Будет плюсом:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4dbig\",\"text\":\"Понимание принципов evidence-based communication, опыт в HealthTech / wellness / preventive health, работы с e-commerce или marketplace, вывода B2C-продуктов на рынки Азии, а также опыт с referral/community-механиками, инфлюенсерами и premium-подписками.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjug8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rc6v\",\"text\":\"Что предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bdhk\",\"text\":\"- Ключевую роль с прямым подчинением фаундерам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f67s2\",\"text\":\"- Возможность построить маркетинговую функцию с нуля.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qob4\",\"text\":\"- Работу на пересечении AI, HealthTech и mobile subscription.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8rskg\",\"text\":\"- Удалённый формат работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmZmMDA2ZTJlNjlkMDQ0ZTVkODFiOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abff006e2e69d044e5d81b9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abff006e2e69d044e5d81b9",
+          "position": "Head of Marketing — HealthTech AI-продукт",
+          "id": "Sm9iOjZhYmZmMDA2ZTJlNjlkMDQ0ZTVkODFiOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abfee6da42abf005df2dd6b",
+    "description": " \nМы находимся в поиске Head of Marketing для технологического проекта в сфере HealthTech, искусственного интеллекта и профилактического здоровья.\n\nКоманда создаёт ИИ-ассистента здоровья, который помогает пользователю лучше понимать своё состояние, отслеживать динамику показателей и получать персональные рекомендации. На одной технологической базе развиваются два направления: продукт для азиатских рынков и подписочное mobile-first приложение для глобальной аудитории.\n\nЧем предстоит заниматься:\n- Сформировать маркетинговую стратегию и позиционирование двух продуктовых направлений.\n- Определить ключевые сегменты, JTBD, ICP и сценарии использования продукта.\n- Выстроить и масштабировать performance-маркетинг и end-to-end воронку: acquisition → activation → paid conversion → retention → referral.\n- Совместно с Product и Data улучшать onboarding, paywall, конверсию в оплату и удержание.\n- Развивать retention/lifecycle marketing, CRM и персонализированные коммуникации.\n- Сформировать контент- и бренд-стратегию, развивать партнёрства с экспертами, врачами, инфлюенсерами и тематическими сообществами.\n- Собрать и возглавить маркетинговую команду.\n- Управлять маркетинговым бюджетом и аналитикой: CAC, LTV, payback, ARPU, retention, churn, ROI/ROMI.\n\nЧто ждём от кандидата:\n- От 7 лет опыта в маркетинге, из них от 3 лет на позиции Head of Marketing, Marketing Director, Growth Lead, CMO или аналогичной.\n- Опыт в B2C digital-продуктах с подписочной моделью.\n- Подтверждённый опыт масштабирования mobile-продуктов.\n- Сильная экспертиза в performance-маркетинге, mobile marketing и продуктовой аналитике.\n- Опыт работы с полной воронкой: от привлечения до удержания и повторной оплаты.\n- Опыт построения маркетинговой стратегии и команды с нуля или на ранней стадии роста.\n- Свободный английский для работы с международными рынками.\n\nБудет плюсом:\nПонимание принципов evidence-based communication, опыт в HealthTech / wellness / preventive health, работы с e-commerce или marketplace, вывода B2C-продуктов на рынки Азии, а также опыт с referral/community-механиками, инфлюенсерами и premium-подписками.\n\nЧто предлагаем:\n- Ключевую роль с прямым подчинением фаундерам.\n- Возможность построить маркетинговую функцию с нуля.\n- Работу на пересечении AI, HealthTech и mobile subscription.\n- Удалённый формат работы.",
+    "createdAt": "2026-10-02T17:55:18.874Z",
+    "stats": {
+      "views": 83,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Head of Marketing — HealthTech AI-продукт",
+    "description": " \nМы находимся в поиске Head of Marketing для технологического проекта в сфере HealthTech, искусственного интеллекта и профилактического здоровья.\n\nКоманда создаёт ИИ-ассистента здоровья, который помогает пользователю лучше понимать своё состояние, отслеживать динамику показателей и получать персональные рекомендации. На одной технологической базе развиваются два направления: продукт для азиатских рынков и подписочное mobile-first приложение для глобальной аудитории.\n\nЧем предстоит заниматься:\n- Сформировать маркетинговую стратегию и позиционирование двух продуктовых направлений.\n- Определить ключевые сегменты, JTBD, ICP и сценарии использования продукта.\n- Выстроить и масштабировать performance-маркетинг и end-to-end воронку: acquisition → activation → paid conversion → retention → referral.\n- Совместно с Product и Data улучшать onboarding, paywall, конверсию в оплату и удержание.\n- Развивать retention/lifecycle marketing, CRM и персонализированные коммуникации.\n- Сформировать контент- и бренд-стратегию, развивать партнёрства с экспертами, врачами, инфлюенсерами и тематическими сообществами.\n- Собрать и возглавить маркетинговую команду.\n- Управлять маркетинговым бюджетом и аналитикой: CAC, LTV, payback, ARPU, retention, churn, ROI/ROMI.\n\nЧто ждём от кандидата:\n- От 7 лет опыта в маркетинге, из них от 3 лет на позиции Head of Marketing, Marketing Director, Growth Lead, CMO или аналогичной.\n- Опыт в B2C digital-продуктах с подписочной моделью.\n- Подтверждённый опыт масштабирования mobile-продуктов.\n- Сильная экспертиза в performance-маркетинге, mobile marketing и продуктовой аналитике.\n- Опыт работы с полной воронкой: от привлечения до удержания и повторной оплаты.\n- Опыт построения маркетинговой стратегии и команды с нуля или на ранней стадии роста.\n- Свободный английский для работы с международными рынками.\n\nБудет плюсом:\nПонимание принципов evidence-based communication, опыт в HealthTech / wellness / preventive health, работы с e-commerce или marketplace, вывода B2C-продуктов на рынки Азии, а также опыт с referral/community-механиками, инфлюенсерами и premium-подписками.\n\nЧто предлагаем:\n- Ключевую роль с прямым подчинением фаундерам.\n- Возможность построить маркетинговую функцию с нуля.\n- Работу на пересечении AI, HealthTech и mobile subscription.\n- Удалённый формат работы.",
+    "datePosted": "2026-10-02",
+    "validThrough": "2026-11-02T17:55:18+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "BricsProf",
+      "sameAs": "https://rabota.kz/company/6abfee6da42abf005df2dd6b"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

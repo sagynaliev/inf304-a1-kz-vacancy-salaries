@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20%D0%B2%20%D1%86%D0%B5%D1%85%20%D0%BF%D0%BE%20%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E/6a211825a93f8a00d55a7700",
+  "fetched_at": "2026-11-21T11:57:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMjExODI1YTkzZjhhMDBkNTVhNzcwMA==",
+    "cabinetId": "69a80d8afe43cb001157cd96",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-11T07:18:12.897Z",
+    "position": "Помощник в цех по брендированию",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a8125bb78b8800110dfa05",
+      "displayedName": "Рекламика",
+      "name": "«Almaty merch»",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-03-04T12:41:35.208Z",
+      "cabinetId": "69a80d8afe43cb001157cd96",
+      "id": "Q29tcGFueTo2OWE4MTI1YmI3OGI4ODAwMTEwZGZhMDU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Внимательность к деталям, Пунктуальность, ",
+      "Аккуратность в выполнении задач",
+      "Ответственность за результат"
+    ],
+    "_id": "6a211825a93f8a00d55a7700",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8e3fq\",\"text\":\" РПК «Рекламика» - компания полного цикла (пошив одежды, брендирование, полиграфия, сувениры). В связи с расширением мы в поисках помощников в цех.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f8p5h\",\"text\":\"Что предстоит делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6re2\",\"text\":\"Помогать с нанесением логотипов, наклеек и брендированием\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41f9l\",\"text\":\"Упаковывать и сортировать продукцию\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7m1vq\",\"text\":\"Наклеивать стикеры, бирки, этикетки и т. п\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cstc\",\"text\":\"Контролировать качество готовых изделий\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"brts9\",\"text\":\"Поддерживать порядок на рабочем месте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"i9fg\",\"text\":\"Кого ищем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4na71\",\"text\":\"Без опыта — всему научим!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4eqdi\",\"text\":\"Внимательного, аккуратного и ответственного\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2e5b1\",\"text\":\"Готового работать и учиться новому\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5c3e\",\"text\":\"Выносливого и трудолюбивого человека.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9oo40\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"664au\",\"text\":\"График: 5/2, 9:00 - 18:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"90fml\",\"text\":\"Зарплата: от 150000 тг (в 1 месяц) + возможность роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"apghi\",\"text\":\"Тёплый цех, дружная команда, обучение\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ut9u\",\"text\":\"Официальное трудоустройство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9epj0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1b7n4\",\"text\":\"Хочешь работать в крутой команде и создавать крутые вещи? Присоединяйся к «Рекламике» - твой старт в мире производства!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":57,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8va7o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"feh61\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cpr9\",\"text\":\"Контакты: Звоните или пишите в WhatsApp +7 777 423 7234 (Светлана)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9oahl\",\"text\":\"Мы ждем ответственных и мотивированных специалистов!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjExODI1YTkzZjhhMDBkNTVhNzcwMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a211825a93f8a00d55a7700",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a211825a93f8a00d55a7700",
+          "position": "Помощник в цех по брендированию",
+          "id": "Sm9iOjZhMjExODI1YTkzZjhhMDBkNTVhNzcwMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a8125bb78b8800110dfa05",
+    "description": " РПК «Рекламика» - компания полного цикла (пошив одежды, брендирование, полиграфия, сувениры). В связи с расширением мы в поисках помощников в цех.\nЧто предстоит делать:\nПомогать с нанесением логотипов, наклеек и брендированием\nУпаковывать и сортировать продукцию\nНаклеивать стикеры, бирки, этикетки и т. п\nКонтролировать качество готовых изделий\nПоддерживать порядок на рабочем месте\nКого ищем:\nБез опыта — всему научим!\nВнимательного, аккуратного и ответственного\nГотового работать и учиться новому\nВыносливого и трудолюбивого человека.\nУсловия:\nГрафик: 5/2, 9:00 - 18:00\nЗарплата: от 150000 тг (в 1 месяц) + возможность роста\nТёплый цех, дружная команда, обучение\nОфициальное трудоустройство\n\nХочешь работать в крутой команде и создавать крутые вещи? Присоединяйся к «Рекламике» - твой старт в мире производства!\n\n \nКонтакты: Звоните или пишите в WhatsApp +7 777 423 7234 (Светлана)\nМы ждем ответственных и мотивированных специалистов!",
+    "createdAt": "2026-06-04T06:16:05.785Z",
+    "stats": {
+      "views": 136,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник в цех по брендированию",
+    "description": " РПК «Рекламика» - компания полного цикла (пошив одежды, брендирование, полиграфия, сувениры). В связи с расширением мы в поисках помощников в цех.\nЧто предстоит делать:\nПомогать с нанесением логотипов, наклеек и брендированием\nУпаковывать и сортировать продукцию\nНаклеивать стикеры, бирки, этикетки и т. п\nКонтролировать качество готовых изделий\nПоддерживать порядок на рабочем месте\nКого ищем:\nБез опыта — всему научим!\nВнимательного, аккуратного и ответственного\nГотового работать и учиться новому\nВыносливого и трудолюбивого человека.\nУсловия:\nГрафик: 5/2, 9:00 - 18:00\nЗарплата: от 150000 тг (в 1 месяц) + возможность роста\nТёплый цех, дружная команда, обучение\nОфициальное трудоустройство\n\nХочешь работать в крутой команде и создавать крутые вещи? Присоединяйся к «Рекламике» - твой старт в мире производства!\n\n \nКонтакты: Звоните или пишите в WhatsApp +7 777 423 7234 (Светлана)\nМы ждем ответственных и мотивированных специалистов!",
+    "datePosted": "2026-06-04",
+    "validThrough": "2026-07-04T06:16:05+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Рекламика",
+      "sameAs": "https://rabota.kz/company/69a8125bb78b8800110dfa05"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

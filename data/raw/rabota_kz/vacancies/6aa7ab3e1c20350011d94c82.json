@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6aa7ab3e1c20350011d94c82",
+  "fetched_at": "2026-11-21T11:46:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYTdhYjNlMWMyMDM1MDAxMWQ5NGM4Mg==",
+    "cabinetId": "6202bd3da87c9a000fb2072c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-14T08:07:26.483Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6202be13fe796d000fc0e7d5",
+      "displayedName": "ИП \"Есенбеков М.М.\"",
+      "name": "Есенбеков М.М.",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-09-14T11:16:15.938Z",
+      "cabinetId": "6202bd3da87c9a000fb2072c",
+      "id": "Q29tcGFueTo2MjAyYmUxM2ZlNzk2ZDAwMGZjMGU3ZDU=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Выполнение и переполнение плана продаж",
+      "Воронка продаж",
+      "Телефонные продажи"
+    ],
+    "_id": "6aa7ab3e1c20350011d94c82",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"egpq4\",\"text\":\"🔥 МЕНЕДЖЕР ПО ПРОДАЖАМ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2i781\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6efem\",\"text\":\"Ищем в команду активного и амбициозного менеджера по продажам, который хочет развиваться и хорошо зарабатывать!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ncul\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"br627\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hdgs\",\"text\":\"• Консультировать клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akngu\",\"text\":\"• Презентовать продукт\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frs8k\",\"text\":\"• Работать с возражениями\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sl2\",\"text\":\"• Закрывать сделки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8j31v\",\"text\":\"• Выполнять план продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p4ll\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ebsq7\",\"text\":\"Мы ожидаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gvsk\",\"text\":\"• Грамотную и уверенную речь\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuus2\",\"text\":\"• Коммуникабельность и активность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15l2m\",\"text\":\"• Желание зарабатывать и расти\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1g\",\"text\":\"• Опыт в продажах будет преимуществом, но не обязателен\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e40jo\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbeau\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bca7c\",\"text\":\"💰 Стабильную зарплату + % + бонусы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jsf5\",\"text\":\"📈 Карьерный рост\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6m8po\",\"text\":\"🎓 Обучение с нуля\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cro7d\",\"text\":\"🤝 Сильную команду\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7b0hu\",\"text\":\"🔥 Возможность влиять на свой доход\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e97ri\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3jpp6\",\"text\":\"Если ты умеешь общаться с людьми и хочешь не просто работать, а реально зарабатывать — ждем тебя в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTdhYjNlMWMyMDM1MDAxMWQ5NGM4Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa7ab3e1c20350011d94c82",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa7ab3e1c20350011d94c82",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhYTdhYjNlMWMyMDM1MDAxMWQ5NGM4Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6202be13fe796d000fc0e7d5",
+    "description": "🔥 МЕНЕДЖЕР ПО ПРОДАЖАМ\n\nИщем в команду активного и амбициозного менеджера по продажам, который хочет развиваться и хорошо зарабатывать!\n\nЧто нужно делать:\n• Консультировать клиентов\n• Презентовать продукт\n• Работать с возражениями\n• Закрывать сделки\n• Выполнять план продаж\n\nМы ожидаем:\n• Грамотную и уверенную речь\n• Коммуникабельность и активность\n• Желание зарабатывать и расти\n• Опыт в продажах будет преимуществом, но не обязателен\n\nМы предлагаем:\n💰 Стабильную зарплату + % + бонусы\n📈 Карьерный рост\n🎓 Обучение с нуля\n🤝 Сильную команду\n🔥 Возможность влиять на свой доход\n\nЕсли ты умеешь общаться с людьми и хочешь не просто работать, а реально зарабатывать — ждем тебя в нашей команде!",
+    "createdAt": "2026-09-14T08:07:26.477Z",
+    "stats": {
+      "views": 107,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "🔥 МЕНЕДЖЕР ПО ПРОДАЖАМ\n\nИщем в команду активного и амбициозного менеджера по продажам, который хочет развиваться и хорошо зарабатывать!\n\nЧто нужно делать:\n• Консультировать клиентов\n• Презентовать продукт\n• Работать с возражениями\n• Закрывать сделки\n• Выполнять план продаж\n\nМы ожидаем:\n• Грамотную и уверенную речь\n• Коммуникабельность и активность\n• Желание зарабатывать и расти\n• Опыт в продажах будет преимуществом, но не обязателен\n\nМы предлагаем:\n💰 Стабильную зарплату + % + бонусы\n📈 Карьерный рост\n🎓 Обучение с нуля\n🤝 Сильную команду\n🔥 Возможность влиять на свой доход\n\nЕсли ты умеешь общаться с людьми и хочешь не просто работать, а реально зарабатывать — ждем тебя в нашей команде!",
+    "datePosted": "2026-09-14",
+    "validThrough": "2026-10-14T08:07:26+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП \"Есенбеков М.М.\"",
+      "sameAs": "https://rabota.kz/company/6202be13fe796d000fc0e7d5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

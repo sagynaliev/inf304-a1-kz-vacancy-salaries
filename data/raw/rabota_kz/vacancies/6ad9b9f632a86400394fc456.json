@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80/6ad9b9f632a86400394fc456",
+  "fetched_at": "2026-11-21T11:41:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZDliOWY2MzJhODY0MDAzOTRmYzQ1Ng==",
+    "cabinetId": "6ad9b654633ae80201b09318",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-22T07:23:34.099Z",
+    "position": "Инженер",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ad9b7e9577fbc00112eada1",
+      "displayedName": "ТОО \"FIRE PROTECTION\"",
+      "name": "FIRE PROTECTION",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-22T09:24:31.933Z",
+      "cabinetId": "6ad9b654633ae80201b09318",
+      "id": "Q29tcGFueTo2YWQ5YjdlOTU3N2ZiYzAwMTEyZWFkYTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание слаботочных сетей",
+      "Техническая грамотность",
+      "Ответственность и исполнительность"
+    ],
+    "_id": "6ad9b9f632a86400394fc456",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3jo71\",\"text\":\"Требуется инженер по обслуживанию автоматических систем пожаротушения.\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDliOWY2MzJhODY0MDAzOTRmYzQ1Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad9b9f632a86400394fc456",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad9b9f632a86400394fc456",
+          "position": "Инженер",
+          "id": "Sm9iOjZhZDliOWY2MzJhODY0MDAzOTRmYzQ1Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ad9b7e9577fbc00112eada1",
+    "description": "Требуется инженер по обслуживанию автоматических систем пожаротушения.",
+    "createdAt": "2026-10-22T07:23:34.098Z",
+    "stats": {
+      "views": 54,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер",
+    "description": "Требуется инженер по обслуживанию автоматических систем пожаротушения.",
+    "datePosted": "2026-10-22",
+    "validThrough": "2026-11-22T07:23:34+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"FIRE PROTECTION\"",
+      "sameAs": "https://rabota.kz/company/6ad9b7e9577fbc00112eada1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

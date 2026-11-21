@@ -1,0 +1,114 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6aa4efc062b47a0171b11ccf",
+  "fetched_at": "2026-11-21T11:46:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhYTRlZmMwNjJiNDdhMDE3MWIxMWNjZg==",
+    "cabinetId": "6aa4eb65fe37e7005dbba6b7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-12T06:23:33.588Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 390000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa4ed4354728d0248ea5122",
+      "displayedName": "Кирпичный завод",
+      "name": "Kost.СтройИндустрия",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-14T09:06:18.747Z",
+      "cabinetId": "6aa4eb65fe37e7005dbba6b7",
+      "id": "Q29tcGFueTo2YWE0ZWQ0MzU0NzI4ZDAyNDhlYTUxMjI=",
+      "location": {
+        "name": "Костанай"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch",
+      "piecework",
+      "intern"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [
+      "Физическая выносливость и сила",
+      "Навыки укладки и сортировки",
+      "Соблюдение правил ТБ при работе"
+    ],
+    "_id": "6aa4efc062b47a0171b11ccf",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"140ei\",\"text\":\"На кирпичный завод г. Костанай требуются разнорабочие. Позиции разнорабочего: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2m9s5\",\"text\":\"- рабочие глинозапаски, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqcfm\",\"text\":\"- оператор нарезки, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"69mpe\",\"text\":\"- оператор разгрузки, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dp9c4\",\"text\":\"- рабочие садки,\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33npp\",\"text\":\"- рабочие укладки,\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fg4t\",\"text\":\"- толкачи.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10c58\",\"text\":\"График 6/1. Дневная, суточная работа. Зарплата сдельная.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6i6gq\",\"text\":\"Стажировка, обучение предусмотрено.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41igp\",\"text\":\"Проживание, питание предоставляется за счет компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTRlZmMwNjJiNDdhMDE3MWIxMWNjZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa4efc062b47a0171b11ccf",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa4efc062b47a0171b11ccf",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhYTRlZmMwNjJiNDdhMDE3MWIxMWNjZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa4ed4354728d0248ea5122",
+    "description": "На кирпичный завод г. Костанай требуются разнорабочие. Позиции разнорабочего: \n- рабочие глинозапаски, \n- оператор нарезки, \n- оператор разгрузки, \n- рабочие садки,\n- рабочие укладки,\n- толкачи.\nГрафик 6/1. Дневная, суточная работа. Зарплата сдельная.\nСтажировка, обучение предусмотрено.\nПроживание, питание предоставляется за счет компании.",
+    "createdAt": "2026-09-12T06:22:56.939Z",
+    "stats": {
+      "views": 249,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "На кирпичный завод г. Костанай требуются разнорабочие. Позиции разнорабочего: \n- рабочие глинозапаски, \n- оператор нарезки, \n- оператор разгрузки, \n- рабочие садки,\n- рабочие укладки,\n- толкачи.\nГрафик 6/1. Дневная, суточная работа. Зарплата сдельная.\nСтажировка, обучение предусмотрено.\nПроживание, питание предоставляется за счет компании.",
+    "datePosted": "2026-09-12",
+    "validThrough": "2026-10-12T06:22:56+00:00",
+    "employmentType": [
+      "full",
+      "watch",
+      "piecework",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Кирпичный завод",
+      "sameAs": "https://rabota.kz/company/6aa4ed4354728d0248ea5122"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

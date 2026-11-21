@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Golang%20Developer/6a0adc42a34f300011968a05",
+  "fetched_at": "2026-11-21T12:00:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMGFkYzQyYTM0ZjMwMDAxMTk2OGEwNQ==",
+    "cabinetId": "6a0ad9ec1751300021375855",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-18T09:31:03.752Z",
+    "position": "Golang Developer",
+    "status": "approved",
+    "salary": {
+      "from": 1500,
+      "to": 6000,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0ada6b10c9650021018891",
+      "displayedName": "Interexy",
+      "name": "L20000222163",
+      "orgType": 6,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0ad9ec1751300021375855",
+      "id": "Q29tcGFueTo2YTBhZGE2YjEwYzk2NTAwMjEwMTg4OTE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "MySQL",
+      "PostgreSQL",
+      " CI/CD pipelines"
+    ],
+    "_id": "6a0adc42a34f300011968a05",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dg81f\",\"text\":\"Эта роль сосредоточена на проектировании, создании и поддержке надежных финансовых платформ, особенно в области платежных систем и архитектур бухгалтерских книг (ledger), с обеспечением целостности, масштабируемости и безопасности транзакций.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":242,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6947j\",\"text\":\"Основные обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ad61\",\"text\":\"Проектировать, разрабатывать и поддерживать бэкенд-сервисы на Golang\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"da91o\",\"text\":\"Создавать и управлять платежными процессами (кошельки, переводы, расчеты, сверка)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fuc4\",\"text\":\"Проектировать и поддерживать системы бухгалтерских книг (ledger), обеспечивая точность, идемпотентность и аудитируемость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ce98\",\"text\":\"Обеспечивать согласованность и целостность данных в высоконагруженных транзакционных системах\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3s7rb\",\"text\":\"Интегрироваться с внешними платежными провайдерами, банками и сторонними API\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bf180\",\"text\":\"Оптимизировать производительность, масштабируемость и надежность системы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bonro\",\"text\":\"Внедрять лучшие практики безопасности (шифрование, контроль доступа, предотвращение мошенничества)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvbab\",\"text\":\"Писать чистый, документированный и тестируемый код\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ok18\",\"text\":\"Участвовать в архитектурных решениях и технических ревью\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7pdbm\",\"text\":\"Тесно сотрудничать с командами продукта, фронтенда и DevOps\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r1ud\",\"text\":\"Ключевые требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1lk3\",\"text\":\"Опыт работы бэкенд-инженером от 2 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"13is\",\"text\":\"Сильное владение Golang\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsqvs\",\"text\":\"Подтвержденный опыт работы с платежными платформами, финтех-системами или цифровыми кошельками\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"boutf\",\"text\":\"Хорошее понимание систем двойной записи (double-entry ledger)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2amkg\",\"text\":\"Опыт работы с реляционными базами данных (MySQL, PostgreSQL)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"esthj\",\"text\":\"Знание RESTful API и микросервисной архитектуры\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"17oa1\",\"text\":\"Опыт работы с высоконагруженными системами с низкой задержкой\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"et68h\",\"text\":\"Глубокое понимание транзакционных систем, согласованности и конкурентности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bf4\",\"text\":\"Знакомство с Git, CI/CD пайплайнами и гибкой методологией разработки (Agile)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7g0q\",\"text\":\"Будет плюсом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"40im\",\"text\":\"Опыт работы с облачными сервисами (AWS, Azure)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eb26o\",\"text\":\"Знание дополнительных языков программирования (например, PHP, Python, Java)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvjdi\",\"text\":\"Опыт работы с контейнеризацией (Docker, Kubernetes)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGFkYzQyYTM0ZjMwMDAxMTk2OGEwNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0adc42a34f300011968a05",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0adc42a34f300011968a05",
+          "position": "Golang Developer",
+          "id": "Sm9iOjZhMGFkYzQyYTM0ZjMwMDAxMTk2OGEwNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0ada6b10c9650021018891",
+    "description": "Эта роль сосредоточена на проектировании, создании и поддержке надежных финансовых платформ, особенно в области платежных систем и архитектур бухгалтерских книг (ledger), с обеспечением целостности, масштабируемости и безопасности транзакций.\nОсновные обязанности\nПроектировать, разрабатывать и поддерживать бэкенд-сервисы на Golang\nСоздавать и управлять платежными процессами (кошельки, переводы, расчеты, сверка)\nПроектировать и поддерживать системы бухгалтерских книг (ledger), обеспечивая точность, идемпотентность и аудитируемость\nОбеспечивать согласованность и целостность данных в высоконагруженных транзакционных системах\nИнтегрироваться с внешними платежными провайдерами, банками и сторонними API\nОптимизировать производительность, масштабируемость и надежность системы\nВнедрять лучшие практики безопасности (шифрование, контроль доступа, предотвращение мошенничества)\nПисать чистый, документированный и тестируемый код\nУчаствовать в архитектурных решениях и технических ревью\nТесно сотрудничать с командами продукта, фронтенда и DevOps\nКлючевые требования\nОпыт работы бэкенд-инженером от 2 лет\nСильное владение Golang\nПодтвержденный опыт работы с платежными платформами, финтех-системами или цифровыми кошельками\nХорошее понимание систем двойной записи (double-entry ledger)\nОпыт работы с реляционными базами данных (MySQL, PostgreSQL)\nЗнание RESTful API и микросервисной архитектуры\nОпыт работы с высоконагруженными системами с низкой задержкой\nГлубокое понимание транзакционных систем, согласованности и конкурентности\nЗнакомство с Git, CI/CD пайплайнами и гибкой методологией разработки (Agile)\nБудет плюсом\nОпыт работы с облачными сервисами (AWS, Azure)\nЗнание дополнительных языков программирования (например, PHP, Python, Java)\nОпыт работы с контейнеризацией (Docker, Kubernetes)",
+    "createdAt": "2026-05-18T09:30:42.554Z",
+    "stats": {
+      "views": 179,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Golang Developer",
+    "description": "Эта роль сосредоточена на проектировании, создании и поддержке надежных финансовых платформ, особенно в области платежных систем и архитектур бухгалтерских книг (ledger), с обеспечением целостности, масштабируемости и безопасности транзакций.\nОсновные обязанности\nПроектировать, разрабатывать и поддерживать бэкенд-сервисы на Golang\nСоздавать и управлять платежными процессами (кошельки, переводы, расчеты, сверка)\nПроектировать и поддерживать системы бухгалтерских книг (ledger), обеспечивая точность, идемпотентность и аудитируемость\nОбеспечивать согласованность и целостность данных в высоконагруженных транзакционных системах\nИнтегрироваться с внешними платежными провайдерами, банками и сторонними API\nОптимизировать производительность, масштабируемость и надежность системы\nВнедрять лучшие практики безопасности (шифрование, контроль доступа, предотвращение мошенничества)\nПисать чистый, документированный и тестируемый код\nУчаствовать в архитектурных решениях и технических ревью\nТесно сотрудничать с командами продукта, фронтенда и DevOps\nКлючевые требования\nОпыт работы бэкенд-инженером от 2 лет\nСильное владение Golang\nПодтвержденный опыт работы с платежными платформами, финтех-системами или цифровыми кошельками\nХорошее понимание систем двойной записи (double-entry ledger)\nОпыт работы с реляционными базами данных (MySQL, PostgreSQL)\nЗнание RESTful API и микросервисной архитектуры\nОпыт работы с высоконагруженными системами с низкой задержкой\nГлубокое понимание транзакционных систем, согласованности и конкурентности\nЗнакомство с Git, CI/CD пайплайнами и гибкой методологией разработки (Agile)\nБудет плюсом\nОпыт работы с облачными сервисами (AWS, Azure)\nЗнание дополнительных языков программирования (например, PHP, Python, Java)\nОпыт работы с контейнеризацией (Docker, Kubernetes)",
+    "datePosted": "2026-05-18",
+    "validThrough": "2026-06-18T09:30:42+00:00",
+    "employmentType": [
+      "partial",
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Interexy",
+      "sameAs": "https://rabota.kz/company/6a0ada6b10c9650021018891"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 6000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

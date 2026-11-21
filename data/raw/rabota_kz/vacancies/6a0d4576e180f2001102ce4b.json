@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/6a0d4576e180f2001102ce4b",
+  "fetched_at": "2026-11-21T12:00:06+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMGQ0NTc2ZTE4MGYyMDAxMTAyY2U0Yg==",
+    "cabinetId": "5c7796bccfd0b9000f5d802c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-20T05:24:06.525Z",
+    "position": "Грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5c779f3a784270000f28cf4d",
+      "displayedName": "",
+      "name": "Промкомплект-тупик №159",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2019-02-28T09:35:57.258Z",
+      "cabinetId": "5c7796bccfd0b9000f5d802c",
+      "id": "Q29tcGFueTo1Yzc3OWYzYTc4NDI3MDAwMGYyOGNmNGQ=",
+      "location": null
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Соблюдение техники безопасности",
+      "Физическая выносливость",
+      "Ответственность"
+    ],
+    "_id": "6a0d4576e180f2001102ce4b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5h8mg\",\"text\":\"Требуется грузчик на участок выгрузки цемента\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e7mcs\",\"text\":\"Выгрузка вагонов с цементом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24fou\",\"text\":\"Погрузка цемента из силосов в авто клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fk14k\",\"text\":\"Тарировка цемента в авто клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fkbp\",\"text\":\"Полный соц. пакет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"22vu2\",\"text\":\"Премии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bm0d2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGQ0NTc2ZTE4MGYyMDAxMTAyY2U0Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0d4576e180f2001102ce4b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0d4576e180f2001102ce4b",
+          "position": "Грузчик",
+          "id": "Sm9iOjZhMGQ0NTc2ZTE4MGYyMDAxMTAyY2U0Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5c779f3a784270000f28cf4d",
+    "description": "Требуется грузчик на участок выгрузки цемента\nВыгрузка вагонов с цементом\nПогрузка цемента из силосов в авто клиентов\nТарировка цемента в авто клиентов\nПолный соц. пакет\nПремии\n",
+    "createdAt": "2026-05-20T05:24:06.523Z",
+    "stats": {
+      "views": 234,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчик",
+    "description": "Требуется грузчик на участок выгрузки цемента\nВыгрузка вагонов с цементом\nПогрузка цемента из силосов в авто клиентов\nТарировка цемента в авто клиентов\nПолный соц. пакет\nПремии\n",
+    "datePosted": "2026-05-20",
+    "validThrough": "2026-06-20T05:24:06+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Промкомплект-тупик №159",
+      "sameAs": "https://rabota.kz/company/5c779f3a784270000f28cf4d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

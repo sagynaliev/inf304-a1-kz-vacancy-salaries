@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6ab7a8a189141800759bd3e2",
+  "fetched_at": "2026-11-21T11:44:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYjdhOGExODkxNDE4MDA3NTliZDNlMg==",
+    "cabinetId": "6ab789efb331220011a60a53",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-26T11:12:33.924Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab78af9e75977003912aeef",
+      "displayedName": "Almaty TK Entertaiment Media LLP",
+      "name": "Almaty TK Entertaiment Media LLP",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ab789efb331220011a60a53",
+      "id": "Q29tcGFueTo2YWI3OGFmOWU3NTk3NzAwMzkxMmFlZWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работа с TikTok",
+      " Работа с блогерами",
+      " Коммуникабельность"
+    ],
+    "_id": "6ab7a8a189141800759bd3e2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7a1mg\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"54n7f\",\"text\":\"* Работа с TikTok-креаторами и блогерами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ao7v6\",\"text\":\"* Общение и сопровождение креаторов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f3ja6\",\"text\":\"* Помощь в развитии и продвижении аккаунтов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"g56k\",\"text\":\"* Поддержание связи с креаторами и решение рабочих вопросов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3mpg\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgt75\",\"text\":\"* График: с 12:00 до 21:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhqii\",\"text\":\"* Воскресенье — выходной.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1235m\",\"text\":\"* Полная занятость.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a3jvo\",\"text\":\"* Оклад: 300 000 ₸ в месяц + процент.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41t6d\",\"text\":\"* Работа в Алматы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2d4t\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"27dju\",\"text\":\"* Ответственность и коммуникабельность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b38hf\",\"text\":\"* Желание работать и развиваться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jqdq\",\"text\":\"* Опыт работы не обязателен — всему необходимому обучим.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8nhv7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjdhOGExODkxNDE4MDA3NTliZDNlMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab7a8a189141800759bd3e2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab7a8a189141800759bd3e2",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYjdhOGExODkxNDE4MDA3NTliZDNlMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab78af9e75977003912aeef",
+    "description": "Обязанности:\n* Работа с TikTok-креаторами и блогерами.\n* Общение и сопровождение креаторов.\n* Помощь в развитии и продвижении аккаунтов.\n* Поддержание связи с креаторами и решение рабочих вопросов.\nУсловия работы:\n* График: с 12:00 до 21:00.\n* Воскресенье — выходной.\n* Полная занятость.\n* Оклад: 300 000 ₸ в месяц + процент.\n* Работа в Алматы.\nТребования:\n* Ответственность и коммуникабельность.\n* Желание работать и развиваться.\n* Опыт работы не обязателен — всему необходимому обучим.\n",
+    "createdAt": "2026-09-26T11:12:33.907Z",
+    "stats": {
+      "views": 147,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Обязанности:\n* Работа с TikTok-креаторами и блогерами.\n* Общение и сопровождение креаторов.\n* Помощь в развитии и продвижении аккаунтов.\n* Поддержание связи с креаторами и решение рабочих вопросов.\nУсловия работы:\n* График: с 12:00 до 21:00.\n* Воскресенье — выходной.\n* Полная занятость.\n* Оклад: 300 000 ₸ в месяц + процент.\n* Работа в Алматы.\nТребования:\n* Ответственность и коммуникабельность.\n* Желание работать и развиваться.\n* Опыт работы не обязателен — всему необходимому обучим.\n",
+    "datePosted": "2026-09-26",
+    "validThrough": "2026-10-26T11:12:33+00:00",
+    "employmentType": [],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Almaty TK Entertaiment Media LLP",
+      "sameAs": "https://rabota.kz/company/6ab78af9e75977003912aeef"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

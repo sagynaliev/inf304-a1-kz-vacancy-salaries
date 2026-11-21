@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6965edb09a208900812023f4",
+  "fetched_at": "2026-11-21T12:12:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NjVlZGIwOWEyMDg5MDA4MTIwMjNmNA==",
+    "cabinetId": "6965ec96de4cad0201f24564",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-13T07:01:04.055Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6965ed16d08f8c0021cbd68f",
+      "displayedName": "TOO JARYQLED",
+      "name": "JARYQLED",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-13T12:31:24.258Z",
+      "cabinetId": "6965ec96de4cad0201f24564",
+      "id": "Q29tcGFueTo2OTY1ZWQxNmQwOGY4YzAwMjFjYmQ2OGY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ведение переговоров и знание продаж",
+      "Выявление потребности и умение вести ",
+      "Дожим"
+    ],
+    "_id": "6965edb09a208900812023f4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eu00v\",\"text\":\"JARYQLED — это динамично развивающаяся компания по продаже LED-освещения.\\nМы успешно работаем по всему Казахстану и СНГ.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2m7qc\",\"text\":\"В нашу команду требуются энергичные менеджеры по продажам, готовые расти вместе с нами и достигать амбициозных целей!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6ef\",\"text\":\"ЗНАНИЕ КАЗАХСКОГО ЯЗЫКА ОБЯЗАТЕЛЬНО!!!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a15kd\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cl50e\",\"text\":\"Ведение клиентов от первого запроса до закрытия сделки;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71f8c\",\"text\":\"Подготовка коммерческих предложений, расчет стоимости и оформление заказов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8thp2\",\"text\":\"Продажа LED-освещения;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kpp2\",\"text\":\"Работа с заявками в AMO CRM.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvgsl\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aui33\",\"text\":\"Опыт в продажах B2B или B2C от 1 года (желательно в сфере электрооборудования, освещения, строительных материалов или дизайна);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6l9f0\",\"text\":\"Грамотная устная и письменная речь, умение презентовать и аргументировать преимущества продукта;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0eo6\",\"text\":\"Базовое понимание технических характеристик электроустановочных изделий и осветительной продукции (обучение предоставляется).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"949uc\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"42aum\",\"text\":\"Официальное трудоустройство по законодательству РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vovj\",\"text\":\"Фиксированный оклад — 150 000 тенге (на руки) + 5% от личных продаж (без ограничений по сумме);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":95,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5b7bi\",\"text\":\"Возможности для карьерного и профессионального роста;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bl26r\",\"text\":\"Гибкий график: 5/2 (плавающий);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fticm\",\"text\":\"Рабочее время: с 10:00 до 19:00.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhqat\",\"text\":\"Мы не занимаемся холодными продажами и не ищем клиентов самостоятельно — вы будете работать только с \\\"тёплыми\\\" лидами, которые уже проявили интерес к нашей продукции.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":166,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ep44\",\"text\":\"Ваша задача — качественно проконсультировать и совершить продажу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":65,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjVlZGIwOWEyMDg5MDA4MTIwMjNmNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6965edb09a208900812023f4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6965edb09a208900812023f4",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5NjVlZGIwOWEyMDg5MDA4MTIwMjNmNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6965ed16d08f8c0021cbd68f",
+    "description": "JARYQLED — это динамично развивающаяся компания по продаже LED-освещения.\nМы успешно работаем по всему Казахстану и СНГ.\nВ нашу команду требуются энергичные менеджеры по продажам, готовые расти вместе с нами и достигать амбициозных целей!\nЗНАНИЕ КАЗАХСКОГО ЯЗЫКА ОБЯЗАТЕЛЬНО!!!\nОбязанности:\nВедение клиентов от первого запроса до закрытия сделки;\nПодготовка коммерческих предложений, расчет стоимости и оформление заказов;\nПродажа LED-освещения;\nРабота с заявками в AMO CRM.\nТребования:\nОпыт в продажах B2B или B2C от 1 года (желательно в сфере электрооборудования, освещения, строительных материалов или дизайна);\nГрамотная устная и письменная речь, умение презентовать и аргументировать преимущества продукта;\nБазовое понимание технических характеристик электроустановочных изделий и осветительной продукции (обучение предоставляется).\nУсловия:\nОфициальное трудоустройство по законодательству РК;\nФиксированный оклад — 150 000 тенге (на руки) + 5% от личных продаж (без ограничений по сумме);\nВозможности для карьерного и профессионального роста;\nГибкий график: 5/2 (плавающий);\nРабочее время: с 10:00 до 19:00.\nМы не занимаемся холодными продажами и не ищем клиентов самостоятельно — вы будете работать только с \"тёплыми\" лидами, которые уже проявили интерес к нашей продукции.\nВаша задача — качественно проконсультировать и совершить продажу.",
+    "createdAt": "2026-01-13T07:01:04.036Z",
+    "stats": {
+      "views": 81,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "JARYQLED — это динамично развивающаяся компания по продаже LED-освещения.\nМы успешно работаем по всему Казахстану и СНГ.\nВ нашу команду требуются энергичные менеджеры по продажам, готовые расти вместе с нами и достигать амбициозных целей!\nЗНАНИЕ КАЗАХСКОГО ЯЗЫКА ОБЯЗАТЕЛЬНО!!!\nОбязанности:\nВедение клиентов от первого запроса до закрытия сделки;\nПодготовка коммерческих предложений, расчет стоимости и оформление заказов;\nПродажа LED-освещения;\nРабота с заявками в AMO CRM.\nТребования:\nОпыт в продажах B2B или B2C от 1 года (желательно в сфере электрооборудования, освещения, строительных материалов или дизайна);\nГрамотная устная и письменная речь, умение презентовать и аргументировать преимущества продукта;\nБазовое понимание технических характеристик электроустановочных изделий и осветительной продукции (обучение предоставляется).\nУсловия:\nОфициальное трудоустройство по законодательству РК;\nФиксированный оклад — 150 000 тенге (на руки) + 5% от личных продаж (без ограничений по сумме);\nВозможности для карьерного и профессионального роста;\nГибкий график: 5/2 (плавающий);\nРабочее время: с 10:00 до 19:00.\nМы не занимаемся холодными продажами и не ищем клиентов самостоятельно — вы будете работать только с \"тёплыми\" лидами, которые уже проявили интерес к нашей продукции.\nВаша задача — качественно проконсультировать и совершить продажу.",
+    "datePosted": "2026-01-13",
+    "validThrough": "2026-02-13T07:01:04+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO JARYQLED",
+      "sameAs": "https://rabota.kz/company/6965ed16d08f8c0021cbd68f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

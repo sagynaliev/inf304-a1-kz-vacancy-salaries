@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a3e6ebc296ab401654169d9",
+  "fetched_at": "2026-11-21T11:55:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhM2U2ZWJjMjk2YWI0MDE2NTQxNjlkOQ==",
+    "cabinetId": "6a3e6a77f914cb00819eeba1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-26T12:24:57.187Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3e6e22f914cb00819eee06",
+      "displayedName": " \"Smart Legal Group\"",
+      "name": "\"Smart Legal Group\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a3e6a77f914cb00819eeba1",
+      "id": "Q29tcGFueTo2YTNlNmUyMmY5MTRjYjAwODE5ZWVlMDY=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      " Уже продавал (услуги, банки, B2B — отлично)",
+      "Умеешь говорить, убеждать и «дожимать»",
+      "Ответственный, энергичный, амбициозный"
+    ],
+    "_id": "6a3e6ebc296ab401654169d9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"assj7\",\"text\":\"Работа с теплыми и холодными заявками (база предоставляется компанией)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"espn9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qdhv\",\"text\":\"Выявление потребностей клиента и продажа консалтинговых услуг\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8d4jo\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5b0uh\",\"text\":\"Коммуникация по телефону, WhatsApp и лично\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qu52\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sbps\",\"text\":\"Ведение клиентов в CRM (AmoCRM)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bv2ij\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8u2v\",\"text\":\"Закрытие сделок и сопровождение клиентов совместно с экспертами компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2U2ZWJjMjk2YWI0MDE2NTQxNjlkOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3e6ebc296ab401654169d9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3e6ebc296ab401654169d9",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhM2U2ZWJjMjk2YWI0MDE2NTQxNjlkOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3e6e22f914cb00819eee06",
+    "description": "Работа с теплыми и холодными заявками (база предоставляется компанией)\n\nВыявление потребностей клиента и продажа консалтинговых услуг\n\nКоммуникация по телефону, WhatsApp и лично\n\nВедение клиентов в CRM (AmoCRM)\n\nЗакрытие сделок и сопровождение клиентов совместно с экспертами компании",
+    "createdAt": "2026-06-26T12:21:16.526Z",
+    "stats": {
+      "views": 124,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Работа с теплыми и холодными заявками (база предоставляется компанией)\n\nВыявление потребностей клиента и продажа консалтинговых услуг\n\nКоммуникация по телефону, WhatsApp и лично\n\nВедение клиентов в CRM (AmoCRM)\n\nЗакрытие сделок и сопровождение клиентов совместно с экспертами компании",
+    "datePosted": "2026-06-26",
+    "validThrough": "2026-07-26T12:21:16+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": " \"Smart Legal Group\"",
+      "sameAs": "https://rabota.kz/company/6a3e6e22f914cb00819eee06"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

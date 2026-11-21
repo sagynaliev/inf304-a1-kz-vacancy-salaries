@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B4%D0%BB%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%20%D0%9B%D0%9E%D0%A0%20%D0%B2%D1%80%D0%B0%D1%87%D0%B0%D0%BC%D0%B8/6967581e23b63f0195ede4b7",
+  "fetched_at": "2026-11-21T12:11:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5Njc1ODFlMjNiNjNmMDE5NWVkZTRiNw==",
+    "cabinetId": "6801e07b4525fb00112dab76",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-14T08:47:26.656Z",
+    "position": "Медицинский представитель для работы с ЛОР врачами",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68020d15cbafe300211f9e5a",
+      "displayedName": "Центр слуховых аппаратов Dom Sluha",
+      "name": "Ai Line",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-04-18T12:25:22.674Z",
+      "cabinetId": "6801e07b4525fb00112dab76",
+      "id": "Q29tcGFueTo2ODAyMGQxNWNiYWZlMzAwMjExZjllNWE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6967581e23b63f0195ede4b7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bqj2u\",\"text\":\"Выстраивание и развитие партнёрских отношений с ЛОР-врачами, сурдологами, клиниками и медицинскими центрами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ge1c\",\"text\":\"Продвижение направления пациентов на подбор слуховых аппаратов в центр\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"223vn\",\"text\":\"Регулярные визиты к врачам (амбулатории, частные клиники, стационары)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lgno\",\"text\":\"Проведение презентаций о продуктах и возможностях центра (аппараты, диагностика, сервис)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvk2r\",\"text\":\"Работа с возражениями и формирование доверия к бренду\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"80dli\",\"text\":\"Ведение базы врачей и отчётность по встречам и результатам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1s4ae\",\"text\":\"Участие в медицинских мероприятиях, конференциях, семинарах\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"96l56\",\"text\":\"Выполнение KPI по количеству визитов, партнёров и направлений\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhlag\",\"text\":\"Опыт работы медицинским представителем от 1 года (желательно ЛОР / фарма / медтехника)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cho9v\",\"text\":\"Понимание принципов врачебной этики и коммуникации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7gm22\",\"text\":\"Умение выстраивать долгосрочные профессиональные отношения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sb3j\",\"text\":\"Грамотная речь, уверенность в переговорах\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3inqk\",\"text\":\"Навыки презентации и аргументации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed2cb\",\"text\":\"Самостоятельность, дисциплина, ориентация на результат\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ja8j\",\"text\":\"Опыт работы с CRM — плюс\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqhev\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsq8t\",\"text\":\"Фиксированный оклад + бонус за результат (приведённых пациентов)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4urpg\",\"text\":\"Официальное оформление (по договоренности)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4knnt\",\"text\":\"Обучение продукту и скриптам коммуникации с врачам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"841o\",\"text\":\"Поддержка маркетинга и руководства\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2olpe\",\"text\":\"Карьерный рост до руководителя направления\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1o97\",\"text\":\"График: 5/2, гибкий маршрут по городу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8955e\",\"text\":\"Работа в сильной, развивающейся медицинской компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Njc1ODFlMjNiNjNmMDE5NWVkZTRiNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6967581e23b63f0195ede4b7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6967581e23b63f0195ede4b7",
+          "position": "Медицинский представитель для работы с ЛОР врачами",
+          "id": "Sm9iOjY5Njc1ODFlMjNiNjNmMDE5NWVkZTRiNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68020d15cbafe300211f9e5a",
+    "description": "Выстраивание и развитие партнёрских отношений с ЛОР-врачами, сурдологами, клиниками и медицинскими центрами\nПродвижение направления пациентов на подбор слуховых аппаратов в центр\nРегулярные визиты к врачам (амбулатории, частные клиники, стационары)\nПроведение презентаций о продуктах и возможностях центра (аппараты, диагностика, сервис)\nРабота с возражениями и формирование доверия к бренду\nВедение базы врачей и отчётность по встречам и результатам\nУчастие в медицинских мероприятиях, конференциях, семинарах\nВыполнение KPI по количеству визитов, партнёров и направлений\nОпыт работы медицинским представителем от 1 года (желательно ЛОР / фарма / медтехника)\nПонимание принципов врачебной этики и коммуникации\nУмение выстраивать долгосрочные профессиональные отношения\nГрамотная речь, уверенность в переговорах\nНавыки презентации и аргументации\nСамостоятельность, дисциплина, ориентация на результат\nОпыт работы с CRM — плюс\nУсловия:\nФиксированный оклад + бонус за результат (приведённых пациентов)\nОфициальное оформление (по договоренности)\nОбучение продукту и скриптам коммуникации с врачам\nПоддержка маркетинга и руководства\nКарьерный рост до руководителя направления\nГрафик: 5/2, гибкий маршрут по городу\nРабота в сильной, развивающейся медицинской компании",
+    "createdAt": "2026-01-14T08:47:26.642Z",
+    "stats": {
+      "views": 126,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Медицинский представитель для работы с ЛОР врачами",
+    "description": "Выстраивание и развитие партнёрских отношений с ЛОР-врачами, сурдологами, клиниками и медицинскими центрами\nПродвижение направления пациентов на подбор слуховых аппаратов в центр\nРегулярные визиты к врачам (амбулатории, частные клиники, стационары)\nПроведение презентаций о продуктах и возможностях центра (аппараты, диагностика, сервис)\nРабота с возражениями и формирование доверия к бренду\nВедение базы врачей и отчётность по встречам и результатам\nУчастие в медицинских мероприятиях, конференциях, семинарах\nВыполнение KPI по количеству визитов, партнёров и направлений\nОпыт работы медицинским представителем от 1 года (желательно ЛОР / фарма / медтехника)\nПонимание принципов врачебной этики и коммуникации\nУмение выстраивать долгосрочные профессиональные отношения\nГрамотная речь, уверенность в переговорах\nНавыки презентации и аргументации\nСамостоятельность, дисциплина, ориентация на результат\nОпыт работы с CRM — плюс\nУсловия:\nФиксированный оклад + бонус за результат (приведённых пациентов)\nОфициальное оформление (по договоренности)\nОбучение продукту и скриптам коммуникации с врачам\nПоддержка маркетинга и руководства\nКарьерный рост до руководителя направления\nГрафик: 5/2, гибкий маршрут по городу\nРабота в сильной, развивающейся медицинской компании",
+    "datePosted": "2026-01-14",
+    "validThrough": "2026-02-14T08:47:26+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Центр слуховых аппаратов Dom Sluha",
+      "sameAs": "https://rabota.kz/company/68020d15cbafe300211f9e5a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

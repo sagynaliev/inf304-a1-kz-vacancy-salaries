@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%81%D0%BA%D0%B5%D0%BB%D0%B5%D0%BD/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/6a632b4172b75800c99b208c",
+  "fetched_at": "2026-11-21T11:53:07+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjMyYjQxNzJiNzU4MDBjOTliMjA4Yw==",
+    "cabinetId": "6a632aa95a754300b13e919e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-24T09:07:13.528Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 180000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a632b1172b75800c99b2067",
+      "displayedName": "Horoz Cable",
+      "name": "Horoz Cable",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a632aa95a754300b13e919e",
+      "id": "Q29tcGFueTo2YTYzMmIxMTcyYjc1ODAwYzk5YjIwNjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Каскелен"
+    },
+    "skills": [],
+    "_id": "6a632b4172b75800c99b208c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6jrtg\",\"text\":\"Тазалаушы (уборщица) қажет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bp41\",\"text\":\"Кабель зауытына тазалаушы қызметкер қажет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5o1da\",\"text\":\"Міндеттері:\\n — 4 бөлмелі кеңсені тазалау\\n — Ас үйді тазалау\\n — Жұмысшылардың жатақханасын тазалау\\n — Дәретхана мен жуынатын бөлмені тазалау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhulc\",\"text\":\"Шарттары:\\n — Жалақы: 180 000 теңге (уақытылы төленеді)\\n — Жұмыс уақыты: 08:00–17:00\\n — Жұмыс күндері: дүйсенбі–сенбі\\n — Түскі ас тегін\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"pip6\",\"text\":\"Мекенжайы: Алматы облысы, Қарасай ауданы, Қаскелең қаласы, «Строительный Барс» базарына қарама-қарсы орналасқан зауыт.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjMyYjQxNzJiNzU4MDBjOTliMjA4Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a632b4172b75800c99b208c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a632b4172b75800c99b208c",
+          "position": "Уборщица",
+          "id": "Sm9iOjZhNjMyYjQxNzJiNzU4MDBjOTliMjA4Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a632b1172b75800c99b2067",
+    "description": "Тазалаушы (уборщица) қажет\nКабель зауытына тазалаушы қызметкер қажет.\nМіндеттері:\n — 4 бөлмелі кеңсені тазалау\n — Ас үйді тазалау\n — Жұмысшылардың жатақханасын тазалау\n — Дәретхана мен жуынатын бөлмені тазалау\nШарттары:\n — Жалақы: 180 000 теңге (уақытылы төленеді)\n — Жұмыс уақыты: 08:00–17:00\n — Жұмыс күндері: дүйсенбі–сенбі\n — Түскі ас тегін\nМекенжайы: Алматы облысы, Қарасай ауданы, Қаскелең қаласы, «Строительный Барс» базарына қарама-қарсы орналасқан зауыт.",
+    "createdAt": "2026-07-24T09:07:13.526Z",
+    "stats": {
+      "views": 80,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "Тазалаушы (уборщица) қажет\nКабель зауытына тазалаушы қызметкер қажет.\nМіндеттері:\n — 4 бөлмелі кеңсені тазалау\n — Ас үйді тазалау\n — Жұмысшылардың жатақханасын тазалау\n — Дәретхана мен жуынатын бөлмені тазалау\nШарттары:\n — Жалақы: 180 000 теңге (уақытылы төленеді)\n — Жұмыс уақыты: 08:00–17:00\n — Жұмыс күндері: дүйсенбі–сенбі\n — Түскі ас тегін\nМекенжайы: Алматы облысы, Қарасай ауданы, Қаскелең қаласы, «Строительный Барс» базарына қарама-қарсы орналасқан зауыт.",
+    "datePosted": "2026-07-24",
+    "validThrough": "2026-08-24T09:07:13+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Horoz Cable",
+      "sameAs": "https://rabota.kz/company/6a632b1172b75800c99b2067"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 180000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Каскелен"
+      }
+    }
+  }
+}

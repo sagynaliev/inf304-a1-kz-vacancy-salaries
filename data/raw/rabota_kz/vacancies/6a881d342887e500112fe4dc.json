@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%AD%D0%BA%D0%B8%D0%B1%D0%B0%D1%81%D1%82%D1%83%D0%B7/%D0%9C%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B0/6a881d342887e500112fe4dc",
+  "fetched_at": "2026-11-21T11:49:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhODgxZDM0Mjg4N2U1MDAxMTJmZTRkYw==",
+    "cabinetId": "6a87ef392ec0fa02e507d32a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-21T09:41:08.080Z",
+    "position": "Медицинская сестра",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a87f4293682a80039700307",
+      "displayedName": "ТОО \"Центр персональной медицины\"",
+      "name": "Центр персональный медицины",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-21T12:14:01.980Z",
+      "cabinetId": "6a87ef392ec0fa02e507d32a",
+      "id": "Q29tcGFueTo2YTg3ZjQyOTM2ODJhODAwMzk3MDAzMDc=",
+      "location": {
+        "name": "Экибастуз"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Экибастуз"
+    },
+    "skills": [],
+    "_id": "6a881d342887e500112fe4dc",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3ed8s\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ts62\",\"text\":\"1. Работа с пациентами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6gl8k\",\"text\":\"2. Выполнение назначений врача\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3jh8m\",\"text\":\"3. Забор биоматериала\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1q62d\",\"text\":\"4. Работа с документацией\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f18an\",\"text\":\"5. Профилактическая работа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cj3k0\",\"text\":\"6. Организация приема врача\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cr25\",\"text\":\"7. Контроль пациентов участка Если это участковая медсестра\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODgxZDM0Mjg4N2U1MDAxMTJmZTRkYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a881d342887e500112fe4dc",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a881d342887e500112fe4dc",
+          "position": "Медицинская сестра",
+          "id": "Sm9iOjZhODgxZDM0Mjg4N2U1MDAxMTJmZTRkYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a87f4293682a80039700307",
+    "description": " \n1. Работа с пациентами\n2. Выполнение назначений врача\n3. Забор биоматериала\n4. Работа с документацией\n5. Профилактическая работа\n6. Организация приема врача\n7. Контроль пациентов участка Если это участковая медсестра",
+    "createdAt": "2026-08-21T09:41:08.077Z",
+    "stats": {
+      "views": 97,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Медицинская сестра",
+    "description": " \n1. Работа с пациентами\n2. Выполнение назначений врача\n3. Забор биоматериала\n4. Работа с документацией\n5. Профилактическая работа\n6. Организация приема врача\n7. Контроль пациентов участка Если это участковая медсестра",
+    "datePosted": "2026-08-21",
+    "validThrough": "2026-09-21T09:41:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Центр персональной медицины\"",
+      "sameAs": "https://rabota.kz/company/6a87f4293682a80039700307"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Экибастуз"
+      }
+    }
+  }
+}

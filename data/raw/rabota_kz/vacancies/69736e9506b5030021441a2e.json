@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/69736e9506b5030021441a2e",
+  "fetched_at": "2026-11-21T12:10:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NzM2ZTk1MDZiNTAzMDAyMTQ0MWEyZQ==",
+    "cabinetId": "69731d89f74ccd0021e2e71f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-23T12:50:29.995Z",
+    "position": "Инженер-проектировщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69732308f9332a00450efb15",
+      "displayedName": "ТОО \"KAZHADA PROJECTS\"",
+      "name": "KAZHADA PROJECTS",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-23T12:33:29.944Z",
+      "cabinetId": "69731d89f74ccd0021e2e71f",
+      "id": "Q29tcGFueTo2OTczMjMwOGY5MzMyYTAwNDUwZWZiMTU=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Разработка чертежей",
+      "Знание нормативов РК",
+      "Сбор исходных данных"
+    ],
+    "_id": "69736e9506b5030021441a2e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"imfp\",\"text\":\"Требуются инженеры-проектировщики разделов ЭС, КИПиА, ТГВ, ТХ (трубопровод, механика)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":85,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"791mq\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aq485\",\"text\":\"Сбор исходных данных;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlvef\",\"text\":\"Разработка проектной документации, разработка чертежей;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cg37\",\"text\":\"Проектирование, нормативно-техническая документация;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8p6a2\",\"text\":\"Гражданское строительство;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"60b51\",\"text\":\"Проектирование промышленных объектов и объектов нефтегазодобывающей промышленности;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8aq1a\",\"text\":\"Проектная документация (стадия рабочий проект);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eso16\",\"text\":\"Проектирование зданий и сооружений.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rps8\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ca2fd\",\"text\":\"Высшее техническое образование;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsd41\",\"text\":\"Знание нормативов РК;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41euj\",\"text\":\"Опыт работы с проектной документацией;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ia43\",\"text\":\"Опыт работы по специальности не менее 3 лет;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m3g6\",\"text\":\"Опыт работы в проектной организации;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b23s1\",\"text\":\"Умение работать в команде.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"anj3k\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6c3ol\",\"text\":\"- график работы: 09:00 - 18:30, пятидневка, СБ и ВС - выходные.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fs9sv\",\"text\":\"- работа в офисе в центре города\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3h36i\",\"text\":\"- условия труда: нормальное\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98moa\",\"text\":\"- тип занятости: постоянная\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"p9uq\",\"text\":\"- работа в дружном коллективе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30hea\",\"text\":\"Заработная плата:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f866r\",\"text\":\"Договорная (после проведения собеседования)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjec4\",\"text\":\"Навыки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9oevf\",\"text\":\"AutoCAD\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84qk2\",\"text\":\"Деловое общение\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ajlf4\",\"text\":\"Разработка проектной документации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5dtc0\",\"text\":\"Проектирование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1peh4\",\"text\":\"Адрес\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"77m01\",\"text\":\"Кызылорда, улица Кунаева, 4\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzM2ZTk1MDZiNTAzMDAyMTQ0MWEyZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69736e9506b5030021441a2e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69736e9506b5030021441a2e",
+          "position": "Инженер-проектировщик",
+          "id": "Sm9iOjY5NzM2ZTk1MDZiNTAzMDAyMTQ0MWEyZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69732308f9332a00450efb15",
+    "description": "Требуются инженеры-проектировщики разделов ЭС, КИПиА, ТГВ, ТХ (трубопровод, механика)\nОбязанности:\nСбор исходных данных;\nРазработка проектной документации, разработка чертежей;\nПроектирование, нормативно-техническая документация;\nГражданское строительство;\nПроектирование промышленных объектов и объектов нефтегазодобывающей промышленности;\nПроектная документация (стадия рабочий проект);\nПроектирование зданий и сооружений.\nТребования:\nВысшее техническое образование;\nЗнание нормативов РК;\nОпыт работы с проектной документацией;\nОпыт работы по специальности не менее 3 лет;\nОпыт работы в проектной организации;\nУмение работать в команде.\nУсловия:\n- график работы: 09:00 - 18:30, пятидневка, СБ и ВС - выходные.\n- работа в офисе в центре города\n- условия труда: нормальное\n- тип занятости: постоянная\n- работа в дружном коллективе.\nЗаработная плата:\nДоговорная (после проведения собеседования)\nНавыки\nAutoCAD\nДеловое общение\nРазработка проектной документации\nПроектирование\nАдрес\nКызылорда, улица Кунаева, 4",
+    "createdAt": "2026-01-23T12:50:29.925Z",
+    "stats": {
+      "views": 69,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер-проектировщик",
+    "description": "Требуются инженеры-проектировщики разделов ЭС, КИПиА, ТГВ, ТХ (трубопровод, механика)\nОбязанности:\nСбор исходных данных;\nРазработка проектной документации, разработка чертежей;\nПроектирование, нормативно-техническая документация;\nГражданское строительство;\nПроектирование промышленных объектов и объектов нефтегазодобывающей промышленности;\nПроектная документация (стадия рабочий проект);\nПроектирование зданий и сооружений.\nТребования:\nВысшее техническое образование;\nЗнание нормативов РК;\nОпыт работы с проектной документацией;\nОпыт работы по специальности не менее 3 лет;\nОпыт работы в проектной организации;\nУмение работать в команде.\nУсловия:\n- график работы: 09:00 - 18:30, пятидневка, СБ и ВС - выходные.\n- работа в офисе в центре города\n- условия труда: нормальное\n- тип занятости: постоянная\n- работа в дружном коллективе.\nЗаработная плата:\nДоговорная (после проведения собеседования)\nНавыки\nAutoCAD\nДеловое общение\nРазработка проектной документации\nПроектирование\nАдрес\nКызылорда, улица Кунаева, 4",
+    "datePosted": "2026-01-23",
+    "validThrough": "2026-02-23T12:50:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"KAZHADA PROJECTS\"",
+      "sameAs": "https://rabota.kz/company/69732308f9332a00450efb15"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

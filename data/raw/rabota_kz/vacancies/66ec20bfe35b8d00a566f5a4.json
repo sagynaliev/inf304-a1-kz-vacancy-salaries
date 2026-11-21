@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A0%D0%B8%D0%B4%D0%B4%D0%B5%D1%80/%D0%91%D0%B0%D1%80%D0%BC%D0%B5%D0%BD/66ec20bfe35b8d00a566f5a4",
+  "fetched_at": "2026-11-21T12:13:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY2ZWMyMGJmZTM1YjhkMDBhNTY2ZjVhNA==",
+    "cabinetId": "66ec00f624128200a5ddc495",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-08T07:31:25.855Z",
+    "position": "Бармен",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66ec01da16481000b1f59f24",
+      "displayedName": "Altai Mountains Resort",
+      "name": "Ridder Resort Hotel",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-09-19T12:59:40.228Z",
+      "cabinetId": "66ec00f624128200a5ddc495",
+      "id": "Q29tcGFueTo2NmVjMDFkYTE2NDgxMDAwYjFmNTlmMjQ=",
+      "location": {
+        "name": "Риддер"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Риддер"
+    },
+    "skills": [
+      "Ответственность "
+    ],
+    "_id": "66ec20bfe35b8d00a566f5a4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"mmvu\",\"text\":\"Бармен в отель Ridder Resort\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a1dp\",\"text\":\"Мы ищем талантливого и энергичного бармена, который присоединится к нашей команде в отеле Ridder Resort. В ваши обязанности будет входить приготовление разнообразных напитков, включая кофе, коктейли и другие алкогольные и безалкогольные напитки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9glmu\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jibs\",\"text\":\"Умение варить кофе различных видов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ggg\",\"text\":\"Навыки приготовления коктейлей, знание рецептур и ингредиентов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gb5m\",\"text\":\"Понимание принципов работы с алкоголем, знание марок и сортов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98ros\",\"text\":\"Опыт работы барменом или в схожей должности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41h78\",\"text\":\"Коммуникабельность, вежливость и умение работать в команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c7aq0\",\"text\":\"Готовность работать в условиях высокой нагрузки и многозадачности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"duhc2\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sgf2\",\"text\":\"График работы обсуждается индивидуально.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"el0nc\",\"text\":\"Возможность профессионального роста и развития внутри компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43rl9\",\"text\":\"Дружелюбный коллектив и комфортная атмосфера на рабочем месте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2n2i\",\"text\":\"Если вы готовы принять вызов и стать частью нашей команды, отправьте ваше резюме и сопроводительное письмо. Мы будем рады рассмотреть вашу кандидатуру и ответить на все вопросы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akl0o\",\"text\":\"Приоритетный способ связи - Whats App\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY2ZWMyMGJmZTM1YjhkMDBhNTY2ZjVhNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "66ec20bfe35b8d00a566f5a4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "66ec20bfe35b8d00a566f5a4",
+          "position": "Бармен",
+          "id": "Sm9iOjY2ZWMyMGJmZTM1YjhkMDBhNTY2ZjVhNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66ec01da16481000b1f59f24",
+    "description": "Бармен в отель Ridder Resort\nМы ищем талантливого и энергичного бармена, который присоединится к нашей команде в отеле Ridder Resort. В ваши обязанности будет входить приготовление разнообразных напитков, включая кофе, коктейли и другие алкогольные и безалкогольные напитки.\nТребования:\nУмение варить кофе различных видов.\nНавыки приготовления коктейлей, знание рецептур и ингредиентов.\nПонимание принципов работы с алкоголем, знание марок и сортов.\nОпыт работы барменом или в схожей должности.\nКоммуникабельность, вежливость и умение работать в команде.\nГотовность работать в условиях высокой нагрузки и многозадачности.\nУсловия:\nГрафик работы обсуждается индивидуально.\nВозможность профессионального роста и развития внутри компании.\nДружелюбный коллектив и комфортная атмосфера на рабочем месте.\nЕсли вы готовы принять вызов и стать частью нашей команды, отправьте ваше резюме и сопроводительное письмо. Мы будем рады рассмотреть вашу кандидатуру и ответить на все вопросы.\nПриоритетный способ связи - Whats App",
+    "createdAt": "2024-09-19T13:01:51.228Z",
+    "stats": {
+      "views": 47,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бармен",
+    "description": "Бармен в отель Ridder Resort\nМы ищем талантливого и энергичного бармена, который присоединится к нашей команде в отеле Ridder Resort. В ваши обязанности будет входить приготовление разнообразных напитков, включая кофе, коктейли и другие алкогольные и безалкогольные напитки.\nТребования:\nУмение варить кофе различных видов.\nНавыки приготовления коктейлей, знание рецептур и ингредиентов.\nПонимание принципов работы с алкоголем, знание марок и сортов.\nОпыт работы барменом или в схожей должности.\nКоммуникабельность, вежливость и умение работать в команде.\nГотовность работать в условиях высокой нагрузки и многозадачности.\nУсловия:\nГрафик работы обсуждается индивидуально.\nВозможность профессионального роста и развития внутри компании.\nДружелюбный коллектив и комфортная атмосфера на рабочем месте.\nЕсли вы готовы принять вызов и стать частью нашей команды, отправьте ваше резюме и сопроводительное письмо. Мы будем рады рассмотреть вашу кандидатуру и ответить на все вопросы.\nПриоритетный способ связи - Whats App",
+    "datePosted": "2024-09-19",
+    "validThrough": "2024-10-19T13:01:51+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Altai Mountains Resort",
+      "sameAs": "https://rabota.kz/company/66ec01da16481000b1f59f24"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Риддер"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%D0%BD%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F/690891b375dde90045e985cb",
+  "fetched_at": "2026-11-21T12:13:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5MDg5MWIzNzVkZGU5MDA0NWU5ODVjYg==",
+    "cabinetId": "66fbe93540754e0a292aad06",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-09T10:43:35.646Z",
+    "position": "Оператор видеонаблюдения",
+    "status": "approved",
+    "salary": {
+      "from": 271500,
+      "to": 319000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66fbeaa70fe8c10111900f68",
+      "displayedName": null,
+      "name": "М-Ломбард",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "66fbe93540754e0a292aad06",
+      "id": "Q29tcGFueTo2NmZiZWFhNzBmZThjMTAxMTE5MDBmNjg=",
+      "location": {
+        "name": "Сатпаев"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опытный пользователь ПК",
+      "Многозадачность"
+    ],
+    "_id": "690891b375dde90045e985cb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ekqn3\",\"text\":\"ПОЧЕМУ ИМЕННО М-ЛОМБАРД\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nfk6\",\"text\":\"Работа в крупной и стабильной компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"kebu\",\"text\":\"Ежегодная индексация заработной платы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a01e3\",\"text\":\"Награды для сотрудников со стажем - золотая брошь с бриллиантами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3d7n9\",\"text\":\"Удобный график работы 5/2, с 8.30-17.30\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gvu8\",\"text\":\"Карьерный рост и развитие - возможность переходить в новые роли и направления внутри компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8si5q\",\"text\":\"Официальное трудоустройство и полный социальный пакет\\n(пенсионные отчисления, больничные, оплачиваемый отпуск)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3o0ki\",\"text\":\"Добровольное медицинское страхование\\n(сеть медицинских клиник Medical Assistance Group)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ik4b\",\"text\":\"ЗП на момент испытательного срока - 271 000 тг, после - 319 000тг.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hen6\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nnqi\",\"text\":\"оперативное реагирование на чрезвычайные и внештатные ситуации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"726pg\",\"text\":\"своевременное информирование вышестоящего руководства о выявленных нарушениях и инцидентах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fjt0\",\"text\":\"осуществление непрерывного видеонаблюдения за обстановкой на объекте;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p0nq\",\"text\":\"обеспечивать своевременность и достоверность предоставления установленной отчётности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8q7q7\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7u22p\",\"text\":\"знание ПК на уровне пользователя;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1eq39\",\"text\":\"ответственность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffat3\",\"text\":\"внимательность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3a18d\",\"text\":\"дисциплинированность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ef0d\",\"text\":\"обучаемость.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5MDg5MWIzNzVkZGU5MDA0NWU5ODVjYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "690891b375dde90045e985cb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "690891b375dde90045e985cb",
+          "position": "Оператор видеонаблюдения",
+          "id": "Sm9iOjY5MDg5MWIzNzVkZGU5MDA0NWU5ODVjYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66fbeaa70fe8c10111900f68",
+    "description": "ПОЧЕМУ ИМЕННО М-ЛОМБАРД\nРабота в крупной и стабильной компании\nЕжегодная индексация заработной платы\nНаграды для сотрудников со стажем - золотая брошь с бриллиантами\nУдобный график работы 5/2, с 8.30-17.30\nКарьерный рост и развитие - возможность переходить в новые роли и направления внутри компании\nОфициальное трудоустройство и полный социальный пакет\n(пенсионные отчисления, больничные, оплачиваемый отпуск)\nДобровольное медицинское страхование\n(сеть медицинских клиник Medical Assistance Group)\nЗП на момент испытательного срока - 271 000 тг, после - 319 000тг.\nОбязанности:\nоперативное реагирование на чрезвычайные и внештатные ситуации;\nсвоевременное информирование вышестоящего руководства о выявленных нарушениях и инцидентах;\nосуществление непрерывного видеонаблюдения за обстановкой на объекте;\nобеспечивать своевременность и достоверность предоставления установленной отчётности\nТребования:\nзнание ПК на уровне пользователя;\nответственность;\nвнимательность;\nдисциплинированность;\nобучаемость.",
+    "createdAt": "2025-11-03T11:27:47.775Z",
+    "stats": {
+      "views": 187,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор видеонаблюдения",
+    "description": "ПОЧЕМУ ИМЕННО М-ЛОМБАРД\nРабота в крупной и стабильной компании\nЕжегодная индексация заработной платы\nНаграды для сотрудников со стажем - золотая брошь с бриллиантами\nУдобный график работы 5/2, с 8.30-17.30\nКарьерный рост и развитие - возможность переходить в новые роли и направления внутри компании\nОфициальное трудоустройство и полный социальный пакет\n(пенсионные отчисления, больничные, оплачиваемый отпуск)\nДобровольное медицинское страхование\n(сеть медицинских клиник Medical Assistance Group)\nЗП на момент испытательного срока - 271 000 тг, после - 319 000тг.\nОбязанности:\nоперативное реагирование на чрезвычайные и внештатные ситуации;\nсвоевременное информирование вышестоящего руководства о выявленных нарушениях и инцидентах;\nосуществление непрерывного видеонаблюдения за обстановкой на объекте;\nобеспечивать своевременность и достоверность предоставления установленной отчётности\nТребования:\nзнание ПК на уровне пользователя;\nответственность;\nвнимательность;\nдисциплинированность;\nобучаемость.",
+    "datePosted": "2025-11-03",
+    "validThrough": "2025-12-03T11:27:47+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "М-Ломбард",
+      "sameAs": "https://rabota.kz/company/66fbeaa70fe8c10111900f68"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 319000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%91%D0%A1%D0%A3%20/69f742da33f3080075fac1de",
+  "fetched_at": "2026-11-21T12:01:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5Zjc0MmRhMzNmMzA4MDA3NWZhYzFkZQ==",
+    "cabinetId": "69f73c21042a9604c554d129",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-03T12:44:21.140Z",
+    "position": "Оператор БСУ ",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f7426c33f3080075fac1a3",
+      "displayedName": null,
+      "name": "Kz Trade House",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-04T12:34:23.738Z",
+      "cabinetId": "69f73c21042a9604c554d129",
+      "id": "Q29tcGFueTo2OWY3NDI2YzMzZjMwODAwNzVmYWMxYTM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "69f742da33f3080075fac1de",
+    "jobVisibility": "published",
+    "descriptionRaw": "Оператор БСУ своевременное оплата. Зарплата 600 - 700 тыс тенге.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Zjc0MmRhMzNmMzA4MDA3NWZhYzFkZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f742da33f3080075fac1de",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f742da33f3080075fac1de",
+          "position": "Оператор БСУ ",
+          "id": "Sm9iOjY5Zjc0MmRhMzNmMzA4MDA3NWZhYzFkZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f7426c33f3080075fac1a3",
+    "description": "Оператор БСУ своевременное оплата. Зарплата 600 - 700 тыс тенге.",
+    "createdAt": "2026-05-03T12:43:06.720Z",
+    "stats": {
+      "views": 114,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор БСУ ",
+    "description": "Оператор БСУ своевременное оплата. Зарплата 600 - 700 тыс тенге.",
+    "datePosted": "2026-05-03",
+    "validThrough": "2026-06-03T12:43:06+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Kz Trade House",
+      "sameAs": "https://rabota.kz/company/69f7426c33f3080075fac1a3"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

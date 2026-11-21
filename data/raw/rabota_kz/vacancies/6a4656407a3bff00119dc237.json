@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BE%D0%B1%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B9/6a4656407a3bff00119dc237",
+  "fetched_at": "2026-11-21T11:54:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNDY1NjQwN2EzYmZmMDAxMTlkYzIzNw==",
+    "cabinetId": "689b427097931100213f474a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-02T12:14:56.876Z",
+    "position": "Администратор онлайн-обращений",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 220000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "689b432ca01fd80011212126",
+      "displayedName": "Rubilon",
+      "name": "Rubilon",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-08-13T12:28:11.525Z",
+      "cabinetId": "689b427097931100213f474a",
+      "id": "Q29tcGFueTo2ODliNDMyY2EwMWZkODAwMTEyMTIxMjY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Наличие ПК или ноутбука",
+      "Стабильное интернет-соединение",
+      "Уверенный пользователь ПК"
+    ],
+    "_id": "6a4656407a3bff00119dc237",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2475n\",\"text\":\"Приглашаем в команду внимательного и ответственного сотрудника для удалённой работы с входящими обращениями. Если вы уверенно пользуетесь компьютером, умеете грамотно вести деловую переписку и хотите работать из дома — будем рады познакомиться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ojab\",\"text\":\"Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"99gf\",\"text\":\"обработка входящих обращений;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"626hg\",\"text\":\"предоставление информации по внутренним инструкциям компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7s00s\",\"text\":\"ведение электронной документации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbko\",\"text\":\"внесение и обновление данных в рабочей системе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6pn9m\",\"text\":\"взаимодействие с коллегами по текущим рабочим вопросам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3tf4p\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ce622\",\"text\":\"наличие ПК или ноутбука;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5c71a\",\"text\":\"стабильное интернет-соединение;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa379\",\"text\":\"уверенный пользователь ПК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6hde\",\"text\":\"грамотная письменная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4f1i2\",\"text\":\"внимательность, ответственность и организованность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7haj1\",\"text\":\"готовность соблюдать рабочий график.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDY1NjQwN2EzYmZmMDAxMTlkYzIzNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4656407a3bff00119dc237",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4656407a3bff00119dc237",
+          "position": "Администратор онлайн-обращений",
+          "id": "Sm9iOjZhNDY1NjQwN2EzYmZmMDAxMTlkYzIzNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "689b432ca01fd80011212126",
+    "description": "Приглашаем в команду внимательного и ответственного сотрудника для удалённой работы с входящими обращениями. Если вы уверенно пользуетесь компьютером, умеете грамотно вести деловую переписку и хотите работать из дома — будем рады познакомиться.\nОбязанности:\nобработка входящих обращений;\nпредоставление информации по внутренним инструкциям компании;\nведение электронной документации;\nвнесение и обновление данных в рабочей системе;\nвзаимодействие с коллегами по текущим рабочим вопросам.\nТребования:\nналичие ПК или ноутбука;\nстабильное интернет-соединение;\nуверенный пользователь ПК;\nграмотная письменная речь;\nвнимательность, ответственность и организованность;\nготовность соблюдать рабочий график.",
+    "createdAt": "2026-07-02T12:14:56.874Z",
+    "stats": {
+      "views": 511,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор онлайн-обращений",
+    "description": "Приглашаем в команду внимательного и ответственного сотрудника для удалённой работы с входящими обращениями. Если вы уверенно пользуетесь компьютером, умеете грамотно вести деловую переписку и хотите работать из дома — будем рады познакомиться.\nОбязанности:\nобработка входящих обращений;\nпредоставление информации по внутренним инструкциям компании;\nведение электронной документации;\nвнесение и обновление данных в рабочей системе;\nвзаимодействие с коллегами по текущим рабочим вопросам.\nТребования:\nналичие ПК или ноутбука;\nстабильное интернет-соединение;\nуверенный пользователь ПК;\nграмотная письменная речь;\nвнимательность, ответственность и организованность;\nготовность соблюдать рабочий график.",
+    "datePosted": "2026-07-02",
+    "validThrough": "2026-08-02T12:14:56+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Rubilon",
+      "sameAs": "https://rabota.kz/company/689b432ca01fd80011212126"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

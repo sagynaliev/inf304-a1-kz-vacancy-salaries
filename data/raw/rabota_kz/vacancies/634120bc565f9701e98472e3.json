@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80/634120bc565f9701e98472e3",
+  "fetched_at": "2026-11-21T12:13:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjYzNDEyMGJjNTY1Zjk3MDFlOTg0NzJlMw==",
+    "cabinetId": "60484dd3476f1d000f8f823e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-09T12:20:33.416Z",
+    "position": "Кассир",
+    "status": "approved",
+    "salary": {
+      "from": 304500,
+      "to": 336000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "604857a0476f1d000f8f95d2",
+      "displayedName": "Супермаркет Ак Жол",
+      "name": "Ак Жол",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "60484dd3476f1d000f8f823e",
+      "id": "Q29tcGFueTo2MDQ4NTdhMDQ3NmYxZDAwMGY4Zjk1ZDI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "634120bc565f9701e98472e3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"192hh\",\"text\":\"Требуются Кассиры в супермаркет Ак Жол\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"en8kj\",\"text\":\"- Супермаркет находится в районе Алматы - 1 (ул. Акан Серы, 17 А)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"budvb\",\"text\":\"- Возраст от 20 лет;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30r5s\",\"text\":\"- Опыт работы обязателен;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6psu3\",\"text\":\"- Официальное трудоустройство (пенсионные отчисления, мед страхование, соц отчисления);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n0e2\",\"text\":\"- График работы 4/2;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kkds\",\"text\":\"- Стабильная заработная плата;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1flvg\",\"text\":\"- Дневной тариф 16 000 тг. в день;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6g51g\",\"text\":\"- Зарплата только на Kaspi Gold с 2 по 5 число;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kmug\",\"text\":\"- 20 числа аванс;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hcns\",\"text\":\"- Питание за счёт компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5abvu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjYzNDEyMGJjNTY1Zjk3MDFlOTg0NzJlMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "634120bc565f9701e98472e3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "634120bc565f9701e98472e3",
+          "position": "Кассир",
+          "id": "Sm9iOjYzNDEyMGJjNTY1Zjk3MDFlOTg0NzJlMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "604857a0476f1d000f8f95d2",
+    "description": "Требуются Кассиры в супермаркет Ак Жол\n- Супермаркет находится в районе Алматы - 1 (ул. Акан Серы, 17 А)\n- Возраст от 20 лет;\n- Опыт работы обязателен;\n- Официальное трудоустройство (пенсионные отчисления, мед страхование, соц отчисления);\n- График работы 4/2;\n- Стабильная заработная плата;\n- Дневной тариф 16 000 тг. в день;\n- Зарплата только на Kaspi Gold с 2 по 5 число;\n- 20 числа аванс;\n- Питание за счёт компании.\n",
+    "createdAt": "2022-10-08T07:03:24.382Z",
+    "stats": {
+      "views": 163,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир",
+    "description": "Требуются Кассиры в супермаркет Ак Жол\n- Супермаркет находится в районе Алматы - 1 (ул. Акан Серы, 17 А)\n- Возраст от 20 лет;\n- Опыт работы обязателен;\n- Официальное трудоустройство (пенсионные отчисления, мед страхование, соц отчисления);\n- График работы 4/2;\n- Стабильная заработная плата;\n- Дневной тариф 16 000 тг. в день;\n- Зарплата только на Kaspi Gold с 2 по 5 число;\n- 20 числа аванс;\n- Питание за счёт компании.\n",
+    "datePosted": "2022-10-08",
+    "validThrough": "2022-11-08T07:03:24+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Супермаркет Ак Жол",
+      "sameAs": "https://rabota.kz/company/604857a0476f1d000f8f95d2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 336000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

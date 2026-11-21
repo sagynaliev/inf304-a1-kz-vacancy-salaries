@@ -1,0 +1,115 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA/6aba1c732bdb7c002d78af44",
+  "fetched_at": "2026-11-21T11:44:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYmExYzczMmJkYjdjMDAyZDc4YWY0NA==",
+    "cabinetId": "67d165266e28b810e975f844",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-28T07:51:15.934Z",
+    "position": "Доставщик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6889c5f49c04fe0021ffd79f",
+      "displayedName": "920526400187",
+      "name": "Федорова Н.А.",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "67d165266e28b810e975f844",
+      "id": "Q29tcGFueTo2ODg5YzVmNDljMDRmZTAwMjFmZmQ3OWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "freelance",
+      "shift",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Доставка",
+      "Ответственность"
+    ],
+    "_id": "6aba1c732bdb7c002d78af44",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3djel\",\"text\":\"Курьеры на авто/вело/мото/самокат в сервис доставки Wolt.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6m2qh\",\"text\":\"Доход до 50 000 тг в день (до 800 000 тг в месяц) + чаевые.\\nВыплаты без задержек на следующий день.\\nЧто мы предлагаем:\\n Свободный график: круглосуточно, легко совмещать с учебой или работой.\\nПовышенные тарифы, живая поддержка менеджеров и бонусы, призы лучшим курьерам месяца.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ig9u\",\"text\":\"Требования: авто и смартфон (Android/iOS). Опыт не важен — всему научим!\\nОставляйте отклик прямо сейчас, и менеджер поможет быстро выйти на линию!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmExYzczMmJkYjdjMDAyZDc4YWY0NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aba1c732bdb7c002d78af44",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aba1c732bdb7c002d78af44",
+          "position": "Доставщик",
+          "id": "Sm9iOjZhYmExYzczMmJkYjdjMDAyZDc4YWY0NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6889c5f49c04fe0021ffd79f",
+    "description": "Курьеры на авто/вело/мото/самокат в сервис доставки Wolt.\n\nДоход до 50 000 тг в день (до 800 000 тг в месяц) + чаевые.\nВыплаты без задержек на следующий день.\nЧто мы предлагаем:\n Свободный график: круглосуточно, легко совмещать с учебой или работой.\nПовышенные тарифы, живая поддержка менеджеров и бонусы, призы лучшим курьерам месяца.\n\nТребования: авто и смартфон (Android/iOS). Опыт не важен — всему научим!\nОставляйте отклик прямо сейчас, и менеджер поможет быстро выйти на линию!",
+    "createdAt": "2026-09-28T07:51:15.934Z",
+    "stats": {
+      "views": 146,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Доставщик",
+    "description": "Курьеры на авто/вело/мото/самокат в сервис доставки Wolt.\n\nДоход до 50 000 тг в день (до 800 000 тг в месяц) + чаевые.\nВыплаты без задержек на следующий день.\nЧто мы предлагаем:\n Свободный график: круглосуточно, легко совмещать с учебой или работой.\nПовышенные тарифы, живая поддержка менеджеров и бонусы, призы лучшим курьерам месяца.\n\nТребования: авто и смартфон (Android/iOS). Опыт не важен — всему научим!\nОставляйте отклик прямо сейчас, и менеджер поможет быстро выйти на линию!",
+    "datePosted": "2026-09-28",
+    "validThrough": "2026-10-28T07:51:15+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "freelance",
+      "shift",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "920526400187",
+      "sameAs": "https://rabota.kz/company/6889c5f49c04fe0021ffd79f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

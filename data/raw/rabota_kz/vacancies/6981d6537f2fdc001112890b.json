@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6981d6537f2fdc001112890b",
+  "fetched_at": "2026-11-21T12:09:22+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ODFkNjUzN2YyZmRjMDAxMTEyODkwYg==",
+    "cabinetId": "6981cdf9a0912f0011cf74f4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-03T11:04:51.934Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 546000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6981d6113a34d700395e22c2",
+      "displayedName": "TEGRA Kazakhstan",
+      "name": "\"TEGRA Kazakhstan\" (ТЕГРА Казахстан)",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-03T12:45:35.497Z",
+      "cabinetId": "6981cdf9a0912f0011cf74f4",
+      "id": "Q29tcGFueTo2OTgxZDYxMTNhMzRkNzAwMzk1ZTIyYzI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6981d6537f2fdc001112890b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eqjdl\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8t3jl\",\"text\":\"Прием и контроль первичной документации по соответствующему участку бухгалтерского учета и их обработка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rk3k\",\"text\":\"Учет товарно-материальных ценностей (приход, перемещение, списание материалов, реализация, проведение инвентаризации);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"diodj\",\"text\":\"Учет основных средств, работа с импортом товаров;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uk53\",\"text\":\"Валютно-денежные операции.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87mpg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ksdp\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1deom\",\"text\":\"Опыт работы обязателен;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7u7cs\",\"text\":\"Высшее или профессиональное (экономическое) образование;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ac9dd\",\"text\":\"Уверенное владение 1С;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqa4g\",\"text\":\"Аналитический склад ума, умение структурировать информацию.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3ih9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vfao\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbohd\",\"text\":\"На период замещения декретной ставки;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9n549\",\"text\":\"Работа в стабильной компании;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"78jvm\",\"text\":\"Комфортный современный офис в верхней части города;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpua9\",\"text\":\"Пятидневная рабочая неделя, с 8:00 до 17:00;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bfaqa\",\"text\":\"Оформление согласно ТК РК;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rjhj\",\"text\":\"Сотовая связь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODFkNjUzN2YyZmRjMDAxMTEyODkwYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6981d6537f2fdc001112890b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6981d6537f2fdc001112890b",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5ODFkNjUzN2YyZmRjMDAxMTEyODkwYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6981d6113a34d700395e22c2",
+    "description": "Обязанности:\nПрием и контроль первичной документации по соответствующему участку бухгалтерского учета и их обработка\nУчет товарно-материальных ценностей (приход, перемещение, списание материалов, реализация, проведение инвентаризации);\nУчет основных средств, работа с импортом товаров;\nВалютно-денежные операции.\n\nТребования:\nОпыт работы обязателен;\nВысшее или профессиональное (экономическое) образование;\nУверенное владение 1С;\nАналитический склад ума, умение структурировать информацию.\n\nУсловия:\nНа период замещения декретной ставки;\nРабота в стабильной компании;\nКомфортный современный офис в верхней части города;\nПятидневная рабочая неделя, с 8:00 до 17:00;\nОформление согласно ТК РК;\nСотовая связь.",
+    "createdAt": "2026-02-03T11:04:51.922Z",
+    "stats": {
+      "views": 196,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Обязанности:\nПрием и контроль первичной документации по соответствующему участку бухгалтерского учета и их обработка\nУчет товарно-материальных ценностей (приход, перемещение, списание материалов, реализация, проведение инвентаризации);\nУчет основных средств, работа с импортом товаров;\nВалютно-денежные операции.\n\nТребования:\nОпыт работы обязателен;\nВысшее или профессиональное (экономическое) образование;\nУверенное владение 1С;\nАналитический склад ума, умение структурировать информацию.\n\nУсловия:\nНа период замещения декретной ставки;\nРабота в стабильной компании;\nКомфортный современный офис в верхней части города;\nПятидневная рабочая неделя, с 8:00 до 17:00;\nОформление согласно ТК РК;\nСотовая связь.",
+    "datePosted": "2026-02-03",
+    "validThrough": "2026-03-03T11:04:51+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TEGRA Kazakhstan",
+      "sameAs": "https://rabota.kz/company/6981d6113a34d700395e22c2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 546000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

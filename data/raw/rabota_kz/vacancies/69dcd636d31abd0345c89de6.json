@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/69dcd636d31abd0345c89de6",
+  "fetched_at": "2026-11-21T12:04:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZGNkNjM2ZDMxYWJkMDM0NWM4OWRlNg==",
+    "cabinetId": "69d6519fb1470100116508f0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-13T12:21:52.088Z",
+    "position": "Торговый представитель",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69dcd4c232acd500b1030291",
+      "displayedName": "",
+      "name": "ЮЛКОН",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-13T12:00:18.101Z",
+      "cabinetId": "69d6519fb1470100116508f0",
+      "id": "Q29tcGFueTo2OWRjZDRjMjMyYWNkNTAwYjEwMzAyOTE=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт работы в сфере продаж с рыбной продукц",
+      "Знание региона и маршрутов",
+      "Желание зарабатывать и развиваться"
+    ],
+    "_id": "69dcd636d31abd0345c89de6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"sbuu\",\"text\":\"- Продажа рыбной продукции в розничные и оптовые торговые точки региона, супермаркеты, кафе, рестораны\\n - Поддержание и развитие клиентской базы \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cc4n7\",\"text\":\"- поиск новых Торговых точек\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"co0ll\",\"text\":\"- Сбор заявок и полное сопровождение сделок – от первых переговоров до контроля оплат.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"boabl\",\"text\":\"Контроль документооборота с клиентами, сопровождение договоров.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aukp3\",\"text\":\"- Мониторинг рынка, продаж и конкурентной среды\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"82e0d\",\"text\":\"- Выполнение месячных планов продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ef5le\",\"text\":\"- Отчётность по результатам работы\\n телефон +7-771-06-7600\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ljpr\",\"text\":\"резюме присылать на info@yulkon.kz \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGNkNjM2ZDMxYWJkMDM0NWM4OWRlNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69dcd636d31abd0345c89de6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69dcd636d31abd0345c89de6",
+          "position": "Торговый представитель",
+          "id": "Sm9iOjY5ZGNkNjM2ZDMxYWJkMDM0NWM4OWRlNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69dcd4c232acd500b1030291",
+    "description": "- Продажа рыбной продукции в розничные и оптовые торговые точки региона, супермаркеты, кафе, рестораны\n - Поддержание и развитие клиентской базы \n- поиск новых Торговых точек\n- Сбор заявок и полное сопровождение сделок – от первых переговоров до контроля оплат.\nКонтроль документооборота с клиентами, сопровождение договоров.\n- Мониторинг рынка, продаж и конкурентной среды\n- Выполнение месячных планов продаж\n- Отчётность по результатам работы\n телефон +7-771-06-7600\nрезюме присылать на info@yulkon.kz ",
+    "createdAt": "2026-04-13T11:40:38.164Z",
+    "stats": {
+      "views": 95,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель",
+    "description": "- Продажа рыбной продукции в розничные и оптовые торговые точки региона, супермаркеты, кафе, рестораны\n - Поддержание и развитие клиентской базы \n- поиск новых Торговых точек\n- Сбор заявок и полное сопровождение сделок – от первых переговоров до контроля оплат.\nКонтроль документооборота с клиентами, сопровождение договоров.\n- Мониторинг рынка, продаж и конкурентной среды\n- Выполнение месячных планов продаж\n- Отчётность по результатам работы\n телефон +7-771-06-7600\nрезюме присылать на info@yulkon.kz ",
+    "datePosted": "2026-04-13",
+    "validThrough": "2026-05-13T11:40:38+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ЮЛКОН",
+      "sameAs": "https://rabota.kz/company/69dcd4c232acd500b1030291"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

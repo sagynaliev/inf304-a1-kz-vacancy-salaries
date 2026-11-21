@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A2%D1%80%D0%B0%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%81%D1%82-%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80/694d9cacc4ca6d014187b725",
+  "fetched_at": "2026-11-21T12:14:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NGQ5Y2FjYzRjYTZkMDE0MTg3YjcyNQ==",
+    "cabinetId": "694d9b38cc770100bdbfb785",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-28T20:13:35.181Z",
+    "position": "Тракторист-механизатор",
+    "status": "approved",
+    "salary": {
+      "from": 1500,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "694d9c1230a87d0021fc8c86",
+      "displayedName": "ПРАЙМ АГРО ",
+      "name": "ПРАЙМ АГРО",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "694d9b38cc770100bdbfb785",
+      "id": "Q29tcGFueTo2OTRkOWMxMjMwYTg3ZDAwMjFmYzhjODY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "694d9cacc4ca6d014187b725",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8evcp\",\"text\":\"Работа в Украине. Официальное приглашение.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79tu9\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d61aa\",\"text\":\"Опыт работы \\tмеханизатором на тракторах John Deere серии \\t8R (8345 R, 8360RT)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ai40u\",\"text\":\"Умение работать с \\tсовременной сельхозтехникой \\t\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"edgf7\",\"text\":\"Ответственность, \\tдисциплина \\t\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bd76v\",\"text\":\"Готовность к работе за границей \\t\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ee9m\",\"text\":\"Условия:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9cj2m\",\"text\":\"Заработная плата: \\tот 1 500 USD в месяц \\t\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhe7s\",\"text\":\"Проживание — за счёт \\tработодателя \\t\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qhq5\",\"text\":\"Питание — за счёт \\tработодателя \\t\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gk2l\",\"text\":\"Современная техника, \\tбольшие площади \\t\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54phi\",\"text\":\"Долгосрочная занятость \\t\\t\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqnbc\",\"text\":\"Помощь с документами и оформлением\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NGQ5Y2FjYzRjYTZkMDE0MTg3YjcyNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "694d9cacc4ca6d014187b725",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "694d9cacc4ca6d014187b725",
+          "position": "Тракторист-механизатор",
+          "id": "Sm9iOjY5NGQ5Y2FjYzRjYTZkMDE0MTg3YjcyNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "694d9c1230a87d0021fc8c86",
+    "description": "Работа в Украине. Официальное приглашение.\nТребования:\nОпыт работы \tмеханизатором на тракторах John Deere серии \t8R (8345 R, 8360RT)\nУмение работать с \tсовременной сельхозтехникой \t\nОтветственность, \tдисциплина \t\nГотовность к работе за границей \t\nУсловия:\nЗаработная плата: \tот 1 500 USD в месяц \t\nПроживание — за счёт \tработодателя \t\nПитание — за счёт \tработодателя \t\nСовременная техника, \tбольшие площади \t\nДолгосрочная занятость \t\t\nПомощь с документами и оформлением",
+    "createdAt": "2025-12-25T20:21:00.961Z",
+    "stats": {
+      "views": 129,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Тракторист-механизатор",
+    "description": "Работа в Украине. Официальное приглашение.\nТребования:\nОпыт работы \tмеханизатором на тракторах John Deere серии \t8R (8345 R, 8360RT)\nУмение работать с \tсовременной сельхозтехникой \t\nОтветственность, \tдисциплина \t\nГотовность к работе за границей \t\nУсловия:\nЗаработная плата: \tот 1 500 USD в месяц \t\nПроживание — за счёт \tработодателя \t\nПитание — за счёт \tработодателя \t\nСовременная техника, \tбольшие площади \t\nДолгосрочная занятость \t\t\nПомощь с документами и оформлением",
+    "datePosted": "2025-12-25",
+    "validThrough": "2026-01-25T20:21:00+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ПРАЙМ АГРО ",
+      "sameAs": "https://rabota.kz/company/694d9c1230a87d0021fc8c86"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1500
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

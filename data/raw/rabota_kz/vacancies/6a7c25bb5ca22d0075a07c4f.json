@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%BE%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%82%D0%BE%D1%80/6a7c25bb5ca22d0075a07c4f",
+  "fetched_at": "2026-11-21T11:51:01+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhN2MyNWJiNWNhMjJkMDA3NWEwN2M0Zg==",
+    "cabinetId": "6a61aec5c76c33002d4d9b3c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-12T08:33:17.631Z",
+    "position": "Координатор",
+    "status": "approved",
+    "salary": {
+      "from": 380000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a61af83f1a9190011f54254",
+      "displayedName": "Анта",
+      "name": "Анта",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a61aec5c76c33002d4d9b3c",
+      "id": "Q29tcGFueTo2YTYxYWY4M2YxYTkxOTAwMTFmNTQyNTQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельность;",
+      "Пунктуальность",
+      "Ответственный подход к работе"
+    ],
+    "_id": "6a7c25bb5ca22d0075a07c4f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8u17m\",\"text\":\"Координатор заказов и склада\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1d8ik\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"45ffj\",\"text\":\"Требуется координатор заказов и склада для работы с клиентами и товаром.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2s13b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fq437\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4n8n5\",\"text\":\"\\t•Выдача и прием заказов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6m0qj\",\"text\":\"\\t•Помощь клиентам по вопросам заказов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d2hkv\",\"text\":\"\\t•Контроль размещения товара на складе;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"48cch\",\"text\":\"\\t•Поддержание порядка и учета продукции.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2r70k\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8lti\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6nga2\",\"text\":\"\\t•Стабильную работу;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2obcj\",\"text\":\"\\t•График 08:00–18:00;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"df4ti\",\"text\":\"\\t•Оплату 15 000 ₸ за смену;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ac17b\",\"text\":\"\\t•Зарплату без задержек;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5kqtk\",\"text\":\"\\t•Дружный и отзывчивый коллектив.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kbb9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2akbd\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9rj34\",\"text\":\"\\t•Коммуникабельность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aevud\",\"text\":\"\\t•Пунктуальность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5avrc\",\"text\":\"\\t•Ответственный подход к работе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9g1nu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2MyNWJiNWNhMjJkMDA3NWEwN2M0Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7c25bb5ca22d0075a07c4f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7c25bb5ca22d0075a07c4f",
+          "position": "Координатор",
+          "id": "Sm9iOjZhN2MyNWJiNWNhMjJkMDA3NWEwN2M0Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a61af83f1a9190011f54254",
+    "description": "Координатор заказов и склада\n\nТребуется координатор заказов и склада для работы с клиентами и товаром.\n\nОбязанности:\n\t•Выдача и прием заказов;\n\t•Помощь клиентам по вопросам заказов;\n\t•Контроль размещения товара на складе;\n\t•Поддержание порядка и учета продукции.\n\nМы предлагаем:\n\t•Стабильную работу;\n\t•График 08:00–18:00;\n\t•Оплату 15 000 ₸ за смену;\n\t•Зарплату без задержек;\n\t•Дружный и отзывчивый коллектив.\n\nТребования:\n\t•Коммуникабельность;\n\t•Пунктуальность;\n\t•Ответственный подход к работе.\n",
+    "createdAt": "2026-08-12T07:50:19.170Z",
+    "stats": {
+      "views": 194,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Координатор",
+    "description": "Координатор заказов и склада\n\nТребуется координатор заказов и склада для работы с клиентами и товаром.\n\nОбязанности:\n\t•Выдача и прием заказов;\n\t•Помощь клиентам по вопросам заказов;\n\t•Контроль размещения товара на складе;\n\t•Поддержание порядка и учета продукции.\n\nМы предлагаем:\n\t•Стабильную работу;\n\t•График 08:00–18:00;\n\t•Оплату 15 000 ₸ за смену;\n\t•Зарплату без задержек;\n\t•Дружный и отзывчивый коллектив.\n\nТребования:\n\t•Коммуникабельность;\n\t•Пунктуальность;\n\t•Ответственный подход к работе.\n",
+    "datePosted": "2026-08-12",
+    "validThrough": "2026-09-12T07:50:19+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Анта",
+      "sameAs": "https://rabota.kz/company/6a61af83f1a9190011f54254"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

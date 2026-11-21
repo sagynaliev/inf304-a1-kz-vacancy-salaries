@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Appointment%20Setter%20%2F%20B2B%20Sales%20Representative/6a9858c69975d9005eee2dc9",
+  "fetched_at": "2026-11-21T11:47:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTg1OGM2OTk3NWQ5MDA1ZWVlMmRjOQ==",
+    "cabinetId": "6a9841cb331eca01c530dc0d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-02T17:13:23.613Z",
+    "position": "Appointment Setter / B2B Sales Representative",
+    "status": "approved",
+    "salary": {
+      "from": 500,
+      "to": 1000,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a98584982866e0051269c0e",
+      "displayedName": "SmartProvide LLC",
+      "name": "Загуменникова Алина Александровна",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a9841cb331eca01c530dc0d",
+      "id": "Q29tcGFueTo2YTk4NTg0OTgyODY2ZTAwNTEyNjljMGU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Знание английского В1 и выше",
+      "Опыт в В2В продажах",
+      "Навыки переговоров"
+    ],
+    "_id": "6a9858c69975d9005eee2dc9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"10cgd\",\"text\":\"Мы предоставляем услуги удаленного колл-центра для бизнеса: принимаем звонки, обрабатываем лиды, назначаем заказы, контролируем операторов и помогаем владельцу снять с себя часть операционной работы. Ищем человека, который будет связываться с владельцами американских компаний и назначать им конференции с нашим менеджером.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4vu0\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f90et\",\"text\":\"работать с подготовленной базой компаний;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6620\",\"text\":\"звонить и писать владельцам бизнеса;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dp7oq\",\"text\":\"кратко объяснять, чем мы можем быть полезны;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"96gan\",\"text\":\"выявлять потребность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"95i46\",\"text\":\"назначать квалифицированную конференцию с нашим менеджером;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6teup\",\"text\":\"подтверждать встречу и снижать количество неявок;\\nфиксировать все этапы работы в CRM.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dflp0\",\"text\":\"Кого мы ищем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t9g8\",\"text\":\"человека с хорошим разговорным английским;\\nуверенного и спокойного в коммуникации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5p5k7\",\"text\":\"способного общаться напрямую с владельцами бизнеса;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bfav1\",\"text\":\"того, кто не боится холодных контактов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d44m\",\"text\":\"самостоятельного человека, которому подходит оплата за конкретный результат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"89dv2\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3000d\",\"text\":\"есть минимальный недельный KPI;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ld1i\",\"text\":\"оплата только за результат, ставки нет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"hp5m\",\"text\":\"английский минимум В1.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTg1OGM2OTk3NWQ5MDA1ZWVlMmRjOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9858c69975d9005eee2dc9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9858c69975d9005eee2dc9",
+          "position": "Appointment Setter / B2B Sales Representative",
+          "id": "Sm9iOjZhOTg1OGM2OTk3NWQ5MDA1ZWVlMmRjOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a98584982866e0051269c0e",
+    "description": "Мы предоставляем услуги удаленного колл-центра для бизнеса: принимаем звонки, обрабатываем лиды, назначаем заказы, контролируем операторов и помогаем владельцу снять с себя часть операционной работы. Ищем человека, который будет связываться с владельцами американских компаний и назначать им конференции с нашим менеджером.\nОбязанности:\nработать с подготовленной базой компаний;\nзвонить и писать владельцам бизнеса;\nкратко объяснять, чем мы можем быть полезны;\nвыявлять потребность;\nназначать квалифицированную конференцию с нашим менеджером;\nподтверждать встречу и снижать количество неявок;\nфиксировать все этапы работы в CRM.\nКого мы ищем:\nчеловека с хорошим разговорным английским;\nуверенного и спокойного в коммуникации;\nспособного общаться напрямую с владельцами бизнеса;\nтого, кто не боится холодных контактов;\nсамостоятельного человека, которому подходит оплата за конкретный результат.\nУсловия:\nесть минимальный недельный KPI;\nоплата только за результат, ставки нет;\nанглийский минимум В1.",
+    "createdAt": "2026-09-02T17:11:34.801Z",
+    "stats": {
+      "views": 178,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Appointment Setter / B2B Sales Representative",
+    "description": "Мы предоставляем услуги удаленного колл-центра для бизнеса: принимаем звонки, обрабатываем лиды, назначаем заказы, контролируем операторов и помогаем владельцу снять с себя часть операционной работы. Ищем человека, который будет связываться с владельцами американских компаний и назначать им конференции с нашим менеджером.\nОбязанности:\nработать с подготовленной базой компаний;\nзвонить и писать владельцам бизнеса;\nкратко объяснять, чем мы можем быть полезны;\nвыявлять потребность;\nназначать квалифицированную конференцию с нашим менеджером;\nподтверждать встречу и снижать количество неявок;\nфиксировать все этапы работы в CRM.\nКого мы ищем:\nчеловека с хорошим разговорным английским;\nуверенного и спокойного в коммуникации;\nспособного общаться напрямую с владельцами бизнеса;\nтого, кто не боится холодных контактов;\nсамостоятельного человека, которому подходит оплата за конкретный результат.\nУсловия:\nесть минимальный недельный KPI;\nоплата только за результат, ставки нет;\nанглийский минимум В1.",
+    "datePosted": "2026-09-02",
+    "validThrough": "2026-10-02T17:11:34+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SmartProvide LLC",
+      "sameAs": "https://rabota.kz/company/6a98584982866e0051269c0e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

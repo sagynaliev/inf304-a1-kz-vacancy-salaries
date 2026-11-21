@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA%20%D1%81%D0%BB%D0%B0%D0%B1%D0%BE%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC/69b162fc27d2d3005d1e36d5",
+  "fetched_at": "2026-11-21T12:06:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YjE2MmZjMjdkMmQzMDA1ZDFlMzZkNQ==",
+    "cabinetId": "697da2e693ef45001169fd6c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-11T12:41:32.930Z",
+    "position": "Монтажник слаботочных систем",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b1605627d2d3005d1e3597",
+      "displayedName": "СОЮЗ мг",
+      "name": "Аскет",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-11T12:58:17.830Z",
+      "cabinetId": "697da2e693ef45001169fd6c",
+      "id": "Q29tcGFueTo2OWIxNjA1NjI3ZDJkMzAwNWQxZTM1OTc=",
+      "location": {
+        "name": "Петропавловск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Петропавловск"
+    },
+    "skills": [
+      "Подключение абонентов",
+      "Монтаж оптоволоконных линий",
+      "Работа с ручным электроинструментом"
+    ],
+    "_id": "69b162fc27d2d3005d1e36d5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"45i81\",\"text\":\"Задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cofoe\",\"text\":\"- Подключение абонентов (протяжка кабелей от оборудования до абонентских устройств, заполнение договоров, нарядов).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57d2f\",\"text\":\"- Монтаж оптоволоконных магистральных линий\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chlvg\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1h694\",\"text\":\"- Опыт работы в сфере интернет желателен\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ghej\",\"text\":\"- Компьютерная грамотность на уровне пользователя -будет плюсом..\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6kkaq\",\"text\":\"- Наличие базовых навыков (протяжка витой пары, умение диагностировать неисправности). -будет плюсом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7bek\",\"text\":\"- Работа с ручным электроинструментом. (Перфоратор, болгарка, шуруповерт).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b88q3\",\"text\":\"- Ответственность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fglnc\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cl67f\",\"text\":\"- График 6/1\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvfqa\",\"text\":\"- Оплата труда сдельная.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"feiv4\",\"text\":\"- Инструмент и спецодежда предоставляется.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79efb\",\"text\":\"- Соблюдение социальных гарантий( больничные, отпуск и пр.) в соответствии с законодательством.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k5r1\",\"text\":\"- При эксплуатации личного авто компенсируется топливные расходы и амортизация\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YjE2MmZjMjdkMmQzMDA1ZDFlMzZkNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69b162fc27d2d3005d1e36d5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69b162fc27d2d3005d1e36d5",
+          "position": "Монтажник слаботочных систем",
+          "id": "Sm9iOjY5YjE2MmZjMjdkMmQzMDA1ZDFlMzZkNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b1605627d2d3005d1e3597",
+    "description": "Задачи:\n- Подключение абонентов (протяжка кабелей от оборудования до абонентских устройств, заполнение договоров, нарядов).\n- Монтаж оптоволоконных магистральных линий\nТребования:\n- Опыт работы в сфере интернет желателен\n- Компьютерная грамотность на уровне пользователя -будет плюсом..\n- Наличие базовых навыков (протяжка витой пары, умение диагностировать неисправности). -будет плюсом.\n- Работа с ручным электроинструментом. (Перфоратор, болгарка, шуруповерт).\n- Ответственность.\nУсловия:\n- График 6/1\n- Оплата труда сдельная.\n- Инструмент и спецодежда предоставляется.\n- Соблюдение социальных гарантий( больничные, отпуск и пр.) в соответствии с законодательством.\n- При эксплуатации личного авто компенсируется топливные расходы и амортизация",
+    "createdAt": "2026-03-11T12:41:32.924Z",
+    "stats": {
+      "views": 61,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Монтажник слаботочных систем",
+    "description": "Задачи:\n- Подключение абонентов (протяжка кабелей от оборудования до абонентских устройств, заполнение договоров, нарядов).\n- Монтаж оптоволоконных магистральных линий\nТребования:\n- Опыт работы в сфере интернет желателен\n- Компьютерная грамотность на уровне пользователя -будет плюсом..\n- Наличие базовых навыков (протяжка витой пары, умение диагностировать неисправности). -будет плюсом.\n- Работа с ручным электроинструментом. (Перфоратор, болгарка, шуруповерт).\n- Ответственность.\nУсловия:\n- График 6/1\n- Оплата труда сдельная.\n- Инструмент и спецодежда предоставляется.\n- Соблюдение социальных гарантий( больничные, отпуск и пр.) в соответствии с законодательством.\n- При эксплуатации личного авто компенсируется топливные расходы и амортизация",
+    "datePosted": "2026-03-11",
+    "validThrough": "2026-04-11T12:41:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "СОЮЗ мг",
+      "sameAs": "https://rabota.kz/company/69b1605627d2d3005d1e3597"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Петропавловск"
+      }
+    }
+  }
+}

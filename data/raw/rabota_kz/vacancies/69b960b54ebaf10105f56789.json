@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Android%20Trainee/69b960b54ebaf10105f56789",
+  "fetched_at": "2026-11-21T12:06:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5Yjk2MGI1NGViYWYxMDEwNWY1Njc4OQ==",
+    "cabinetId": "69b954172bf6c8005d8e5b89",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-17T14:09:57.414Z",
+    "position": "Android Trainee",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b95d6d57edfd00111b1140",
+      "displayedName": "Andersen",
+      "name": "Andersen Kazakhstan",
+      "orgType": 27,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69b954172bf6c8005d8e5b89",
+      "id": "Q29tcGFueTo2OWI5NWQ2ZDU3ZWRmZDAwMTExYjExNDA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Английский язык — уровень Intermediate",
+      "Kotlin, Android SDK, Android Studio",
+      "Git "
+    ],
+    "_id": "69b960b54ebaf10105f56789",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"77i9l\",\"text\":\"Международная компания Andersen, один из лидеров рынка outsource production, проводит набор на стажировку по направлению Android с последующим трудоустройством в Казахстане (в офисе: Алматы или Казахстан remote).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":121,\"length\":7,\"style\":\"BOLD\"},{\"offset\":160,\"length\":12,\"style\":\"BOLD\"},{\"offset\":211,\"length\":1,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7cvqp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eabt7\",\"text\":\"Компания Andersen заинтересована в скором профессиональном развитии сотрудников и повышении их квалификации, готова инвестировать средства и время. Поэтому нашим конкурентным преимуществом считается быстрый рост, в отношении зарплат, в том числе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":199,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dughk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8hhqs\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cq4s\",\"text\":\"уровень знания английского языка Intermediate и выше;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":33,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"82ltq\",\"text\":\"понимание принципов разработки под Android;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ncor\",\"text\":\"знание Kotlin, Android SDK, Android Studio, Gradle;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fifq4\",\"text\":\"базовые знания Java;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed1pn\",\"text\":\"базовые знания паттернов проектирования, особенностей работы мобильных приложений;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71ddc\",\"text\":\"создание собственных приложений будет плюсом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40qpi\",\"text\":\"наличие учебных/тестовых проектов в портфолио;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5t14\",\"text\":\"знание, что такое Git и как с ним работать;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"20sof\",\"text\":\"коммуникабельность, мотивированность, высокая скорость усвоения новых знаний;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8so8r\",\"text\":\"уровень знания немецкого языка Intermediate и выше будет плюсом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":51,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"41fak\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cu82p\",\"text\":\"практика на учебном проекте под руководством опытных кураторов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4fg2f\",\"text\":\"контроль освоения знаний стажера и обратная связь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7c41a\",\"text\":\"формат обучения: онлайн или в офисе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7599\",\"text\":\"корпоративные курсы английского языка на базе офиса или онлайн;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"avfnq\",\"text\":\"доступ к корпоративной программе внутреннего обучения (собственная образовательная платформа);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drs1m\",\"text\":\"участие в яркой корпоративной жизни компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fb5em\",\"text\":\"Стажер Andersen смело может рассчитывать на:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ma05\",\"text\":\"высокий профессионализм менторов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rsmi\",\"text\":\"бережное и внимательное отношение к себе в ходе обучения;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fv40g\",\"text\":\"помощь и поддержку в процессе обучения и при выходе на коммерческий проект после него;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6uv8\",\"text\":\"гарантированное трудоустройство при успешном прохождении обучения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff75l\",\"text\":\"​​​По результатам рассмотрения вашей кандидатуры вам может быть назначена стипендия в размере 120 000 KZT.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":3,\"length\":103,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5jqsi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ddoa2\",\"text\":\"Если эта уникальная возможность вас заинтересовала, пожалуйста, заполните форму и подайте заявку по следующей ссылке: https://people.andersenlab.com/trainee/form\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":100,\"length\":17,\"style\":\"BOLD\"},{\"offset\":118,\"length\":43,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5jhid\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bgk0\",\"text\":\"Andersen - это отличная возможность старта и роста в сфере IT!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":62,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Yjk2MGI1NGViYWYxMDEwNWY1Njc4OQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69b960b54ebaf10105f56789",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69b960b54ebaf10105f56789",
+          "position": "Android Trainee",
+          "id": "Sm9iOjY5Yjk2MGI1NGViYWYxMDEwNWY1Njc4OQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b95d6d57edfd00111b1140",
+    "description": "Международная компания Andersen, один из лидеров рынка outsource production, проводит набор на стажировку по направлению Android с последующим трудоустройством в Казахстане (в офисе: Алматы или Казахстан remote).\n\nКомпания Andersen заинтересована в скором профессиональном развитии сотрудников и повышении их квалификации, готова инвестировать средства и время. Поэтому нашим конкурентным преимуществом считается быстрый рост, в отношении зарплат, в том числе.\n\nТребования:\nуровень знания английского языка Intermediate и выше;\nпонимание принципов разработки под Android;\nзнание Kotlin, Android SDK, Android Studio, Gradle;\nбазовые знания Java;\nбазовые знания паттернов проектирования, особенностей работы мобильных приложений;\nсоздание собственных приложений будет плюсом;\nналичие учебных/тестовых проектов в портфолио;\nзнание, что такое Git и как с ним работать;\nкоммуникабельность, мотивированность, высокая скорость усвоения новых знаний;\nуровень знания немецкого языка Intermediate и выше будет плюсом.\nУсловия:\nпрактика на учебном проекте под руководством опытных кураторов;\nконтроль освоения знаний стажера и обратная связь;\nформат обучения: онлайн или в офисе;\nкорпоративные курсы английского языка на базе офиса или онлайн;\nдоступ к корпоративной программе внутреннего обучения (собственная образовательная платформа);\nучастие в яркой корпоративной жизни компании.\nСтажер Andersen смело может рассчитывать на:\nвысокий профессионализм менторов;\nбережное и внимательное отношение к себе в ходе обучения;\nпомощь и поддержку в процессе обучения и при выходе на коммерческий проект после него;\nгарантированное трудоустройство при успешном прохождении обучения.\n​​​По результатам рассмотрения вашей кандидатуры вам может быть назначена стипендия в размере 120 000 KZT.\n\nЕсли эта уникальная возможность вас заинтересовала, пожалуйста, заполните форму и подайте заявку по следующей ссылке: https://people.andersenlab.com/trainee/form\n\nAndersen - это отличная возможность старта и роста в сфере IT!",
+    "createdAt": "2026-03-17T14:09:57.376Z",
+    "stats": {
+      "views": 161,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Android Trainee",
+    "description": "Международная компания Andersen, один из лидеров рынка outsource production, проводит набор на стажировку по направлению Android с последующим трудоустройством в Казахстане (в офисе: Алматы или Казахстан remote).\n\nКомпания Andersen заинтересована в скором профессиональном развитии сотрудников и повышении их квалификации, готова инвестировать средства и время. Поэтому нашим конкурентным преимуществом считается быстрый рост, в отношении зарплат, в том числе.\n\nТребования:\nуровень знания английского языка Intermediate и выше;\nпонимание принципов разработки под Android;\nзнание Kotlin, Android SDK, Android Studio, Gradle;\nбазовые знания Java;\nбазовые знания паттернов проектирования, особенностей работы мобильных приложений;\nсоздание собственных приложений будет плюсом;\nналичие учебных/тестовых проектов в портфолио;\nзнание, что такое Git и как с ним работать;\nкоммуникабельность, мотивированность, высокая скорость усвоения новых знаний;\nуровень знания немецкого языка Intermediate и выше будет плюсом.\nУсловия:\nпрактика на учебном проекте под руководством опытных кураторов;\nконтроль освоения знаний стажера и обратная связь;\nформат обучения: онлайн или в офисе;\nкорпоративные курсы английского языка на базе офиса или онлайн;\nдоступ к корпоративной программе внутреннего обучения (собственная образовательная платформа);\nучастие в яркой корпоративной жизни компании.\nСтажер Andersen смело может рассчитывать на:\nвысокий профессионализм менторов;\nбережное и внимательное отношение к себе в ходе обучения;\nпомощь и поддержку в процессе обучения и при выходе на коммерческий проект после него;\nгарантированное трудоустройство при успешном прохождении обучения.\n​​​По результатам рассмотрения вашей кандидатуры вам может быть назначена стипендия в размере 120 000 KZT.\n\nЕсли эта уникальная возможность вас заинтересовала, пожалуйста, заполните форму и подайте заявку по следующей ссылке: https://people.andersenlab.com/trainee/form\n\nAndersen - это отличная возможность старта и роста в сфере IT!",
+    "datePosted": "2026-03-17",
+    "validThrough": "2026-04-17T14:09:57+00:00",
+    "employmentType": "internship",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Andersen",
+      "sameAs": "https://rabota.kz/company/69b95d6d57edfd00111b1140"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

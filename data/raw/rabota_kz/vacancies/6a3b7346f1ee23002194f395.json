@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B1%D0%BE%D0%B9%D1%89%D0%B8%D0%BA/6a3b7346f1ee23002194f395",
+  "fetched_at": "2026-11-21T11:56:01+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhM2I3MzQ2ZjFlZTIzMDAyMTk0ZjM5NQ==",
+    "cabinetId": "65af46f24feb162799df08bb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-24T06:03:50.810Z",
+    "position": "Дальнобойщик",
+    "status": "approved",
+    "salary": {
+      "from": 600000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "65af47ba308d880fbd5c1884",
+      "displayedName": "ТОО Мета-Астана",
+      "name": "Мета-Астана",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-01-23T11:05:44.813Z",
+      "cabinetId": "65af46f24feb162799df08bb",
+      "id": "Q29tcGFueTo2NWFmNDdiYTMwOGQ4ODBmYmQ1YzE4ODQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Выезд по России и Белорусь",
+      "Наличие всех документов"
+    ],
+    "_id": "6a3b7346f1ee23002194f395",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ei3kv\",\"text\":\"Требуется водитель-международник с опытом работы по Казахстану, России, Белорусь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dshem\",\"text\":\"Наличие всех разрешительных документов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d6sgr\",\"text\":\"Отличное знание ПДД по РК, по РФ и Белорусь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jg32\",\"text\":\"Знание техники, мелкий ремонт\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jitd\",\"text\":\"Работа на SHACMAN 2025года, прицеп рэф.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t9g3\",\"text\":\"Доставка нашего товара в РК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2I3MzQ2ZjFlZTIzMDAyMTk0ZjM5NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3b7346f1ee23002194f395",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3b7346f1ee23002194f395",
+          "position": "Дальнобойщик",
+          "id": "Sm9iOjZhM2I3MzQ2ZjFlZTIzMDAyMTk0ZjM5NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "65af47ba308d880fbd5c1884",
+    "description": "Требуется водитель-международник с опытом работы по Казахстану, России, Белорусь.\nНаличие всех разрешительных документов.\nОтличное знание ПДД по РК, по РФ и Белорусь.\nЗнание техники, мелкий ремонт\nРабота на SHACMAN 2025года, прицеп рэф.\nДоставка нашего товара в РК.",
+    "createdAt": "2026-06-24T06:03:50.808Z",
+    "stats": {
+      "views": 101,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Дальнобойщик",
+    "description": "Требуется водитель-международник с опытом работы по Казахстану, России, Белорусь.\nНаличие всех разрешительных документов.\nОтличное знание ПДД по РК, по РФ и Белорусь.\nЗнание техники, мелкий ремонт\nРабота на SHACMAN 2025года, прицеп рэф.\nДоставка нашего товара в РК.",
+    "datePosted": "2026-06-24",
+    "validThrough": "2026-07-24T06:03:50+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Мета-Астана",
+      "sameAs": "https://rabota.kz/company/65af47ba308d880fbd5c1884"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

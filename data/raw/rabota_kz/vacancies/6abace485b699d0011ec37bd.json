@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6abace485b699d0011ec37bd",
+  "fetched_at": "2026-11-21T11:44:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYmFjZTQ4NWI2OTlkMDAxMWVjMzdiZA==",
+    "cabinetId": "6abacd0cdfa1e600e1960354",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-28T20:44:31.418Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 366800,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abacdd9256043001136a97f",
+      "displayedName": null,
+      "name": "Кастнер",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6abacd0cdfa1e600e1960354",
+      "id": "Q29tcGFueTo2YWJhY2RkOTI1NjA0MzAwMTEzNmE5N2Y=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Навык убеждения",
+      "Быстро обучаемость"
+    ],
+    "_id": "6abace485b699d0011ec37bd",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1l73a\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"du92c\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9qo3j\",\"text\":\"Что предстоит делать\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"89sde\",\"text\":\"Работа только с горячими входящими заявками: никаких «холодных» звонков и поиска клиентов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"equmo\",\"text\":\"Квалификация лидов: обработка заявок, выявление потребностей и понимание, чем продукт может быть полезен конкретному человеку.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7opbl\",\"text\":\"Проведение встреч: назначение и проведение первой встречи (выявление запроса), при необходимости — организация второй встречи с экспертом (Хабиром) для закрытия сделки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6icuv\",\"text\":\"Администрирование: работа с CRM, заполнение отчетности и ведение клиента до момента оплаты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7oom9\",\"text\":\"Требования\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tm4l\",\"text\":\"Дисциплинированность и готовность следовать готовым скриптам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5gt8m\",\"text\":\"Желание работать в продажах и развиваться.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"962dv\",\"text\":\"Амбиции: нам нужны люди, нацеленные на рост до руководителя отдела продаж.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fj6mv\",\"text\":\"Готовность к удаленному формату работы по московскому времени.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ir61\",\"text\":\"Условия работы\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9mum4\",\"text\":\"График: 5/2, с 10:00 до 19:00 (по МСК). Возможны корректировки графика и плавающие выходные по договоренности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bukv7\",\"text\":\"Заработная плата: совокупный доход от 100 000 руб. (оклад 30 000 руб. + высокий процент от выручки).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"},{\"offset\":38,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a5tlm\",\"text\":\"Система мотивации: прозрачная модель — чем выше выручка, тем выше ваш процент.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a3kd1\",\"text\":\"Обучение: оплачиваемая 10-дневная стажировка с индивидуальным наставником (полное погружение, разбор диалогов, работа над ошибками).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mpoq\",\"text\":\"Формат оформления: обсуждается индивидуально (официальное трудоустройство, ИП или самозанятость).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmFjZTQ4NWI2OTlkMDAxMWVjMzdiZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abace485b699d0011ec37bd",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abace485b699d0011ec37bd",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhYmFjZTQ4NWI2OTlkMDAxMWVjMzdiZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abacdd9256043001136a97f",
+    "description": " \n \nЧто предстоит делать\nРабота только с горячими входящими заявками: никаких «холодных» звонков и поиска клиентов.\nКвалификация лидов: обработка заявок, выявление потребностей и понимание, чем продукт может быть полезен конкретному человеку.\nПроведение встреч: назначение и проведение первой встречи (выявление запроса), при необходимости — организация второй встречи с экспертом (Хабиром) для закрытия сделки.\nАдминистрирование: работа с CRM, заполнение отчетности и ведение клиента до момента оплаты.\nТребования\nДисциплинированность и готовность следовать готовым скриптам.\nЖелание работать в продажах и развиваться.\nАмбиции: нам нужны люди, нацеленные на рост до руководителя отдела продаж.\nГотовность к удаленному формату работы по московскому времени.\nУсловия работы\nГрафик: 5/2, с 10:00 до 19:00 (по МСК). Возможны корректировки графика и плавающие выходные по договоренности.\nЗаработная плата: совокупный доход от 100 000 руб. (оклад 30 000 руб. + высокий процент от выручки).\nСистема мотивации: прозрачная модель — чем выше выручка, тем выше ваш процент.\nОбучение: оплачиваемая 10-дневная стажировка с индивидуальным наставником (полное погружение, разбор диалогов, работа над ошибками).\nФормат оформления: обсуждается индивидуально (официальное трудоустройство, ИП или самозанятость).",
+    "createdAt": "2026-09-28T20:30:00.254Z",
+    "stats": {
+      "views": 126,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": " \n \nЧто предстоит делать\nРабота только с горячими входящими заявками: никаких «холодных» звонков и поиска клиентов.\nКвалификация лидов: обработка заявок, выявление потребностей и понимание, чем продукт может быть полезен конкретному человеку.\nПроведение встреч: назначение и проведение первой встречи (выявление запроса), при необходимости — организация второй встречи с экспертом (Хабиром) для закрытия сделки.\nАдминистрирование: работа с CRM, заполнение отчетности и ведение клиента до момента оплаты.\nТребования\nДисциплинированность и готовность следовать готовым скриптам.\nЖелание работать в продажах и развиваться.\nАмбиции: нам нужны люди, нацеленные на рост до руководителя отдела продаж.\nГотовность к удаленному формату работы по московскому времени.\nУсловия работы\nГрафик: 5/2, с 10:00 до 19:00 (по МСК). Возможны корректировки графика и плавающие выходные по договоренности.\nЗаработная плата: совокупный доход от 100 000 руб. (оклад 30 000 руб. + высокий процент от выручки).\nСистема мотивации: прозрачная модель — чем выше выручка, тем выше ваш процент.\nОбучение: оплачиваемая 10-дневная стажировка с индивидуальным наставником (полное погружение, разбор диалогов, работа над ошибками).\nФормат оформления: обсуждается индивидуально (официальное трудоустройство, ИП или самозанятость).",
+    "datePosted": "2026-09-28",
+    "validThrough": "2026-10-28T20:30:00+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Кастнер",
+      "sameAs": "https://rabota.kz/company/6abacdd9256043001136a97f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 366800
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

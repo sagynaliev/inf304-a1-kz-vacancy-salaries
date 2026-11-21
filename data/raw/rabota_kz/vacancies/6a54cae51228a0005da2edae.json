@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a54cae51228a0005da2edae",
+  "fetched_at": "2026-11-21T11:54:16+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNTRjYWU1MTIyOGEwMDA1ZGEyZWRhZQ==",
+    "cabinetId": "6a54b540975daf00455e93f8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-13T11:24:46.329Z",
+    "position": "Торговый представитель",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a54c9e47f6e25003990b37d",
+      "displayedName": null,
+      "name": "\"Алтын Раушан\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a54b540975daf00455e93f8",
+      "id": "Q29tcGFueTo2YTU0YzllNDdmNmUyNTAwMzk5MGIzN2Q=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Знание продукта",
+      "Стрессоустойчивость"
+    ],
+    "_id": "6a54cae51228a0005da2edae",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6bsd4\",\"text\":\"ПРИГЛАШАЕМ В КОМАНДУ ТОРГОВОГО ПРЕДСТАВИТЕЛЯ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"rif0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"695pv\",\"text\":\"Мы ищем сотрудника, который умеет работать с людьми, любит продажи и хочет влиять на свой доход.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74ik7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"262q3\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkduc\",\"text\":\"От 250 000 ₸ + высокий процент от продаж (без потолка).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dnf9f\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4th5b\",\"text\":\"Стабильную работу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5in24\",\"text\":\"Обучение и карьерный рост.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7n6v1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pkac\",\"text\":\"Ваши задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pi8\",\"text\":\"* Развитие клиентской базы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7g52o\",\"text\":\"* Привлечение новых клиентов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1i70s\",\"text\":\"* Выполнение планов продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eve6l\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"95fht\",\"text\":\"Ваш результат напрямую влияет на уровень дохода!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhc4r\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8i4q7\",\"text\":\"Откликайтесь — будем рады познакомиться!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTRjYWU1MTIyOGEwMDA1ZGEyZWRhZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a54cae51228a0005da2edae",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a54cae51228a0005da2edae",
+          "position": "Торговый представитель",
+          "id": "Sm9iOjZhNTRjYWU1MTIyOGEwMDA1ZGEyZWRhZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a54c9e47f6e25003990b37d",
+    "description": "ПРИГЛАШАЕМ В КОМАНДУ ТОРГОВОГО ПРЕДСТАВИТЕЛЯ\n\nМы ищем сотрудника, который умеет работать с людьми, любит продажи и хочет влиять на свой доход.\n\nЧто мы предлагаем:\nОт 250 000 ₸ + высокий процент от продаж (без потолка).\nОфициальное трудоустройство.\nСтабильную работу.\nОбучение и карьерный рост.\n\nВаши задачи:\n* Развитие клиентской базы.\n* Привлечение новых клиентов.\n* Выполнение планов продаж.\n\nВаш результат напрямую влияет на уровень дохода!\n\nОткликайтесь — будем рады познакомиться!",
+    "createdAt": "2026-07-13T11:24:21.811Z",
+    "stats": {
+      "views": 100,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель",
+    "description": "ПРИГЛАШАЕМ В КОМАНДУ ТОРГОВОГО ПРЕДСТАВИТЕЛЯ\n\nМы ищем сотрудника, который умеет работать с людьми, любит продажи и хочет влиять на свой доход.\n\nЧто мы предлагаем:\nОт 250 000 ₸ + высокий процент от продаж (без потолка).\nОфициальное трудоустройство.\nСтабильную работу.\nОбучение и карьерный рост.\n\nВаши задачи:\n* Развитие клиентской базы.\n* Привлечение новых клиентов.\n* Выполнение планов продаж.\n\nВаш результат напрямую влияет на уровень дохода!\n\nОткликайтесь — будем рады познакомиться!",
+    "datePosted": "2026-07-13",
+    "validThrough": "2026-08-13T11:24:21+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "\"Алтын Раушан\"",
+      "sameAs": "https://rabota.kz/company/6a54c9e47f6e25003990b37d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

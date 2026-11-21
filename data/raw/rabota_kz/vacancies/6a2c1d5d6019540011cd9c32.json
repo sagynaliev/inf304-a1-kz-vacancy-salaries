@@ -1,0 +1,111 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Junior%20HR%20Manager%20%D0%B4%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE/6a2c1d5d6019540011cd9c32",
+  "fetched_at": "2026-11-21T11:57:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMmMxZDVkNjAxOTU0MDAxMWNkOWMzMg==",
+    "cabinetId": "6a202cbeb5170e00c966e195",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-12T14:53:17.056Z",
+    "position": "Junior HR Manager (дистанционно)",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a202df29afebf0021e27d8a",
+      "displayedName": null,
+      "name": "SUN TRAVEL AVIA",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-04T12:28:05.577Z",
+      "cabinetId": "6a202cbeb5170e00c966e195",
+      "id": "Q29tcGFueTo2YTIwMmRmMjlhZmViZjAwMjFlMjdkOGE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Грамотный русский язык",
+      "Деловая переписка и этикет"
+    ],
+    "_id": "6a2c1d5d6019540011cd9c32",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ang89\",\"text\":\" «SUN TRAVEL AVIA» помогает частным клиентам с организацией путешествий, а корпоративным партнерам — обеспечивать высокий уровень авиационных услуг. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cd2ej\",\"text\":\"Для поддержки процессов подбора персонала открыта позиция Junior HR Manager.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bd80o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6kl2\",\"text\":\"Как проходит работа:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqngv\",\"text\":\"общение с кандидатами касательно актуальных вакансий и условий сотрудничества;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7klm3\",\"text\":\"проведение первичных онлайн-собеседований по внутренним стандартам компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"897n4\",\"text\":\"координация записей на собеседования и согласование времени встреч;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"97ofr\",\"text\":\"взаимодействие с коллегами по поводу открытых вакансий и текущих потребностей в подборе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5qqo\",\"text\":\"Для эффективной работы предусмотрено поэтапное ознакомление со всеми процессами и необходимыми инструментами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":109,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vq2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51mgh\",\"text\":\"Что предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"62vm7\",\"text\":\"заработную плату от 1000$ + бонусную часть за успешных кандидатов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":20,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hvu1\",\"text\":\"дистанционный формат работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2s01\",\"text\":\"оплачиваемое обучение для тех, кто начинает с нуля;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":51,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bcrv\",\"text\":\"возможность получить реальный опыт работы в сфере HR и рекрутинга;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23sg0\",\"text\":\"доступ к внутренним материалам и инструментам для работы с кандидатами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9feo7\",\"text\":\"Присылайте отклик — с удовольствием рассмотрим вашу кандидатуру.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":64,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmMxZDVkNjAxOTU0MDAxMWNkOWMzMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2c1d5d6019540011cd9c32",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2c1d5d6019540011cd9c32",
+          "position": "Junior HR Manager (дистанционно)",
+          "id": "Sm9iOjZhMmMxZDVkNjAxOTU0MDAxMWNkOWMzMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a202df29afebf0021e27d8a",
+    "description": " «SUN TRAVEL AVIA» помогает частным клиентам с организацией путешествий, а корпоративным партнерам — обеспечивать высокий уровень авиационных услуг. \nДля поддержки процессов подбора персонала открыта позиция Junior HR Manager.\n\nКак проходит работа:\nобщение с кандидатами касательно актуальных вакансий и условий сотрудничества;\nпроведение первичных онлайн-собеседований по внутренним стандартам компании;\nкоординация записей на собеседования и согласование времени встреч;\nвзаимодействие с коллегами по поводу открытых вакансий и текущих потребностей в подборе;\nДля эффективной работы предусмотрено поэтапное ознакомление со всеми процессами и необходимыми инструментами.\n\nЧто предлагаем:\nзаработную плату от 1000$ + бонусную часть за успешных кандидатов;\nдистанционный формат работы;\nоплачиваемое обучение для тех, кто начинает с нуля;\nвозможность получить реальный опыт работы в сфере HR и рекрутинга;\nдоступ к внутренним материалам и инструментам для работы с кандидатами.\nПрисылайте отклик — с удовольствием рассмотрим вашу кандидатуру.",
+    "createdAt": "2026-06-12T14:53:17.038Z",
+    "stats": {
+      "views": 514,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Junior HR Manager (дистанционно)",
+    "description": " «SUN TRAVEL AVIA» помогает частным клиентам с организацией путешествий, а корпоративным партнерам — обеспечивать высокий уровень авиационных услуг. \nДля поддержки процессов подбора персонала открыта позиция Junior HR Manager.\n\nКак проходит работа:\nобщение с кандидатами касательно актуальных вакансий и условий сотрудничества;\nпроведение первичных онлайн-собеседований по внутренним стандартам компании;\nкоординация записей на собеседования и согласование времени встреч;\nвзаимодействие с коллегами по поводу открытых вакансий и текущих потребностей в подборе;\nДля эффективной работы предусмотрено поэтапное ознакомление со всеми процессами и необходимыми инструментами.\n\nЧто предлагаем:\nзаработную плату от 1000$ + бонусную часть за успешных кандидатов;\nдистанционный формат работы;\nоплачиваемое обучение для тех, кто начинает с нуля;\nвозможность получить реальный опыт работы в сфере HR и рекрутинга;\nдоступ к внутренним материалам и инструментам для работы с кандидатами.\nПрисылайте отклик — с удовольствием рассмотрим вашу кандидатуру.",
+    "datePosted": "2026-06-12",
+    "validThrough": "2026-07-12T14:53:17+00:00",
+    "employmentType": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SUN TRAVEL AVIA",
+      "sameAs": "https://rabota.kz/company/6a202df29afebf0021e27d8a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

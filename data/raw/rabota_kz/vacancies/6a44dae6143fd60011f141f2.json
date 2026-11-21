@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A3%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%20%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA%D0%B0%20%D0%BB%D0%B8%D1%84%D1%82%D0%BE%D0%B2/6a44dae6143fd60011f141f2",
+  "fetched_at": "2026-11-21T11:55:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhNDRkYWU2MTQzZmQ2MDAxMWYxNDFmMg==",
+    "cabinetId": "6a44d62d86d64f00f9ecd08c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-01T09:16:22.639Z",
+    "position": "Ученик монтажника лифтов",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a44d85851f72b010522ae28",
+      "displayedName": "ТОО \"ЛИФТЭК\"",
+      "name": "ЛИФТЭК",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-01T11:56:19.573Z",
+      "cabinetId": "6a44d62d86d64f00f9ecd08c",
+      "id": "Q29tcGFueTo2YTQ0ZDg1ODUxZjcyYjAxMDUyMmFlMjg=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "piecework"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Пользоваться ручным электроинструментом",
+      "Знания по электротехнике или электромонтажу",
+      "Готовы обучаться новой профессии"
+    ],
+    "_id": "6a44dae6143fd60011f141f2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6pce1\",\"text\":\"В связи с увеличением объема работ приглашаем учеников монтажника лифтов. Мы ищем людей, которые:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"121l5\",\"text\":\"* умеют работать руками и пользоваться ручным электроинструментом;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1balt\",\"text\":\"* имеют базовые знания по электротехнике или электромонтажу;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ant94\",\"text\":\"* ответственны, дисциплинированны и готовы обучаться новой профессии.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6nmim\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b72rj\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chei6\",\"text\":\"* обучение профессии за счет компании;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejcdq\",\"text\":\"* работу в стабильной компании с 2007 года;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7af7t\",\"text\":\"* возможность профессионального и карьерного роста;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qka0\",\"text\":\"* достойную и своевременную оплату труда.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cna69\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsa2p\",\"text\":\"Заработная плата на период обучения — от 300000 тенге на руки в месяц, с последующим увеличением по мере приобретения навыков и квалификации.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43p9u\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r0kg\",\"text\":\"Если вы хотите освоить востребованную профессию и стать специалистом по монтажу лифтов, будем рады видеть вас в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDRkYWU2MTQzZmQ2MDAxMWYxNDFmMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a44dae6143fd60011f141f2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a44dae6143fd60011f141f2",
+          "position": "Ученик монтажника лифтов",
+          "id": "Sm9iOjZhNDRkYWU2MTQzZmQ2MDAxMWYxNDFmMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a44d85851f72b010522ae28",
+    "description": "В связи с увеличением объема работ приглашаем учеников монтажника лифтов. Мы ищем людей, которые:\n* умеют работать руками и пользоваться ручным электроинструментом;\n* имеют базовые знания по электротехнике или электромонтажу;\n* ответственны, дисциплинированны и готовы обучаться новой профессии.\n\nМы предлагаем:\n* обучение профессии за счет компании;\n* работу в стабильной компании с 2007 года;\n* возможность профессионального и карьерного роста;\n* достойную и своевременную оплату труда.\n\nЗаработная плата на период обучения — от 300000 тенге на руки в месяц, с последующим увеличением по мере приобретения навыков и квалификации.\n\nЕсли вы хотите освоить востребованную профессию и стать специалистом по монтажу лифтов, будем рады видеть вас в нашей команде!",
+    "createdAt": "2026-07-01T09:16:22.635Z",
+    "stats": {
+      "views": 180,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ученик монтажника лифтов",
+    "description": "В связи с увеличением объема работ приглашаем учеников монтажника лифтов. Мы ищем людей, которые:\n* умеют работать руками и пользоваться ручным электроинструментом;\n* имеют базовые знания по электротехнике или электромонтажу;\n* ответственны, дисциплинированны и готовы обучаться новой профессии.\n\nМы предлагаем:\n* обучение профессии за счет компании;\n* работу в стабильной компании с 2007 года;\n* возможность профессионального и карьерного роста;\n* достойную и своевременную оплату труда.\n\nЗаработная плата на период обучения — от 300000 тенге на руки в месяц, с последующим увеличением по мере приобретения навыков и квалификации.\n\nЕсли вы хотите освоить востребованную профессию и стать специалистом по монтажу лифтов, будем рады видеть вас в нашей команде!",
+    "datePosted": "2026-07-01",
+    "validThrough": "2026-08-01T09:16:22+00:00",
+    "employmentType": [
+      "full",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ЛИФТЭК\"",
+      "sameAs": "https://rabota.kz/company/6a44d85851f72b010522ae28"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

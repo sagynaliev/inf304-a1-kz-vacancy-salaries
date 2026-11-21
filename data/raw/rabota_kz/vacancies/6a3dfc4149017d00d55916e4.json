@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/6a3dfc4149017d00d55916e4",
+  "fetched_at": "2026-11-21T11:55:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhM2RmYzQxNDkwMTdkMDBkNTU5MTZlNA==",
+    "cabinetId": "6a3bb4af951084005dbb1058",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-26T04:12:49.652Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 160000,
+      "to": 160000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3bb7666a6e72023123e7f7",
+      "displayedName": "Минимаркет Наурыз и Best Beer",
+      "name": "Trade Retail Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-24T12:04:10.912Z",
+      "cabinetId": "6a3bb4af951084005dbb1058",
+      "id": "Q29tcGFueTo2YTNiYjc2NjZhNmU3MjAyMzEyM2U3Zjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Пунктуальность"
+    ],
+    "_id": "6a3dfc4149017d00d55916e4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1j19s\",\"text\":\"Техперсонал требуется в минимаркет Наурыз\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"avgrc\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qg22\",\"text\":\"Мытье полов в помещении\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8p4qq\",\"text\":\"График 5/2 с 8:00 до 17:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3tfed\",\"text\":\"Зарплата 160тыс на карту\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6mdsb\",\"text\":\"Официальное трудоустройство, пенсионка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"evi5j\",\"text\":\"питание\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8t2jh\",\"text\":\"Адрес: Наурызбайский район, Аскарова 11а, минимаркет Наурыз\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2RmYzQxNDkwMTdkMDBkNTU5MTZlNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3dfc4149017d00d55916e4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3dfc4149017d00d55916e4",
+          "position": "Уборщица",
+          "id": "Sm9iOjZhM2RmYzQxNDkwMTdkMDBkNTU5MTZlNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3bb7666a6e72023123e7f7",
+    "description": "Техперсонал требуется в минимаркет Наурыз\nОбязанности:\nМытье полов в помещении\nГрафик 5/2 с 8:00 до 17:00\nЗарплата 160тыс на карту\nОфициальное трудоустройство, пенсионка\nпитание\nАдрес: Наурызбайский район, Аскарова 11а, минимаркет Наурыз",
+    "createdAt": "2026-06-26T04:12:49.650Z",
+    "stats": {
+      "views": 140,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "Техперсонал требуется в минимаркет Наурыз\nОбязанности:\nМытье полов в помещении\nГрафик 5/2 с 8:00 до 17:00\nЗарплата 160тыс на карту\nОфициальное трудоустройство, пенсионка\nпитание\nАдрес: Наурызбайский район, Аскарова 11а, минимаркет Наурыз",
+    "datePosted": "2026-06-26",
+    "validThrough": "2026-07-26T04:12:49+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Минимаркет Наурыз и Best Beer",
+      "sameAs": "https://rabota.kz/company/6a3bb7666a6e72023123e7f7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 160000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

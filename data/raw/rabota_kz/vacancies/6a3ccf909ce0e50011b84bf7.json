@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a3ccf909ce0e50011b84bf7",
+  "fetched_at": "2026-11-21T11:55:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhM2NjZjkwOWNlMGU1MDAxMWI4NGJmNw==",
+    "cabinetId": "60d05b91716cfc000f29b4a5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-25T06:49:52.341Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "60d05cc43282ff000f9ab85a",
+      "displayedName": "",
+      "name": "Отрар Тревел",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "60d05b91716cfc000f29b4a5",
+      "id": "Q29tcGFueTo2MGQwNWNjNDMyODJmZjAwMGY5YWI4NWE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "1-С",
+      "Бухучет",
+      "Финансы"
+    ],
+    "_id": "6a3ccf909ce0e50011b84bf7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"baon2\",\"text\":\"ведение бухучета\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24cr3\",\"text\":\"финансовые отчеты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3otdg\",\"text\":\"первичная документация\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhl1j\",\"text\":\"счета фактуры, акты выполненных работ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2NjZjkwOWNlMGU1MDAxMWI4NGJmNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3ccf909ce0e50011b84bf7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3ccf909ce0e50011b84bf7",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhM2NjZjkwOWNlMGU1MDAxMWI4NGJmNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "60d05cc43282ff000f9ab85a",
+    "description": "Ведение бухучета\nфинансовые отчеты\nпервичная документация\nсчета фактуры, акты выполненных работ",
+    "createdAt": "2026-06-25T06:49:52.339Z",
+    "stats": {
+      "views": 102,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Ведение бухучета\nфинансовые отчеты\nпервичная документация\nсчета фактуры, акты выполненных работ",
+    "datePosted": "2026-06-25",
+    "validThrough": "2026-07-25T06:49:52+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Отрар Тревел",
+      "sameAs": "https://rabota.kz/company/60d05cc43282ff000f9ab85a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

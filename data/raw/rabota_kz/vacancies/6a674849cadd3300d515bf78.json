@@ -1,0 +1,111 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80/6a674849cadd3300d515bf78",
+  "fetched_at": "2026-11-21T11:52:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjc0ODQ5Y2FkZDMzMDBkNTE1YmY3OA==",
+    "cabinetId": "6a67451dcb47eb0021d1b5d5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-27T12:00:09.312Z",
+    "position": "Продавец-кассир",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a6746f3cadd3300d515bead",
+      "displayedName": "Bellali",
+      "name": "Bellali",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a67451dcb47eb0021d1b5d5",
+      "id": "Q29tcGFueTo2YTY3NDZmM2NhZGQzMzAwZDUxNWJlYWQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Чистоплотность, аккуратность,",
+      "Пунктуальность, честность"
+    ],
+    "_id": "6a674849cadd3300d515bf78",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"e3s84\",\"text\":\" Продавать мороженое в специализированном кафе-мороженое (накладывать в стаканчики, взвешивать, пробивать чеки, касса). Следит за торговой точкой, выкладка товара, заказ, приемка. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjc0ODQ5Y2FkZDMzMDBkNTE1YmY3OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a674849cadd3300d515bf78",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a674849cadd3300d515bf78",
+          "position": "Продавец-кассир",
+          "id": "Sm9iOjZhNjc0ODQ5Y2FkZDMzMDBkNTE1YmY3OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a6746f3cadd3300d515bead",
+    "description": " Продавать мороженое в специализированном кафе-мороженое (накладывать в стаканчики, взвешивать, пробивать чеки, касса). Следит за торговой точкой, выкладка товара, заказ, приемка. ",
+    "createdAt": "2026-07-27T12:00:09.310Z",
+    "stats": {
+      "views": 191,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-кассир",
+    "description": " Продавать мороженое в специализированном кафе-мороженое (накладывать в стаканчики, взвешивать, пробивать чеки, касса). Следит за торговой точкой, выкладка товара, заказ, приемка. ",
+    "datePosted": "2026-07-27",
+    "validThrough": "2026-08-27T12:00:09+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Bellali",
+      "sameAs": "https://rabota.kz/company/6a6746f3cadd3300d515bead"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

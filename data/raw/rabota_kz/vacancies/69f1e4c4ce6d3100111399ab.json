@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/69f1e4c4ce6d3100111399ab",
+  "fetched_at": "2026-11-21T12:02:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZjFlNGM0Y2U2ZDMxMDAxMTEzOTlhYg==",
+    "cabinetId": "69f0728313a537005d27c05b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-30T07:01:00.521Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 120000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f0741084caad00512f088b",
+      "displayedName": "ТОО АрхВэтСтрой",
+      "name": "АрхВэтСтрой",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-28T12:29:54.554Z",
+      "cabinetId": "69f0728313a537005d27c05b",
+      "id": "Q29tcGFueTo2OWYwNzQxMDg0Y2FhZDAwNTEyZjA4OGI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Работа с инструментом",
+      "Строительные работы",
+      "Погрузочно-разгрузочные работы"
+    ],
+    "_id": "69f1e4c4ce6d3100111399ab",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cl1me\",\"text\":\"Работа в г. Усть-Каменогорск. Навыки разнорабочего включают физическую выносливость, умение обращаться с ручным и электроинструментом (дрели, перфораторы), навыки погрузки-разгрузки, уборки строительного мусора, а также выполнение простых ремонтных, монтажных и строительных работ. Важны дисциплина, ответственность, умение работать в команде и быстро обучаться. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fu77\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gjf0\",\"text\":\"Обратная связь: Виталий с. т.+7-705-502-59-75\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjFlNGM0Y2U2ZDMxMDAxMTEzOTlhYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f1e4c4ce6d3100111399ab",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f1e4c4ce6d3100111399ab",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjY5ZjFlNGM0Y2U2ZDMxMDAxMTEzOTlhYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f0741084caad00512f088b",
+    "description": "Работа в г. Усть-Каменогорск. Навыки разнорабочего включают физическую выносливость, умение обращаться с ручным и электроинструментом (дрели, перфораторы), навыки погрузки-разгрузки, уборки строительного мусора, а также выполнение простых ремонтных, монтажных и строительных работ. Важны дисциплина, ответственность, умение работать в команде и быстро обучаться. \n\nОбратная связь: Виталий с. т.+7-705-502-59-75",
+    "createdAt": "2026-04-29T11:00:20.961Z",
+    "stats": {
+      "views": 115,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "Работа в г. Усть-Каменогорск. Навыки разнорабочего включают физическую выносливость, умение обращаться с ручным и электроинструментом (дрели, перфораторы), навыки погрузки-разгрузки, уборки строительного мусора, а также выполнение простых ремонтных, монтажных и строительных работ. Важны дисциплина, ответственность, умение работать в команде и быстро обучаться. \n\nОбратная связь: Виталий с. т.+7-705-502-59-75",
+    "datePosted": "2026-04-29",
+    "validThrough": "2026-05-29T11:00:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО АрхВэтСтрой",
+      "sameAs": "https://rabota.kz/company/69f0741084caad00512f088b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

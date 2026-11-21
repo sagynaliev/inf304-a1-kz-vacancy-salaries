@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA-%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a21515d83a1810051c4332b",
+  "fetched_at": "2026-11-21T11:58:43+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMjE1MTVkODNhMTgxMDA1MWM0MzMyYg==",
+    "cabinetId": "6a1fda081f4bba00111f0c0a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-04T10:27:16.657Z",
+    "position": "Монтажник-водитель",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a1fe0288e74b2002de50689",
+      "displayedName": "Батыс Байланыс",
+      "name": "Батыс Байланыс",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-03T12:04:44.480Z",
+      "cabinetId": "6a1fda081f4bba00111f0c0a",
+      "id": "Q29tcGFueTo2YTFmZTAyODhlNzRiMjAwMmRlNTA2ODk=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Монтаж и настройка оборудования",
+      "Безопасное управление служебным транспортом",
+      "Диагностика и устранение неисправностей"
+    ],
+    "_id": "6a21515d83a1810051c4332b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5f6v6\",\"text\":\"COMFORT TECHNOLOGY — динамично развивающаяся компания, созданная с целью внедрения современных технологических решений и предоставления качественных услуг своим клиентам. Мы находимся на этапе активного роста и расширения бизнеса, поэтому формируем сильную и профессиональную команду.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4e6l\",\"text\":\"Мы приглашаем талантливых, ответственных и инициативных специалистов стать частью нашей компании. Вместе мы создаем комфортную рабочую среду, развиваем профессиональные навыки сотрудников и строим успешное будущее COMFORT TECHNOLOGY.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ddg8i\",\"text\":\"Должностные обязанности\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43ae2\",\"text\":\"Доставка оборудования, инструментов и материалов на объекты. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o67t\",\"text\":\"Монтаж, подключение и настройка оборудования. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1lvsm\",\"text\":\"Выполнение пусконаладочных работ. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7tu6g\",\"text\":\"Диагностика и устранение неисправностей. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eps4c\",\"text\":\"Соблюдение техники безопасности при выполнении работ. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1amf1\",\"text\":\"Ведение отчётности по выполненным работам и использованным материалам. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b27hv\",\"text\":\"Поддержание служебного автомобиля в исправном состоянии. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6p1e7\",\"text\":\"Требования к кандидату\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0gl\",\"text\":\"Среднее специальное или техническое образование. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tovg\",\"text\":\"Опыт работы монтажником приветствуется. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2t6h\",\"text\":\"Наличие водительского удостоверения категории B. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"26nj7\",\"text\":\"Умение пользоваться электроинструментом и измерительными приборами. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpoar\",\"text\":\"Чтение технических схем и документации. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"esdcf\",\"text\":\"Ответственность, внимательность, дисциплинированность. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6och3\",\"text\":\"Готовность к разъездному характеру работы. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"asnlc\",\"text\":\"Условия работы\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jnp5\",\"text\":\"Официальное трудоустройство согласно ТК РК. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6qa4d\",\"text\":\"Полная занятость. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsemo\",\"text\":\"График работы 6/1. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbkvi\",\"text\":\"оклад + питание \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"anqca\",\"text\":\"Возможность обучения и профессионального развития.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dqq4e\",\"text\":\"собственный транспорт приветствуется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjE1MTVkODNhMTgxMDA1MWM0MzMyYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a21515d83a1810051c4332b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a21515d83a1810051c4332b",
+          "position": "Монтажник-водитель",
+          "id": "Sm9iOjZhMjE1MTVkODNhMTgxMDA1MWM0MzMyYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a1fe0288e74b2002de50689",
+    "description": "COMFORT TECHNOLOGY — динамично развивающаяся компания, созданная с целью внедрения современных технологических решений и предоставления качественных услуг своим клиентам. Мы находимся на этапе активного роста и расширения бизнеса, поэтому формируем сильную и профессиональную команду.\nМы приглашаем талантливых, ответственных и инициативных специалистов стать частью нашей компании. Вместе мы создаем комфортную рабочую среду, развиваем профессиональные навыки сотрудников и строим успешное будущее COMFORT TECHNOLOGY.\nДолжностные обязанности\nДоставка оборудования, инструментов и материалов на объекты. \nМонтаж, подключение и настройка оборудования. \nВыполнение пусконаладочных работ. \nДиагностика и устранение неисправностей. \nСоблюдение техники безопасности при выполнении работ. \nВедение отчётности по выполненным работам и использованным материалам. \nПоддержание служебного автомобиля в исправном состоянии. \nТребования к кандидату\nСреднее специальное или техническое образование. \nОпыт работы монтажником приветствуется. \nНаличие водительского удостоверения категории B. \nУмение пользоваться электроинструментом и измерительными приборами. \nЧтение технических схем и документации. \nОтветственность, внимательность, дисциплинированность. \nГотовность к разъездному характеру работы. \nУсловия работы\nОфициальное трудоустройство согласно ТК РК. \nПолная занятость. \nГрафик работы 6/1. \nоклад + питание \nВозможность обучения и профессионального развития.\nсобственный транспорт приветствуется",
+    "createdAt": "2026-06-04T10:20:13.821Z",
+    "stats": {
+      "views": 105,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Монтажник-водитель",
+    "description": "COMFORT TECHNOLOGY — динамично развивающаяся компания, созданная с целью внедрения современных технологических решений и предоставления качественных услуг своим клиентам. Мы находимся на этапе активного роста и расширения бизнеса, поэтому формируем сильную и профессиональную команду.\nМы приглашаем талантливых, ответственных и инициативных специалистов стать частью нашей компании. Вместе мы создаем комфортную рабочую среду, развиваем профессиональные навыки сотрудников и строим успешное будущее COMFORT TECHNOLOGY.\nДолжностные обязанности\nДоставка оборудования, инструментов и материалов на объекты. \nМонтаж, подключение и настройка оборудования. \nВыполнение пусконаладочных работ. \nДиагностика и устранение неисправностей. \nСоблюдение техники безопасности при выполнении работ. \nВедение отчётности по выполненным работам и использованным материалам. \nПоддержание служебного автомобиля в исправном состоянии. \nТребования к кандидату\nСреднее специальное или техническое образование. \nОпыт работы монтажником приветствуется. \nНаличие водительского удостоверения категории B. \nУмение пользоваться электроинструментом и измерительными приборами. \nЧтение технических схем и документации. \nОтветственность, внимательность, дисциплинированность. \nГотовность к разъездному характеру работы. \nУсловия работы\nОфициальное трудоустройство согласно ТК РК. \nПолная занятость. \nГрафик работы 6/1. \nоклад + питание \nВозможность обучения и профессионального развития.\nсобственный транспорт приветствуется",
+    "datePosted": "2026-06-04",
+    "validThrough": "2026-07-04T10:20:13+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Батыс Байланыс",
+      "sameAs": "https://rabota.kz/company/6a1fe0288e74b2002de50689"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

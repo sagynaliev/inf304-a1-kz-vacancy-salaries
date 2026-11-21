@@ -1,0 +1,99 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BC%D0%B5%D1%82%D1%87%D0%B8%D0%BA/699bd7be45a94e0051025cf7",
+  "fetched_at": "2026-11-21T12:07:38+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5OWJkN2JlNDVhOTRlMDA1MTAyNWNmNw==",
+    "cabinetId": "69983352be034400b16321ed",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-23T04:29:50.651Z",
+    "position": "Сметчик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699834cf8927fa005d8567ee",
+      "displayedName": "ТОО \"Каздорпроект\"",
+      "name": "Каздорпроект",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-20T13:01:15.847Z",
+      "cabinetId": "69983352be034400b16321ed",
+      "id": "Q29tcGFueTo2OTk4MzRjZjg5MjdmYTAwNWQ4NTY3ZWU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Отличное знание программ ABC, Excel, Word"
+    ],
+    "_id": "699bd7be45a94e0051025cf7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"68p9c\",\"text\":\"Обязанности:\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6od0t\",\"text\":\"•Составление сметной документации на следующие виды строительно-монтажных работ: дорожное строительство, мосты и искусственные сооружения, ПГС, переустройство ВЛ, связь.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bgc2\",\"text\":\"Требования:\\n•Отличное знание программ ABC, Excel, Word\\n•Опыт работы не менее 3х лет\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bk9cr\",\"text\":\"Условия:\\n•Пятидневная рабочая неделя, с 08-30 до 17-30.\\n•Официальное оформление по ТК РК.\\n•Стабильная заработная плата (размер будет обсуждаться на собеседовании).\\n•Дружный коллектив.\\n•Удобное расположение офиса (район Шаляпина-Момышулы)\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OWJkN2JlNDVhOTRlMDA1MTAyNWNmNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699bd7be45a94e0051025cf7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699bd7be45a94e0051025cf7",
+          "position": "Сметчик",
+          "id": "Sm9iOjY5OWJkN2JlNDVhOTRlMDA1MTAyNWNmNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699834cf8927fa005d8567ee",
+    "description": "Обязанности:\n\n•Составление сметной документации на следующие виды строительно-монтажных работ: дорожное строительство, мосты и искусственные сооружения, ПГС, переустройство ВЛ, связь.\n\nТребования:\n•Отличное знание программ ABC, Excel, Word\n•Опыт работы не менее 3х лет\n\nУсловия:\n•Пятидневная рабочая неделя, с 08-30 до 17-30.\n•Официальное оформление по ТК РК.\n•Стабильная заработная плата (размер будет обсуждаться на собеседовании).\n•Дружный коллектив.\n•Удобное расположение офиса (район Шаляпина-Момышулы)\n",
+    "createdAt": "2026-02-23T04:29:50.651Z",
+    "stats": {
+      "views": 119,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сметчик",
+    "description": "Обязанности:\n\n•Составление сметной документации на следующие виды строительно-монтажных работ: дорожное строительство, мосты и искусственные сооружения, ПГС, переустройство ВЛ, связь.\n\nТребования:\n•Отличное знание программ ABC, Excel, Word\n•Опыт работы не менее 3х лет\n\nУсловия:\n•Пятидневная рабочая неделя, с 08-30 до 17-30.\n•Официальное оформление по ТК РК.\n•Стабильная заработная плата (размер будет обсуждаться на собеседовании).\n•Дружный коллектив.\n•Удобное расположение офиса (район Шаляпина-Момышулы)\n",
+    "datePosted": "2026-02-23",
+    "validThrough": "2026-03-23T04:29:50+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Каздорпроект\"",
+      "sameAs": "https://rabota.kz/company/699834cf8927fa005d8567ee"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

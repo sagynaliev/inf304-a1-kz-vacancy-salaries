@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6a5f3d54bf2601005ddb3917",
+  "fetched_at": "2026-11-21T11:53:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNWYzZDU0YmYyNjAxMDA1ZGRiMzkxNw==",
+    "cabinetId": "6a5f3b392d8acd0011f19882",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-21T09:35:16.428Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a5f3c5da45e4d0069efa2f5",
+      "displayedName": "Тоо Алита",
+      "name": "Алита",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-21T12:39:23.844Z",
+      "cabinetId": "6a5f3b392d8acd0011f19882",
+      "id": "Q29tcGFueTo2YTVmM2M1ZGE0NWU0ZDAwNjllZmEyZjU=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Отвецтвенность",
+      "Аккутатность",
+      "Дисциплина"
+    ],
+    "_id": "6a5f3d54bf2601005ddb3917",
+    "jobVisibility": "published",
+    "descriptionRaw": "Работа на территории базы. График работы 5/2. Режим работы с 8.00 до 17.00 обед с 12.00 до 13.00. Официальное трудоустройство. Служебный автобус от Дворца спорта. ",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNWYzZDU0YmYyNjAxMDA1ZGRiMzkxNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a5f3d54bf2601005ddb3917",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a5f3d54bf2601005ddb3917",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhNWYzZDU0YmYyNjAxMDA1ZGRiMzkxNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a5f3c5da45e4d0069efa2f5",
+    "description": "Работа на территории базы. График работы 5/2. Режим работы с 8.00 до 17.00 обед с 12.00 до 13.00. Официальное трудоустройство. Служебный автобус от Дворца спорта. ",
+    "createdAt": "2026-07-21T09:35:16.428Z",
+    "stats": {
+      "views": 206,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "Работа на территории базы. График работы 5/2. Режим работы с 8.00 до 17.00 обед с 12.00 до 13.00. Официальное трудоустройство. Служебный автобус от Дворца спорта. ",
+    "datePosted": "2026-07-21",
+    "validThrough": "2026-08-21T09:35:16+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Тоо Алита",
+      "sameAs": "https://rabota.kz/company/6a5f3c5da45e4d0069efa2f5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

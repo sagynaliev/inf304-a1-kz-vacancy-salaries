@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6ab1950d0652e10011692a8a",
+  "fetched_at": "2026-11-21T11:45:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYjE5NTBkMDY1MmUxMDAxMTY5MmE4YQ==",
+    "cabinetId": "6ab191599f6cd400212fc35f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T20:35:25.765Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 4500,
+      "to": 4500,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab191b9625b2b00d5b04390",
+      "displayedName": "Good Life",
+      "name": "Good Life",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ab191599f6cd400212fc35f",
+      "id": "Q29tcGFueTo2YWIxOTFiOTYyNWIyYjAwZDViMDQzOTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Добропорядочность",
+      "Опрятность",
+      "Пунктуальность"
+    ],
+    "_id": "6ab1950d0652e10011692a8a",
+    "jobVisibility": "published",
+    "descriptionRaw": null,
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjE5NTBkMDY1MmUxMDAxMTY5MmE4YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab1950d0652e10011692a8a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab1950d0652e10011692a8a",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhYjE5NTBkMDY1MmUxMDAxMTY5MmE4YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab191b9625b2b00d5b04390",
+    "description": null,
+    "createdAt": "2026-09-21T20:35:25.764Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": null,
+    "datePosted": "2026-09-21",
+    "validThrough": "2026-10-21T20:35:25+00:00",
+    "employmentType": [
+      "partial",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Good Life",
+      "sameAs": "https://rabota.kz/company/6ab191b9625b2b00d5b04390"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 4500
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

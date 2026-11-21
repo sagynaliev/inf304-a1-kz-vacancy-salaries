@@ -1,0 +1,114 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80/694bf7a36adb2c00395c7614",
+  "fetched_at": "2026-11-21T12:14:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NGJmN2EzNmFkYjJjMDAzOTVjNzYxNA==",
+    "cabinetId": "694bf60a2ea39e00b116e01b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-24T14:24:35.431Z",
+    "position": "Курьер",
+    "status": "approved",
+    "salary": {
+      "from": 370000,
+      "to": 850000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "694bf69180690e0105d46c08",
+      "displayedName": "яндекс еда",
+      "name": "Пилот",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "694bf60a2ea39e00b116e01b",
+      "id": "Q29tcGFueTo2OTRiZjY5MTgwNjkwZTAxMDVkNDZjMDg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "piecework",
+      "project",
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Мобильность",
+      "Комуникабельность",
+      "Трудолюбие"
+    ],
+    "_id": "694bf7a36adb2c00395c7614",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"93pdl\",\"text\":\"В сервис доставки Яндекс Еда требуются курьеры Пешие - Велокурьеры - Мотокурьеры - Автокурьеры\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72o4n\",\"text\":\"Города Алматы - Астана - Шымкент - Атырау - Актобе\\nПодходит как подработка или основная занятость.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fruml\",\"text\":\"Условия: Свободный график — работаешь, когда удобно утро - день - вечер\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"clsei\",\"text\":\"Доход зависит от количества доставок в среднем 25 тыс. тенге в день Регулярные выплаты ежедневные еженедельные Можно пешком, на велосипеде или автомобиле Заказы рядом с домом выбираете район сами Быстрое подключение можно дистанционно\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ovic\",\"text\":\"Требования: Смартфон на Android или iOS Ответственность и пунктуальность Опыт не требуется всему научим сами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NGJmN2EzNmFkYjJjMDAzOTVjNzYxNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "694bf7a36adb2c00395c7614",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "694bf7a36adb2c00395c7614",
+          "position": "Курьер",
+          "id": "Sm9iOjY5NGJmN2EzNmFkYjJjMDAzOTVjNzYxNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "694bf69180690e0105d46c08",
+    "description": "В сервис доставки Яндекс Еда требуются курьеры Пешие - Велокурьеры - Мотокурьеры - Автокурьеры\n\nГорода Алматы - Астана - Шымкент - Атырау - Актобе\nПодходит как подработка или основная занятость.\n\nУсловия: Свободный график — работаешь, когда удобно утро - день - вечер\n\nДоход зависит от количества доставок в среднем 25 тыс. тенге в день Регулярные выплаты ежедневные еженедельные Можно пешком, на велосипеде или автомобиле Заказы рядом с домом выбираете район сами Быстрое подключение можно дистанционно\n\nТребования: Смартфон на Android или iOS Ответственность и пунктуальность Опыт не требуется всему научим сами",
+    "createdAt": "2025-12-24T14:24:35.417Z",
+    "stats": {
+      "views": 52,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер",
+    "description": "В сервис доставки Яндекс Еда требуются курьеры Пешие - Велокурьеры - Мотокурьеры - Автокурьеры\n\nГорода Алматы - Астана - Шымкент - Атырау - Актобе\nПодходит как подработка или основная занятость.\n\nУсловия: Свободный график — работаешь, когда удобно утро - день - вечер\n\nДоход зависит от количества доставок в среднем 25 тыс. тенге в день Регулярные выплаты ежедневные еженедельные Можно пешком, на велосипеде или автомобиле Заказы рядом с домом выбираете район сами Быстрое подключение можно дистанционно\n\nТребования: Смартфон на Android или iOS Ответственность и пунктуальность Опыт не требуется всему научим сами",
+    "datePosted": "2025-12-24",
+    "validThrough": "2026-01-24T14:24:35+00:00",
+    "employmentType": [
+      "piecework",
+      "project",
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "яндекс еда",
+      "sameAs": "https://rabota.kz/company/694bf69180690e0105d46c08"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 850000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

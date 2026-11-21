@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%81%D1%82/6a05dda2106284002171438b",
+  "fetched_at": "2026-11-21T12:00:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMDVkZGEyMTA2Mjg0MDAyMTcxNDM4Yg==",
+    "cabinetId": "6a05dc161a87690011fe48eb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-14T14:35:14.452Z",
+    "position": "Массажист",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a05dd2ef69548001191ce84",
+      "displayedName": "Dolce Noce",
+      "name": "Мулявка Ксения Владимировна",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-05-15T08:36:05.623Z",
+      "cabinetId": "6a05dc161a87690011fe48eb",
+      "id": "Q29tcGFueTo2YTA1ZGQyZWY2OTU0ODAwMTE5MWNlODQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a05dda2106284002171438b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4dd8e\",\"text\":\"Международный центр коррекции фигуры Dolce Noce приглашает массажистов в команду.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"t6fe\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0kvd\",\"text\":\"опыт работы массажистом (антицеллюлитный, спортивный, лимфодренажный)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1mgs\",\"text\":\"ответственность и аккуратность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cg1eu\",\"text\":\"желание развиваться и работать с клиентами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3v53g\",\"text\":\"медицинское образование и опыт в продажах приветствуются\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"78jqh\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsrgl\",\"text\":\"стабильный поток клиентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cub96\",\"text\":\"высокий уровень дохода\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ersfv\",\"text\":\"обучение авторским техникам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4unkj\",\"text\":\"комфортные условия работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fmgpo\",\"text\":\"своевременные выплаты (1 раз в неделю)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adjaj\",\"text\":\"График и условия обсуждаются индивидуально, в приоритете 2/2 с 9:00 до 23:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"14d6o\",\"text\":\"Для записи на собеседование отправьте: имя, город, опыт работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"59au7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDVkZGEyMTA2Mjg0MDAyMTcxNDM4Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a05dda2106284002171438b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a05dda2106284002171438b",
+          "position": "Массажист",
+          "id": "Sm9iOjZhMDVkZGEyMTA2Mjg0MDAyMTcxNDM4Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a05dd2ef69548001191ce84",
+    "description": "Международный центр коррекции фигуры Dolce Noce приглашает массажистов в команду.\nТребования:\nопыт работы массажистом (антицеллюлитный, спортивный, лимфодренажный)\nответственность и аккуратность\nжелание развиваться и работать с клиентами\nмедицинское образование и опыт в продажах приветствуются\nМы предлагаем:\nстабильный поток клиентов\nвысокий уровень дохода\nобучение авторским техникам\nкомфортные условия работы\nсвоевременные выплаты (1 раз в неделю)\nГрафик и условия обсуждаются индивидуально, в приоритете 2/2 с 9:00 до 23:00\nДля записи на собеседование отправьте: имя, город, опыт работы\n",
+    "createdAt": "2026-05-14T14:35:14.450Z",
+    "stats": {
+      "views": 95,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Массажист",
+    "description": "Международный центр коррекции фигуры Dolce Noce приглашает массажистов в команду.\nТребования:\nопыт работы массажистом (антицеллюлитный, спортивный, лимфодренажный)\nответственность и аккуратность\nжелание развиваться и работать с клиентами\nмедицинское образование и опыт в продажах приветствуются\nМы предлагаем:\nстабильный поток клиентов\nвысокий уровень дохода\nобучение авторским техникам\nкомфортные условия работы\nсвоевременные выплаты (1 раз в неделю)\nГрафик и условия обсуждаются индивидуально, в приоритете 2/2 с 9:00 до 23:00\nДля записи на собеседование отправьте: имя, город, опыт работы\n",
+    "datePosted": "2026-05-14",
+    "validThrough": "2026-06-14T14:35:14+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Dolce Noce",
+      "sameAs": "https://rabota.kz/company/6a05dd2ef69548001191ce84"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

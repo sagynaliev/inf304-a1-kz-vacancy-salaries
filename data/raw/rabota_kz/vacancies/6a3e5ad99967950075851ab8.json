@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BF%D0%BB%D0%B5%D0%B9%D1%81%D0%BE%D0%B2/6a3e5ad99967950075851ab8",
+  "fetched_at": "2026-11-21T11:55:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhM2U1YWQ5OTk2Nzk1MDA3NTg1MWFiOA==",
+    "cabinetId": "6a3e58819584ed01291fcff9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-26T10:56:25.312Z",
+    "position": "Менеджер маркетплейсов",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3e59576815dd0011d9b268",
+      "displayedName": "ТОО РАГС",
+      "name": "RUGS",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a3e58819584ed01291fcff9",
+      "id": "Q29tcGFueTo2YTNlNTk1NzY4MTVkZDAwMTFkOWIyNjg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание инстаграм,тикток",
+      "Каспи,валдберис",
+      "И другие маркетплейсы"
+    ],
+    "_id": "6a3e5ad99967950075851ab8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ffcqs\",\"text\":\" Работа с карточками товаров: загрузка фотографий, инфографики (визуала), контроль цен и скидок. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1l4kp\",\"text\":\" Продвижение: настройка внутренней рекламы и участие в акциях площадки. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"94pct\",\"text\":\" Обратная связь: ответы на отзывы и вопросы покупателей \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6u69b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2U1YWQ5OTk2Nzk1MDA3NTg1MWFiOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3e5ad99967950075851ab8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3e5ad99967950075851ab8",
+          "position": "Менеджер маркетплейсов",
+          "id": "Sm9iOjZhM2U1YWQ5OTk2Nzk1MDA3NTg1MWFiOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3e59576815dd0011d9b268",
+    "description": " Работа с карточками товаров: загрузка фотографий, инфографики (визуала), контроль цен и скидок. \n Продвижение: настройка внутренней рекламы и участие в акциях площадки. \n Обратная связь: ответы на отзывы и вопросы покупателей \n",
+    "createdAt": "2026-06-26T10:56:25.309Z",
+    "stats": {
+      "views": 188,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер маркетплейсов",
+    "description": " Работа с карточками товаров: загрузка фотографий, инфографики (визуала), контроль цен и скидок. \n Продвижение: настройка внутренней рекламы и участие в акциях площадки. \n Обратная связь: ответы на отзывы и вопросы покупателей \n",
+    "datePosted": "2026-06-26",
+    "validThrough": "2026-07-26T10:56:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО РАГС",
+      "sameAs": "https://rabota.kz/company/6a3e59576815dd0011d9b268"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

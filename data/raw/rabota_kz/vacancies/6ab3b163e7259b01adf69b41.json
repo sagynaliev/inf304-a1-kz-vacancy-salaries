@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D1%84%D0%B8%D1%81-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6ab3b163e7259b01adf69b41",
+  "fetched_at": "2026-11-21T11:45:23+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhYjNiMTYzZTcyNTliMDFhZGY2OWI0MQ==",
+    "cabinetId": "6ab3ad6bfd415100bdb3a7d1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-23T11:00:51.679Z",
+    "position": "Офис-менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab3afb58eb4680011adb4b4",
+      "displayedName": "ДорХан Сервис ",
+      "name": "ДорХан Сервис Казахстан",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-23T12:00:42.841Z",
+      "cabinetId": "6ab3ad6bfd415100bdb3a7d1",
+      "id": "Q29tcGFueTo2YWIzYWZiNThlYjQ2ODAwMTFhZGI0YjQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Обработка звонков, ведение документов",
+      "Базовые знание компьютера",
+      "Размещения обьявлений"
+    ],
+    "_id": "6ab3b163e7259b01adf69b41",
+    "jobVisibility": "published",
+    "descriptionRaw": "1.Ведение первичных бухгалтерских документов.\n2. Обработка звонков, просчет заказов\n3. Подготовка коммерческих предложений\n4. Ведение инстаграм и т. д\n5. Ведение маркетплейса\n6. Размещения обьявлений\n",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjNiMTYzZTcyNTliMDFhZGY2OWI0MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab3b163e7259b01adf69b41",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab3b163e7259b01adf69b41",
+          "position": "Офис-менеджер",
+          "id": "Sm9iOjZhYjNiMTYzZTcyNTliMDFhZGY2OWI0MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab3afb58eb4680011adb4b4",
+    "description": "1.Ведение первичных бухгалтерских документов.\n2. Обработка звонков, просчет заказов\n3. Подготовка коммерческих предложений\n4. Ведение инстаграм и т. д\n5. Ведение маркетплейса\n6. Размещения обьявлений\n",
+    "createdAt": "2026-09-23T11:00:51.678Z",
+    "stats": {
+      "views": 156,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Офис-менеджер",
+    "description": "1.Ведение первичных бухгалтерских документов.\n2. Обработка звонков, просчет заказов\n3. Подготовка коммерческих предложений\n4. Ведение инстаграм и т. д\n5. Ведение маркетплейса\n6. Размещения обьявлений\n",
+    "datePosted": "2026-09-23",
+    "validThrough": "2026-10-23T11:00:51+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ДорХан Сервис ",
+      "sameAs": "https://rabota.kz/company/6ab3afb58eb4680011adb4b4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

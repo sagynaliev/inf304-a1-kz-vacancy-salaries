@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BD%D1%82/696a5de308985c00218d4c94",
+  "fetched_at": "2026-11-21T12:11:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NmE1ZGUzMDg5ODVjMDAyMThkNGM5NA==",
+    "cabinetId": "696a58cca3866400c979c66e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-16T15:48:51.898Z",
+    "position": "Официант",
+    "status": "approved",
+    "salary": {
+      "from": 15000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696a5a5a2b134801f5ec95d5",
+      "displayedName": null,
+      "name": "ИП Солоп",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "696a58cca3866400c979c66e",
+      "id": "Q29tcGFueTo2OTZhNWE1YTJiMTM0ODAxZjVlYzk1ZDU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Коммуникабельность ",
+      "Активность, сообразительность"
+    ],
+    "_id": "696a5de308985c00218d4c94",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7j77l\",\"text\":\"В винный ресторан требуется официант, с дальнейшем обучением на кавист. Мы ищем парней и девушек которым интересна тема вина и еды. \\nТребования: ответственность, порядочность, коммуникабельность, желание изучать новое.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NmE1ZGUzMDg5ODVjMDAyMThkNGM5NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696a5de308985c00218d4c94",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696a5de308985c00218d4c94",
+          "position": "Официант",
+          "id": "Sm9iOjY5NmE1ZGUzMDg5ODVjMDAyMThkNGM5NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696a5a5a2b134801f5ec95d5",
+    "description": "В винный ресторан требуется официант, с дальнейшем обучением на кавист. Мы ищем парней и девушек которым интересна тема вина и еды. \nТребования: ответственность, порядочность, коммуникабельность, желание изучать новое.",
+    "createdAt": "2026-01-16T15:48:51.897Z",
+    "stats": {
+      "views": 86,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Официант",
+    "description": "В винный ресторан требуется официант, с дальнейшем обучением на кавист. Мы ищем парней и девушек которым интересна тема вина и еды. \nТребования: ответственность, порядочность, коммуникабельность, желание изучать новое.",
+    "datePosted": "2026-01-16",
+    "validThrough": "2026-02-16T15:48:51+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Солоп",
+      "sameAs": "https://rabota.kz/company/696a5a5a2b134801f5ec95d5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 15000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

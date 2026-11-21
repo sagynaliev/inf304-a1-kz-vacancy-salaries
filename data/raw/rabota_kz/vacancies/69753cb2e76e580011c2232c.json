@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80%20/69753cb2e76e580011c2232c",
+  "fetched_at": "2026-11-21T12:09:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NzUzY2IyZTc2ZTU4MDAxMWMyMjMyYw==",
+    "cabinetId": "693aa4b7f62f9800452453c1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-24T21:46:03.671Z",
+    "position": "Курьер ",
+    "status": "approved",
+    "salary": {
+      "from": 35000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "693aa7dc2b365c003921bcd5",
+      "displayedName": "Яндекс еда ",
+      "name": "МТС-услуга",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "693aa4b7f62f9800452453c1",
+      "id": "Q29tcGFueTo2OTNhYTdkYzJiMzY1YzAwMzkyMWJjZDU=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Скорость, ",
+      "Пунктуальность ",
+      "Желание заработать "
+    ],
+    "_id": "69753cb2e76e580011c2232c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fkuqv\",\"text\":\"Доставка \\\"Яндекс еда \\\"в автопарке доставлять еду из любого кафе до двери клиента.\\nГрафик работы свободный.\\nВыплаты каждый день без задержки.\\nСумка своя или выдаём в офисе.\\nРабота со своим ИП 0%,на ИП от автопарка 15%.\\nБыстрая регистрация в офисе.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzUzY2IyZTc2ZTU4MDAxMWMyMjMyYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69753cb2e76e580011c2232c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69753cb2e76e580011c2232c",
+          "position": "Курьер ",
+          "id": "Sm9iOjY5NzUzY2IyZTc2ZTU4MDAxMWMyMjMyYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "693aa7dc2b365c003921bcd5",
+    "description": "Доставка \"Яндекс еда \"в автопарке доставлять еду из любого кафе до двери клиента.\nГрафик работы свободный.\nВыплаты каждый день без задержки.\nСумка своя или выдаём в офисе.\nРабота со своим ИП 0%,на ИП от автопарка 15%.\nБыстрая регистрация в офисе.\n",
+    "createdAt": "2026-01-24T21:42:10.859Z",
+    "stats": {
+      "views": 59,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер ",
+    "description": "Доставка \"Яндекс еда \"в автопарке доставлять еду из любого кафе до двери клиента.\nГрафик работы свободный.\nВыплаты каждый день без задержки.\nСумка своя или выдаём в офисе.\nРабота со своим ИП 0%,на ИП от автопарка 15%.\nБыстрая регистрация в офисе.\n",
+    "datePosted": "2026-01-24",
+    "validThrough": "2026-02-24T21:42:10+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Яндекс еда ",
+      "sameAs": "https://rabota.kz/company/693aa7dc2b365c003921bcd5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 35000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

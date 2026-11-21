@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69d4eac0ad3152002d4c1ddc",
+  "fetched_at": "2026-11-21T12:04:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZDRlYWMwYWQzMTUyMDAyZDRjMWRkYw==",
+    "cabinetId": "69d3854c14498200118a6be2",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-07T11:30:08.324Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69d4e82d95ee270011927ec8",
+      "displayedName": "Esik Stroy Partner",
+      "name": "Esik Stroy Partner",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69d3854c14498200118a6be2",
+      "id": "Q29tcGFueTo2OWQ0ZTgyZDk1ZWUyNzAwMTE5MjdlYzg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работать с возражением и закрывать сделки",
+      "Умение вести переговоры на уровне 1 лиц ",
+      " Знание CRM-систем , программ Excel, Word"
+    ],
+    "_id": "69d4eac0ad3152002d4c1ddc",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"329af\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4h307\",\"text\":\"Условия работы и оплата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"al2mh\",\"text\":\"Заработная плата: Оклад + % от объема продаж (совокупный доход от 300 000 до 1 000 000 KZT и выше — без «потолка»).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"},{\"offset\":71,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6sokm\",\"text\":\"График: Полная занятость, 5/2 (с 09:00 до 18:00).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5p4lv\",\"text\":\"Оформление: Официальное трудоустройство согласно ТК РК с первого дня.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1fnr\",\"text\":\"Обучение: Вводим в курс дела по продукту (сэндвич-панели, холодильное оборудование) и техникам сложных продаж в B2B. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4806k\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fbf04\",\"text\":\"ЧТО ПРЕДОСТАВЛЯЕМ СОТРУДНИКУ НА ЭТОЙ ДОЛЖНОСТИ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fb7jj\",\"text\":\"1. Материально-техническая база\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"qa0d\",\"text\":\"Планшет: Современный гаджет для качественной презентации проектов и узлов монтажа прямо на строительном объекте или в офисе заказчика.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"75mdu\",\"text\":\"Портфолио компании: Профессионально оформленный каталог с нашими знаковыми кейсами (MEGA, Hyundai, MyCar, Бижан), который «продает» экспертность компании за вас.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"},{\"offset\":94,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ve2c\",\"text\":\"Рабочий телефон: Смартфон с оплаченной корпоративной мобильной связью для безлимитных переговоров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"},{\"offset\":44,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lrn3\",\"text\":\"2. Обучение и поддержка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":3,\"style\":\"BOLD\"},{\"offset\":4,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fs8t\",\"text\":\"Техническое обучение: Вводный курс по сэндвич-панелям, металлоконструкциям и фальцевой кровле от наших инженеров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"761u0\",\"text\":\"Наставничество: Сопровождение опытным руководителем на первых этапах переговоров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f5qm7\",\"text\":\"CRM-система: для удобного ведения клиентов и планирования задач.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ii11\",\"text\":\"3. Нематериальные выгоды\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ldit\",\"text\":\"Стабильный коллектив: Работа в компании с нулевой текучкой, где ценят каждого сотрудника.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"},{\"offset\":47,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a85i1\",\"text\":\"Статус объектов: Возможность работать с лидерами рынка РК, что значительно повышает ваш профессиональный вес.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gs48\",\"text\":\"Перспектива: Рост по карьерной лестнице\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fk6cn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"658af\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8rdc\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1d8vh\",\"text\":\"Активный поиск и привлечение новых корпоративных клиентов (B2B).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"uf79\",\"text\":\"Проведение встреч, презентация услуг компании и выезд на объекты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6h53e\",\"text\":\"Подготовка коммерческих предложений, расчет стоимости и заключение договоров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5jd3a\",\"text\":\"Сопровождение сделки на всех этапах и контроль оплаты\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bk65u\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"110rn\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2kq4l\",\"text\":\"Что мы ждем от кандидата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"259lv\",\"text\":\"Опыт работы: Обязателен успешный опыт в активных продажах (B2B-сектор или строительная сфера) от 2 до 3 лет. Мы ищем эксперта, который знает, как закрывать крупные чеки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"chhpb\",\"text\":\"Навыки: Умение вести переговоры на уровне первых лиц компаний, работать с возражениями и закрывать сделки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qc61\",\"text\":\"Инструменты: Знание CRM-систем и базовых офисных программ (Excel, Word) для отчетности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9hvlb\",\"text\":\"Личные качества: Инициативность и желание расти вместе с компанией, так как мы открываем направление с нуля. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"20le2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51h93\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZDRlYWMwYWQzMTUyMDAyZDRjMWRkYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69d4eac0ad3152002d4c1ddc",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69d4eac0ad3152002d4c1ddc",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5ZDRlYWMwYWQzMTUyMDAyZDRjMWRkYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69d4e82d95ee270011927ec8",
+    "description": " \nУсловия работы и оплата\nЗаработная плата: Оклад + % от объема продаж (совокупный доход от 300 000 до 1 000 000 KZT и выше — без «потолка»).\nГрафик: Полная занятость, 5/2 (с 09:00 до 18:00).\nОформление: Официальное трудоустройство согласно ТК РК с первого дня.\nОбучение: Вводим в курс дела по продукту (сэндвич-панели, холодильное оборудование) и техникам сложных продаж в B2B. \n\nЧТО ПРЕДОСТАВЛЯЕМ СОТРУДНИКУ НА ЭТОЙ ДОЛЖНОСТИ\n1. Материально-техническая база\nПланшет: Современный гаджет для качественной презентации проектов и узлов монтажа прямо на строительном объекте или в офисе заказчика.\nПортфолио компании: Профессионально оформленный каталог с нашими знаковыми кейсами (MEGA, Hyundai, MyCar, Бижан), который «продает» экспертность компании за вас.\nРабочий телефон: Смартфон с оплаченной корпоративной мобильной связью для безлимитных переговоров.\n2. Обучение и поддержка\nТехническое обучение: Вводный курс по сэндвич-панелям, металлоконструкциям и фальцевой кровле от наших инженеров.\nНаставничество: Сопровождение опытным руководителем на первых этапах переговоров.\nCRM-система: для удобного ведения клиентов и планирования задач.\n3. Нематериальные выгоды\nСтабильный коллектив: Работа в компании с нулевой текучкой, где ценят каждого сотрудника.\nСтатус объектов: Возможность работать с лидерами рынка РК, что значительно повышает ваш профессиональный вес.\nПерспектива: Рост по карьерной лестнице\n\n \nОбязанности\nАктивный поиск и привлечение новых корпоративных клиентов (B2B).\nПроведение встреч, презентация услуг компании и выезд на объекты.\nПодготовка коммерческих предложений, расчет стоимости и заключение договоров.\nСопровождение сделки на всех этапах и контроль оплаты\n\n \nЧто мы ждем от кандидата\nОпыт работы: Обязателен успешный опыт в активных продажах (B2B-сектор или строительная сфера) от 2 до 3 лет. Мы ищем эксперта, который знает, как закрывать крупные чеки.\nНавыки: Умение вести переговоры на уровне первых лиц компаний, работать с возражениями и закрывать сделки.\nИнструменты: Знание CRM-систем и базовых офисных программ (Excel, Word) для отчетности.\nЛичные качества: Инициативность и желание расти вместе с компанией, так как мы открываем направление с нуля. \n\n",
+    "createdAt": "2026-04-07T11:30:08.226Z",
+    "stats": {
+      "views": 122,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": " \nУсловия работы и оплата\nЗаработная плата: Оклад + % от объема продаж (совокупный доход от 300 000 до 1 000 000 KZT и выше — без «потолка»).\nГрафик: Полная занятость, 5/2 (с 09:00 до 18:00).\nОформление: Официальное трудоустройство согласно ТК РК с первого дня.\nОбучение: Вводим в курс дела по продукту (сэндвич-панели, холодильное оборудование) и техникам сложных продаж в B2B. \n\nЧТО ПРЕДОСТАВЛЯЕМ СОТРУДНИКУ НА ЭТОЙ ДОЛЖНОСТИ\n1. Материально-техническая база\nПланшет: Современный гаджет для качественной презентации проектов и узлов монтажа прямо на строительном объекте или в офисе заказчика.\nПортфолио компании: Профессионально оформленный каталог с нашими знаковыми кейсами (MEGA, Hyundai, MyCar, Бижан), который «продает» экспертность компании за вас.\nРабочий телефон: Смартфон с оплаченной корпоративной мобильной связью для безлимитных переговоров.\n2. Обучение и поддержка\nТехническое обучение: Вводный курс по сэндвич-панелям, металлоконструкциям и фальцевой кровле от наших инженеров.\nНаставничество: Сопровождение опытным руководителем на первых этапах переговоров.\nCRM-система: для удобного ведения клиентов и планирования задач.\n3. Нематериальные выгоды\nСтабильный коллектив: Работа в компании с нулевой текучкой, где ценят каждого сотрудника.\nСтатус объектов: Возможность работать с лидерами рынка РК, что значительно повышает ваш профессиональный вес.\nПерспектива: Рост по карьерной лестнице\n\n \nОбязанности\nАктивный поиск и привлечение новых корпоративных клиентов (B2B).\nПроведение встреч, презентация услуг компании и выезд на объекты.\nПодготовка коммерческих предложений, расчет стоимости и заключение договоров.\nСопровождение сделки на всех этапах и контроль оплаты\n\n \nЧто мы ждем от кандидата\nОпыт работы: Обязателен успешный опыт в активных продажах (B2B-сектор или строительная сфера) от 2 до 3 лет. Мы ищем эксперта, который знает, как закрывать крупные чеки.\nНавыки: Умение вести переговоры на уровне первых лиц компаний, работать с возражениями и закрывать сделки.\nИнструменты: Знание CRM-систем и базовых офисных программ (Excel, Word) для отчетности.\nЛичные качества: Инициативность и желание расти вместе с компанией, так как мы открываем направление с нуля. \n\n",
+    "datePosted": "2026-04-07",
+    "validThrough": "2026-05-07T11:30:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Esik Stroy Partner",
+      "sameAs": "https://rabota.kz/company/69d4e82d95ee270011927ec8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

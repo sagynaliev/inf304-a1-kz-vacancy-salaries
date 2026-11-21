@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82/6ad737f9a909941e69035786",
+  "fetched_at": "2026-11-21T11:43:06+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZDczN2Y5YTkwOTk0MWU2OTAzNTc4Ng==",
+    "cabinetId": "6942846833041e0011728ede",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-20T09:45:40.370Z",
+    "position": "Продавец-консультант",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6942871c5c585d0011c26c2c",
+      "displayedName": "СТМС-С.К.",
+      "name": "СТМС-С.К.",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-12-17T13:02:48.719Z",
+      "cabinetId": "6942846833041e0011728ede",
+      "id": "Q29tcGFueTo2OTQyODcxYzVjNTg1ZDAwMTFjMjZjMmM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Консультация покупателей",
+      "Зание ассортимента товаров"
+    ],
+    "_id": "6ad737f9a909941e69035786",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7ormn\",\"text\":\"Для соискателей будет стажировка 3 месяца под руководством опытного специалиста по продажам, оплата в период стажировки 200 000 тенге на руки, далее, когда магазин начнет работу, будут бонусы от продаж. Мы производим и продаем сантехнические изделия, поэтому необходимо будет изучить ассортимент товаров. Опыт в продажах приветствуется. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDczN2Y5YTkwOTk0MWU2OTAzNTc4Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad737f9a909941e69035786",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad737f9a909941e69035786",
+          "position": "Продавец-консультант",
+          "id": "Sm9iOjZhZDczN2Y5YTkwOTk0MWU2OTAzNTc4Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6942871c5c585d0011c26c2c",
+    "description": "Для соискателей будет стажировка 3 месяца под руководством опытного специалиста по продажам, оплата в период стажировки 200 000 тенге на руки, далее, когда магазин начнет работу, будут бонусы от продаж. Мы производим и продаем сантехнические изделия, поэтому необходимо будет изучить ассортимент товаров. Опыт в продажах приветствуется. ",
+    "createdAt": "2026-10-20T09:44:25.348Z",
+    "stats": {
+      "views": 68,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-консультант",
+    "description": "Для соискателей будет стажировка 3 месяца под руководством опытного специалиста по продажам, оплата в период стажировки 200 000 тенге на руки, далее, когда магазин начнет работу, будут бонусы от продаж. Мы производим и продаем сантехнические изделия, поэтому необходимо будет изучить ассортимент товаров. Опыт в продажах приветствуется. ",
+    "datePosted": "2026-10-20",
+    "validThrough": "2026-11-20T09:44:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "СТМС-С.К.",
+      "sameAs": "https://rabota.kz/company/6942871c5c585d0011c26c2c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/698aaf0119be0c005d72d956",
+  "fetched_at": "2026-11-21T12:08:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OGFhZjAxMTliZTBjMDA1ZDcyZDk1Ng==",
+    "cabinetId": "698613c6e94a26002de3ecaf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-10T04:07:29.614Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6986159240638b001101f95b",
+      "displayedName": "Silver Express",
+      "name": "Silver Express",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-09T12:50:19.162Z",
+      "cabinetId": "698613c6e94a26002de3ecaf",
+      "id": "Q29tcGFueTo2OTg2MTU5MjQwNjM4YjAwMTEwMWY5NWI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работа с соцсетями",
+      "Хорошо поставленная речь",
+      "Ответственность"
+    ],
+    "_id": "698aaf0119be0c005d72d956",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9gd2s\",\"text\":\"Требуется менеджер по работе с клиентами, девушка 25-45 лет. Работа в офисе с соцсетями, клиентами, партнерами. Ответственная, коммуникабельная, грамотная поставленная речь, желание зарабатывать. ПН-ПТ, 9:00-18:00. Испытательный срок 2 месяца.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OGFhZjAxMTliZTBjMDA1ZDcyZDk1Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698aaf0119be0c005d72d956",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698aaf0119be0c005d72d956",
+          "position": "Менеджер",
+          "id": "Sm9iOjY5OGFhZjAxMTliZTBjMDA1ZDcyZDk1Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6986159240638b001101f95b",
+    "description": "Требуется менеджер по работе с клиентами, девушка 25-45 лет. Работа в офисе с соцсетями, клиентами, партнерами. Ответственная, коммуникабельная, грамотная поставленная речь, желание зарабатывать. ПН-ПТ, 9:00-18:00. Испытательный срок 2 месяца.",
+    "createdAt": "2026-02-10T04:07:29.612Z",
+    "stats": {
+      "views": 108,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Требуется менеджер по работе с клиентами, девушка 25-45 лет. Работа в офисе с соцсетями, клиентами, партнерами. Ответственная, коммуникабельная, грамотная поставленная речь, желание зарабатывать. ПН-ПТ, 9:00-18:00. Испытательный срок 2 месяца.",
+    "datePosted": "2026-02-10",
+    "validThrough": "2026-03-10T04:07:29+00:00",
+    "employmentType": [
+      "full",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Silver Express",
+      "sameAs": "https://rabota.kz/company/6986159240638b001101f95b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3/696735da25e14900bd1c8d04",
+  "fetched_at": "2026-11-21T12:11:14+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NjczNWRhMjVlMTQ5MDBiZDFjOGQwNA==",
+    "cabinetId": "6967321c78bae600454479c4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-14T06:21:14.789Z",
+    "position": "Маркетолог",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6967348baf872500bdc6aa20",
+      "displayedName": "CTCS Logistics",
+      "name": "CTCS Logistics",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-14T13:13:45.579Z",
+      "cabinetId": "6967321c78bae600454479c4",
+      "id": "Q29tcGFueTo2OTY3MzQ4YmFmODcyNTAwYmRjNmFhMjA=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Маркетинговые стратегии и анализ",
+      "Создание и продвижение бренда",
+      "Контроль эффективности и бюджета"
+    ],
+    "_id": "696735da25e14900bd1c8d04",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5017f\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"as7uf\",\"text\":\"Разработка и реализация маркетинговой стратегии проекта\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7big\",\"text\":\"Формирование позиционирования, УТП и ключевых предложений\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7r66q\",\"text\":\"Запуск маркетинга с нуля (go-to-market)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8va52\",\"text\":\"Работа с digital-каналами:\\nсайт / лендинг\\nсоцсети (Instagram и др.)\\nконтекстная и таргетированная реклама\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3490f\",\"text\":\"Лидогенерация для B2B/B2C-направления\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5aea1\",\"text\":\"Подготовка технических заданий для подрядчиков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fieir\",\"text\":\"Контроль рекламных бюджетов и эффективности каналов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1g8n7\",\"text\":\"Анализ маркетинговых показателей (CPL, лиды, конверсии)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"95r9a\",\"text\":\"Разработка маркетинговых материалов: презентации, коммерческие предложения, контент\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jbqj\",\"text\":\"Подготовка отчётности и предложений по улучшению результатов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"agfbi\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1dl2\",\"text\":\"Опыт работы маркетологом от 2–3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36t0g\",\"text\":\"Понимание маркетинга услуг для B2B - B2C сегментов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ac0c8\",\"text\":\"Опыт запуска или развития нового проекта / бренда\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"11grn\",\"text\":\"Понимание digital-маркетинга и воронки продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5spgt\",\"text\":\"Навыки работы с аналитикой (Google Analytics / Метрика, Excel)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ee37l\",\"text\":\"Умение формулировать предложения, работать с текстами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cef98\",\"text\":\"Опыт постановки технических заданий\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ai6vd\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1uag6\",\"text\":\"Официальное трудоустройство согласно Законодательству РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"19ugv\",\"text\":\"График работы 5/2, с 09:00 до 18:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"457im\",\"text\":\"Отсутствие дресс-кода, открытость руководства\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ukng\",\"text\":\"Корпоративная мобильная связь\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a7bj\",\"text\":\"Молодой и дружный коллектив\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjczNWRhMjVlMTQ5MDBiZDFjOGQwNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696735da25e14900bd1c8d04",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696735da25e14900bd1c8d04",
+          "position": "Маркетолог",
+          "id": "Sm9iOjY5NjczNWRhMjVlMTQ5MDBiZDFjOGQwNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6967348baf872500bdc6aa20",
+    "description": " Обязанности:\nРазработка и реализация маркетинговой стратегии проекта\nФормирование позиционирования, УТП и ключевых предложений\nЗапуск маркетинга с нуля (go-to-market)\nРабота с digital-каналами:\nсайт / лендинг\nсоцсети (Instagram и др.)\nконтекстная и таргетированная реклама\nЛидогенерация для B2B/B2C-направления\nПодготовка технических заданий для подрядчиков\nКонтроль рекламных бюджетов и эффективности каналов\nАнализ маркетинговых показателей (CPL, лиды, конверсии)\nРазработка маркетинговых материалов: презентации, коммерческие предложения, контент\nПодготовка отчётности и предложений по улучшению результатов\nТребования:\nОпыт работы маркетологом от 2–3 лет\nПонимание маркетинга услуг для B2B - B2C сегментов\nОпыт запуска или развития нового проекта / бренда\nПонимание digital-маркетинга и воронки продаж\nНавыки работы с аналитикой (Google Analytics / Метрика, Excel)\nУмение формулировать предложения, работать с текстами\nОпыт постановки технических заданий\nУсловия:\nОфициальное трудоустройство согласно Законодательству РК\nГрафик работы 5/2, с 09:00 до 18:00\nОтсутствие дресс-кода, открытость руководства\nКорпоративная мобильная связь\nМолодой и дружный коллектив",
+    "createdAt": "2026-01-14T06:21:14.776Z",
+    "stats": {
+      "views": 82,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Маркетолог",
+    "description": " Обязанности:\nРазработка и реализация маркетинговой стратегии проекта\nФормирование позиционирования, УТП и ключевых предложений\nЗапуск маркетинга с нуля (go-to-market)\nРабота с digital-каналами:\nсайт / лендинг\nсоцсети (Instagram и др.)\nконтекстная и таргетированная реклама\nЛидогенерация для B2B/B2C-направления\nПодготовка технических заданий для подрядчиков\nКонтроль рекламных бюджетов и эффективности каналов\nАнализ маркетинговых показателей (CPL, лиды, конверсии)\nРазработка маркетинговых материалов: презентации, коммерческие предложения, контент\nПодготовка отчётности и предложений по улучшению результатов\nТребования:\nОпыт работы маркетологом от 2–3 лет\nПонимание маркетинга услуг для B2B - B2C сегментов\nОпыт запуска или развития нового проекта / бренда\nПонимание digital-маркетинга и воронки продаж\nНавыки работы с аналитикой (Google Analytics / Метрика, Excel)\nУмение формулировать предложения, работать с текстами\nОпыт постановки технических заданий\nУсловия:\nОфициальное трудоустройство согласно Законодательству РК\nГрафик работы 5/2, с 09:00 до 18:00\nОтсутствие дресс-кода, открытость руководства\nКорпоративная мобильная связь\nМолодой и дружный коллектив",
+    "datePosted": "2026-01-14",
+    "validThrough": "2026-02-14T06:21:14+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "CTCS Logistics",
+      "sameAs": "https://rabota.kz/company/6967348baf872500bdc6aa20"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

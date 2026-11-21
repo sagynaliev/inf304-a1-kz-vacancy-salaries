@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A1%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3-%D0%BE%D0%B1%D1%89%D0%B5%D0%B9%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8/6a8d31f10e41a2005dd351ff",
+  "fetched_at": "2026-11-21T11:49:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhOGQzMWYxMGU0MWEyMDA1ZGQzNTFmZg==",
+    "cabinetId": "6a322c8af6ec1400810d0e5c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-25T06:15:31.551Z",
+    "position": "Стоматолог-общей практики",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3232bf76880201291acb93",
+      "displayedName": "TAZADENT",
+      "name": "TAZADENT",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-17T12:37:39.218Z",
+      "cabinetId": "6a322c8af6ec1400810d0e5c",
+      "id": "Q29tcGFueTo2YTMyMzJiZjc2ODgwMjAxMjkxYWNiOTM=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Клинический опыт по профилю приёма",
+      "Коммуникация и работа с пациентами",
+      "Владение современными методиками лечения"
+    ],
+    "_id": "6a8d31f10e41a2005dd351ff",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6gqbg\",\"text\":\"Стоматологическая клиника TAZADENT приглашает в команду: терапевта, ортодонта, имплантолога\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"53k9o\",\"text\":\"Мы — стоматологическая клиника TAZADENT, работаем с 2018 года. В штате 18 специалистов, ведём приём взрослых и детей, есть лечение под наркозом (севоран) и собственный 3D рентген с цефалостатом.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j0h6\",\"text\":\"Мы предлагаем:\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"add6g\",\"text\":\"Стабильный поток пациентов\\nСовременное оборудование и цифровую диагностику\\nДружный коллектив и комфортные условия труда\\nВозможности профессионального роста\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e99ji\",\"text\":\"Мы ищем специалиста, который:\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5856\",\"text\":\"Имеет опыт работы по специальности (терапия/хирургия / ортодонтия / имплантология)\\nВладеет современными методиками лечения\\nУмеет выстраивать доверительные отношения с пациентами\\nГотов работать в команде\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epa66\",\"text\":\"Условия:\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dslvn\",\"text\":\"График: полный день\\nОплата: от 300 000 до 1 000 000 тенге\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9112b\",\"text\":\"📍 г. Шымкент, Нурсат 2, 19/2\\n📞 8701477-6774\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGQzMWYxMGU0MWEyMDA1ZGQzNTFmZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8d31f10e41a2005dd351ff",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8d31f10e41a2005dd351ff",
+          "position": "Стоматолог-общей практики",
+          "id": "Sm9iOjZhOGQzMWYxMGU0MWEyMDA1ZGQzNTFmZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3232bf76880201291acb93",
+    "description": "Стоматологическая клиника TAZADENT приглашает в команду: терапевта, ортодонта, имплантолога\n\nМы — стоматологическая клиника TAZADENT, работаем с 2018 года. В штате 18 специалистов, ведём приём взрослых и детей, есть лечение под наркозом (севоран) и собственный 3D рентген с цефалостатом.\n\nМы предлагаем:\n\nСтабильный поток пациентов\nСовременное оборудование и цифровую диагностику\nДружный коллектив и комфортные условия труда\nВозможности профессионального роста\n\nМы ищем специалиста, который:\n\nИмеет опыт работы по специальности (терапия/хирургия / ортодонтия / имплантология)\nВладеет современными методиками лечения\nУмеет выстраивать доверительные отношения с пациентами\nГотов работать в команде\n\nУсловия:\n\nГрафик: полный день\nОплата: от 300 000 до 1 000 000 тенге\n\n📍 г. Шымкент, Нурсат 2, 19/2\n📞 8701477-6774",
+    "createdAt": "2026-08-25T06:10:57.872Z",
+    "stats": {
+      "views": 90,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Стоматолог-общей практики",
+    "description": "Стоматологическая клиника TAZADENT приглашает в команду: терапевта, ортодонта, имплантолога\n\nМы — стоматологическая клиника TAZADENT, работаем с 2018 года. В штате 18 специалистов, ведём приём взрослых и детей, есть лечение под наркозом (севоран) и собственный 3D рентген с цефалостатом.\n\nМы предлагаем:\n\nСтабильный поток пациентов\nСовременное оборудование и цифровую диагностику\nДружный коллектив и комфортные условия труда\nВозможности профессионального роста\n\nМы ищем специалиста, который:\n\nИмеет опыт работы по специальности (терапия/хирургия / ортодонтия / имплантология)\nВладеет современными методиками лечения\nУмеет выстраивать доверительные отношения с пациентами\nГотов работать в команде\n\nУсловия:\n\nГрафик: полный день\nОплата: от 300 000 до 1 000 000 тенге\n\n📍 г. Шымкент, Нурсат 2, 19/2\n📞 8701477-6774",
+    "datePosted": "2026-08-25",
+    "validThrough": "2026-09-25T06:10:57+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TAZADENT",
+      "sameAs": "https://rabota.kz/company/6a3232bf76880201291acb93"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

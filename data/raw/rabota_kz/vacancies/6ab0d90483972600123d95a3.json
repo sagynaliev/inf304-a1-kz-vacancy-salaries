@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/6ab0d90483972600123d95a3",
+  "fetched_at": "2026-11-21T11:45:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYjBkOTA0ODM5NzI2MDAxMjNkOTVhMw==",
+    "cabinetId": "6aa8d0aa061b2a0051acc697",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T07:13:08.602Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 215000,
+      "to": 215000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab0d49b42791b003987997d",
+      "displayedName": "«Школа предпринимательского образования «Alma School»»",
+      "name": "Alma school",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aa8d0aa061b2a0051acc697",
+      "id": "Q29tcGFueTo2YWIwZDQ5YjQyNzkxYjAwMzk4Nzk5N2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ищем ответственную и аккуратную сотрудницу"
+    ],
+    "_id": "6ab0d90483972600123d95a3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dv3ls\",\"text\":\" Ищем ответственную и аккуратную сотрудницу на постоянную работу. Условия: Официальное трудоустройство, зарплата 215 000 ₸ на руки. Двухразовое питание за счет компании стабильная работа, дружный коллектив. График и обязанности — на собеседовании. Требования: чистоплотность, пунктуальность, ответственность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjBkOTA0ODM5NzI2MDAxMjNkOTVhMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab0d90483972600123d95a3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab0d90483972600123d95a3",
+          "position": "Уборщица",
+          "id": "Sm9iOjZhYjBkOTA0ODM5NzI2MDAxMjNkOTVhMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab0d49b42791b003987997d",
+    "description": " Ищем ответственную и аккуратную сотрудницу на постоянную работу. Условия: Официальное трудоустройство, зарплата 215 000 ₸ на руки. Двухразовое питание за счет компании стабильная работа, дружный коллектив. График и обязанности — на собеседовании. Требования: чистоплотность, пунктуальность, ответственность.",
+    "createdAt": "2026-09-21T07:13:08.600Z",
+    "stats": {
+      "views": 85,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": " Ищем ответственную и аккуратную сотрудницу на постоянную работу. Условия: Официальное трудоустройство, зарплата 215 000 ₸ на руки. Двухразовое питание за счет компании стабильная работа, дружный коллектив. График и обязанности — на собеседовании. Требования: чистоплотность, пунктуальность, ответственность.",
+    "datePosted": "2026-09-21",
+    "validThrough": "2026-10-21T07:13:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "«Школа предпринимательского образования «Alma School»»",
+      "sameAs": "https://rabota.kz/company/6ab0d49b42791b003987997d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 215000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

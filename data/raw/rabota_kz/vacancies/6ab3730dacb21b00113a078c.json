@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8/6ab3730dacb21b00113a078c",
+  "fetched_at": "2026-11-21T11:45:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYjM3MzBkYWNiMjFiMDAxMTNhMDc4Yw==",
+    "cabinetId": "6ab37113837a88001126a5a7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-23T06:34:53.880Z",
+    "position": "Оператор печати",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab371fff00ba300118f87e1",
+      "displayedName": "ТОО \"Iргетас\"",
+      "name": "ТОО \"Iргетас\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-23T12:01:25.755Z",
+      "cabinetId": "6ab37113837a88001126a5a7",
+      "id": "Q29tcGFueTo2YWIzNzFmZmYwMGJhMzAwMTE4Zjg3ZTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Оператор копировального участка",
+      "Изготовление печатей штампов",
+      "Переплет"
+    ],
+    "_id": "6ab3730dacb21b00113a078c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5eiov\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"156f0\",\"text\":\"Оператор копировального участка / изготовление печатей и штампов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4jf9o\",\"text\":\"Типография «Iргетас» приглашает сотрудника на копировальный участок.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":68,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3j9fi\",\"text\":\"Работа производственная — не менеджер по продажам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":26,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9to6v\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"v4hv\",\"text\":\"изготовление печатей и штампов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"br7i3\",\"text\":\"печать визиток и другой малотиражной продукции;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"due4d\",\"text\":\"резка и вырубка визиток;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bjs13\",\"text\":\"распечатка и копирование документов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sjmm\",\"text\":\"переплёт на пружину;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lj6l\",\"text\":\"ламинирование;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2d1v1\",\"text\":\"выполнение других работ копировального участка;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ti8b\",\"text\":\"контроль качества готовой продукции.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"493k\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"88gkl\",\"text\":\"уверенное владение компьютером;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"tios\",\"text\":\"аккуратность и внимательность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fjk7\",\"text\":\"ответственность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j9sv\",\"text\":\"желание освоить оборудование и технологию изготовления продукции;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a9ngv\",\"text\":\"опыт работы в копировальном центре или типографии приветствуется;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dkhil\",\"text\":\"желательно знание казахского языка.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1o6p\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7smln\",\"text\":\"график: 5 дней в неделю;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":8,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d57vn\",\"text\":\"рабочее время: с 9:00 до 18:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":15,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ij6p\",\"text\":\"заработная плата: от 180 000 ₸;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":18,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"age47\",\"text\":\"постоянная работа;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4l4g\",\"text\":\"обучение специфике работы на месте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8skaf\",\"text\":\"Место работы: типография «Iргетас», Алматы, пр. Абая, 10.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjM3MzBkYWNiMjFiMDAxMTNhMDc4Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab3730dacb21b00113a078c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab3730dacb21b00113a078c",
+          "position": "Оператор печати",
+          "id": "Sm9iOjZhYjM3MzBkYWNiMjFiMDAxMTNhMDc4Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab371fff00ba300118f87e1",
+    "description": " \nОператор копировального участка / изготовление печатей и штампов\nТипография «Iргетас» приглашает сотрудника на копировальный участок.\nРабота производственная — не менеджер по продажам.\nОбязанности:\nизготовление печатей и штампов;\nпечать визиток и другой малотиражной продукции;\nрезка и вырубка визиток;\nраспечатка и копирование документов;\nпереплёт на пружину;\nламинирование;\nвыполнение других работ копировального участка;\nконтроль качества готовой продукции.\nТребования:\nуверенное владение компьютером;\nаккуратность и внимательность;\nответственность;\nжелание освоить оборудование и технологию изготовления продукции;\nопыт работы в копировальном центре или типографии приветствуется;\nжелательно знание казахского языка.\nУсловия работы:\nграфик: 5 дней в неделю;\nрабочее время: с 9:00 до 18:00;\nзаработная плата: от 180 000 ₸;\nпостоянная работа;\nобучение специфике работы на месте.\nМесто работы: типография «Iргетас», Алматы, пр. Абая, 10.",
+    "createdAt": "2026-09-23T06:34:53.871Z",
+    "stats": {
+      "views": 133,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор печати",
+    "description": " \nОператор копировального участка / изготовление печатей и штампов\nТипография «Iргетас» приглашает сотрудника на копировальный участок.\nРабота производственная — не менеджер по продажам.\nОбязанности:\nизготовление печатей и штампов;\nпечать визиток и другой малотиражной продукции;\nрезка и вырубка визиток;\nраспечатка и копирование документов;\nпереплёт на пружину;\nламинирование;\nвыполнение других работ копировального участка;\nконтроль качества готовой продукции.\nТребования:\nуверенное владение компьютером;\nаккуратность и внимательность;\nответственность;\nжелание освоить оборудование и технологию изготовления продукции;\nопыт работы в копировальном центре или типографии приветствуется;\nжелательно знание казахского языка.\nУсловия работы:\nграфик: 5 дней в неделю;\nрабочее время: с 9:00 до 18:00;\nзаработная плата: от 180 000 ₸;\nпостоянная работа;\nобучение специфике работы на месте.\nМесто работы: типография «Iргетас», Алматы, пр. Абая, 10.",
+    "datePosted": "2026-09-23",
+    "validThrough": "2026-10-23T06:34:53+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Iргетас\"",
+      "sameAs": "https://rabota.kz/company/6ab371fff00ba300118f87e1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 180000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

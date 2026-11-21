@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D1%89%D0%B8%D0%BA/69e84bf98e5c12044da9826e",
+  "fetched_at": "2026-11-21T12:02:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZTg0YmY5OGU1YzEyMDQ0ZGE5ODI2ZQ==",
+    "cabinetId": "69e0673015a5880021a90136",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-22T04:18:01.986Z",
+    "position": "Арматурщик",
+    "status": "approved",
+    "salary": {
+      "from": 270000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e068eed4e53a00115c895e",
+      "displayedName": null,
+      "name": "Бейбіт Строй Сервис",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-16T12:38:50.125Z",
+      "cabinetId": "69e0673015a5880021a90136",
+      "id": "Q29tcGFueTo2OWUwNjhlZWQ0ZTUzYTAwMTE1Yzg5NWU=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [],
+    "_id": "69e84bf98e5c12044da9826e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1tdml\",\"text\":\"- отчистка арматурной стали от ржавчины и сортировка ее по маркам и диаметрам с укладкой в стеллажи и штабеля;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8c5tl\",\"text\":\"- транспортировка арматуры и армоконструкций;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2ovk\",\"text\":\"- выпрямление арматурной стали;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bm9dt\",\"text\":\"- резка и гнутье арматурных стержней на ручных стенках;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c27h6\",\"text\":\"- вязка простых плоских каркасов; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6h6u\",\"text\":\"- сборка арматуры для конструкций, бетонируемых в подвижной опалубке; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ut99\",\"text\":\"- резка арматурной стали на приводных и полуавтоматических станках;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8rn6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTg0YmY5OGU1YzEyMDQ0ZGE5ODI2ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e84bf98e5c12044da9826e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e84bf98e5c12044da9826e",
+          "position": "Арматурщик",
+          "id": "Sm9iOjY5ZTg0YmY5OGU1YzEyMDQ0ZGE5ODI2ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e068eed4e53a00115c895e",
+    "description": "- отчистка арматурной стали от ржавчины и сортировка ее по маркам и диаметрам с укладкой в стеллажи и штабеля;\n- транспортировка арматуры и армоконструкций;\n- выпрямление арматурной стали;\n- резка и гнутье арматурных стержней на ручных стенках;\n- вязка простых плоских каркасов; \n- сборка арматуры для конструкций, бетонируемых в подвижной опалубке; \n- резка арматурной стали на приводных и полуавтоматических станках;\n",
+    "createdAt": "2026-04-22T04:18:01.982Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Арматурщик",
+    "description": "- отчистка арматурной стали от ржавчины и сортировка ее по маркам и диаметрам с укладкой в стеллажи и штабеля;\n- транспортировка арматуры и армоконструкций;\n- выпрямление арматурной стали;\n- резка и гнутье арматурных стержней на ручных стенках;\n- вязка простых плоских каркасов; \n- сборка арматуры для конструкций, бетонируемых в подвижной опалубке; \n- резка арматурной стали на приводных и полуавтоматических станках;\n",
+    "datePosted": "2026-04-22",
+    "validThrough": "2026-05-22T04:18:01+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Бейбіт Строй Сервис",
+      "sameAs": "https://rabota.kz/company/69e068eed4e53a00115c895e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 270000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

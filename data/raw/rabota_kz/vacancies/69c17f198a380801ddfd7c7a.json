@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D0%BA/69c17f198a380801ddfd7c7a",
+  "fetched_at": "2026-11-21T12:05:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YzE3ZjE5OGEzODA4MDFkZGZkN2M3YQ==",
+    "cabinetId": "69b542c4210ca70011bb404a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-23T17:57:45.097Z",
+    "position": "Музыкальный работник",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b544e3d8c54000217f2de0",
+      "displayedName": "Jazira Dala",
+      "name": "Тулебаева Г.Б.",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-03-16T12:54:44.464Z",
+      "cabinetId": "69b542c4210ca70011bb404a",
+      "id": "Q29tcGFueTo2OWI1NDRlM2Q4YzU0MDAwMjE3ZjJkZTA=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Комунекабельность",
+      "Отвественность",
+      "Гибкость"
+    ],
+    "_id": "69c17f198a380801ddfd7c7a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"50kge\",\"text\":\"г. Шымкент\\n Музыкальная школа «Жазира Дала»\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fg28m\",\"text\":\"О компании:\\n «Жазира Дала» — музыкальная школа в Шымкенте. Обучаем детей и взрослых с нуля, развиваем навыки и готовим к выступлениям.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ikig\",\"text\":\"Обязанности:\\n • проведение индивидуальных и групповых занятий\\n • обучение с нуля и работа с продвинутыми учениками\\n • подготовка учеников к выступлениям\\n • контроль прогресса учеников\\n • взаимодействие с родителями\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuahf\",\"text\":\"Требования:\\n • коммуникабельность\\n • пунктуальность\\n • ответственность\\n • отзывчивость\\n • эмпатия\\n • открытость и честность\\n • профессионализм\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"529mc\",\"text\":\"Условия:\\n • график обсуждается\\n • стабильный поток учеников\\n • комфортные условия работы\\n • заработная плата: 120 000 – 600 000 тг\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6mmgt\",\"text\":\"Откликнуться можно, отправив резюме.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YzE3ZjE5OGEzODA4MDFkZGZkN2M3YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69c17f198a380801ddfd7c7a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69c17f198a380801ddfd7c7a",
+          "position": "Музыкальный работник",
+          "id": "Sm9iOjY5YzE3ZjE5OGEzODA4MDFkZGZkN2M3YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b544e3d8c54000217f2de0",
+    "description": "Г. Шымкент\n Музыкальная школа «Жазира Дала»\nО компании:\n «Жазира Дала» — музыкальная школа в Шымкенте. Обучаем детей и взрослых с нуля, развиваем навыки и готовим к выступлениям.\nОбязанности:\n • проведение индивидуальных и групповых занятий\n • обучение с нуля и работа с продвинутыми учениками\n • подготовка учеников к выступлениям\n • контроль прогресса учеников\n • взаимодействие с родителями\nТребования:\n • коммуникабельность\n • пунктуальность\n • ответственность\n • отзывчивость\n • эмпатия\n • открытость и честность\n • профессионализм\nУсловия:\n • график обсуждается\n • стабильный поток учеников\n • комфортные условия работы\n • заработная плата: 120 000 – 600 000 тг\nОткликнуться можно, отправив резюме.",
+    "createdAt": "2026-03-23T17:57:45.085Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Музыкальный работник",
+    "description": "Г. Шымкент\n Музыкальная школа «Жазира Дала»\nО компании:\n «Жазира Дала» — музыкальная школа в Шымкенте. Обучаем детей и взрослых с нуля, развиваем навыки и готовим к выступлениям.\nОбязанности:\n • проведение индивидуальных и групповых занятий\n • обучение с нуля и работа с продвинутыми учениками\n • подготовка учеников к выступлениям\n • контроль прогресса учеников\n • взаимодействие с родителями\nТребования:\n • коммуникабельность\n • пунктуальность\n • ответственность\n • отзывчивость\n • эмпатия\n • открытость и честность\n • профессионализм\nУсловия:\n • график обсуждается\n • стабильный поток учеников\n • комфортные условия работы\n • заработная плата: 120 000 – 600 000 тг\nОткликнуться можно, отправив резюме.",
+    "datePosted": "2026-03-23",
+    "validThrough": "2026-04-23T17:57:45+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Jazira Dala",
+      "sameAs": "https://rabota.kz/company/69b544e3d8c54000217f2de0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

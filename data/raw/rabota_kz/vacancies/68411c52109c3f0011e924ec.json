@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%A1%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA%2F%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D0%BA/68411c52109c3f0011e924ec",
+  "fetched_at": "2026-11-21T11:54:23+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY4NDExYzUyMTA5YzNmMDAxMWU5MjRlYw==",
+    "cabinetId": "650bb9518bbe362c85bb68af",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-10T04:29:17.163Z",
+    "position": "Сборщик/складской работник",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 230000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "650bba2b8bbe362c85bb69f3",
+      "displayedName": "ТОО ВетЗащитаАзия",
+      "name": "ВетЗащитаАзия",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-16T12:39:19.390Z",
+      "cabinetId": "650bb9518bbe362c85bb68af",
+      "id": "Q29tcGFueTo2NTBiYmEyYjhiYmUzNjJjODViYjY5ZjM=",
+      "location": {
+        "name": "Костанай"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [
+      "Ответственность",
+      "Внимательность",
+      "Способность к обучению"
+    ],
+    "_id": "68411c52109c3f0011e924ec",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dc38j\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ceo6j\",\"text\":\"участвует в работах по приему, хранению, комплектации и отпуску товарно-материальных ценностей на складах, по их размещению с учетом наиболее рационального использования складских площадей, облегчения и ускорения поиска и отпуска.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"28uq8\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"em6re\",\"text\":\"средне-специальное, высшее образование и опыт работы на аналогичных должностях приветствуется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2e88j\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a21cq\",\"text\":\"официальное трудоустройство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ckp96\",\"text\":\"полный соц. пакет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3bpvg\",\"text\":\"пятидневная рабочая неделя\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4NDExYzUyMTA5YzNmMDAxMWU5MjRlYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "68411c52109c3f0011e924ec",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "68411c52109c3f0011e924ec",
+          "position": "Сборщик/складской работник",
+          "id": "Sm9iOjY4NDExYzUyMTA5YzNmMDAxMWU5MjRlYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "650bba2b8bbe362c85bb69f3",
+    "description": " Обязанности:\nучаствует в работах по приему, хранению, комплектации и отпуску товарно-материальных ценностей на складах, по их размещению с учетом наиболее рационального использования складских площадей, облегчения и ускорения поиска и отпуска.\nТребования:\nсредне-специальное, высшее образование и опыт работы на аналогичных должностях приветствуется\nУсловия работы:\nофициальное трудоустройство\nполный соц. пакет\nпятидневная рабочая неделя",
+    "createdAt": "2025-06-05T04:25:54.835Z",
+    "stats": {
+      "views": 269,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сборщик/складской работник",
+    "description": " Обязанности:\nучаствует в работах по приему, хранению, комплектации и отпуску товарно-материальных ценностей на складах, по их размещению с учетом наиболее рационального использования складских площадей, облегчения и ускорения поиска и отпуска.\nТребования:\nсредне-специальное, высшее образование и опыт работы на аналогичных должностях приветствуется\nУсловия работы:\nофициальное трудоустройство\nполный соц. пакет\nпятидневная рабочая неделя",
+    "datePosted": "2025-06-05",
+    "validThrough": "2025-07-05T04:25:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО ВетЗащитаАзия",
+      "sameAs": "https://rabota.kz/company/650bba2b8bbe362c85bb69f3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 230000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

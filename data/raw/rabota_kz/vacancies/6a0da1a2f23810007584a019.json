@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%93%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA%D0%B8%20%D0%B7%D0%BF%20%D0%B4%D0%BE%2025000%D1%82%20%D0%B2%20%D0%B4%D0%B5%D0%BD%D1%8C%20%D0%9F%D0%BE%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BC/6a0da1a2f23810007584a019",
+  "fetched_at": "2026-11-21T12:00:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMGRhMWEyZjIzODEwMDA3NTg0YTAxOQ==",
+    "cabinetId": "6a0d9e6d3758810011001a9d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-20T11:57:22.850Z",
+    "position": "Грузчики зп до 25000т в день По заказам",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0da09df238100075849f5c",
+      "displayedName": "sotrudnikov",
+      "name": "Sotrudnikov.net",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0d9e6d3758810011001a9d",
+      "id": "Q29tcGFueTo2YTBkYTA5ZGYyMzgxMDAwNzU4NDlmNWM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грузчик ",
+      "Разнорабочий ",
+      "Работа по заказам "
+    ],
+    "_id": "6a0da1a2f23810007584a019",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1ngtr\",\"text\":\"ИЩЕМ ГРУЗЧИКОВ В КОМАНДУ \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"claa5\",\"text\":\"Зарплата Ежедневно. Можно с Арестами!!!!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ev47\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmbas\",\"text\":\"Хочешь зарабатывать каждый день и получать достойные деньги за реальную работу?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6daiv\",\"text\":\"Тогда тебе к нам!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gade\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6o32g\",\"text\":\"Доход ДО 25 000 ₸ В ДЕНЬ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4g0f7\",\"text\":\"Оплата от 1900 до 2700 ₸ в час\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84di3\",\"text\":\"Работа по городу — постоянные заказы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0tjp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0p02\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eitqs\",\"text\":\"✔ Выгрузка мебели\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bijhi\",\"text\":\"✔ Разгрузка фур\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bscf5\",\"text\":\"✔ Работа на складе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ebpe\",\"text\":\"✔ Погрузочно-разгрузочные работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvern\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ur4p\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fbo9\",\"text\":\"Ежедневные выплаты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"11k7m\",\"text\":\"Стабильные заказы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3sbj\",\"text\":\"Гибкий график\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fu08r\",\"text\":\"Можно без опыта — всему научим\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8g83\",\"text\":\"Дружный коллектив\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f47j8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccb0j\",\"text\":\"Работа есть всегда — нужны ответственные и крепкие ребята, готовые зарабатывать!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fub2a\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98lun\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGRhMWEyZjIzODEwMDA3NTg0YTAxOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0da1a2f23810007584a019",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0da1a2f23810007584a019",
+          "position": "Грузчики зп до 25000т в день По заказам",
+          "id": "Sm9iOjZhMGRhMWEyZjIzODEwMDA3NTg0YTAxOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0da09df238100075849f5c",
+    "description": "ИЩЕМ ГРУЗЧИКОВ В КОМАНДУ \nЗарплата Ежедневно. Можно с Арестами!!!!\n\nХочешь зарабатывать каждый день и получать достойные деньги за реальную работу?\nТогда тебе к нам!\n\nДоход ДО 25 000 ₸ В ДЕНЬ\nОплата от 1900 до 2700 ₸ в час\nРабота по городу — постоянные заказы\n\nЧто нужно делать:\n✔ Выгрузка мебели\n✔ Разгрузка фур\n✔ Работа на складе\n✔ Погрузочно-разгрузочные работы\n\nМы предлагаем:\nЕжедневные выплаты\nСтабильные заказы\nГибкий график\nМожно без опыта — всему научим\nДружный коллектив\n\nРабота есть всегда — нужны ответственные и крепкие ребята, готовые зарабатывать!\n\n",
+    "createdAt": "2026-05-20T11:57:22.845Z",
+    "stats": {
+      "views": 564,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Грузчики зп до 25000т в день По заказам",
+    "description": "ИЩЕМ ГРУЗЧИКОВ В КОМАНДУ \nЗарплата Ежедневно. Можно с Арестами!!!!\n\nХочешь зарабатывать каждый день и получать достойные деньги за реальную работу?\nТогда тебе к нам!\n\nДоход ДО 25 000 ₸ В ДЕНЬ\nОплата от 1900 до 2700 ₸ в час\nРабота по городу — постоянные заказы\n\nЧто нужно делать:\n✔ Выгрузка мебели\n✔ Разгрузка фур\n✔ Работа на складе\n✔ Погрузочно-разгрузочные работы\n\nМы предлагаем:\nЕжедневные выплаты\nСтабильные заказы\nГибкий график\nМожно без опыта — всему научим\nДружный коллектив\n\nРабота есть всегда — нужны ответственные и крепкие ребята, готовые зарабатывать!\n\n",
+    "datePosted": "2026-05-20",
+    "validThrough": "2026-06-20T11:57:22+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "sotrudnikov",
+      "sameAs": "https://rabota.kz/company/6a0da09df238100075849f5c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

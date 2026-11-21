@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/6a09c466fe26e90051cb9549",
+  "fetched_at": "2026-11-21T12:00:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDljNDY2ZmUyNmU5MDA1MWNiOTU0OQ==",
+    "cabinetId": "6a09c347f3de8a0081b283a1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-17T13:36:38.164Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a09c3eff3de8a0081b283ef",
+      "displayedName": "Galaxy Almaty",
+      "name": "Сабытай",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a09c347f3de8a0081b283a1",
+      "id": "Q29tcGFueTo2YTA5YzNlZmYzZGU4YTAwODFiMjgzZWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельность ",
+      "Клиентоориентированность ",
+      "Ответственность"
+    ],
+    "_id": "6a09c466fe26e90051cb9549",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"19vof\",\"text\":\"Сфера деятельности: Офис компании\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6tfln\",\"text\":\"Обязанности:\\n• Административная поддержка\\n• Организация работы офиса\\n• Взаимодействие с сотрудниками\\n• Контроль порядка\\nТребования:\\n• Организованность\\n• Коммуникабельность\\n• Ответственность\\nУсловия: офисный формат работы, гибкий график, обучение, возможность карьерного роста\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"},{\"offset\":120,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDljNDY2ZmUyNmU5MDA1MWNiOTU0OQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a09c466fe26e90051cb9549",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a09c466fe26e90051cb9549",
+          "position": "Администратор",
+          "id": "Sm9iOjZhMDljNDY2ZmUyNmU5MDA1MWNiOTU0OQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a09c3eff3de8a0081b283ef",
+    "description": "Сфера деятельности: Офис компании\n\nОбязанности:\n• Административная поддержка\n• Организация работы офиса\n• Взаимодействие с сотрудниками\n• Контроль порядка\nТребования:\n• Организованность\n• Коммуникабельность\n• Ответственность\nУсловия: офисный формат работы, гибкий график, обучение, возможность карьерного роста",
+    "createdAt": "2026-05-17T13:36:38.163Z",
+    "stats": {
+      "views": 271,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": "Сфера деятельности: Офис компании\n\nОбязанности:\n• Административная поддержка\n• Организация работы офиса\n• Взаимодействие с сотрудниками\n• Контроль порядка\nТребования:\n• Организованность\n• Коммуникабельность\n• Ответственность\nУсловия: офисный формат работы, гибкий график, обучение, возможность карьерного роста",
+    "datePosted": "2026-05-17",
+    "validThrough": "2026-06-17T13:36:38+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Galaxy Almaty",
+      "sameAs": "https://rabota.kz/company/6a09c3eff3de8a0081b283ef"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

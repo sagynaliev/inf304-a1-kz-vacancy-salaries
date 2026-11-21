@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C-%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D0%B8%D0%BA/6aa8e1804dadfe002145927d",
+  "fetched_at": "2026-11-21T11:46:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYThlMTgwNGRhZGZlMDAyMTQ1OTI3ZA==",
+    "cabinetId": "6a55f9d136e73d0039cf7eba",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-15T06:11:12.517Z",
+    "position": "Слесарь-ремонтник",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a55fc9f4b13030021b2e83d",
+      "displayedName": "TOO \"Altai Mai\"",
+      "name": "Altai Mai",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-15T13:24:50.130Z",
+      "cabinetId": "6a55f9d136e73d0039cf7eba",
+      "id": "Q29tcGFueTo2YTU1ZmM5ZjRiMTMwMzAwMjFiMmU4M2Q=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [],
+    "_id": "6aa8e1804dadfe002145927d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1h3as\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5de6i\",\"text\":\"Обслуживание и ремонт технологического оборудования;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"at539\",\"text\":\"Установка, разборка, сборка и ремонт различных машин, узлов и механизмов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5kj4l\",\"text\":\"Проведение профилактических работ, смазка, замена расходных материалов, проверка состояния оборудования;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dl8p7\",\"text\":\"Соблюдение правил техники безопасности при работе с оборудованием, инструментами и приспособлениями.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98pap\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7816j\",\"text\":\"Ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1tc0\",\"text\":\"Внимательность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"391vk\",\"text\":\"Техническое образование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e7hfe\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9opn3\",\"text\":\"Официальное трудоустройство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5v3r\",\"text\":\"Полный соцпакет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"btpar\",\"text\":\"Служебный автобус\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eofnr\",\"text\":\"Столовая на территории завода\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYThlMTgwNGRhZGZlMDAyMTQ1OTI3ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa8e1804dadfe002145927d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa8e1804dadfe002145927d",
+          "position": "Слесарь-ремонтник",
+          "id": "Sm9iOjZhYThlMTgwNGRhZGZlMDAyMTQ1OTI3ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a55fc9f4b13030021b2e83d",
+    "description": " Обязанности:\nОбслуживание и ремонт технологического оборудования;\nУстановка, разборка, сборка и ремонт различных машин, узлов и механизмов;\nПроведение профилактических работ, смазка, замена расходных материалов, проверка состояния оборудования;\nСоблюдение правил техники безопасности при работе с оборудованием, инструментами и приспособлениями.\nТребования:\nОтветственность\nВнимательность\nТехническое образование\nУсловия:\nОфициальное трудоустройство\nПолный соцпакет\nСлужебный автобус\nСтоловая на территории завода",
+    "createdAt": "2026-09-15T06:11:12.514Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь-ремонтник",
+    "description": " Обязанности:\nОбслуживание и ремонт технологического оборудования;\nУстановка, разборка, сборка и ремонт различных машин, узлов и механизмов;\nПроведение профилактических работ, смазка, замена расходных материалов, проверка состояния оборудования;\nСоблюдение правил техники безопасности при работе с оборудованием, инструментами и приспособлениями.\nТребования:\nОтветственность\nВнимательность\nТехническое образование\nУсловия:\nОфициальное трудоустройство\nПолный соцпакет\nСлужебный автобус\nСтоловая на территории завода",
+    "datePosted": "2026-09-15",
+    "validThrough": "2026-10-15T06:11:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO \"Altai Mai\"",
+      "sameAs": "https://rabota.kz/company/6a55fc9f4b13030021b2e83d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

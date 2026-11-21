@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B5%20/696f1eaff5268e0045c2b646",
+  "fetched_at": "2026-11-21T12:10:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5NmYxZWFmZjUyNjhlMDA0NWMyYjY0Ng==",
+    "cabinetId": "696f1ca038ab220045a18ac1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-20T06:20:31.563Z",
+    "position": "Контролер по оплате ",
+    "status": "approved",
+    "salary": {
+      "from": 85000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696f1ddf38ab220045a18bc2",
+      "displayedName": "smart qala ",
+      "name": "Smart Qala",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-20T12:31:00.195Z",
+      "cabinetId": "696f1ca038ab220045a18ac1",
+      "id": "Q29tcGFueTo2OTZmMWRkZjM4YWIyMjAwNDVhMThiYzI=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "intern"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Контроль оплаты проезда",
+      "Соблюдение инструкций",
+      "Внимательность"
+    ],
+    "_id": "696f1eaff5268e0045c2b646",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"70ltm\",\"text\":\" В связи с расширением штата приглашаем контролёров оплаты проезда для работы в общественных автобусах.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":40,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3uoh4\",\"text\":\"Работа подойдёт студентам, а также тем, кто ищет стабильную занятость с удобным графиком.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":16,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NmYxZWFmZjUyNjhlMDA0NWMyYjY0Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696f1eaff5268e0045c2b646",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696f1eaff5268e0045c2b646",
+          "position": "Контролер по оплате ",
+          "id": "Sm9iOjY5NmYxZWFmZjUyNjhlMDA0NWMyYjY0Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696f1ddf38ab220045a18bc2",
+    "description": " В связи с расширением штата приглашаем контролёров оплаты проезда для работы в общественных автобусах.\nРабота подойдёт студентам, а также тем, кто ищет стабильную занятость с удобным графиком.",
+    "createdAt": "2026-01-20T06:20:31.561Z",
+    "stats": {
+      "views": 227,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Контролер по оплате ",
+    "description": " В связи с расширением штата приглашаем контролёров оплаты проезда для работы в общественных автобусах.\nРабота подойдёт студентам, а также тем, кто ищет стабильную занятость с удобным графиком.",
+    "datePosted": "2026-01-20",
+    "validThrough": "2026-02-20T06:20:31+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "smart qala ",
+      "sameAs": "https://rabota.kz/company/696f1ddf38ab220045a18bc2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

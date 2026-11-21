@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D1%82%D1%83%D1%80%D0%B8%D0%B7%D0%BC%D1%83%20%2F%20%D0%A2%D1%83%D1%80%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%E2%80%94%20%D1%83%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%D0%BF%D0%BE%20%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D1%83/6a7c129caf02910011c54809",
+  "fetched_at": "2026-11-21T11:51:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhN2MxMjljYWYwMjkxMDAxMWM1NDgwOQ==",
+    "cabinetId": "6a7c02763bafcb022d208152",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-12T06:28:44.845Z",
+    "position": "Менеджер по туризму / Туроператор — удалённая работа по Казахстану",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7c0fecadc116006937dffb",
+      "displayedName": "InloGis",
+      "name": "InloGis",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-12T12:08:30.724Z",
+      "cabinetId": "6a7c02763bafcb022d208152",
+      "id": "Q29tcGFueTo2YTdjMGZlY2FkYzExNjAwNjkzN2RmZmI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "freelance",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грамотная речь, коммуникативные навыки ",
+      "Ответственность и внимательность",
+      "Желание развиваться и зарабатывать"
+    ],
+    "_id": "6a7c129caf02910011c54809",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2aehh\",\"text\":\"Туристическая компания « InloGis » приглашает в команду менеджеров по туризму!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"},{\"offset\":34,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2csol\",\"text\":\"Мы работаем с клиентами по всему Казахстану и ищем активных, коммуникабельных людей, которые хотят развиваться в сфере туризма и зарабатывать на продаже путешествий.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5uhqo\",\"text\":\"Что нужно делать:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mmqh\",\"text\":\"Консультировать клиентов по туристическим направлениям; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"nvkr\",\"text\":\"Подбирать туры под бюджет и пожелания клиента; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"tokv\",\"text\":\"Оформлять заявки и бронирования через CRM; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gr26\",\"text\":\"Общаться с клиентами по телефону, WhatsApp и мессенджерам; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ms11\",\"text\":\"Работать с входящими заявками; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ao63s\",\"text\":\"Сопровождать клиента от первого обращения до завершения поездки; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsgap\",\"text\":\"Поддерживать связь с клиентом и помогать решать возникающие вопросы. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2i6a4\",\"text\":\"Что мы предлагаем:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vipa\",\"text\":\"Удалённую работу из любого города Казахстана; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l918\",\"text\":\"Обучение работе в сфере туризма и CRM; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a5h98\",\"text\":\"Готовую систему работы и поддержку; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"jg6\",\"text\":\"Возможность работать как основным видом деятельности, так и дополнительно; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3btv3\",\"text\":\"Доход, напрямую зависящий от количества и стоимости проданных туров; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cp76n\",\"text\":\"Возможность профессионального роста в туристической сфере. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9s1i0\",\"text\":\"Нам важно:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cojbr\",\"text\":\"Грамотная речь и хорошие коммуникативные навыки; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bp9ik\",\"text\":\"Ответственность и внимательность; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kv8j\",\"text\":\"Желание общаться с людьми и продавать; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7tqlq\",\"text\":\"Умение работать с телефоном, WhatsApp и компьютером; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d13p9\",\"text\":\"Желание развиваться и зарабатывать. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6iu9b\",\"text\":\"Опыт в туризме будет преимуществом, но не является обязательным. Мы готовы обучить перспективных кандидатов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":108,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c18pk\",\"text\":\"Место работы: удалённо, Казахстан\\n Формат: удалённая работа\\n Доход: зависит от количества и объёма продаж\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"},{\"offset\":35,\"length\":7,\"style\":\"BOLD\"},{\"offset\":61,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2MxMjljYWYwMjkxMDAxMWM1NDgwOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7c129caf02910011c54809",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7c129caf02910011c54809",
+          "position": "Менеджер по туризму / Туроператор — удалённая работа по Казахстану",
+          "id": "Sm9iOjZhN2MxMjljYWYwMjkxMDAxMWM1NDgwOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7c0fecadc116006937dffb",
+    "description": "Туристическая компания « InloGis » приглашает в команду менеджеров по туризму!\nМы работаем с клиентами по всему Казахстану и ищем активных, коммуникабельных людей, которые хотят развиваться в сфере туризма и зарабатывать на продаже путешествий.\nЧто нужно делать:\nКонсультировать клиентов по туристическим направлениям; \nПодбирать туры под бюджет и пожелания клиента; \nОформлять заявки и бронирования через CRM; \nОбщаться с клиентами по телефону, WhatsApp и мессенджерам; \nРаботать с входящими заявками; \nСопровождать клиента от первого обращения до завершения поездки; \nПоддерживать связь с клиентом и помогать решать возникающие вопросы. \nЧто мы предлагаем:\nУдалённую работу из любого города Казахстана; \nОбучение работе в сфере туризма и CRM; \nГотовую систему работы и поддержку; \nВозможность работать как основным видом деятельности, так и дополнительно; \nДоход, напрямую зависящий от количества и стоимости проданных туров; \nВозможность профессионального роста в туристической сфере. \nНам важно:\nГрамотная речь и хорошие коммуникативные навыки; \nОтветственность и внимательность; \nЖелание общаться с людьми и продавать; \nУмение работать с телефоном, WhatsApp и компьютером; \nЖелание развиваться и зарабатывать. \nОпыт в туризме будет преимуществом, но не является обязательным. Мы готовы обучить перспективных кандидатов.\nМесто работы: удалённо, Казахстан\n Формат: удалённая работа\n Доход: зависит от количества и объёма продаж\n",
+    "createdAt": "2026-08-12T06:28:44.814Z",
+    "stats": {
+      "views": 433,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по туризму / Туроператор — удалённая работа по Казахстану",
+    "description": "Туристическая компания « InloGis » приглашает в команду менеджеров по туризму!\nМы работаем с клиентами по всему Казахстану и ищем активных, коммуникабельных людей, которые хотят развиваться в сфере туризма и зарабатывать на продаже путешествий.\nЧто нужно делать:\nКонсультировать клиентов по туристическим направлениям; \nПодбирать туры под бюджет и пожелания клиента; \nОформлять заявки и бронирования через CRM; \nОбщаться с клиентами по телефону, WhatsApp и мессенджерам; \nРаботать с входящими заявками; \nСопровождать клиента от первого обращения до завершения поездки; \nПоддерживать связь с клиентом и помогать решать возникающие вопросы. \nЧто мы предлагаем:\nУдалённую работу из любого города Казахстана; \nОбучение работе в сфере туризма и CRM; \nГотовую систему работы и поддержку; \nВозможность работать как основным видом деятельности, так и дополнительно; \nДоход, напрямую зависящий от количества и стоимости проданных туров; \nВозможность профессионального роста в туристической сфере. \nНам важно:\nГрамотная речь и хорошие коммуникативные навыки; \nОтветственность и внимательность; \nЖелание общаться с людьми и продавать; \nУмение работать с телефоном, WhatsApp и компьютером; \nЖелание развиваться и зарабатывать. \nОпыт в туризме будет преимуществом, но не является обязательным. Мы готовы обучить перспективных кандидатов.\nМесто работы: удалённо, Казахстан\n Формат: удалённая работа\n Доход: зависит от количества и объёма продаж\n",
+    "datePosted": "2026-08-12",
+    "validThrough": "2026-09-12T06:28:44+00:00",
+    "employmentType": [
+      "full",
+      "freelance",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "InloGis",
+      "sameAs": "https://rabota.kz/company/6a7c0fecadc116006937dffb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

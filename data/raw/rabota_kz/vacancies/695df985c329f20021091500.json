@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/695df985c329f20021091500",
+  "fetched_at": "2026-11-21T12:13:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjY5NWRmOTg1YzMyOWYyMDAyMTA5MTUwMA==",
+    "cabinetId": "695df4211e1cbe00d59cfed0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-07T06:13:25.389Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "695df814a7e9a400216abd72",
+      "displayedName": "Jetem",
+      "name": "Jetem App",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-08T12:09:11.878Z",
+      "cabinetId": "695df4211e1cbe00d59cfed0",
+      "id": "Q29tcGFueTo2OTVkZjgxNGE3ZTlhNDAwMjE2YWJkNzI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Аккуратность",
+      "Отсутствие в черных списках",
+      "Страховой класс выше 5"
+    ],
+    "_id": "695df985c329f20021091500",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2eks5\",\"text\":\"Компания:\\n Мы — современный таксопарк, работающий с сервисами Яндекс/DiDi/inDriver.\\n Ищем ответственных водителей с хорошей историей вождения и достойным страховым классом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ut6e\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hatj\",\"text\":\"Страховой класс 5 и выше\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":16,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqa5d\",\"text\":\"Отсутствие в реестре должников\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":13,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a204i\",\"text\":\"Нет записей в чёрных списках таксопарков и агрегаторов\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":14,\"length\":40,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rifu\",\"text\":\"Водительское удостоверение категории B\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":37,\"length\":1,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7pg4\",\"text\":\"Опыт аккуратного вождения\\n \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"92h2s\",\"text\":\"Наличие смартфона и уверенное пользование навигаторами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NWRmOTg1YzMyOWYyMDAyMTA5MTUwMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "695df985c329f20021091500",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "695df985c329f20021091500",
+          "position": "Водитель",
+          "id": "Sm9iOjY5NWRmOTg1YzMyOWYyMDAyMTA5MTUwMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "695df814a7e9a400216abd72",
+    "description": "Компания:\n Мы — современный таксопарк, работающий с сервисами Яндекс/DiDi/inDriver.\n Ищем ответственных водителей с хорошей историей вождения и достойным страховым классом.\nТребования:\nСтраховой класс 5 и выше\n \nОтсутствие в реестре должников\n \nНет записей в чёрных списках таксопарков и агрегаторов\n \nВодительское удостоверение категории B\n \nОпыт аккуратного вождения\n \nНаличие смартфона и уверенное пользование навигаторами",
+    "createdAt": "2026-01-07T06:13:25.381Z",
+    "stats": {
+      "views": 218,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Компания:\n Мы — современный таксопарк, работающий с сервисами Яндекс/DiDi/inDriver.\n Ищем ответственных водителей с хорошей историей вождения и достойным страховым классом.\nТребования:\nСтраховой класс 5 и выше\n \nОтсутствие в реестре должников\n \nНет записей в чёрных списках таксопарков и агрегаторов\n \nВодительское удостоверение категории B\n \nОпыт аккуратного вождения\n \nНаличие смартфона и уверенное пользование навигаторами",
+    "datePosted": "2026-01-07",
+    "validThrough": "2026-02-07T06:13:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Jetem",
+      "sameAs": "https://rabota.kz/company/695df814a7e9a400216abd72"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

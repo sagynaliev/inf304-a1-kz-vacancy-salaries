@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%AE%D1%80%D0%B8%D1%81%D1%82/698b3463454a4900f9249dc2",
+  "fetched_at": "2026-11-21T12:08:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjY5OGIzNDYzNDU0YTQ5MDBmOTI0OWRjMg==",
+    "cabinetId": "698b334f454a4900f9249c84",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-10T13:36:35.509Z",
+    "position": "Юрист",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "698b340148ca9c010583f03f",
+      "displayedName": "АПК Консалтинг ",
+      "name": "АПК консалтинг",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-11T12:44:12.648Z",
+      "cabinetId": "698b334f454a4900f9249c84",
+      "id": "Q29tcGFueTo2OThiMzQwMTQ4Y2E5YzAxMDU4M2YwM2Y=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Хороший опыт "
+    ],
+    "_id": "698b3463454a4900f9249dc2",
+    "jobVisibility": "published",
+    "descriptionRaw": null,
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OGIzNDYzNDU0YTQ5MDBmOTI0OWRjMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698b3463454a4900f9249dc2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698b3463454a4900f9249dc2",
+          "position": "Юрист",
+          "id": "Sm9iOjY5OGIzNDYzNDU0YTQ5MDBmOTI0OWRjMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "698b340148ca9c010583f03f",
+    "description": null,
+    "createdAt": "2026-02-10T13:36:35.508Z",
+    "stats": {
+      "views": 133,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Юрист",
+    "description": null,
+    "datePosted": "2026-02-10",
+    "validThrough": "2026-03-10T13:36:35+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АПК Консалтинг ",
+      "sameAs": "https://rabota.kz/company/698b340148ca9c010583f03f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA/6a74218d29fa2b002d88bc13",
+  "fetched_at": "2026-11-21T11:51:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNzQyMThkMjlmYTJiMDAyZDg4YmMxMw==",
+    "cabinetId": "66c41fea06a9c00764fc5b2f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-11T04:10:28.482Z",
+    "position": "Охранник",
+    "status": "approved",
+    "salary": {
+      "from": 110000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68cb9349e80a7d00110fd5ec",
+      "displayedName": "ИП KIT-STROY",
+      "name": "KIT-STROY",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-09-18T11:29:38.947Z",
+      "cabinetId": "66c41fea06a9c00764fc5b2f",
+      "id": "Q29tcGFueTo2OGNiOTM0OWU4MGE3ZDAwMTEwZmQ1ZWM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Дисциплина ",
+      " ответственность",
+      "Внимательность"
+    ],
+    "_id": "6a74218d29fa2b002d88bc13",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fbgic\",\"text\":\"Охрана офиса и производственных цехов по адресу г. Астана, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9i0vh\",\"text\":\"р-н Байканур, ул. Сембинова,13. Ограничение по возрасту: 65 лет. Оформление официальное.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74re9\",\"text\":\"График работы: сутки через двое, переработки оплачиваются по табелю. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzQyMThkMjlmYTJiMDAyZDg4YmMxMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a74218d29fa2b002d88bc13",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a74218d29fa2b002d88bc13",
+          "position": "Охранник",
+          "id": "Sm9iOjZhNzQyMThkMjlmYTJiMDAyZDg4YmMxMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68cb9349e80a7d00110fd5ec",
+    "description": "Охрана офиса и производственных цехов по адресу г. Астана, \nр-н Байканур, ул. Сембинова,13. Ограничение по возрасту: 65 лет. Оформление официальное.\nГрафик работы: сутки через двое, переработки оплачиваются по табелю. ",
+    "createdAt": "2026-08-06T05:54:21.315Z",
+    "stats": {
+      "views": 88,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Охранник",
+    "description": "Охрана офиса и производственных цехов по адресу г. Астана, \nр-н Байканур, ул. Сембинова,13. Ограничение по возрасту: 65 лет. Оформление официальное.\nГрафик работы: сутки через двое, переработки оплачиваются по табелю. ",
+    "datePosted": "2026-08-06",
+    "validThrough": "2026-09-06T05:54:21+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП KIT-STROY",
+      "sameAs": "https://rabota.kz/company/68cb9349e80a7d00110fd5ec"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 110000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

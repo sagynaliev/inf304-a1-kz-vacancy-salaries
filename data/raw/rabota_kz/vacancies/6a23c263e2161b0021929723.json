@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A4%D0%B0%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a23c263e2161b0021929723",
+  "fetched_at": "2026-11-21T11:58:20+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMjNjMjYzZTIxNjFiMDAyMTkyOTcyMw==",
+    "cabinetId": "6a23c098e794ff00117f49ad",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-06T06:46:59.826Z",
+    "position": "Фасовщик",
+    "status": "approved",
+    "salary": {
+      "from": 490000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a23c1ade2161b00219296ad",
+      "displayedName": "ТОО производства склад",
+      "name": "МДО",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a23c098e794ff00117f49ad",
+      "id": "Q29tcGFueTo2YTIzYzFhZGUyMTYxYjAwMjE5Mjk2YWQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Можно без опыта сами научим на месте "
+    ],
+    "_id": "6a23c263e2161b0021929723",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"34nns\",\"text\":\"ФАСОВЩИК\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3lgs9\",\"text\":\"Приглашаем присоединиться к команде современного производственный склад. Требуются ответственные сотрудники для участия в долгосрочном производственном проекте.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkt47\",\"text\":\"Ваш доход составит 490 000 тенге в месяц. Выплаты строго без задержек.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1v0ic\",\"text\":\"Режим работы: График 6/1. Рабочий день длится 11 часов (с 08:00 до 20:00), перерыв 1 час.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7vo4\",\"text\":\"Что предстоит делать:\\n- Взвешивание порций и фасовка продукции в потребительскую тару.\\n- Подготовка продукции к дальнейшей упаковке.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"tj9o\",\"text\":\"Опыт не требуется — всему научим на месте.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uvhb\",\"text\":\"Оформление официальное.\\nПрисылайте отклики, если готовы к работе ближайшие время.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjNjMjYzZTIxNjFiMDAyMTkyOTcyMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a23c263e2161b0021929723",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a23c263e2161b0021929723",
+          "position": "Фасовщик",
+          "id": "Sm9iOjZhMjNjMjYzZTIxNjFiMDAyMTkyOTcyMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a23c1ade2161b00219296ad",
+    "description": "ФАСОВЩИК\n\nПриглашаем присоединиться к команде современного производственный склад. Требуются ответственные сотрудники для участия в долгосрочном производственном проекте.\n\nВаш доход составит 490 000 тенге в месяц. Выплаты строго без задержек.\n\nРежим работы: График 6/1. Рабочий день длится 11 часов (с 08:00 до 20:00), перерыв 1 час.\n\nЧто предстоит делать:\n- Взвешивание порций и фасовка продукции в потребительскую тару.\n- Подготовка продукции к дальнейшей упаковке.\n\nОпыт не требуется — всему научим на месте.\n\nОформление официальное.\nПрисылайте отклики, если готовы к работе ближайшие время.",
+    "createdAt": "2026-06-06T06:46:59.825Z",
+    "stats": {
+      "views": 582,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Фасовщик",
+    "description": "ФАСОВЩИК\n\nПриглашаем присоединиться к команде современного производственный склад. Требуются ответственные сотрудники для участия в долгосрочном производственном проекте.\n\nВаш доход составит 490 000 тенге в месяц. Выплаты строго без задержек.\n\nРежим работы: График 6/1. Рабочий день длится 11 часов (с 08:00 до 20:00), перерыв 1 час.\n\nЧто предстоит делать:\n- Взвешивание порций и фасовка продукции в потребительскую тару.\n- Подготовка продукции к дальнейшей упаковке.\n\nОпыт не требуется — всему научим на месте.\n\nОформление официальное.\nПрисылайте отклики, если готовы к работе ближайшие время.",
+    "datePosted": "2026-06-06",
+    "validThrough": "2026-07-06T06:46:59+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО производства склад",
+      "sameAs": "https://rabota.kz/company/6a23c1ade2161b00219296ad"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 490000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

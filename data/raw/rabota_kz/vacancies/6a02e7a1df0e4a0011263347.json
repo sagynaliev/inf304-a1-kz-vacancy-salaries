@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A0%D0%B5%D1%81%D0%B5%D0%BF%D1%88%D0%BD%20/6a02e7a1df0e4a0011263347",
+  "fetched_at": "2026-11-21T12:01:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMDJlN2ExZGYwZTRhMDAxMTI2MzM0Nw==",
+    "cabinetId": "6a02e44a486b54001023d911",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-12T08:41:05.399Z",
+    "position": "Ресепшн ",
+    "status": "approved",
+    "salary": {
+      "from": 140000,
+      "to": 180000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a02e53a5c36f1001151e1c3",
+      "displayedName": " Сырлыбай М. Б.",
+      "name": "Сырлыбай М. Б.",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a02e44a486b54001023d911",
+      "id": "Q29tcGFueTo2YTAyZTUzYTVjMzZmMTAwMTE1MWUxYzM=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "shift",
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Бронирование номеров",
+      "Встреча, регистрация и размещение гостей",
+      "Составление итоговых отчетов за смену"
+    ],
+    "_id": "6a02e7a1df0e4a0011263347",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4ttce\",\"text\":\" Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3c01r\",\"text\":\"грамотная устная и письменная речь\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54ed1\",\"text\":\"знание английского языка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lp54\",\"text\":\"знание ПК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9vnrp\",\"text\":\"коммуникабельность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvs49\",\"text\":\"стрессоустойчивость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73rga\",\"text\":\"работа на качество и репутацию отеля\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ds637\",\"text\":\"приветливость, улыбчивость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hjfn\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8pevd\",\"text\":\"График 2/2 (по 12 часов)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"147js\",\"text\":\"Стабильная зарплата\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dioqh\",\"text\":\"Питание\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDJlN2ExZGYwZTRhMDAxMTI2MzM0Nw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a02e7a1df0e4a0011263347",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a02e7a1df0e4a0011263347",
+          "position": "Ресепшн ",
+          "id": "Sm9iOjZhMDJlN2ExZGYwZTRhMDAxMTI2MzM0Nw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a02e53a5c36f1001151e1c3",
+    "description": " Требования:\nграмотная устная и письменная речь\nзнание английского языка\nзнание ПК\nкоммуникабельность\nстрессоустойчивость\nработа на качество и репутацию отеля\nприветливость, улыбчивость\nУсловия:\nГрафик 2/2 (по 12 часов)\nСтабильная зарплата\nПитание",
+    "createdAt": "2026-05-12T08:41:05.397Z",
+    "stats": {
+      "views": 59,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ресепшн ",
+    "description": " Требования:\nграмотная устная и письменная речь\nзнание английского языка\nзнание ПК\nкоммуникабельность\nстрессоустойчивость\nработа на качество и репутацию отеля\nприветливость, улыбчивость\nУсловия:\nГрафик 2/2 (по 12 часов)\nСтабильная зарплата\nПитание",
+    "datePosted": "2026-05-12",
+    "validThrough": "2026-06-12T08:41:05+00:00",
+    "employmentType": [
+      "shift",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": " Сырлыбай М. Б.",
+      "sameAs": "https://rabota.kz/company/6a02e53a5c36f1001151e1c3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 180000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

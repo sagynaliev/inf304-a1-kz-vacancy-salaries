@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5%2C%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/699c4811d19101009934a8db",
+  "fetched_at": "2026-11-21T12:07:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OWM0ODExZDE5MTAxMDA5OTM0YThkYg==",
+    "cabinetId": "699c46739a9a8e00218ed809",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-23T12:29:05.162Z",
+    "position": "Менеджер по операционной работе, менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699c4789b4a7c70021e26c15",
+      "displayedName": "KAZKAT GROUP",
+      "name": "KAZKAT GROUP",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-23T14:54:30.211Z",
+      "cabinetId": "699c46739a9a8e00218ed809",
+      "id": "Q29tcGFueTo2OTljNDc4OWI0YTdjNzAwMjFlMjZjMTU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Многозадачность",
+      "Коммуникабельность",
+      "Ответственность"
+    ],
+    "_id": "699c4811d19101009934a8db",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4cgi3\",\"text\":\"Менеджер по операционной работе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ero31\",\"text\":\"Компания: ТОО KAZKAT GROUP\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bsme\",\"text\":\"Производитель и дистрибьютор электротехнического и телекоммуникационного оборудования.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1ro5\",\"text\":\"г. Астана.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vhl0\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dc9ei\",\"text\":\"•Обработка запросов клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7goqu\",\"text\":\"•Подготовка коммерческих предложений\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3b25q\",\"text\":\"•Сопровождение договоров\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64qjn\",\"text\":\"•Работа с Excel / CRM\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9b0q\",\"text\":\"•Поддержка коммерческого директора\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a771l\",\"text\":\"•Помощь в расчетах проектов (щитовые, КТП, ячейки)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6eaa\",\"text\":\"•Взаимодействие с поставщиками и производством\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2euqm\",\"text\":\"•Логистика и сопровождение импорта оборудования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2p89r\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a955d\",\"text\":\"•Грамотная речь, уверенный Excel\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6mt9\",\"text\":\"•Внимательность, ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3rr2\",\"text\":\"•Готовность учиться\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eevf4\",\"text\":\"•Технические знания — плюс\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32mn1\",\"text\":\"•Английский (базовый) — плюс\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ajjmo\",\"text\":\"Вы получите:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0q3f\",\"text\":\"•Официальная зарплата + бонусы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8h34\",\"text\":\"•Стабильная работа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eel35\",\"text\":\"•Просторный офис\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"flgkh\",\"text\":\"•Карьерный рост и опыт в инженерных продажах\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"anffr\",\"text\":\"•Дружная команда и реальное развитие\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9rcja\",\"text\":\"Фиксированная заработная плата на руки от 250 000тг+ бонусная часть от продаж коммерческого отдела. Возможен пересмотр в сторону увеличения фиксированной зарплаты по итогам собеседования.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OWM0ODExZDE5MTAxMDA5OTM0YThkYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699c4811d19101009934a8db",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699c4811d19101009934a8db",
+          "position": "Менеджер по операционной работе, менеджер по продажам",
+          "id": "Sm9iOjY5OWM0ODExZDE5MTAxMDA5OTM0YThkYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699c4789b4a7c70021e26c15",
+    "description": "Менеджер по операционной работе\nКомпания: ТОО KAZKAT GROUP\nПроизводитель и дистрибьютор электротехнического и телекоммуникационного оборудования.\nг. Астана.\nОбязанности:\n•Обработка запросов клиентов\n•Подготовка коммерческих предложений\n•Сопровождение договоров\n•Работа с Excel / CRM\n•Поддержка коммерческого директора\n•Помощь в расчетах проектов (щитовые, КТП, ячейки)\n•Взаимодействие с поставщиками и производством\n•Логистика и сопровождение импорта оборудования\nТребования:\n•Грамотная речь, уверенный Excel\n•Внимательность, ответственность\n•Готовность учиться\n•Технические знания — плюс\n•Английский (базовый) — плюс\nВы получите:\n•Официальная зарплата + бонусы\n•Стабильная работа\n•Просторный офис\n•Карьерный рост и опыт в инженерных продажах\n•Дружная команда и реальное развитие\nФиксированная заработная плата на руки от 250 000тг+ бонусная часть от продаж коммерческого отдела. Возможен пересмотр в сторону увеличения фиксированной зарплаты по итогам собеседования.",
+    "createdAt": "2026-02-23T12:29:05.154Z",
+    "stats": {
+      "views": 159,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по операционной работе, менеджер по продажам",
+    "description": "Менеджер по операционной работе\nКомпания: ТОО KAZKAT GROUP\nПроизводитель и дистрибьютор электротехнического и телекоммуникационного оборудования.\nг. Астана.\nОбязанности:\n•Обработка запросов клиентов\n•Подготовка коммерческих предложений\n•Сопровождение договоров\n•Работа с Excel / CRM\n•Поддержка коммерческого директора\n•Помощь в расчетах проектов (щитовые, КТП, ячейки)\n•Взаимодействие с поставщиками и производством\n•Логистика и сопровождение импорта оборудования\nТребования:\n•Грамотная речь, уверенный Excel\n•Внимательность, ответственность\n•Готовность учиться\n•Технические знания — плюс\n•Английский (базовый) — плюс\nВы получите:\n•Официальная зарплата + бонусы\n•Стабильная работа\n•Просторный офис\n•Карьерный рост и опыт в инженерных продажах\n•Дружная команда и реальное развитие\nФиксированная заработная плата на руки от 250 000тг+ бонусная часть от продаж коммерческого отдела. Возможен пересмотр в сторону увеличения фиксированной зарплаты по итогам собеседования.",
+    "datePosted": "2026-02-23",
+    "validThrough": "2026-03-23T12:29:05+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "KAZKAT GROUP",
+      "sameAs": "https://rabota.kz/company/699c4789b4a7c70021e26c15"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

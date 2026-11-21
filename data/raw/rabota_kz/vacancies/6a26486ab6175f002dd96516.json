@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a26486ab6175f002dd96516",
+  "fetched_at": "2026-11-21T11:58:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMjY0ODZhYjYxNzVmMDAyZGQ5NjUxNg==",
+    "cabinetId": "6a2642968ee2480021f7f3a5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-08T04:43:22.460Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2647bd23f5a6005d5a9c6c",
+      "displayedName": "ABKSPORT",
+      "name": "ABKSPORT",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-08T12:23:30.505Z",
+      "cabinetId": "6a2642968ee2480021f7f3a5",
+      "id": "Q29tcGFueTo2YTI2NDdiZDIzZjVhNjAwNWQ1YTljNmM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Навыки коммуникации и переговоров",
+      "Работа с возражениями",
+      "Ориентация на результат (закрытие сделок)"
+    ],
+    "_id": "6a26486ab6175f002dd96516",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"b1umr\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6af43\",\"text\":\"Обработка входящих заявок (горячие лиды)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bdvqg\",\"text\":\"Консультирование клиентов по ассортименту продукции\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9v59k\",\"text\":\"Выявление потребностей и подбор оптимальных решений\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6i8v\",\"text\":\"Проведение переговоров и презентация товаров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23o25\",\"text\":\"Работа с возражениями и доведение клиента до сделки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gf1i\",\"text\":\"Сопровождение клиента на всех этапах продажи\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4acmv\",\"text\":\"Выполнение плана продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64tnn\",\"text\":\"Ведение отчетности в CRM-системе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ckjcr\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f54ft\",\"text\":\"Опыт работы в продажах от 1 года (желательно в B2B или товарном бизнесе)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ft7lu\",\"text\":\"Навыки ведения переговоров и закрытия сделок\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dftr2\",\"text\":\"Грамотная устная и письменная речь\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9a5tp\",\"text\":\"Ориентация на результат и высокий уровень ответственности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"813qq\",\"text\":\"Уверенный пользователь ПК (Excel, CRM)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"coq7s\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bev8q\",\"text\":\"Фиксированный оклад + бонусы от продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"69di4\",\"text\":\"Стабильный поток входящих заявок (без холодного поиска)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5i87b\",\"text\":\"Обучение продукту и поддержка на этапе адаптации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98ji5\",\"text\":\"Возможность профессионального и карьерного роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpgin\",\"text\":\"Работа в стабильной компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5nm0n\",\"text\":\"Ключевые навыки:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8dp37\",\"text\":\"Коммуникация и переговоры\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dh0s4\",\"text\":\"Работа с возражениями\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"92kfi\",\"text\":\"Закрытие сделок\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjY0ODZhYjYxNzVmMDAyZGQ5NjUxNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a26486ab6175f002dd96516",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a26486ab6175f002dd96516",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMjY0ODZhYjYxNzVmMDAyZGQ5NjUxNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2647bd23f5a6005d5a9c6c",
+    "description": "Обязанности:\nОбработка входящих заявок (горячие лиды)\nКонсультирование клиентов по ассортименту продукции\nВыявление потребностей и подбор оптимальных решений\nПроведение переговоров и презентация товаров\nРабота с возражениями и доведение клиента до сделки\nСопровождение клиента на всех этапах продажи\nВыполнение плана продаж\nВедение отчетности в CRM-системе\nТребования:\nОпыт работы в продажах от 1 года (желательно в B2B или товарном бизнесе)\nНавыки ведения переговоров и закрытия сделок\nГрамотная устная и письменная речь\nОриентация на результат и высокий уровень ответственности\nУверенный пользователь ПК (Excel, CRM)\nУсловия:\nФиксированный оклад + бонусы от продаж\nСтабильный поток входящих заявок (без холодного поиска)\nОбучение продукту и поддержка на этапе адаптации\nВозможность профессионального и карьерного роста\nРабота в стабильной компании\nКлючевые навыки:\nКоммуникация и переговоры\nРабота с возражениями\nЗакрытие сделок",
+    "createdAt": "2026-06-08T04:43:22.455Z",
+    "stats": {
+      "views": 186,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Обязанности:\nОбработка входящих заявок (горячие лиды)\nКонсультирование клиентов по ассортименту продукции\nВыявление потребностей и подбор оптимальных решений\nПроведение переговоров и презентация товаров\nРабота с возражениями и доведение клиента до сделки\nСопровождение клиента на всех этапах продажи\nВыполнение плана продаж\nВедение отчетности в CRM-системе\nТребования:\nОпыт работы в продажах от 1 года (желательно в B2B или товарном бизнесе)\nНавыки ведения переговоров и закрытия сделок\nГрамотная устная и письменная речь\nОриентация на результат и высокий уровень ответственности\nУверенный пользователь ПК (Excel, CRM)\nУсловия:\nФиксированный оклад + бонусы от продаж\nСтабильный поток входящих заявок (без холодного поиска)\nОбучение продукту и поддержка на этапе адаптации\nВозможность профессионального и карьерного роста\nРабота в стабильной компании\nКлючевые навыки:\nКоммуникация и переговоры\nРабота с возражениями\nЗакрытие сделок",
+    "datePosted": "2026-06-08",
+    "validThrough": "2026-07-08T04:43:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ABKSPORT",
+      "sameAs": "https://rabota.kz/company/6a2647bd23f5a6005d5a9c6c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

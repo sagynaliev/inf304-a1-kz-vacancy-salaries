@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80/69e9cfda4ce06200d5603e52",
+  "fetched_at": "2026-11-21T12:02:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZTljZmRhNGNlMDYyMDBkNTYwM2U1Mg==",
+    "cabinetId": "69e9ce15dd2ebf0045f3e238",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-23T07:53:15.066Z",
+    "position": "Оператор",
+    "status": "approved",
+    "salary": {
+      "from": 850000,
+      "to": 950000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e9cf54dd2ebf0045f3e2c3",
+      "displayedName": "EuroAsiaBridge",
+      "name": "LLC / Ltd /",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69e9ce15dd2ebf0045f3e238",
+      "id": "Q29tcGFueTo2OWU5Y2Y1NGRkMmViZjAwNDVmM2UyYzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "watch"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69e9cfda4ce06200d5603e52",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3fnp\",\"text\":\"Работа на складе в Чехии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"99fnk\",\"text\":\"Открыт набор сотрудников на склад в Чехии. Работа подходит как для мужчин, так и для женщин, можно без опыта — всему обучаем на месте.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3g3lu\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3k5m\",\"text\":\"сбор и упаковка заказов \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6o2ek\",\"text\":\"сортировка товара \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dl1k\",\"text\":\"работа со сканером \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"91bnt\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"957d2\",\"text\":\"стабильная заработная плата \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0d8c\",\"text\":\"официальное трудоустройство \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3vs3h\",\"text\":\"сменный график \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4nmg\",\"text\":\"предоставляется жильё \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"o5en\",\"text\":\"помощь с оформлением документов \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqjh5\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"caoh0\",\"text\":\"ответственность \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1i3im\",\"text\":\"желание работать \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"kfs6\",\"text\":\"базовые навыки понимания процесса (обучение предоставляется) \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bqt8\",\"text\":\"Место работы: Чехия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTljZmRhNGNlMDYyMDBkNTYwM2U1Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e9cfda4ce06200d5603e52",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e9cfda4ce06200d5603e52",
+          "position": "Оператор",
+          "id": "Sm9iOjY5ZTljZmRhNGNlMDYyMDBkNTYwM2U1Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e9cf54dd2ebf0045f3e2c3",
+    "description": "Работа на складе в Чехии\nОткрыт набор сотрудников на склад в Чехии. Работа подходит как для мужчин, так и для женщин, можно без опыта — всему обучаем на месте.\nОбязанности:\nсбор и упаковка заказов \nсортировка товара \nработа со сканером \nУсловия:\nстабильная заработная плата \nофициальное трудоустройство \nсменный график \nпредоставляется жильё \nпомощь с оформлением документов \nТребования:\nответственность \nжелание работать \nбазовые навыки понимания процесса (обучение предоставляется) \nМесто работы: Чехия",
+    "createdAt": "2026-04-23T07:52:58.708Z",
+    "stats": {
+      "views": 413,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор",
+    "description": "Работа на складе в Чехии\nОткрыт набор сотрудников на склад в Чехии. Работа подходит как для мужчин, так и для женщин, можно без опыта — всему обучаем на месте.\nОбязанности:\nсбор и упаковка заказов \nсортировка товара \nработа со сканером \nУсловия:\nстабильная заработная плата \nофициальное трудоустройство \nсменный график \nпредоставляется жильё \nпомощь с оформлением документов \nТребования:\nответственность \nжелание работать \nбазовые навыки понимания процесса (обучение предоставляется) \nМесто работы: Чехия",
+    "datePosted": "2026-04-23",
+    "validThrough": "2026-05-23T07:52:58+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "EuroAsiaBridge",
+      "sameAs": "https://rabota.kz/company/69e9cf54dd2ebf0045f3e2c3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 950000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

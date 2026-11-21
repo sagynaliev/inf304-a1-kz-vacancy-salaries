@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D0%BB%D0%B4%D1%8B%D0%BA%D0%BE%D1%80%D0%B3%D0%B0%D0%BD/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6964c42603ae2c0045a822b3",
+  "fetched_at": "2026-11-21T12:12:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NjRjNDI2MDNhZTJjMDA0NWE4MjJiMw==",
+    "cabinetId": "6964c239a5d04d00b11e6336",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-12T09:51:35.003Z",
+    "position": "Торговый представитель",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6964c391fb3a13007521be8f",
+      "displayedName": null,
+      "name": "ИП Чекмарева",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6964c239a5d04d00b11e6336",
+      "id": "Q29tcGFueTo2OTY0YzM5MWZiM2ExMzAwNzUyMWJlOGY=",
+      "location": {
+        "name": "Талдыкорган"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Талдыкорган"
+    },
+    "skills": [
+      "Активные продажи продукции компании ",
+      "Выполнение планов продаж ",
+      "Мерчандайзинг"
+    ],
+    "_id": "6964c42603ae2c0045a822b3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"71b6g\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3828\",\"text\":\"Активные продажи продукции компании на закреплённой территории\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eg78v\",\"text\":\"Работа с действующей клиентской базой и привлечение новых клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dkjgp\",\"text\":\"Приём и сопровождение заказов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6mllp\",\"text\":\"Выполнение планов продаж \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3q4fj\",\"text\":\"Мерчандайзинг, контроль представленности товара в торговых точках\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"flrr9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9d74s\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"537oe\",\"text\":\"Опыт работы торговым представителем будет преимуществом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7gm7h\",\"text\":\"Навыки продаж и ведения переговоров\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"85ng1\",\"text\":\"Коммуникабельность, активность, нацеленность на результат\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bn0t\",\"text\":\"Ответственность и самостоятельность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23inu\",\"text\":\"Умение планировать рабочий день\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6es6m\",\"text\":\"Наличие личного автомобиля будет преимуществом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frh72\",\"text\":\"Готовность к разъездному характеру работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1r1qn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86h6p\",\"text\":\" Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ea28\",\"text\":\"Официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7e30\",\"text\":\"Стабильная заработная плата (оклад + бонусы)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvti1\",\"text\":\"График работы: 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8p3dn\",\"text\":\"Компенсация ГСМ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a427f\",\"text\":\"Обучение и ввод в должность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjRjNDI2MDNhZTJjMDA0NWE4MjJiMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6964c42603ae2c0045a822b3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6964c42603ae2c0045a822b3",
+          "position": "Торговый представитель",
+          "id": "Sm9iOjY5NjRjNDI2MDNhZTJjMDA0NWE4MjJiMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6964c391fb3a13007521be8f",
+    "description": "Обязанности:\nАктивные продажи продукции компании на закреплённой территории\nРабота с действующей клиентской базой и привлечение новых клиентов\nПриём и сопровождение заказов\nВыполнение планов продаж \nМерчандайзинг, контроль представленности товара в торговых точках\n\nТребования:\nОпыт работы торговым представителем будет преимуществом\nНавыки продаж и ведения переговоров\nКоммуникабельность, активность, нацеленность на результат\nОтветственность и самостоятельность\nУмение планировать рабочий день\nНаличие личного автомобиля будет преимуществом\nГотовность к разъездному характеру работы\n\n Условия:\nОфициальное трудоустройство\nСтабильная заработная плата (оклад + бонусы)\nГрафик работы: 5/2\nКомпенсация ГСМ\nОбучение и ввод в должность",
+    "createdAt": "2026-01-12T09:51:34.946Z",
+    "stats": {
+      "views": 55,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель",
+    "description": "Обязанности:\nАктивные продажи продукции компании на закреплённой территории\nРабота с действующей клиентской базой и привлечение новых клиентов\nПриём и сопровождение заказов\nВыполнение планов продаж \nМерчандайзинг, контроль представленности товара в торговых точках\n\nТребования:\nОпыт работы торговым представителем будет преимуществом\nНавыки продаж и ведения переговоров\nКоммуникабельность, активность, нацеленность на результат\nОтветственность и самостоятельность\nУмение планировать рабочий день\nНаличие личного автомобиля будет преимуществом\nГотовность к разъездному характеру работы\n\n Условия:\nОфициальное трудоустройство\nСтабильная заработная плата (оклад + бонусы)\nГрафик работы: 5/2\nКомпенсация ГСМ\nОбучение и ввод в должность",
+    "datePosted": "2026-01-12",
+    "validThrough": "2026-02-12T09:51:34+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Чекмарева",
+      "sameAs": "https://rabota.kz/company/6964c391fb3a13007521be8f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Талдыкорган"
+      }
+    }
+  }
+}

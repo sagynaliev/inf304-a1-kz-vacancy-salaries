@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D1%87%D0%B0%D1%82%D0%B0/6a82d85c709fd701ddadd1e1",
+  "fetched_at": "2026-11-21T11:48:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODJkODVjNzA5ZmQ3MDFkZGFkZDFlMQ==",
+    "cabinetId": "69fb18d1a3443700210cf0f7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-28T07:49:19.622Z",
+    "position": "Оператор чата",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69fb1d24bd155100bd78963d",
+      "displayedName": "АЛСИ ",
+      "name": "АЛСИ Торговая Сеть",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-02T12:27:55.756Z",
+      "cabinetId": "69fb18d1a3443700210cf0f7",
+      "id": "Q29tcGFueTo2OWZiMWQyNGJkMTU1MTAwYmQ3ODk2M2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грамотная коммуникация с клиентами",
+      "Уверенная работа с ПК и онлайн-сервисами",
+      "Внимательность и умение быстро решать задачи"
+    ],
+    "_id": "6a82d85c709fd701ddadd1e1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3uv91\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"926d8\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6qf1d\",\"text\":\"общаться с клиентами в чате и мессенджерах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1j2e\",\"text\":\"отвечать на вопросы и помогать с решением обращений;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"duqjg\",\"text\":\"консультировать по услугам компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5sf2k\",\"text\":\"фиксировать информацию по обращениям.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"11tsi\",\"text\":\"Что ожидаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"brato\",\"text\":\"грамотную письменную речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8rfc3\",\"text\":\"уверенное пользование ПК и мессенджерами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cb8sn\",\"text\":\"внимательность и ответственность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chhp2\",\"text\":\"опыт не обязателен — всему обучим.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6b1j0\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kql8\",\"text\":\"полностью удалённая работа;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4btp\",\"text\":\"обучение перед началом работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aln05\",\"text\":\"стабильные выплаты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1lql8\",\"text\":\"премии по результатам работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fndg5\",\"text\":\"Подойдёт тем, кто хочет работать из дома и рассматривает стабильную занятость.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODJkODVjNzA5ZmQ3MDFkZGFkZDFlMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a82d85c709fd701ddadd1e1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a82d85c709fd701ddadd1e1",
+          "position": "Оператор чата",
+          "id": "Sm9iOjZhODJkODVjNzA5ZmQ3MDFkZGFkZDFlMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69fb1d24bd155100bd78963d",
+    "description": " \nЧто нужно делать:\nобщаться с клиентами в чате и мессенджерах;\nотвечать на вопросы и помогать с решением обращений;\nконсультировать по услугам компании;\nфиксировать информацию по обращениям.\nЧто ожидаем:\nграмотную письменную речь;\nуверенное пользование ПК и мессенджерами;\nвнимательность и ответственность;\nопыт не обязателен — всему обучим.\nУсловия:\nполностью удалённая работа;\nобучение перед началом работы;\nстабильные выплаты;\nпремии по результатам работы.\nПодойдёт тем, кто хочет работать из дома и рассматривает стабильную занятость.",
+    "createdAt": "2026-08-17T09:46:04.567Z",
+    "stats": {
+      "views": 989,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор чата",
+    "description": " \nЧто нужно делать:\nобщаться с клиентами в чате и мессенджерах;\nотвечать на вопросы и помогать с решением обращений;\nконсультировать по услугам компании;\nфиксировать информацию по обращениям.\nЧто ожидаем:\nграмотную письменную речь;\nуверенное пользование ПК и мессенджерами;\nвнимательность и ответственность;\nопыт не обязателен — всему обучим.\nУсловия:\nполностью удалённая работа;\nобучение перед началом работы;\nстабильные выплаты;\nпремии по результатам работы.\nПодойдёт тем, кто хочет работать из дома и рассматривает стабильную занятость.",
+    "datePosted": "2026-08-17",
+    "validThrough": "2026-09-17T09:46:04+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛСИ ",
+      "sameAs": "https://rabota.kz/company/69fb1d24bd155100bd78963d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

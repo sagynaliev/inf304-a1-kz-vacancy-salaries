@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D1%82%D1%83%D1%80%D0%B8%D0%B7%D0%BC%D1%83/69df34bd4fef9b002d743061",
+  "fetched_at": "2026-11-21T12:03:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZGYzNGJkNGZlZjliMDAyZDc0MzA2MQ==",
+    "cabinetId": "69cb942db4d65800393684f4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-15T06:48:29.101Z",
+    "position": "Менеджер по туризму",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69cb97ba9a9b5200696835b9",
+      "displayedName": "Туристическое агентство AIS TRAVEL",
+      "name": "Туристическое агентство AIS TRAVEL",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-03-31T11:50:23.982Z",
+      "cabinetId": "69cb942db4d65800393684f4",
+      "id": "Q29tcGFueTo2OWNiOTdiYTlhOWI1MjAwNjk2ODM1Yjk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Коммуникабельный",
+      "Эффективный",
+      "Стресоустойчивый"
+    ],
+    "_id": "69df34bd4fef9b002d743061",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2dnd5\",\"text\":\"О компании\\nМы — небольшое, но активно растущее туристическое агентство. Уже более 6 лет помогаем людям путешествовать легко и комфортно, подбираем лучшие направления, отели и индивидуальные маршруты. Для нас важен внимательный подход к клиенту, качественный сервис и честные рекомендации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fpgl\",\"text\":\"Сейчас мы ищем менеджера по туризму, который хочет развиваться, зарабатывать и работать в сильной, современной команде.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9pg4h\",\"text\":\"Почему стоит выбрать именно нас:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1bhm\",\"text\":\"Мы делаем ставку на качественный сервис, а не на поток продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbn80\",\"text\":\"Работаем с клиентами в долгую, а не «на один раз»\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"552ch\",\"text\":\"У нас вы не просто обрабатываете заявки, а реально влияете на результат\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctg26\",\"text\":\"Поддерживающая команда и адекватное руководство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6tbt\",\"text\":\"Возможность достойно зарабатывать и расти в доходе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8h0o1\",\"text\":\"Возможность обучения, участие в рекламных турах \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7r8hs\",\"text\":\"Мы ценим инициативу и даём свободу в работе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2un2v\",\"text\":\"Что нужно будет делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"abjvl\",\"text\":\"Подбирать туры под запрос клиента с вниманием к деталям\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"635ob\",\"text\":\"Консультировать и помогать выбрать лучший вариант\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ejvm\",\"text\":\"Сопровождать клиента от заявки до возвращения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"733a1\",\"text\":\"Работать с входящими обращениями\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5g50l\",\"text\":\"Вести сделки в CRM-системе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ouok\",\"text\":\"Взаимодействовать с туроператорами и партнёрами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40lrg\",\"text\":\"Кого мы ищем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"25q8h\",\"text\":\"Опыт работы в туризме от 1 до 3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gv62\",\"text\":\"Владение CRM-системами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"evu3t\",\"text\":\"Отличные коммуникативные навыки и любовь к работе с людьми\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7e8ok\",\"text\":\"Стрессоустойчивость и умение работать в динамичном режиме\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0425\",\"text\":\"Ответственность и внимание к деталям\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8irmg\",\"text\":\"Желание расти и зарабатывать\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"em49b\",\"text\":\"Что вы получите:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cp46\",\"text\":\"Доход: оклад + % от продаж (без потолка)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2mo0a\",\"text\":\"Комфортную атмосферу без лишнего давления\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8q3nc\",\"text\":\"Возможность профессионального и карьерного роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ete5\",\"text\":\"Обучение и участие в рекламных турах\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7uh4\",\"text\":\"Условия\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9e1fo\",\"text\":\"Работа в офисе (г. Астана, пр. Мәңгілік Ел, 63)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qikt\",\"text\":\"Полная занятость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0c58\",\"text\":\"График: полный рабочий день (ПН-ПТ 10:00 - 19:00, СБ 10:00-14:00)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9knqd\",\"text\":\"Заработная плата: 250 000 тг + % от продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43eeq\",\"text\":\"Адаптационный период: 7 дней\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfn9m\",\"text\":\"Наличие ноутбука приветствуется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGYzNGJkNGZlZjliMDAyZDc0MzA2MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69df34bd4fef9b002d743061",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69df34bd4fef9b002d743061",
+          "position": "Менеджер по туризму",
+          "id": "Sm9iOjY5ZGYzNGJkNGZlZjliMDAyZDc0MzA2MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69cb97ba9a9b5200696835b9",
+    "description": "О компании\nМы — небольшое, но активно растущее туристическое агентство. Уже более 6 лет помогаем людям путешествовать легко и комфортно, подбираем лучшие направления, отели и индивидуальные маршруты. Для нас важен внимательный подход к клиенту, качественный сервис и честные рекомендации\nСейчас мы ищем менеджера по туризму, который хочет развиваться, зарабатывать и работать в сильной, современной команде.\nПочему стоит выбрать именно нас:\nМы делаем ставку на качественный сервис, а не на поток продаж\nРаботаем с клиентами в долгую, а не «на один раз»\nУ нас вы не просто обрабатываете заявки, а реально влияете на результат\nПоддерживающая команда и адекватное руководство\nВозможность достойно зарабатывать и расти в доходе\nВозможность обучения, участие в рекламных турах \nМы ценим инициативу и даём свободу в работе\nЧто нужно будет делать:\nПодбирать туры под запрос клиента с вниманием к деталям\nКонсультировать и помогать выбрать лучший вариант\nСопровождать клиента от заявки до возвращения\nРаботать с входящими обращениями\nВести сделки в CRM-системе\nВзаимодействовать с туроператорами и партнёрами\nКого мы ищем:\nОпыт работы в туризме от 1 до 3 лет\nВладение CRM-системами\nОтличные коммуникативные навыки и любовь к работе с людьми\nСтрессоустойчивость и умение работать в динамичном режиме\nОтветственность и внимание к деталям\nЖелание расти и зарабатывать\nЧто вы получите:\nДоход: оклад + % от продаж (без потолка)\nКомфортную атмосферу без лишнего давления\nВозможность профессионального и карьерного роста\nОбучение и участие в рекламных турах\nУсловия\nРабота в офисе (г. Астана, пр. Мәңгілік Ел, 63)\nПолная занятость\nГрафик: полный рабочий день (ПН-ПТ 10:00 - 19:00, СБ 10:00-14:00)\nЗаработная плата: 250 000 тг + % от продаж\nАдаптационный период: 7 дней\nНаличие ноутбука приветствуется",
+    "createdAt": "2026-04-15T06:48:29.066Z",
+    "stats": {
+      "views": 105,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по туризму",
+    "description": "О компании\nМы — небольшое, но активно растущее туристическое агентство. Уже более 6 лет помогаем людям путешествовать легко и комфортно, подбираем лучшие направления, отели и индивидуальные маршруты. Для нас важен внимательный подход к клиенту, качественный сервис и честные рекомендации\nСейчас мы ищем менеджера по туризму, который хочет развиваться, зарабатывать и работать в сильной, современной команде.\nПочему стоит выбрать именно нас:\nМы делаем ставку на качественный сервис, а не на поток продаж\nРаботаем с клиентами в долгую, а не «на один раз»\nУ нас вы не просто обрабатываете заявки, а реально влияете на результат\nПоддерживающая команда и адекватное руководство\nВозможность достойно зарабатывать и расти в доходе\nВозможность обучения, участие в рекламных турах \nМы ценим инициативу и даём свободу в работе\nЧто нужно будет делать:\nПодбирать туры под запрос клиента с вниманием к деталям\nКонсультировать и помогать выбрать лучший вариант\nСопровождать клиента от заявки до возвращения\nРаботать с входящими обращениями\nВести сделки в CRM-системе\nВзаимодействовать с туроператорами и партнёрами\nКого мы ищем:\nОпыт работы в туризме от 1 до 3 лет\nВладение CRM-системами\nОтличные коммуникативные навыки и любовь к работе с людьми\nСтрессоустойчивость и умение работать в динамичном режиме\nОтветственность и внимание к деталям\nЖелание расти и зарабатывать\nЧто вы получите:\nДоход: оклад + % от продаж (без потолка)\nКомфортную атмосферу без лишнего давления\nВозможность профессионального и карьерного роста\nОбучение и участие в рекламных турах\nУсловия\nРабота в офисе (г. Астана, пр. Мәңгілік Ел, 63)\nПолная занятость\nГрафик: полный рабочий день (ПН-ПТ 10:00 - 19:00, СБ 10:00-14:00)\nЗаработная плата: 250 000 тг + % от продаж\nАдаптационный период: 7 дней\nНаличие ноутбука приветствуется",
+    "datePosted": "2026-04-15",
+    "validThrough": "2026-05-15T06:48:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Туристическое агентство AIS TRAVEL",
+      "sameAs": "https://rabota.kz/company/69cb97ba9a9b5200696835b9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/698fa9e8f0f819002df01a77",
+  "fetched_at": "2026-11-21T12:08:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OGZhOWU4ZjBmODE5MDAyZGYwMWE3Nw==",
+    "cabinetId": "698fa8b86b13bb0021f0db52",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-13T22:47:04.056Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "698fa96f867d1d002dc96eb1",
+      "displayedName": "123",
+      "name": "Боранбай",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "698fa8b86b13bb0021f0db52",
+      "id": "Q29tcGFueTo2OThmYTk2Zjg2N2QxZDAwMmRjOTZlYjE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Водительские права категории C"
+    ],
+    "_id": "698fa9e8f0f819002df01a77",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6oubo\",\"text\":\"Для постоянной работы на самосвалах Хово в организацию требуются серьёзные и ответственные водители. Возможно проживание.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OGZhOWU4ZjBmODE5MDAyZGYwMWE3Nw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698fa9e8f0f819002df01a77",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698fa9e8f0f819002df01a77",
+          "position": "Водитель",
+          "id": "Sm9iOjY5OGZhOWU4ZjBmODE5MDAyZGYwMWE3Nw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "698fa96f867d1d002dc96eb1",
+    "description": "Для постоянной работы на самосвалах Хово в организацию требуются серьёзные и ответственные водители. Возможно проживание.",
+    "createdAt": "2026-02-13T22:47:04.055Z",
+    "stats": {
+      "views": 152,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Для постоянной работы на самосвалах Хово в организацию требуются серьёзные и ответственные водители. Возможно проживание.",
+    "datePosted": "2026-02-13",
+    "validThrough": "2026-03-13T22:47:04+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "123",
+      "sameAs": "https://rabota.kz/company/698fa96f867d1d002dc96eb1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 100000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

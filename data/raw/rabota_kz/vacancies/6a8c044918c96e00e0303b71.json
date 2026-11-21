@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B1%D0%BE%D0%B9%D1%89%D0%B8%D0%BA/6a8c044918c96e00e0303b71",
+  "fetched_at": "2026-11-21T11:49:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhOGMwNDQ5MThjOTZlMDBlMDMwM2I3MQ==",
+    "cabinetId": "6a8bfc8d252fe40011b5bff4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-24T08:43:53.710Z",
+    "position": "Дальнобойщик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 750000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8bfedd8591cf002dbd6b1f",
+      "displayedName": "ИП Ахметов",
+      "name": "Ахметов",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-24T09:54:20.243Z",
+      "cabinetId": "6a8bfc8d252fe40011b5bff4",
+      "id": "Q29tcGFueTo2YThiZmVkZDg1OTFjZjAwMmRiZDZiMWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "project"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Вождение в сложных погодных условиях",
+      "Вежливость",
+      "Безаварийное вождение"
+    ],
+    "_id": "6a8c044918c96e00e0303b71",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9ltrl\",\"text\":\"ТРЕБУЮТСЯ ВОДИТЕЛИ НА ФУРЫ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47u0s\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6qk3\",\"text\":\"В транспортную компанию в Казахстане требуются водители категории CE на международные грузоперевозки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"filmn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6trql\",\"text\":\"Рейсы: Казахстан 🇰🇿 — Россия 🇷🇺 — Беларусь 🇧🇾 — Китай 🇨🇳 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"friki\",\"text\":\"Работа на тягачах и полуприцепах\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8hu3f\",\"text\":\"Достойная и своевременная оплата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkjll\",\"text\":\"Официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqvaj\",\"text\":\"Условия и график обсуждаются индивидуально\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bdibg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"46sql\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"oog6\",\"text\":\"* категория CE\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ero5\",\"text\":\"* опыт работы на фуре\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1oafq\",\"text\":\"* наличие необходимых документов для международных рейсов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbujc\",\"text\":\"* ответственность и бережное отношение к автомобилю\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vvba\",\"text\":\"* готовность к дальним рейсам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctj10\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGMwNDQ5MThjOTZlMDBlMDMwM2I3MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8c044918c96e00e0303b71",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8c044918c96e00e0303b71",
+          "position": "Дальнобойщик",
+          "id": "Sm9iOjZhOGMwNDQ5MThjOTZlMDBlMDMwM2I3MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8bfedd8591cf002dbd6b1f",
+    "description": "ТРЕБУЮТСЯ ВОДИТЕЛИ НА ФУРЫ\n\nВ транспортную компанию в Казахстане требуются водители категории CE на международные грузоперевозки.\n\nРейсы: Казахстан 🇰🇿 — Россия 🇷🇺 — Беларусь 🇧🇾 — Китай 🇨🇳 \nРабота на тягачах и полуприцепах\nДостойная и своевременная оплата\nОфициальное трудоустройство\nУсловия и график обсуждаются индивидуально\n\nТребования:\n* категория CE\n* опыт работы на фуре\n* наличие необходимых документов для международных рейсов\n* ответственность и бережное отношение к автомобилю\n* готовность к дальним рейсам\n",
+    "createdAt": "2026-08-24T08:43:53.693Z",
+    "stats": {
+      "views": 112,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Дальнобойщик",
+    "description": "ТРЕБУЮТСЯ ВОДИТЕЛИ НА ФУРЫ\n\nВ транспортную компанию в Казахстане требуются водители категории CE на международные грузоперевозки.\n\nРейсы: Казахстан 🇰🇿 — Россия 🇷🇺 — Беларусь 🇧🇾 — Китай 🇨🇳 \nРабота на тягачах и полуприцепах\nДостойная и своевременная оплата\nОфициальное трудоустройство\nУсловия и график обсуждаются индивидуально\n\nТребования:\n* категория CE\n* опыт работы на фуре\n* наличие необходимых документов для международных рейсов\n* ответственность и бережное отношение к автомобилю\n* готовность к дальним рейсам\n",
+    "datePosted": "2026-08-24",
+    "validThrough": "2026-09-24T08:43:53+00:00",
+    "employmentType": [
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Ахметов",
+      "sameAs": "https://rabota.kz/company/6a8bfedd8591cf002dbd6b1f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 750000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}
