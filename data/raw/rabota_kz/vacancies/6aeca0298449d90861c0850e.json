@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%2F%D0%BF%D0%BE%D0%B4%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0.%20%D0%9F%D0%B5%D1%88%D0%B8%D0%B9%2F%D0%B0%D0%B2%D1%82%D0%BE%2F%D0%BC%D0%BE%D1%82%D0%BE%2F%D0%B2%D0%B5%D0%BB%D0%BE%2F%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B2%D0%B5%D0%BB%D0%BE.%20%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/6aeca0298449d90861c0850e",
+  "fetched_at": "2026-11-18T08:22:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZWNhMDI5ODQ0OWQ5MDg2MWMwODUwZQ==",
+    "cabinetId": "66e3b9ca46a501001182483d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-05T15:26:33.055Z",
+    "position": "Курьер работа/подработка. Пеший/авто/мото/вело/электровело. Астана",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 950000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66e3c1046bd3540021d6dacb",
+      "displayedName": "Яндекс Go Еда Партнер",
+      "name": "Емельянов",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2024-09-13T13:02:48.121Z",
+      "cabinetId": "66e3b9ca46a501001182483d",
+      "id": "Q29tcGFueTo2NmUzYzEwNDZiZDM1NDAwMjFkNmRhY2I=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6aeca0298449d90861c0850e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9tnu9\",\"text\":\"Курьер готовых заказов (1-3 кг)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6re9r\",\"text\":\"Ежедневные выплаты! Гибкий график!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"28af0\",\"text\":\"Предоставляем электровело для работы!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":37,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"60lac\",\"text\":\"Доставка уже готовых заказов по городу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":9,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ft0cd\",\"text\":\"Доход до 5 000 ₸ в час • свободный/гибкий график • работа в удобном районе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":9,\"length\":13,\"style\":\"BOLD\"},{\"offset\":25,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4dbe1\",\"text\":\"Почасовой доход зависит от формата доставки и количества выполненных заказов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3nfh\",\"text\":\"Подходит для подработки и полной занятости, опыт не требуется\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":44,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ilt6\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ud91\",\"text\":\"Доставка готовых заказов клиентам по указанным адресам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cic5c\",\"text\":\"Аккуратное обращение с заказами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"20ld7\",\"text\":\"Работа через мобильное приложение\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fjb6a\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d97nb\",\"text\":\"Стабильный поток заказов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4v7hd\",\"text\":\"Доход 2000 - 5 000 ₸ в час.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":5,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"830h3\",\"text\":\"Ежедневные выплаты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8c0k1\",\"text\":\"Электровело для работы!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2q1uu\",\"text\":\"Свободный/гибкий график — выбираете удобные смены\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cfl6\",\"text\":\"Работа рядом с домом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ang3t\",\"text\":\"Бесплатная термосумка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bkf1\",\"text\":\"Бонусы для новых курьеров за высокую Активность!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"},{\"offset\":26,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"epenq\",\"text\":\"Оформление и подключение в короткие сроки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"i87i\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kvri\",\"text\":\"Смартфон на iOS или Android\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ha1s\",\"text\":\"Ответственность и пунктуальность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqlif\",\"text\":\"Готовность работать самостоятельно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4g00f\",\"text\":\"Опыт работы не требуется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3m65q\",\"text\":\"Дополнительная информация:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp07m\",\"text\":\"Подключение осуществляется официально\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":27,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"oee2\",\"text\":\"После отклика мы отправим анкету и подробно расскажем об условиях работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZWNhMDI5ODQ0OWQ5MDg2MWMwODUwZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aeca0298449d90861c0850e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aeca0298449d90861c0850e",
+          "position": "Курьер работа/подработка. Пеший/авто/мото/вело/электровело. Астана",
+          "id": "Sm9iOjZhZWNhMDI5ODQ0OWQ5MDg2MWMwODUwZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66e3c1046bd3540021d6dacb",
+    "description": "Курьер готовых заказов (1-3 кг)\nЕжедневные выплаты! Гибкий график!\nПредоставляем электровело для работы!\nДоставка уже готовых заказов по городу.\nДоход до 5 000 ₸ в час • свободный/гибкий график • работа в удобном районе.\nПочасовой доход зависит от формата доставки и количества выполненных заказов\nПодходит для подработки и полной занятости, опыт не требуется\nОбязанности:\nДоставка готовых заказов клиентам по указанным адресам\nАккуратное обращение с заказами\nРабота через мобильное приложение\nМы предлагаем:\nСтабильный поток заказов.\nДоход 2000 - 5 000 ₸ в час.\nЕжедневные выплаты.\nЭлектровело для работы!\nСвободный/гибкий график — выбираете удобные смены\nРабота рядом с домом.\nБесплатная термосумка\nБонусы для новых курьеров за высокую Активность!\nОформление и подключение в короткие сроки\nТребования:\nСмартфон на iOS или Android\nОтветственность и пунктуальность.\nГотовность работать самостоятельно\nОпыт работы не требуется\nДополнительная информация:\nПодключение осуществляется официально\nПосле отклика мы отправим анкету и подробно расскажем об условиях работы",
+    "createdAt": "2026-11-05T15:26:33.032Z",
+    "stats": {
+      "views": 29,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер работа/подработка. Пеший/авто/мото/вело/электровело. Астана",
+    "description": "Курьер готовых заказов (1-3 кг)\nЕжедневные выплаты! Гибкий график!\nПредоставляем электровело для работы!\nДоставка уже готовых заказов по городу.\nДоход до 5 000 ₸ в час • свободный/гибкий график • работа в удобном районе.\nПочасовой доход зависит от формата доставки и количества выполненных заказов\nПодходит для подработки и полной занятости, опыт не требуется\nОбязанности:\nДоставка готовых заказов клиентам по указанным адресам\nАккуратное обращение с заказами\nРабота через мобильное приложение\nМы предлагаем:\nСтабильный поток заказов.\nДоход 2000 - 5 000 ₸ в час.\nЕжедневные выплаты.\nЭлектровело для работы!\nСвободный/гибкий график — выбираете удобные смены\nРабота рядом с домом.\nБесплатная термосумка\nБонусы для новых курьеров за высокую Активность!\nОформление и подключение в короткие сроки\nТребования:\nСмартфон на iOS или Android\nОтветственность и пунктуальность.\nГотовность работать самостоятельно\nОпыт работы не требуется\nДополнительная информация:\nПодключение осуществляется официально\nПосле отклика мы отправим анкету и подробно расскажем об условиях работы",
+    "datePosted": "2026-11-05",
+    "validThrough": "2026-12-05T15:26:33+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Яндекс Go Еда Партнер",
+      "sameAs": "https://rabota.kz/company/66e3c1046bd3540021d6dacb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 950000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

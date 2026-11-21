@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D0%BE%D0%B9%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8/6ae9d32f9dc6ca101d7104d3",
+  "fetched_at": "2026-11-18T08:22:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZTlkMzJmOWRjNmNhMTAxZDcxMDRkMw==",
+    "cabinetId": "6ae9d0b82e3f76050de02874",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-03T12:27:27.473Z",
+    "position": "Бухгалтер по первичной документации",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae9d27a617ecc0e01d16008",
+      "displayedName": "Accura Group",
+      "name": "Accura Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ae9d0b82e3f76050de02874",
+      "id": "Q29tcGFueTo2YWU5ZDI3YTYxN2VjYzBlMDFkMTYwMDg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6ae9d32f9dc6ca101d7104d3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"372jm\",\"text\":\"В аутсорсинговую бухгалтерскую компанию ищем бухгалтера с опытом работы от 3 лет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3c3f5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6voir\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1g01r\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ce4j9\",\"text\":\"* Работа с первичной документацией в 1С: поступления, реализации, акты, накладные.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8aa4h\",\"text\":\"* Обработка банковских выписок.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hft8\",\"text\":\"* Работа с электронным документооборотом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2s0ds\",\"text\":\"* Сверки с контрагентами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kpqr\",\"text\":\"* Контроль наличия документов и запрос недостающих.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"euu5e\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8h3i2\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b34fs\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"942sp\",\"text\":\"* Опыт работы бухгалтером от 3 лет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa2jr\",\"text\":\"* Уверенное знание 1С и первичного учёта.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ldki\",\"text\":\"* Внимательность, ответственность и скорость работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2655i\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2pcfp\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42dbp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bb641\",\"text\":\"* Работа в офисе в Алматы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2v19\",\"text\":\"* График: 5/2, с 09:00 до 18:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"buv7c\",\"text\":\"* Выходные и праздничные дни — отдых.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bftte\",\"text\":\"* Поддержка старшего бухгалтера.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTlkMzJmOWRjNmNhMTAxZDcxMDRkMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae9d32f9dc6ca101d7104d3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae9d32f9dc6ca101d7104d3",
+          "position": "Бухгалтер по первичной документации",
+          "id": "Sm9iOjZhZTlkMzJmOWRjNmNhMTAxZDcxMDRkMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae9d27a617ecc0e01d16008",
+    "description": "В аутсорсинговую бухгалтерскую компанию ищем бухгалтера с опытом работы от 3 лет.\n\nОбязанности:\n\n* Работа с первичной документацией в 1С: поступления, реализации, акты, накладные.\n* Обработка банковских выписок.\n* Работа с электронным документооборотом.\n* Сверки с контрагентами.\n* Контроль наличия документов и запрос недостающих.\n\nТребования:\n\n* Опыт работы бухгалтером от 3 лет.\n* Уверенное знание 1С и первичного учёта.\n* Внимательность, ответственность и скорость работы.\n\nУсловия:\n\n* Работа в офисе в Алматы.\n* График: 5/2, с 09:00 до 18:00.\n* Выходные и праздничные дни — отдых.\n* Поддержка старшего бухгалтера.",
+    "createdAt": "2026-11-03T12:27:27.467Z",
+    "stats": {
+      "views": 50,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер по первичной документации",
+    "description": "В аутсорсинговую бухгалтерскую компанию ищем бухгалтера с опытом работы от 3 лет.\n\nОбязанности:\n\n* Работа с первичной документацией в 1С: поступления, реализации, акты, накладные.\n* Обработка банковских выписок.\n* Работа с электронным документооборотом.\n* Сверки с контрагентами.\n* Контроль наличия документов и запрос недостающих.\n\nТребования:\n\n* Опыт работы бухгалтером от 3 лет.\n* Уверенное знание 1С и первичного учёта.\n* Внимательность, ответственность и скорость работы.\n\nУсловия:\n\n* Работа в офисе в Алматы.\n* График: 5/2, с 09:00 до 18:00.\n* Выходные и праздничные дни — отдых.\n* Поддержка старшего бухгалтера.",
+    "datePosted": "2026-11-03",
+    "validThrough": "2026-12-03T12:27:27+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Accura Group",
+      "sameAs": "https://rabota.kz/company/6ae9d27a617ecc0e01d16008"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

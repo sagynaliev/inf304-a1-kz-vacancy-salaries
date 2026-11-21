@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/6afc7854e4b7950399c58969",
+  "fetched_at": "2026-11-18T08:21:07+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhZmM3ODU0ZTRiNzk1MDM5OWM1ODk2OQ==",
+    "cabinetId": "6afc747b2212f716c5797fe6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-17T15:52:52.501Z",
+    "position": "Уборщица",
+    "status": "new",
+    "salary": {
+      "from": 325000,
+      "to": 325000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6afc76b8975f0d0099b3f426",
+      "displayedName": "Ахметов А.С.",
+      "name": "Ахметов А.С.",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6afc747b2212f716c5797fe6",
+      "id": "Q29tcGFueTo2YWZjNzZiODk3NWYwZDAwOTliM2Y0MjY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Вежливость",
+      "Трудолюбие",
+      "Ответственность"
+    ],
+    "_id": "6afc7854e4b7950399c58969",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"aj4dn\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ej991\",\"text\":\"требуется уборщица для поддержания чистоты и порядка в заведении. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7g3rk\",\"text\":\"УСЛОВИЯ: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6ju2\",\"text\":\"* Оплата: 21 000 ₸ за смену * График: 2/2 * Время работы: с 09:00 до 21:00 * Зарплата: ориентировочно 325 000 ₸ в месяц (15 смен) * Бесплатное 1-разовое питание * Стабильная и своевременная выплата зарплаты * Комфортные условия работы \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8abi\",\"text\":\"ТРЕБОВАНИЯ: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"13cd1\",\"text\":\"* Ответственность и аккуратность * Чистоплотность и пунктуальность * Добросовестное отношение к работе * Умение поддерживать чистоту в зале, санитарных помещениях и рабочих зонах \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bl017\",\"text\":\"Контакты: @DanilevskiyESIK\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvsrn\",\"text\":\"Пишите в telegramm!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZmM3ODU0ZTRiNzk1MDM5OWM1ODk2OQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6afc7854e4b7950399c58969",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6afc7854e4b7950399c58969",
+          "position": "Уборщица",
+          "id": "Sm9iOjZhZmM3ODU0ZTRiNzk1MDM5OWM1ODk2OQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6afc76b8975f0d0099b3f426",
+    "description": " \nтребуется уборщица для поддержания чистоты и порядка в заведении. \nУСЛОВИЯ: \n* Оплата: 21 000 ₸ за смену * График: 2/2 * Время работы: с 09:00 до 21:00 * Зарплата: ориентировочно 325 000 ₸ в месяц (15 смен) * Бесплатное 1-разовое питание * Стабильная и своевременная выплата зарплаты * Комфортные условия работы \nТРЕБОВАНИЯ: \n* Ответственность и аккуратность * Чистоплотность и пунктуальность * Добросовестное отношение к работе * Умение поддерживать чистоту в зале, санитарных помещениях и рабочих зонах \nКонтакты: @DanilevskiyESIK\nПишите в telegramm!",
+    "createdAt": "2026-11-17T15:52:52.498Z",
+    "stats": {
+      "views": 12,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": " \nтребуется уборщица для поддержания чистоты и порядка в заведении. \nУСЛОВИЯ: \n* Оплата: 21 000 ₸ за смену * График: 2/2 * Время работы: с 09:00 до 21:00 * Зарплата: ориентировочно 325 000 ₸ в месяц (15 смен) * Бесплатное 1-разовое питание * Стабильная и своевременная выплата зарплаты * Комфортные условия работы \nТРЕБОВАНИЯ: \n* Ответственность и аккуратность * Чистоплотность и пунктуальность * Добросовестное отношение к работе * Умение поддерживать чистоту в зале, санитарных помещениях и рабочих зонах \nКонтакты: @DanilevskiyESIK\nПишите в telegramm!",
+    "datePosted": "2026-11-17",
+    "validThrough": "2026-12-17T15:52:52+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Ахметов А.С.",
+      "sameAs": "https://rabota.kz/company/6afc76b8975f0d0099b3f426"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 325000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

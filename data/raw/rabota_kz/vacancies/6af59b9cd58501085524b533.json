@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6af59b9cd58501085524b533",
+  "fetched_at": "2026-11-18T08:22:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZjU5YjljZDU4NTAxMDg1NTI0YjUzMw==",
+    "cabinetId": "6af599544a449b089dc2e140",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-12T10:57:51.707Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 490000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6af59a8d2652910d414d3e52",
+      "displayedName": "ined.kz",
+      "name": "Ined.kz",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-13T06:29:03.882Z",
+      "cabinetId": "6af599544a449b089dc2e140",
+      "id": "Q29tcGFueTo2YWY1OWE4ZDI2NTI5MTBkNDE0ZDNlNTI=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Коммуникабельность ",
+      "Уверенность ",
+      "Ведение переговоров "
+    ],
+    "_id": "6af59b9cd58501085524b533",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ar8c4\",\"text\":\"Наша компания в сфере недвижимости ищет активных и амбициозных людей, которые хотят развиваться в продажах, работать с клиентами и достойно зарабатывать.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5b5e3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2id2n\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cg8cm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8nvab\",\"text\":\" Доход от 490 000 тенге за одну сделку.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"12ija\",\"text\":\" Бесплатное обучение и помощь на старте.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29a0t\",\"text\":\" Опыт работы не требуется — всему научим.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"21i3j\",\"text\":\" Возможность профессионального и карьерного роста.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1hr5\",\"text\":\" Работа в офисе в комфортных условиях.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"13p7r\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"89qmt\",\"text\":\"Наши ожидания от кандидата:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c07hp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"alc7l\",\"text\":\" Грамотная устная речь и умение общаться с людьми.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ru4e\",\"text\":\" Коммуникабельность и доброжелательность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bc3k\",\"text\":\" Уверенность в себе и своих словах.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"67mig\",\"text\":\" Активность, инициативность и нацеленность на результат.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1afau\",\"text\":\" Умение убеждать и находить подход к разным людям.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3j3sf\",\"text\":\" Ответственность и желание учиться новому.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"auev9\",\"text\":\" Готовность работать в сфере продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ph0p\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kgin\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6svvq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"djh9d\",\"text\":\" График: 6/1, с 9:30 до 18:30.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"au21e\",\"text\":\" Адрес: г. Астана, ул. Сыганак, 47, БЦ «Жамбыл Тауэрс», 2 этаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"anofk\",\"text\":\" Сфера деятельности: недвижимость.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"80s8q\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"s2lf\",\"text\":\"Если вы легко находите общий язык с людьми, уверенно общаетесь и хотите развиваться в сфере недвижимости — будем рады видеть вас в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjU5YjljZDU4NTAxMDg1NTI0YjUzMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af59b9cd58501085524b533",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af59b9cd58501085524b533",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhZjU5YjljZDU4NTAxMDg1NTI0YjUzMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6af59a8d2652910d414d3e52",
+    "description": "Наша компания в сфере недвижимости ищет активных и амбициозных людей, которые хотят развиваться в продажах, работать с клиентами и достойно зарабатывать.\n\nЧто мы предлагаем:\n\n Доход от 490 000 тенге за одну сделку.\n Бесплатное обучение и помощь на старте.\n Опыт работы не требуется — всему научим.\n Возможность профессионального и карьерного роста.\n Работа в офисе в комфортных условиях.\n\nНаши ожидания от кандидата:\n\n Грамотная устная речь и умение общаться с людьми.\n Коммуникабельность и доброжелательность.\n Уверенность в себе и своих словах.\n Активность, инициативность и нацеленность на результат.\n Умение убеждать и находить подход к разным людям.\n Ответственность и желание учиться новому.\n Готовность работать в сфере продаж.\n\nУсловия работы:\n\n График: 6/1, с 9:30 до 18:30.\n Адрес: г. Астана, ул. Сыганак, 47, БЦ «Жамбыл Тауэрс», 2 этаж.\n Сфера деятельности: недвижимость.\n\nЕсли вы легко находите общий язык с людьми, уверенно общаетесь и хотите развиваться в сфере недвижимости — будем рады видеть вас в нашей команде!",
+    "createdAt": "2026-11-12T10:57:32.477Z",
+    "stats": {
+      "views": 51,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Наша компания в сфере недвижимости ищет активных и амбициозных людей, которые хотят развиваться в продажах, работать с клиентами и достойно зарабатывать.\n\nЧто мы предлагаем:\n\n Доход от 490 000 тенге за одну сделку.\n Бесплатное обучение и помощь на старте.\n Опыт работы не требуется — всему научим.\n Возможность профессионального и карьерного роста.\n Работа в офисе в комфортных условиях.\n\nНаши ожидания от кандидата:\n\n Грамотная устная речь и умение общаться с людьми.\n Коммуникабельность и доброжелательность.\n Уверенность в себе и своих словах.\n Активность, инициативность и нацеленность на результат.\n Умение убеждать и находить подход к разным людям.\n Ответственность и желание учиться новому.\n Готовность работать в сфере продаж.\n\nУсловия работы:\n\n График: 6/1, с 9:30 до 18:30.\n Адрес: г. Астана, ул. Сыганак, 47, БЦ «Жамбыл Тауэрс», 2 этаж.\n Сфера деятельности: недвижимость.\n\nЕсли вы легко находите общий язык с людьми, уверенно общаетесь и хотите развиваться в сфере недвижимости — будем рады видеть вас в нашей команде!",
+    "datePosted": "2026-11-12",
+    "validThrough": "2026-12-12T10:57:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ined.kz",
+      "sameAs": "https://rabota.kz/company/6af59a8d2652910d414d3e52"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

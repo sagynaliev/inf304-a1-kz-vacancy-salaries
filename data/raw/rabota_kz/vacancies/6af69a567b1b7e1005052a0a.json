@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%93%D0%BE%D1%80%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F/6af69a567b1b7e1005052a0a",
+  "fetched_at": "2026-11-18T08:21:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZjY5YTU2N2IxYjdlMTAwNTA1MmEwYQ==",
+    "cabinetId": "6af69928efa18101c5d2334c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-13T05:16:05.381Z",
+    "position": "Горничная",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 150000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6af69987bcaa4a0b61e80b47",
+      "displayedName": null,
+      "name": "Бекбергенов К.Б.",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6af69928efa18101c5d2334c",
+      "id": "Q29tcGFueTo2YWY2OTk4N2JjYWE0YTBiNjFlODBiNDc=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Чистота",
+      "Порядочность",
+      "Честность"
+    ],
+    "_id": "6af69a567b1b7e1005052a0a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bmtft\",\"text\":\"В гостиницу срочно Требуется Горничная\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjY5YTU2N2IxYjdlMTAwNTA1MmEwYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af69a567b1b7e1005052a0a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af69a567b1b7e1005052a0a",
+          "position": "Горничная",
+          "id": "Sm9iOjZhZjY5YTU2N2IxYjdlMTAwNTA1MmEwYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6af69987bcaa4a0b61e80b47",
+    "description": "В гостиницу срочно Требуется Горничная",
+    "createdAt": "2026-11-13T05:04:22.938Z",
+    "stats": {
+      "views": 8,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Горничная",
+    "description": "В гостиницу срочно Требуется Горничная",
+    "datePosted": "2026-11-13",
+    "validThrough": "2026-12-13T05:04:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Бекбергенов К.Б.",
+      "sameAs": "https://rabota.kz/company/6af69987bcaa4a0b61e80b47"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

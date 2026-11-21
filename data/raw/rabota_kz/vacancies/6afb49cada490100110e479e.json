@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6afb49cada490100110e479e",
+  "fetched_at": "2026-11-18T08:21:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZmI0OWNhZGE0OTAxMDAxMTBlNDc5ZQ==",
+    "cabinetId": "6afb48ba76256a15a5dbae54",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-16T18:22:02.423Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6afb49806d9df50039e8ad93",
+      "displayedName": "Genex",
+      "name": "Genesis of Excellence",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-17T06:10:15.224Z",
+      "cabinetId": "6afb48ba76256a15a5dbae54",
+      "id": "Q29tcGFueTo2YWZiNDk4MDZkOWRmNTAwMzllOGFkOTM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "B2b продажи",
+      "Bitrix",
+      "Холодные звонки"
+    ],
+    "_id": "6afb49cada490100110e479e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6fvvr\",\"text\":\"Официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZmI0OWNhZGE0OTAxMDAxMTBlNDc5ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6afb49cada490100110e479e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6afb49cada490100110e479e",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhZmI0OWNhZGE0OTAxMDAxMTBlNDc5ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6afb49806d9df50039e8ad93",
+    "description": "Официальное трудоустройство",
+    "createdAt": "2026-11-16T18:22:02.422Z",
+    "stats": {
+      "views": 32,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Официальное трудоустройство",
+    "datePosted": "2026-11-16",
+    "validThrough": "2026-12-16T18:22:02+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Genex",
+      "sameAs": "https://rabota.kz/company/6afb49806d9df50039e8ad93"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

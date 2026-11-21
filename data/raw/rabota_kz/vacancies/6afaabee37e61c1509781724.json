@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80/6afaabee37e61c1509781724",
+  "fetched_at": "2026-11-18T08:21:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZmFhYmVlMzdlNjFjMTUwOTc4MTcyNA==",
+    "cabinetId": "6a743bf9c654740011ba760b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-16T07:09:17.186Z",
+    "position": "Оператор",
+    "status": "approved",
+    "salary": {
+      "from": 130000,
+      "to": 180000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6afaab32acb45f12c98ce229",
+      "displayedName": "Коллекторское агентство Тайм Инвест",
+      "name": "Коллекторское агентство Тайм Инвест",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-16T08:10:52.655Z",
+      "cabinetId": "6a743bf9c654740011ba760b",
+      "id": "Q29tcGFueTo2YWZhYWIzMmFjYjQ1ZjEyYzk4Y2UyMjk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Специалист по работе с клиентами"
+    ],
+    "_id": "6afaabee37e61c1509781724",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"frosc\",\"text\":\" Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4onh\",\"text\":\"Проведение телефонных переговоров с клиентами по вопросам погашения просроченной задолженности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hrgf\",\"text\":\"Консультирование клиентов о причинах возникновения долга, способах и сроках его оплаты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6f2om\",\"text\":\"Мотивация клиентов на скорейшее исполнение финансовых обязательств.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c9v4o\",\"text\":\"Фиксация результатов переговоров и внесение актуальной информации в базу данных \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8c8ih\",\"text\":\" Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"er5p4\",\"text\":\"Грамотная устная и письменная речь, четкая дикция.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6sm9\",\"text\":\"Умение вести конструктивный диалог, аргументировать свою позицию и работать с возражениями.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpkr6\",\"text\":\"Стрессоустойчивость, настойчивость и нацеленность на результат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"70eth\",\"text\":\"Уверенный пользователь ПК.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72qml\",\"text\":\"Опыт работы в коллекторских агентствах, банках, МФО или колл-центре будет преимуществом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3f0jc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZmFhYmVlMzdlNjFjMTUwOTc4MTcyNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6afaabee37e61c1509781724",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6afaabee37e61c1509781724",
+          "position": "Оператор",
+          "id": "Sm9iOjZhZmFhYmVlMzdlNjFjMTUwOTc4MTcyNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6afaab32acb45f12c98ce229",
+    "description": " Обязанности: \nПроведение телефонных переговоров с клиентами по вопросам погашения просроченной задолженности.\nКонсультирование клиентов о причинах возникновения долга, способах и сроках его оплаты.\nМотивация клиентов на скорейшее исполнение финансовых обязательств.\nФиксация результатов переговоров и внесение актуальной информации в базу данных \n Требования:\nГрамотная устная и письменная речь, четкая дикция.\nУмение вести конструктивный диалог, аргументировать свою позицию и работать с возражениями.\nСтрессоустойчивость, настойчивость и нацеленность на результат.\nУверенный пользователь ПК.\nОпыт работы в коллекторских агентствах, банках, МФО или колл-центре будет преимуществом.\n",
+    "createdAt": "2026-11-16T07:08:30.649Z",
+    "stats": {
+      "views": 12,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор",
+    "description": " Обязанности: \nПроведение телефонных переговоров с клиентами по вопросам погашения просроченной задолженности.\nКонсультирование клиентов о причинах возникновения долга, способах и сроках его оплаты.\nМотивация клиентов на скорейшее исполнение финансовых обязательств.\nФиксация результатов переговоров и внесение актуальной информации в базу данных \n Требования:\nГрамотная устная и письменная речь, четкая дикция.\nУмение вести конструктивный диалог, аргументировать свою позицию и работать с возражениями.\nСтрессоустойчивость, настойчивость и нацеленность на результат.\nУверенный пользователь ПК.\nОпыт работы в коллекторских агентствах, банках, МФО или колл-центре будет преимуществом.\n",
+    "datePosted": "2026-11-16",
+    "validThrough": "2026-12-16T07:08:30+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Коллекторское агентство Тайм Инвест",
+      "sameAs": "https://rabota.kz/company/6afaab32acb45f12c98ce229"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 180000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

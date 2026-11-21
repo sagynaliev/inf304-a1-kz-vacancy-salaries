@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86/6af9cef6275534005d20e27b",
+  "fetched_at": "2026-11-18T08:21:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZjljZWY2Mjc1NTM0MDA1ZDIwZTI3Yg==",
+    "cabinetId": "6af9cd6a9b63be1389791288",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-15T15:25:42.830Z",
+    "position": "Продавец",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6af9ce159b63be1389791460",
+      "displayedName": null,
+      "name": "Немировская",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-11-16T04:12:11.051Z",
+      "cabinetId": "6af9cd6a9b63be1389791288",
+      "id": "Q29tcGFueTo2YWY5Y2UxNTliNjNiZTEzODk3OTE0NjA=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [],
+    "_id": "6af9cef6275534005d20e27b",
+    "jobVisibility": "published",
+    "descriptionRaw": "Коммуникабельная, ответственная, без вредных привычек, со знанием компьютерной программы умение предлагать и работать с покупателям. ",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjljZWY2Mjc1NTM0MDA1ZDIwZTI3Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af9cef6275534005d20e27b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af9cef6275534005d20e27b",
+          "position": "Продавец",
+          "id": "Sm9iOjZhZjljZWY2Mjc1NTM0MDA1ZDIwZTI3Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6af9ce159b63be1389791460",
+    "description": "Коммуникабельная, ответственная, без вредных привычек, со знанием компьютерной программы умение предлагать и работать с покупателям. ",
+    "createdAt": "2026-11-15T15:25:42.829Z",
+    "stats": {
+      "views": 18,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец",
+    "description": "Коммуникабельная, ответственная, без вредных привычек, со знанием компьютерной программы умение предлагать и работать с покупателям. ",
+    "datePosted": "2026-11-15",
+    "validThrough": "2026-12-15T15:25:42+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Немировская",
+      "sameAs": "https://rabota.kz/company/6af9ce159b63be1389791460"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}
