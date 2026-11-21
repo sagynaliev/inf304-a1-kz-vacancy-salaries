@@ -6,7 +6,7 @@ Aibek collected two source pilots on 18 November 2026. The field check covers
 [50 hh.kz RSS and 50 rabota.kz ads](../reports/preparation/pilot_field_checks.csv).
 Both pilots have listed cities and parseable publication dates. The rabota.kz
 pilot has 50 experience fields, 50 full descriptions and 45 numeric salary
-disclosures. Its structured locality leaves the city label Аксай ambiguous.
+disclosures. Its structured locality leaves the city label Aksai ambiguous.
 The hh.kz RSS pilot has 30 salary disclosures and 50 mapped regions. Its
 experience and full-description fields are empty.
 
@@ -88,7 +88,7 @@ collection. Cleaning retained **1,076 rows**. The pipeline removed 16 rows
 without descriptions, six with evidence of work abroad and two exact
 same-source reposts. Two retained rows had invalid pay amounts cleared.
 **1,075 rows matched the wage benchmark across 19 regions.** One row with the
-ambiguous label Аксай is listed in the unmatched report.
+ambiguous label Aksai is listed in the unmatched report.
 
 The [cleaned dataset](../reports/preparation/rabota_kz_clean_with_wages.csv)
 contains 959 numeric salary disclosures. Of the 1,076 ads, 1,004 were

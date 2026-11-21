@@ -26,7 +26,7 @@ carried through the merge.
   small enterprises engaged in entrepreneurial activity as described in the
   release methodology. The downloaded workbook is archived in
   `data/regional/bns_wages_2026_q2.xlsx`. The CSV copies columns A and B from
-  rows 4–23 of worksheet `исх`, normalizing whitespace in region names and
+  rows 4–23 of the first worksheet, normalizing whitespace in region names and
   adding the period and unit. It covers 17 oblasts and three cities of republican
   significance. This fixed historical benchmark accompanies the November
   vacancies as context. [BNS release](https://stat.gov.kz/en/industries/labor-and-income/stat-wags/publications/514654/)
