@@ -477,6 +477,7 @@ def collect_rabota_kz(
     max_consecutive_errors: int = 10,
     now: Callable[[], str] = utc_now_iso,
     logger: logging.Logger = LOGGER,
+    include_inactive: bool = False,
 ) -> Dict[str, Any]:
     if limit < 0:
         raise ValueError("limit must be >= 0")
@@ -484,6 +485,11 @@ def collect_rabota_kz(
         raise ValueError("max_consecutive_errors must be >= 1")
 
     paths = ensure_rabota_kz_dirs(Path(data_dir))
+    if include_inactive:
+        paths["csv"] = paths["processed"] / "rabota_kz_archive.csv"
+        paths["stats"] = paths["processed"] / "rabota_kz_archive_stats.json"
+        paths["sitemap_file"] = paths["sitemap_file"].with_name("archive_jobs.xml")
+        paths["sitemap_meta"] = paths["sitemap_meta"].with_name("archive_sitemap_meta.json")
     csv_path = Path(csv_path) if csv_path else paths["csv"]
     stats_path = Path(stats_path) if stats_path else paths["stats"]
 
@@ -496,6 +502,7 @@ def collect_rabota_kz(
 
     context = {
         "source": SOURCE,
+        "include_inactive": include_inactive,
         "sitemap_url": RABOTA_BASE_URL + RABOTA_SITEMAP_PATH,
         "area": "KZ",
         "queries": [SOURCE_QUERY],
@@ -585,7 +592,7 @@ def collect_rabota_kz(
             cached = _load_raw_vacancy(paths["vacancies"], vacancy_id)
             if cached is not None:
                 job, json_ld = cached
-                if not job_is_active(job, now_dt, json_ld):
+                if not include_inactive and not job_is_active(job, now_dt, json_ld):
                     skipped_inactive += 1
                     continue
                 try:
@@ -678,7 +685,7 @@ def collect_rabota_kz(
                     ) from exc
                 continue
 
-            if not job_is_active(job, now_dt, json_ld):
+            if not include_inactive and not job_is_active(job, now_dt, json_ld):
                 skipped_inactive += 1
                 logger.info("  skipped inactive vacancy %s", vacancy_id)
                 continue
