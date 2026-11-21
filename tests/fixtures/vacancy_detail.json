@@ -1,0 +1,57 @@
+{
+  "id": "139601482",
+  "name": "Senior Data Scientist",
+  "area": {
+    "id": "160",
+    "name": "Алматы"
+  },
+  "salary": {
+    "from": 900000,
+    "to": 1300000,
+    "currency": "KZT",
+    "gross": true
+  },
+  "experience": {
+    "id": "between3And6",
+    "name": "От 3 до 6 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  },
+  "schedule": {
+    "id": "fullDay",
+    "name": "Полный день"
+  },
+  "work_format": [
+    {
+      "id": "REMOTE",
+      "name": "Удалённо"
+    }
+  ],
+  "professional_roles": [
+    {
+      "id": "10",
+      "name": "Аналитик данных"
+    }
+  ],
+  "key_skills": [
+    {
+      "name": "Python"
+    },
+    {
+      "name": "SQL"
+    }
+  ],
+  "employer": {
+    "id": "123",
+    "name": "Тестовая компания"
+  },
+  "published_at": "2026-11-18T09:00:00+0300",
+  "created_at": "2026-11-18T08:55:00+0300",
+  "description": "<p>Требуется опыт работы с Python.</p>\n<ul><li>Английский язык — B2</li><li>Высшее образование</li></ul>",
+  "alternate_url": "https://hh.kz/vacancy/139601482",
+  "url": "https://api.hh.ru/vacancies/139601482",
+  "archived": false,
+  "has_test": false
+}

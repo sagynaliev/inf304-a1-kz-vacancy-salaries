@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D1%8A%D0%B5%D0%BC%D1%89%D0%B8%D0%BA-%D1%83%D0%BA%D0%BB%D0%B0%D0%B4%D1%87%D0%B8%D0%BA/6af685acb1a1b70e6df012c3",
+  "fetched_at": "2026-11-18T08:21:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhZjY4NWFjYjFhMWI3MGU2ZGYwMTJjMw==",
+    "cabinetId": "6af684e1191eb50ae914d85f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-13T03:36:12.154Z",
+    "position": "Съемщик-укладчик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6af68550191eb50ae914d925",
+      "displayedName": "",
+      "name": "XCMG",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6af684e1191eb50ae914d85f",
+      "id": "Q29tcGFueTo2YWY2ODU1MDE5MWViNTBhZTkxNGQ5MjU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6af685acb1a1b70e6df012c3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cfojd\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8k37\",\"text\":\"Погрузочно-разгрузочные и складские работы\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftleo\",\"text\":\"Управление вилочным погрузчиком (автокаром, электрокаром) и всеми специальными грузозахватными механизмами и приспособлениями.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"afbrs\",\"text\":\"Погрузка, выгрузка, перемещение и укладка грузов в штабели, на стеллажи или в транспортные средства с соблюдением правил складирования и схем строповки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehlnb\",\"text\":\"Контроль целостности упаковки и сохранности товарно-материальных ценностей (ТМЦ) при транспортировке по территории склада или производственной площадки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gb79\",\"text\":\"Проверка соответствия габаритов и веса груза грузоподъемности погрузчика перед началом подъема.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9e3de\",\"text\":\"Взаимодействие с кладовщиками, стропальщиками и приемосдатчиками при распределении грузов по зонам хранения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjY4NWFjYjFhMWI3MGU2ZGYwMTJjMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af685acb1a1b70e6df012c3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af685acb1a1b70e6df012c3",
+          "position": "Съемщик-укладчик",
+          "id": "Sm9iOjZhZjY4NWFjYjFhMWI3MGU2ZGYwMTJjMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6af68550191eb50ae914d925",
+    "description": " \nПогрузочно-разгрузочные и складские работы\nУправление вилочным погрузчиком (автокаром, электрокаром) и всеми специальными грузозахватными механизмами и приспособлениями.\nПогрузка, выгрузка, перемещение и укладка грузов в штабели, на стеллажи или в транспортные средства с соблюдением правил складирования и схем строповки.\nКонтроль целостности упаковки и сохранности товарно-материальных ценностей (ТМЦ) при транспортировке по территории склада или производственной площадки.\nПроверка соответствия габаритов и веса груза грузоподъемности погрузчика перед началом подъема.\nВзаимодействие с кладовщиками, стропальщиками и приемосдатчиками при распределении грузов по зонам хранения.",
+    "createdAt": "2026-11-13T03:36:12.150Z",
+    "stats": {
+      "views": 14,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Съемщик-укладчик",
+    "description": " \nПогрузочно-разгрузочные и складские работы\nУправление вилочным погрузчиком (автокаром, электрокаром) и всеми специальными грузозахватными механизмами и приспособлениями.\nПогрузка, выгрузка, перемещение и укладка грузов в штабели, на стеллажи или в транспортные средства с соблюдением правил складирования и схем строповки.\nКонтроль целостности упаковки и сохранности товарно-материальных ценностей (ТМЦ) при транспортировке по территории склада или производственной площадки.\nПроверка соответствия габаритов и веса груза грузоподъемности погрузчика перед началом подъема.\nВзаимодействие с кладовщиками, стропальщиками и приемосдатчиками при распределении грузов по зонам хранения.",
+    "datePosted": "2026-11-13",
+    "validThrough": "2026-12-13T03:36:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "XCMG",
+      "sameAs": "https://rabota.kz/company/6af68550191eb50ae914d925"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

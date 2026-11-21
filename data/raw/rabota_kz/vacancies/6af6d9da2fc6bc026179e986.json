@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%A3%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6af6d9da2fc6bc026179e986",
+  "fetched_at": "2026-11-18T08:21:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZjZkOWRhMmZjNmJjMDI2MTc5ZTk4Ng==",
+    "cabinetId": "6af6d7780bb03009bdb787bd",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-13T09:36:40.843Z",
+    "position": "Учитель",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6af6d8bc38e80c0081ca1214",
+      "displayedName": "TODAY EDUCATION",
+      "name": "Образовательный центр TODAY",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-13T12:52:06.646Z",
+      "cabinetId": "6af6d7780bb03009bdb787bd",
+      "id": "Q29tcGFueTo2YWY2ZDhiYzM4ZTgwYzAwODFjYTEyMTQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Грамотность",
+      "Обучение и развитие",
+      "Групповое обучение"
+    ],
+    "_id": "6af6d9da2fc6bc026179e986",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ev427\",\"text\":\"Астана | Для кандидатов из других городов | С проживанием\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":57,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ip11\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vtaj\",\"text\":\"На данной площадке не отвечаем, просим сразу обратиться по указанному номеру\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":76,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"s7qr\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"14hob\",\"text\":\"Образовательный центр TODAY — это место, где обучение даёт результат.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qnc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72v04\",\"text\":\"Уже 9 лет мы готовим детей к поступлению в ведущие школы страны: НИШ, БИЛ и РФМШ. Помимо предметных знаний, мы развиваем мышление, самостоятельность и уверенность учеников.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8b4np\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"erhi8\",\"text\":\"Сейчас мы ищем сильного и опытного преподавателя математики, который умеет работать на результат, вдохновлять учеников и брать ответственность за их академический рост.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"91uri\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bn2rb\",\"text\":\"Мы открыты к кандидатам из других городов!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":42,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3k4n1\",\"text\":\"Рассматриваем преподавателей из:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2cqp7\",\"text\":\"Павлодара;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5gg6u\",\"text\":\"Караганды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fc5ih\",\"text\":\"Петропавловска;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4q0oh\",\"text\":\"Костаная.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"97ij4\",\"text\":\"Для успешного кандидата готовы рассмотреть возможность переезда и предоставить проживание в Астане.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":99,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7o71\",\"text\":\"Что вы будете делать?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ambm4\",\"text\":\"Преподавать математику ученикам 4–6 классов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7r7se\",\"text\":\"Разрабатывать и адаптировать учебные планы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ar7j\",\"text\":\"Готовить учеников к поступлению в НИШ, БИЛ и РФМШ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65qe2\",\"text\":\"Отслеживать прогресс и давать обратную связь ученикам и родителям.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e7csa\",\"text\":\"Какие навыки нам важны?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9cbm\",\"text\":\"Высшее образование в профильной области.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bufpv\",\"text\":\"Уверенное владение математикой на продвинутом уровне.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c34rr\",\"text\":\"Умение объяснять сложные темы просто и интересно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7aueh\",\"text\":\"Опыт подготовки учеников к экзаменам, тестам и достижению конкретных результатов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b10st\",\"text\":\"Владение казахским и русским языками.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qp1v\",\"text\":\"Ответственность, инициативность и любовь к преподаванию.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t2m2\",\"text\":\"Что мы предлагаем?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cejrr\",\"text\":\"Возможность переехать в Астану и работать в сильной образовательной команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a3q0\",\"text\":\"Проживание для иногороднего кандидата (условия обсуждаются индивидуально).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"192p0\",\"text\":\"График работы: 6/1, 6-часовой рабочий день (8:30–18:30 с 3-часовым обеденным перерывом).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73eqn\",\"text\":\"Обучение и профессиональное развитие.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dob8j\",\"text\":\"Официальное трудоустройство согласно ТК РК.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bo2h4\",\"text\":\"Комфортные условия работы и поддержка команды.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"951i2\",\"text\":\"Место работы: Астана, филиалы TODAY:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6afqr\",\"text\":\"Присоединяйтесь к TODAY!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bint\",\"text\":\"Если вы готовы к новым профессиональным возможностям, хотите развиваться и видеть реальные результаты своей работы — будем рады познакомиться!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"avuml\",\"text\":\"Оставляйте отклик и расскажите немного о своём опыте.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9atej\",\"text\":\"Обращайтесь по номеру - 8 775 114 18 06 Мадина\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjZkOWRhMmZjNmJjMDI2MTc5ZTk4Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af6d9da2fc6bc026179e986",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af6d9da2fc6bc026179e986",
+          "position": "Учитель",
+          "id": "Sm9iOjZhZjZkOWRhMmZjNmJjMDI2MTc5ZTk4Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6af6d8bc38e80c0081ca1214",
+    "description": "Астана | Для кандидатов из других городов | С проживанием\n\nНа данной площадке не отвечаем, просим сразу обратиться по указанному номеру\n\nОбразовательный центр TODAY — это место, где обучение даёт результат.\n\nУже 9 лет мы готовим детей к поступлению в ведущие школы страны: НИШ, БИЛ и РФМШ. Помимо предметных знаний, мы развиваем мышление, самостоятельность и уверенность учеников.\n\nСейчас мы ищем сильного и опытного преподавателя математики, который умеет работать на результат, вдохновлять учеников и брать ответственность за их академический рост.\n\nМы открыты к кандидатам из других городов!\nРассматриваем преподавателей из:\nПавлодара;\nКараганды;\nПетропавловска;\nКостаная.\nДля успешного кандидата готовы рассмотреть возможность переезда и предоставить проживание в Астане.\nЧто вы будете делать?\nПреподавать математику ученикам 4–6 классов.\nРазрабатывать и адаптировать учебные планы.\nГотовить учеников к поступлению в НИШ, БИЛ и РФМШ.\nОтслеживать прогресс и давать обратную связь ученикам и родителям.\nКакие навыки нам важны?\nВысшее образование в профильной области.\nУверенное владение математикой на продвинутом уровне.\nУмение объяснять сложные темы просто и интересно.\nОпыт подготовки учеников к экзаменам, тестам и достижению конкретных результатов.\nВладение казахским и русским языками.\nОтветственность, инициативность и любовь к преподаванию.\nЧто мы предлагаем?\nВозможность переехать в Астану и работать в сильной образовательной команде.\nПроживание для иногороднего кандидата (условия обсуждаются индивидуально).\nГрафик работы: 6/1, 6-часовой рабочий день (8:30–18:30 с 3-часовым обеденным перерывом).\nОбучение и профессиональное развитие.\nОфициальное трудоустройство согласно ТК РК.\nКомфортные условия работы и поддержка команды.\nМесто работы: Астана, филиалы TODAY:\nПрисоединяйтесь к TODAY!\nЕсли вы готовы к новым профессиональным возможностям, хотите развиваться и видеть реальные результаты своей работы — будем рады познакомиться!\nОставляйте отклик и расскажите немного о своём опыте.\nОбращайтесь по номеру - 8 775 114 18 06 Мадина",
+    "createdAt": "2026-11-13T09:35:22.552Z",
+    "stats": {
+      "views": 10,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Учитель",
+    "description": "Астана | Для кандидатов из других городов | С проживанием\n\nНа данной площадке не отвечаем, просим сразу обратиться по указанному номеру\n\nОбразовательный центр TODAY — это место, где обучение даёт результат.\n\nУже 9 лет мы готовим детей к поступлению в ведущие школы страны: НИШ, БИЛ и РФМШ. Помимо предметных знаний, мы развиваем мышление, самостоятельность и уверенность учеников.\n\nСейчас мы ищем сильного и опытного преподавателя математики, который умеет работать на результат, вдохновлять учеников и брать ответственность за их академический рост.\n\nМы открыты к кандидатам из других городов!\nРассматриваем преподавателей из:\nПавлодара;\nКараганды;\nПетропавловска;\nКостаная.\nДля успешного кандидата готовы рассмотреть возможность переезда и предоставить проживание в Астане.\nЧто вы будете делать?\nПреподавать математику ученикам 4–6 классов.\nРазрабатывать и адаптировать учебные планы.\nГотовить учеников к поступлению в НИШ, БИЛ и РФМШ.\nОтслеживать прогресс и давать обратную связь ученикам и родителям.\nКакие навыки нам важны?\nВысшее образование в профильной области.\nУверенное владение математикой на продвинутом уровне.\nУмение объяснять сложные темы просто и интересно.\nОпыт подготовки учеников к экзаменам, тестам и достижению конкретных результатов.\nВладение казахским и русским языками.\nОтветственность, инициативность и любовь к преподаванию.\nЧто мы предлагаем?\nВозможность переехать в Астану и работать в сильной образовательной команде.\nПроживание для иногороднего кандидата (условия обсуждаются индивидуально).\nГрафик работы: 6/1, 6-часовой рабочий день (8:30–18:30 с 3-часовым обеденным перерывом).\nОбучение и профессиональное развитие.\nОфициальное трудоустройство согласно ТК РК.\nКомфортные условия работы и поддержка команды.\nМесто работы: Астана, филиалы TODAY:\nПрисоединяйтесь к TODAY!\nЕсли вы готовы к новым профессиональным возможностям, хотите развиваться и видеть реальные результаты своей работы — будем рады познакомиться!\nОставляйте отклик и расскажите немного о своём опыте.\nОбращайтесь по номеру - 8 775 114 18 06 Мадина",
+    "datePosted": "2026-11-13",
+    "validThrough": "2026-12-13T09:35:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TODAY EDUCATION",
+      "sameAs": "https://rabota.kz/company/6af6d8bc38e80c0081ca1214"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

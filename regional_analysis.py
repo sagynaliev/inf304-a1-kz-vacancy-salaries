@@ -8,7 +8,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-DATA = Path(__file__).resolve().parent / "data" / "regional"
+DATA_ROOT = Path(__file__).resolve().parent / "data"
+DATA = DATA_ROOT / "regional"
+COLLECTOR_PILOT = DATA_ROOT / "processed" / "vacancies.csv"
 REQUIRED = {"vacancy_id", "area_id", "salary_from", "salary_to"}
 
 
@@ -21,7 +23,20 @@ def integrate(vacancies, areas, wages):
 
     merged = vacancies.merge(
         areas[["area_id", "region"]], on="area_id", how="left", validate="many_to_one"
-    ).merge(wages, on="region", how="left", validate="many_to_one")
+    )
+    if "city" in merged:
+        # RSS omits area IDs. Use names that identify a single region.
+        city_regions = areas[["city", "region"]].dropna().copy()
+        city_regions["city"] = city_regions.city.str.strip().str.casefold()
+        city_regions = city_regions.drop_duplicates().drop_duplicates("city", keep=False)
+        needs_city = merged.area_id.isna()
+        city_keys = merged.loc[needs_city, "city"].str.strip().str.casefold()
+        merged.loc[needs_city, "region"] = city_keys.map(city_regions.set_index("city").region)
+
+    merged = merged.merge(wages, on="region", how="left", validate="many_to_one")
+    original_ids = vacancies.vacancy_id.reset_index(drop=True)
+    if not merged.vacancy_id.equals(original_ids):
+        raise ValueError("Regional joins changed the vacancy IDs or their order")
     if merged.loc[merged.region.notna(), "avg_monthly_wage_kzt"].isna().any():
         raise ValueError("An hh.kz region lacks an official wage")
     amounts = merged[["salary_from", "salary_to"]].apply(pd.to_numeric, errors="raise")
@@ -66,7 +81,7 @@ def plot(summary, destination):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--pilot", type=Path, default=DATA / "hh_public_pilot.csv")
+    parser.add_argument("--pilot", type=Path, default=COLLECTOR_PILOT)
     parser.add_argument("--output", type=Path, default=Path("reports/regional"))
     args = parser.parse_args()
 
@@ -83,10 +98,11 @@ def main():
         plot(summary, args.output / "salary_disclosure_by_region.png")
     else:
         (args.output / "salary_disclosure_by_region.png").unlink(missing_ok=True)
-    unmatched = merged.loc[merged.region.isna(), "area_id"]
+    location_columns = ["area_id"] + (["city"] if "city" in merged else [])
+    unmatched = merged.loc[merged.region.isna(), location_columns]
     print(f"{len(merged)} vacancies; {len(summary)} regions; {len(unmatched)} unmatched")
     if not unmatched.empty:
-        print("Unmatched area IDs:", unmatched.fillna("(blank)").unique().tolist())
+        print("Unmatched locations:", unmatched.drop_duplicates().fillna("(blank)").to_dict("records"))
 
 
 if __name__ == "__main__":

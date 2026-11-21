@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6/6aed81121c79460011304da2",
+  "fetched_at": "2026-11-18T08:22:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZWQ4MTEyMWM3OTQ2MDAxMTMwNGRhMg==",
+    "cabinetId": "6ae98fe2112cb70dd1b87685",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-06T07:30:40.550Z",
+    "position": "Менеджер отдела продаж",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae990bd610ec111794193f9",
+      "displayedName": "\"Omni One\"",
+      "name": "\"Omni One\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-04T07:33:21.028Z",
+      "cabinetId": "6ae98fe2112cb70dd1b87685",
+      "id": "Q29tcGFueTo2YWU5OTBiZDYxMGVjMTExNzk0MTkzZjk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Деловое общение",
+      "Знание ПК",
+      "Заключение договоров"
+    ],
+    "_id": "6aed81121c79460011304da2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dhk00\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8k8h\",\"text\":\"Место работы: Алматы\\n Занятость: Полная, 5/2\\n Оклад: 250 000 тенге до удержания налогов + бонусы по результатам работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"},{\"offset\":22,\"length\":10,\"style\":\"BOLD\"},{\"offset\":46,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsvgf\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqqmg\",\"text\":\"Поиск и привлечение новых корпоративных партнёров платформы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bte2c\",\"text\":\"Проведение переговоров, презентация возможностей платформы и согласование условий сотрудничества.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ai8fv\",\"text\":\"Сопровождение процесса заключения договоров с партнёрами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33hbm\",\"text\":\"Сбор, проверка комплектности и передача необходимых документов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e7npd\",\"text\":\"Координация подключения партнёров к платформе, включая взаимодействие с техническими специалистами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bl8h3\",\"text\":\"Ведение партнёрской базы, CRM и отчётности по результатам работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fd99\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2b6lv\",\"text\":\"Опыт B2B-продаж, привлечения корпоративных клиентов или развития партнёрских отношений.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5eo8e\",\"text\":\"Навыки деловых переговоров и работы с юридическими лицами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cojm3\",\"text\":\"Уверенное владение русским языком, знание казахского приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fve7f\",\"text\":\"Умение работать с CRM, электронными таблицами и деловыми документами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b36tk\",\"text\":\"Самостоятельность, ответственность, ориентация на результат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"889qg\",\"text\":\"Опыт работы в финансовом секторе, МФО, банках или FinTech будет преимуществом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3tr3\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ct544\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fbr1j\",\"text\":\"Фиксированный оклад 250 000 тенге.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6h6jd\",\"text\":\"Дополнительная мотивация на основе фактически полученной выручки от привлечённых партнёров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bs2g\",\"text\":\"Работа в развивающемся международном FinTech-проекте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZWQ4MTEyMWM3OTQ2MDAxMTMwNGRhMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aed81121c79460011304da2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aed81121c79460011304da2",
+          "position": "Менеджер отдела продаж",
+          "id": "Sm9iOjZhZWQ4MTEyMWM3OTQ2MDAxMTMwNGRhMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae990bd610ec111794193f9",
+    "description": " \nМесто работы: Алматы\n Занятость: Полная, 5/2\n Оклад: 250 000 тенге до удержания налогов + бонусы по результатам работы.\nОбязанности:\nПоиск и привлечение новых корпоративных партнёров платформы.\nПроведение переговоров, презентация возможностей платформы и согласование условий сотрудничества.\nСопровождение процесса заключения договоров с партнёрами.\nСбор, проверка комплектности и передача необходимых документов.\nКоординация подключения партнёров к платформе, включая взаимодействие с техническими специалистами.\nВедение партнёрской базы, CRM и отчётности по результатам работы.\nТребования:\nОпыт B2B-продаж, привлечения корпоративных клиентов или развития партнёрских отношений.\nНавыки деловых переговоров и работы с юридическими лицами.\nУверенное владение русским языком, знание казахского приветствуется.\nУмение работать с CRM, электронными таблицами и деловыми документами.\nСамостоятельность, ответственность, ориентация на результат.\nОпыт работы в финансовом секторе, МФО, банках или FinTech будет преимуществом.\nУсловия:\nОфициальное трудоустройство.\nФиксированный оклад 250 000 тенге.\nДополнительная мотивация на основе фактически полученной выручки от привлечённых партнёров.\nРабота в развивающемся международном FinTech-проекте.",
+    "createdAt": "2026-11-06T07:26:10.332Z",
+    "stats": {
+      "views": 66,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер отдела продаж",
+    "description": " \nМесто работы: Алматы\n Занятость: Полная, 5/2\n Оклад: 250 000 тенге до удержания налогов + бонусы по результатам работы.\nОбязанности:\nПоиск и привлечение новых корпоративных партнёров платформы.\nПроведение переговоров, презентация возможностей платформы и согласование условий сотрудничества.\nСопровождение процесса заключения договоров с партнёрами.\nСбор, проверка комплектности и передача необходимых документов.\nКоординация подключения партнёров к платформе, включая взаимодействие с техническими специалистами.\nВедение партнёрской базы, CRM и отчётности по результатам работы.\nТребования:\nОпыт B2B-продаж, привлечения корпоративных клиентов или развития партнёрских отношений.\nНавыки деловых переговоров и работы с юридическими лицами.\nУверенное владение русским языком, знание казахского приветствуется.\nУмение работать с CRM, электронными таблицами и деловыми документами.\nСамостоятельность, ответственность, ориентация на результат.\nОпыт работы в финансовом секторе, МФО, банках или FinTech будет преимуществом.\nУсловия:\nОфициальное трудоустройство.\nФиксированный оклад 250 000 тенге.\nДополнительная мотивация на основе фактически полученной выручки от привлечённых партнёров.\nРабота в развивающемся международном FinTech-проекте.",
+    "datePosted": "2026-11-06",
+    "validThrough": "2026-12-06T07:26:10+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "\"Omni One\"",
+      "sameAs": "https://rabota.kz/company/6ae990bd610ec111794193f9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

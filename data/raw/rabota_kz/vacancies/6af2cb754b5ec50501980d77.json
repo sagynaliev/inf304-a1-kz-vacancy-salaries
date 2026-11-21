@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D1%88%D0%B0%D1%85%D0%BC%D0%B0%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D0%BE%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2/6af2cb754b5ec50501980d77",
+  "fetched_at": "2026-11-18T08:22:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZjJjYjc1NGI1ZWM1MDUwMTk4MGQ3Nw==",
+    "cabinetId": "6af2c921369a1b0165ea0c47",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-11T09:45:44.421Z",
+    "position": "Преподаватель шахмат для дошкольников",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6af2ca631ba59c04f5dcbfeb",
+      "displayedName": "RoboTeach",
+      "name": "SDB GROUP 09",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-10T09:11:27.048Z",
+      "cabinetId": "6af2c921369a1b0165ea0c47",
+      "id": "Q29tcGFueTo2YWYyY2E2MzFiYTU5YzA0ZjVkY2JmZWI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт работы с детьми",
+      "Проведение развивающих занятий",
+      "Внимание и подход к детям"
+    ],
+    "_id": "6af2cb754b5ec50501980d77",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3ijig\",\"text\":\"RoboTeach ищет двух преподавателей в Алматы для развивающих занятий по шахматам с детьми преимущественно 4–7 лет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9skjg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgkak\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"953r0\",\"text\":\"Нужен опыт работы с детьми и базовое знание шахмат — достаточно знать, как ходят фигуры. Педагогическое образование и опыт преподавания шахмат не обязательны. Проведению занятий по нашей программе обучим, предоставим материалы и оборудование. Умение проводить занятия на казахском языке будет преимуществом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9co32\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2hud\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ijhr\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2a7m3\",\"text\":\"Проводить занятия по готовой программе, знакомить детей с шахматными фигурами и правилами игры, объяснять задания и помогать детям учиться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9trjs\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47mo6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"679ks\",\"text\":\"Оплата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"du433\",\"text\":\"4 000 ₸ на руки за проведённое занятие длительностью 45–60 минут. Выплаты — 10-го числа за предыдущий месяц.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bntkm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mkjj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a53qs\",\"text\":\"График и условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c46so\",\"text\":\"Частичная занятость. Нужно выходить на занятия минимум 4 раза в неделю по согласованному расписанию. За выход бывает 1–2 занятия; два занятия не гарантируются. Работа в разных районах Алматы. Переезды не оплачиваются.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54a4o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bdn14\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5t21\",\"text\":\"Одно пробное занятие без оплаты, затем три стажировочных занятия с оплатой по 4 000 ₸ за занятие.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhml7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6pnge\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjJjYjc1NGI1ZWM1MDUwMTk4MGQ3Nw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af2cb754b5ec50501980d77",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af2cb754b5ec50501980d77",
+          "position": "Преподаватель шахмат для дошкольников",
+          "id": "Sm9iOjZhZjJjYjc1NGI1ZWM1MDUwMTk4MGQ3Nw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6af2ca631ba59c04f5dcbfeb",
+    "description": "RoboTeach ищет двух преподавателей в Алматы для развивающих занятий по шахматам с детьми преимущественно 4–7 лет.\n\n\nНужен опыт работы с детьми и базовое знание шахмат — достаточно знать, как ходят фигуры. Педагогическое образование и опыт преподавания шахмат не обязательны. Проведению занятий по нашей программе обучим, предоставим материалы и оборудование. Умение проводить занятия на казахском языке будет преимуществом.\n\n\nОбязанности\nПроводить занятия по готовой программе, знакомить детей с шахматными фигурами и правилами игры, объяснять задания и помогать детям учиться.\n\n\nОплата\n4 000 ₸ на руки за проведённое занятие длительностью 45–60 минут. Выплаты — 10-го числа за предыдущий месяц.\n\n\nГрафик и условия\nЧастичная занятость. Нужно выходить на занятия минимум 4 раза в неделю по согласованному расписанию. За выход бывает 1–2 занятия; два занятия не гарантируются. Работа в разных районах Алматы. Переезды не оплачиваются.\n\n\nОдно пробное занятие без оплаты, затем три стажировочных занятия с оплатой по 4 000 ₸ за занятие.\n\n",
+    "createdAt": "2026-11-10T07:44:53.352Z",
+    "stats": {
+      "views": 32,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Преподаватель шахмат для дошкольников",
+    "description": "RoboTeach ищет двух преподавателей в Алматы для развивающих занятий по шахматам с детьми преимущественно 4–7 лет.\n\n\nНужен опыт работы с детьми и базовое знание шахмат — достаточно знать, как ходят фигуры. Педагогическое образование и опыт преподавания шахмат не обязательны. Проведению занятий по нашей программе обучим, предоставим материалы и оборудование. Умение проводить занятия на казахском языке будет преимуществом.\n\n\nОбязанности\nПроводить занятия по готовой программе, знакомить детей с шахматными фигурами и правилами игры, объяснять задания и помогать детям учиться.\n\n\nОплата\n4 000 ₸ на руки за проведённое занятие длительностью 45–60 минут. Выплаты — 10-го числа за предыдущий месяц.\n\n\nГрафик и условия\nЧастичная занятость. Нужно выходить на занятия минимум 4 раза в неделю по согласованному расписанию. За выход бывает 1–2 занятия; два занятия не гарантируются. Работа в разных районах Алматы. Переезды не оплачиваются.\n\n\nОдно пробное занятие без оплаты, затем три стажировочных занятия с оплатой по 4 000 ₸ за занятие.\n\n",
+    "datePosted": "2026-11-10",
+    "validThrough": "2026-12-10T07:44:53+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "RoboTeach",
+      "sameAs": "https://rabota.kz/company/6af2ca631ba59c04f5dcbfeb"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

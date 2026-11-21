@@ -2,7 +2,7 @@ import unittest
 
 import pandas as pd
 
-from regional_analysis import DATA, integrate, summarize
+from regional_analysis import COLLECTOR_PILOT, DATA, integrate, summarize
 
 
 class RegionalAnalysisTests(unittest.TestCase):
@@ -31,6 +31,21 @@ class RegionalAnalysisTests(unittest.TestCase):
         self.assertEqual(summary.vacancies.sum(), 100)
         self.assertEqual(summary.disclosed.sum(), 80)
         self.assertEqual(summary.loc["Almaty city", "disclosure_share"], 36 / 49)
+
+    def test_collector_rss_pilot_matches_reported_counts(self):
+        pilot = pd.read_csv(COLLECTOR_PILOT, dtype={"area_id": "string"})
+        self.assertTrue(pilot.area_id.isna().all())
+        merged = integrate(pilot, self.areas, self.wages)
+        summary = summarize(merged).set_index("region")
+        self.assertEqual(merged.vacancy_id.tolist(), pilot.vacancy_id.tolist())
+        self.assertTrue(merged.avg_monthly_wage_kzt.notna().all())
+        self.assertEqual(len(summary), 12)
+        self.assertEqual(summary.vacancies.sum(), 50)
+        self.assertEqual(summary.disclosed.sum(), 30)
+        self.assertEqual(summary.loc["Almaty city", "disclosure_share"], 12 / 24)
+        self.assertEqual(merged.loc[merged.city.eq("Талгар"), "region"].item(), "Almaty")
+        self.assertEqual(merged.loc[merged.city.eq("Аксай (Казахстан)"), "region"].item(),
+                         "Batys Kazakhstan")
 
     def test_upper_bound_unknown_area_and_distinct_geographies(self):
         pilot = pd.DataFrame({

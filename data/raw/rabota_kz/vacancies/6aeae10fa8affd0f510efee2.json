@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%20%D0%92%D0%9A/6aeae10fa8affd0f510efee2",
+  "fetched_at": "2026-11-18T08:22:29+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZWFlMTBmYThhZmZkMGY1MTBlZmVlMg==",
+    "cabinetId": "6aeac325595dc510417748c9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-06T05:32:18.111Z",
+    "position": "Инженер-проектировщик ВК",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aeac4b8595dc51041774ada",
+      "displayedName": "Павлодарэнергопроект",
+      "name": "Павлодарэнергопроект",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-04T07:26:08.194Z",
+      "cabinetId": "6aeac325595dc510417748c9",
+      "id": "Q29tcGFueTo2YWVhYzRiODU5NWRjNTEwNDE3NzRhZGE=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "project"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Ответственный",
+      "Умение работать самостоятельно и в команде",
+      "Желательно с опытом"
+    ],
+    "_id": "6aeae10fa8affd0f510efee2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d2gke\",\"text\":\" Инженер (водоснабжение и канализация) отвечает за разработку проектной и рабочей документации внутренних систем водопровода и канализации зданий и сооружений. Часто его обязанности пересекаются со смежным разделом — НВК (наружные сети водоснабжения и канализации). \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":51,\"length\":107,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqb8v\",\"text\":\" Режим работы 5/2, с 8 до 17 часов, с перерывом на обед с 13 до 14 часов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZWFlMTBmYThhZmZkMGY1MTBlZmVlMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aeae10fa8affd0f510efee2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aeae10fa8affd0f510efee2",
+          "position": "Инженер-проектировщик ВК",
+          "id": "Sm9iOjZhZWFlMTBmYThhZmZkMGY1MTBlZmVlMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aeac4b8595dc51041774ada",
+    "description": " Инженер (водоснабжение и канализация) отвечает за разработку проектной и рабочей документации внутренних систем водопровода и канализации зданий и сооружений. Часто его обязанности пересекаются со смежным разделом — НВК (наружные сети водоснабжения и канализации). \n Режим работы 5/2, с 8 до 17 часов, с перерывом на обед с 13 до 14 часов",
+    "createdAt": "2026-11-04T07:38:55.057Z",
+    "stats": {
+      "views": 37,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер-проектировщик ВК",
+    "description": " Инженер (водоснабжение и канализация) отвечает за разработку проектной и рабочей документации внутренних систем водопровода и канализации зданий и сооружений. Часто его обязанности пересекаются со смежным разделом — НВК (наружные сети водоснабжения и канализации). \n Режим работы 5/2, с 8 до 17 часов, с перерывом на обед с 13 до 14 часов",
+    "datePosted": "2026-11-04",
+    "validThrough": "2026-12-04T07:38:55+00:00",
+    "employmentType": [
+      "full",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Павлодарэнергопроект",
+      "sameAs": "https://rabota.kz/company/6aeac4b8595dc51041774ada"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

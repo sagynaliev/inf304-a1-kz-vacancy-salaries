@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86/6af6df2918970f0bc1ea8772",
+  "fetched_at": "2026-11-18T08:21:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZjZkZjI5MTg5NzBmMGJjMWVhODc3Mg==",
+    "cabinetId": "6af40b6d570b2b041d4cafee",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-13T09:58:01.485Z",
+    "position": "Продавец",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6af41055de61a6023d169a17",
+      "displayedName": "НАЗИК",
+      "name": "НАЗИК",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-13T06:29:30.942Z",
+      "cabinetId": "6af40b6d570b2b041d4cafee",
+      "id": "Q29tcGFueTo2YWY0MTA1NWRlNjFhNjAyM2QxNjlhMTc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Кассовая дисциплина",
+      " Учет остатков",
+      "Знание 1С"
+    ],
+    "_id": "6af6df2918970f0bc1ea8772",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9v60l\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp88p\",\"text\":\"Консультирование по ассортименту, помощь в выборе товара, вежливая коммуникация.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"816od\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jfup\",\"text\":\"Вежливо приветствовать покупателя и создавать доверительную атмосферу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZjZkZjI5MTg5NzBmMGJjMWVhODc3Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6af6df2918970f0bc1ea8772",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6af6df2918970f0bc1ea8772",
+          "position": "Продавец",
+          "id": "Sm9iOjZhZjZkZjI5MTg5NzBmMGJjMWVhODc3Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6af41055de61a6023d169a17",
+    "description": " \nКонсультирование по ассортименту, помощь в выборе товара, вежливая коммуникация.\n \nВежливо приветствовать покупателя и создавать доверительную атмосферу.",
+    "createdAt": "2026-11-13T09:58:01.483Z",
+    "stats": {
+      "views": 19,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец",
+    "description": " \nКонсультирование по ассортименту, помощь в выборе товара, вежливая коммуникация.\n \nВежливо приветствовать покупателя и создавать доверительную атмосферу.",
+    "datePosted": "2026-11-13",
+    "validThrough": "2026-12-13T09:58:01+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "НАЗИК",
+      "sameAs": "https://rabota.kz/company/6af41055de61a6023d169a17"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA/6afa8e9171bd94004560773e",
+  "fetched_at": "2026-11-18T08:21:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZmE4ZTkxNzFiZDk0MDA0NTYwNzczZQ==",
+    "cabinetId": "5a82729ab9675000014ec80a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-16T05:03:13.201Z",
+    "position": "Электрик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6afa8dbc71bd940045607673",
+      "displayedName": null,
+      "name": "Жайсан",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5a82729ab9675000014ec80a",
+      "id": "Q29tcGFueTo2YWZhOGRiYzcxYmQ5NDAwNDU2MDc2NzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Обслуживание здания"
+    ],
+    "_id": "6afa8e9171bd94004560773e",
+    "jobVisibility": "published",
+    "descriptionRaw": "Работа 2 дня в неделю. Зарплата 150000 тенге, договор, отпуск.Желательно - пенсионер с машиной.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZmE4ZTkxNzFiZDk0MDA0NTYwNzczZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6afa8e9171bd94004560773e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6afa8e9171bd94004560773e",
+          "position": "Электрик",
+          "id": "Sm9iOjZhZmE4ZTkxNzFiZDk0MDA0NTYwNzczZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6afa8dbc71bd940045607673",
+    "description": "Работа 2 дня в неделю. Зарплата 150000 тенге, договор, отпуск.Желательно - пенсионер с машиной.",
+    "createdAt": "2026-11-16T05:03:13.200Z",
+    "stats": {
+      "views": 33,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электрик",
+    "description": "Работа 2 дня в неделю. Зарплата 150000 тенге, договор, отпуск.Желательно - пенсионер с машиной.",
+    "datePosted": "2026-11-16",
+    "validThrough": "2026-12-16T05:03:13+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Жайсан",
+      "sameAs": "https://rabota.kz/company/6afa8dbc71bd940045607673"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}
