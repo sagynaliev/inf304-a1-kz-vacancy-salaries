@@ -3,17 +3,19 @@
 ```sh
 python -m pip install -r requirements.txt
 python regional_analysis.py
-python -m unittest discover -s tests -v
+python -m pytest -q
 ```
 
-The run writes the [merged pilot](reports/regional/vacancies_with_regional_wages.csv),
-[disclosure counts and shares](reports/regional/salary_disclosure_by_region.csv) and
-[chart](reports/regional/salary_disclosure_by_region.png) to `reports/regional/`.
+Run from the repository root. The default input is Aibek's committed hh.kz RSS pilot.
+The run writes the [merged pilot](../reports/regional/vacancies_with_regional_wages.csv),
+[disclosure counts and shares](../reports/regional/salary_disclosure_by_region.csv) and
+[chart](../reports/regional/salary_disclosure_by_region.png) to `reports/regional/`.
 
 To use a different pilot, pass `--pilot path/to/pilot.csv --output path/to/results`.
-The CSV needs one row per vacancy with `vacancy_id`, hh.kz `area_id`,
-`salary_from` and `salary_to`. Leave unspecified amounts blank. Extra vacancy
-columns are carried through the merge.
+The hh.kz CSV needs one row per vacancy with `vacancy_id`, `area_id`,
+`salary_from` and `salary_to`. Leave unspecified amounts blank. For rows with
+blank area IDs, include the published `city` label. Extra vacancy columns are
+carried through the merge.
 
 ### Sources and methods
 
@@ -34,19 +36,17 @@ columns are carried through the merge.
   Each area's top-level ancestor supplies its region. Top-level oblasts and
   Almaty, Astana and Shymkent also have their own rows. The `city` label is the
   published HeadHunter area name. The 20 top-level IDs are matched to the BNS
-  workbook names. The merge uses the vacancy's listed area ID, which can
-  differ from its street address or precise work location.
+  workbook names. The join first uses the listed hh.kz area ID. For blank
+  IDs it uses an exact city-label match after trimming surrounding whitespace
+  and ignoring case. Labels linked to multiple regions stay unmatched, as do
+  unrecognized nonblank IDs. Almaty city and Almaty oblast are separate.
   [HeadHunter area directory](https://api.hh.ru/areas/40?host=hh.kz)
-- **Pilot.** The repository branches contained only the project README at
-  implementation time. `data/regional/hh_public_pilot.csv` is an independent
-  convenience sample retrieved on 21 November 2026 (Almaty time) from hh.kz
-  Kazakhstan search results sorted by publication time. It contains the 20
-  visible cards from each of pages 0–4, with 100 unique vacancy IDs.
-  Vacancy IDs from card links select corresponding records in the page's
-  embedded search data. The CSV keeps only IDs, listed areas, publication
-  timestamps, compensation fields and the zero-based source page. Search
-  results change over time, so the committed CSV is the input for reproducing
-  this run. [Public search](https://hh.kz/search/vacancy?area=40&order_by=publication_time)
+- **Pilot.** Aibek's collector archived 50 hh.kz RSS vacancies on
+  **18 November 2026**. The ads were posted 16–18 November and sampled from 15
+  search queries. The RSS input has city names and blank area IDs throughout.
+  The collector also includes a separate rabota.kz pilot. The regional chart
+  reports the hh.kz RSS sample. The earlier `hh_public_pilot.csv` snapshot remains
+  available through `--pilot`. [Collector snapshot](https://github.com/sagynaliev/inf304-a1-kz-vacancy-salaries/blob/446b4c5e394f72d240789dffe84f49e5e0e0968c/data/processed/vacancies.csv)
 - **Analysis.** A left join keeps each vacancy, with official wage, period and
   unit attached by region. Unmapped rows remain in the merged CSV and are
   counted separately. A vacancy discloses salary if either bound is present,
@@ -54,3 +54,12 @@ columns are carried through the merge.
   number of mapped pilot vacancies in that region. Regions with no sampled
   vacancies are absent. Small denominators and the concentration of listings
   in Almaty and Astana limit comparisons across the country.
+
+### Pilot validation
+
+- All 50 unique vacancy IDs and their original row order are preserved.
+  All 50 match an official wage across 12 regions. There are zero unmatched locations.
+- 30 of 50 vacancies disclose salary (60%), matching the collector's statistics.
+  Almaty city has 12 of 24, Astana city 6 of 10 and Shymkent city 3 of 4.
+- The joins enforce unique lookup keys. The tests check the archived official
+  workbook against all 20 wage values and verify the real pilot counts.
