@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9A%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D1%80/6abe4d70e5e7b10141a441a0",
+  "fetched_at": "2026-11-21T11:44:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYmU0ZDcwZTVlN2IxMDE0MWE0NDFhMA==",
+    "cabinetId": "6abe490e022c3b0261b8b15c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-01T12:09:20.206Z",
+    "position": "Контролер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 111000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abe4c82915ef10141be5eb7",
+      "displayedName": "Атыраугазинвест",
+      "name": "Атыраугазинвест",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-01T12:34:42.626Z",
+      "cabinetId": "6abe490e022c3b0261b8b15c",
+      "id": "Q29tcGFueTo2YWJlNGM4MjkxNWVmMTAxNDFiZTVlYjc=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [],
+    "_id": "6abe4d70e5e7b10141a441a0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"32hg7\",\"text\":\"Обязанности: Снятие показаний газового счетчика, доставка квитанций потребителям (уведомлений, извещений) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmU0ZDcwZTVlN2IxMDE0MWE0NDFhMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abe4d70e5e7b10141a441a0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abe4d70e5e7b10141a441a0",
+          "position": "Контролер",
+          "id": "Sm9iOjZhYmU0ZDcwZTVlN2IxMDE0MWE0NDFhMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abe4c82915ef10141be5eb7",
+    "description": "Обязанности: Снятие показаний газового счетчика, доставка квитанций потребителям (уведомлений, извещений) ",
+    "createdAt": "2026-10-01T12:09:20.205Z",
+    "stats": {
+      "views": 51,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Контролер",
+    "description": "Обязанности: Снятие показаний газового счетчика, доставка квитанций потребителям (уведомлений, извещений) ",
+    "datePosted": "2026-10-01",
+    "validThrough": "2026-11-01T12:09:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Атыраугазинвест",
+      "sameAs": "https://rabota.kz/company/6abe4c82915ef10141be5eb7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 111000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

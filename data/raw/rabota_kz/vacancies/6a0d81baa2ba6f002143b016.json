@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a0d81baa2ba6f002143b016",
+  "fetched_at": "2026-11-21T12:00:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMGQ4MWJhYTJiYTZmMDAyMTQzYjAxNg==",
+    "cabinetId": "6a0d80257ec0650011f849c9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-20T09:41:14.163Z",
+    "position": "Торговый представитель",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0d80f7bfca8001350aedf8",
+      "displayedName": "EcoTau",
+      "name": "Агнат",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-20T12:47:34.681Z",
+      "cabinetId": "6a0d80257ec0650011f849c9",
+      "id": "Q29tcGFueTo2YTBkODBmN2JmY2E4MDAxMzUwYWVkZjg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Посещение 100% ТТ. на маршруте",
+      " Выполнение плана продаж",
+      "Навыки убеждения и взаимодействия"
+    ],
+    "_id": "6a0d81baa2ba6f002143b016",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1m43u\",\"text\":\"В перспективную компанию EcoTau требуется Торговый представитель категории ВС с авто \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adbig\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ca31\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bchq1\",\"text\":\"1. Посещение 100% ТТ. на маршруте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6tu2\",\"text\":\"2. Выполнение плана продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7v9qj\",\"text\":\"Поддержание и развитие клиентской базы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9oqto\",\"text\":\"3. Контроль дебиторской задолженности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"967nn\",\"text\":\"4. Мерчандайзинг\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7gn4o\",\"text\":\"Работа с ассортиментом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gqh5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"69f17\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4k8f3\",\"text\":\"1. Автономность, умение принимать самостоятельные решения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b519k\",\"text\":\"2. Опыт работы на данной должности желателен \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cmt3t\",\"text\":\"3. Навыки убеждения и взаимодействия с клиентами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rgg0\",\"text\":\"Грамотная речь, презентабельный внешний вид, целеустремленность, стрессоустойчивость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ldsq\",\"text\":\"Ведение отчетной документации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftov3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5j1b\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rmfs\",\"text\":\"Пятидневка, с 8:00 до 17:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ruln\",\"text\":\"Заработная плата (фиксированный оклад + бонус)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGQ4MWJhYTJiYTZmMDAyMTQzYjAxNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0d81baa2ba6f002143b016",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0d81baa2ba6f002143b016",
+          "position": "Торговый представитель",
+          "id": "Sm9iOjZhMGQ4MWJhYTJiYTZmMDAyMTQzYjAxNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0d80f7bfca8001350aedf8",
+    "description": "В перспективную компанию EcoTau требуется Торговый представитель категории ВС с авто \n\nОбязанности:\n1. Посещение 100% ТТ. на маршруте\n2. Выполнение плана продаж\nПоддержание и развитие клиентской базы\n3. Контроль дебиторской задолженности\n4. Мерчандайзинг\nРабота с ассортиментом\n\nТребования:\n1. Автономность, умение принимать самостоятельные решения\n2. Опыт работы на данной должности желателен \n3. Навыки убеждения и взаимодействия с клиентами\nГрамотная речь, презентабельный внешний вид, целеустремленность, стрессоустойчивость\nВедение отчетной документации\n\nУсловия:\nПятидневка, с 8:00 до 17:00.\nЗаработная плата (фиксированный оклад + бонус)",
+    "createdAt": "2026-05-20T09:41:14.159Z",
+    "stats": {
+      "views": 98,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель",
+    "description": "В перспективную компанию EcoTau требуется Торговый представитель категории ВС с авто \n\nОбязанности:\n1. Посещение 100% ТТ. на маршруте\n2. Выполнение плана продаж\nПоддержание и развитие клиентской базы\n3. Контроль дебиторской задолженности\n4. Мерчандайзинг\nРабота с ассортиментом\n\nТребования:\n1. Автономность, умение принимать самостоятельные решения\n2. Опыт работы на данной должности желателен \n3. Навыки убеждения и взаимодействия с клиентами\nГрамотная речь, презентабельный внешний вид, целеустремленность, стрессоустойчивость\nВедение отчетной документации\n\nУсловия:\nПятидневка, с 8:00 до 17:00.\nЗаработная плата (фиксированный оклад + бонус)",
+    "datePosted": "2026-05-20",
+    "validThrough": "2026-06-20T09:41:14+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "EcoTau",
+      "sameAs": "https://rabota.kz/company/6a0d80f7bfca8001350aedf8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

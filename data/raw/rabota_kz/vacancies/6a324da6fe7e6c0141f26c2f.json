@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%BE%D0%B1%D0%B8%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D1%84%2Fsmm/6a324da6fe7e6c0141f26c2f",
+  "fetched_at": "2026-11-21T11:56:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMzI0ZGE2ZmU3ZTZjMDE0MWYyNmMyZg==",
+    "cabinetId": "6a324625b1b1660021551bd3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-17T07:32:54.452Z",
+    "position": "Мобилограф/smm",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": 150000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3246cedf9bef002143f2ad",
+      "displayedName": "AiloMarket",
+      "name": "БытоДел",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a324625b1b1660021551bd3",
+      "id": "Q29tcGFueTo2YTMyNDZjZWRmOWJlZjAwMjE0M2YyYWQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Фото және видео контент түсіру",
+      "Reels және Stories үшін материал дайындау",
+      "Instagram парақшасын жүргізуге көмектесу;"
+    ],
+    "_id": "6a324da6fe7e6c0141f26c2f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5h11u\",\"text\":\"Компаниямызды дамыту мақсатында мобилограф/smm іздейміз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1db1u\",\"text\":\"Біздің мақсатымыз – әлеуметтік желілер арқылы брендті дамыту, контент сапасын арттыру және сатылым көлемін көбейту.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6gjq\",\"text\":\"AiloMarket — балалар мен үйге арналған тауарларды сататын компания. Біз клиенттерімізге сапалы тауарлар ұсынып, Қазақстан бойынша қызмет көрсетеміз. Қазіргі таңда Instagram және басқа да әлеуметтік желілердегі белсенділігімізді күшейту үшін командаға жаңа маман іздеудеміз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5cgig\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dqd5r\",\"text\":\"Біз кімді іздейміз?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdeon\",\"text\":\"Сіз видео түсіргенді ұнатасыз ба? Instagram, Reels, TikTok әлемі сізге жақын ба? Шығармашылық қабілетіңіз бар ма?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"80ktr\",\"text\":\"Онда біз сізді іздеп жүрміз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9fi8t\",\"text\":\"Бізге жауапты, белсенді және нәтижеге жұмыс істей алатын мобилограф/smm қажет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72e3c\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36j09\",\"text\":\"Сіздің міндеттеріңіз:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4475t\",\"text\":\"• Фото және видео контент түсіру;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bm30l\",\"text\":\"• Reels және Stories үшін материал дайындау;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"849s\",\"text\":\"• Instagram парақшасын жүргізуге көмектесу;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a72ip\",\"text\":\"• Контент жоспарын орындау;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jqe2\",\"text\":\"• Апта сайын атқарылған жұмыстар бойынша есеп беру;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4a110\",\"text\":\"• Компанияның сатылымын арттыруға үлес қосу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2deen\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ithc\",\"text\":\"Сізде қандай құралдар болады?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51qg1\",\"text\":\"Компанияның Instagram аккаунты. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8egul\",\"text\":\"Контент үшін тауарлар. Барлық тауарлар түсірілім жасауға беріледі.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57cvd\",\"text\":\"Түсірілім локациялары. Складта, сыртқы локацияларда контент түсіру мүмкіндігі бар.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"pole\",\"text\":\"Дайын идеялар мен тапсырмалар. Контент жоспарымен және негізгі тапсырмалармен қамтамасыз етіледі.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"782uu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t49r\",\"text\":\"Сіз не аласыз?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3tq4m\",\"text\":\"• Мансаптық өсу мүмкіндігі;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3c91i\",\"text\":\"• Маркетинг, сату және контент жасау саласында тәжірибе;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hf62\",\"text\":\"• Нәтижеге қарай табысты арттыру мүмкіндігі;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"n2cc\",\"text\":\"• Компаниямен бірге даму мүмкіндігі;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffs04\",\"text\":\"• Жаңа идеяларды ұсыну және жүзеге асыру еркіндігі;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8bg05\",\"text\":\"• Әлеуметтік желілерді жүргізу бойынша тәжірибе жинау.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c852j\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4v36\",\"text\":\"Біз үшін маңызды\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjdi4\",\"text\":\"• Жауапкершілік;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fbka1\",\"text\":\"• Уақытында тапсырма орындау;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"304jh\",\"text\":\"• Шығармашылық көзқарас;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"euch2\",\"text\":\"• Үнемі даму және жаңа нәрсе үйренуге дайын болу;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ern3b\",\"text\":\"• Командамен жұмыс істей білу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5oalk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"nlu7\",\"text\":\"Апталық есеп\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qhgo\",\"text\":\"• Әр аптаның соңында атқарылған жұмыстар бойынша қысқаша есеп тапсырылады.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4fn7\",\"text\":\"• Түсірілген видеолар саны;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5glc8\",\"text\":\"• Жарияланған посттар мен Reels;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"jsaq\",\"text\":\"• Instagram көрсеткіштері;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fegm\",\"text\":\"• Орындалған тапсырмалар;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj2lo\",\"text\":\"• Келесі аптаға ұсыныстар мен идеялар.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74js3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fh6n\",\"text\":\"Іріктеу қалай өтеді?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31pes\",\"text\":\"Біз жауапкершілігі жоғары, ұзақ мерзім жұмыс істеуге дайын кандидаттарды қарастырамыз. Алдымен сұхбаттасу өткізіледі, кейін 1 апталық сынақ мерзімі болады.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8dgkc\",\"text\":\"Сынақ мерзімі барысында кандидаттың:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eos4u\",\"text\":\"• Контент түсіру қабілеті;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5v02u\",\"text\":\"• Жауапкершілігі;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9s1kj\",\"text\":\"• Тапсырмаларды орындау сапасы;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4hnk\",\"text\":\"• Әлеуметтік желілермен жұмыс тәжірибесі бағаланады.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79n9r\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jef9\",\"text\":\"Егер сіз видео түсіруді ұнатсаңыз, дамуға дайын болсаңыз және нәтижеге жұмыс істегіңіз келсе, біздің командаға қош келдіңіз!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"g7j7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"968ej\",\"text\":\"Тұрғылықты мекенжайы: ТЦ Малика, проезд 69,1а\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4h41\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzI0ZGE2ZmU3ZTZjMDE0MWYyNmMyZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a324da6fe7e6c0141f26c2f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a324da6fe7e6c0141f26c2f",
+          "position": "Мобилограф/smm",
+          "id": "Sm9iOjZhMzI0ZGE2ZmU3ZTZjMDE0MWYyNmMyZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3246cedf9bef002143f2ad",
+    "description": "Компаниямызды дамыту мақсатында мобилограф/smm іздейміз.\nБіздің мақсатымыз – әлеуметтік желілер арқылы брендті дамыту, контент сапасын арттыру және сатылым көлемін көбейту.\nAiloMarket — балалар мен үйге арналған тауарларды сататын компания. Біз клиенттерімізге сапалы тауарлар ұсынып, Қазақстан бойынша қызмет көрсетеміз. Қазіргі таңда Instagram және басқа да әлеуметтік желілердегі белсенділігімізді күшейту үшін командаға жаңа маман іздеудеміз.\n\nБіз кімді іздейміз?\nСіз видео түсіргенді ұнатасыз ба? Instagram, Reels, TikTok әлемі сізге жақын ба? Шығармашылық қабілетіңіз бар ма?\nОнда біз сізді іздеп жүрміз.\nБізге жауапты, белсенді және нәтижеге жұмыс істей алатын мобилограф/smm қажет.\n\nСіздің міндеттеріңіз:\n• Фото және видео контент түсіру;\n• Reels және Stories үшін материал дайындау;\n• Instagram парақшасын жүргізуге көмектесу;\n• Контент жоспарын орындау;\n• Апта сайын атқарылған жұмыстар бойынша есеп беру;\n• Компанияның сатылымын арттыруға үлес қосу.\n\nСізде қандай құралдар болады?\nКомпанияның Instagram аккаунты. \nКонтент үшін тауарлар. Барлық тауарлар түсірілім жасауға беріледі.\nТүсірілім локациялары. Складта, сыртқы локацияларда контент түсіру мүмкіндігі бар.\nДайын идеялар мен тапсырмалар. Контент жоспарымен және негізгі тапсырмалармен қамтамасыз етіледі.\n\nСіз не аласыз?\n• Мансаптық өсу мүмкіндігі;\n• Маркетинг, сату және контент жасау саласында тәжірибе;\n• Нәтижеге қарай табысты арттыру мүмкіндігі;\n• Компаниямен бірге даму мүмкіндігі;\n• Жаңа идеяларды ұсыну және жүзеге асыру еркіндігі;\n• Әлеуметтік желілерді жүргізу бойынша тәжірибе жинау.\n\nБіз үшін маңызды\n• Жауапкершілік;\n• Уақытында тапсырма орындау;\n• Шығармашылық көзқарас;\n• Үнемі даму және жаңа нәрсе үйренуге дайын болу;\n• Командамен жұмыс істей білу.\n\nАпталық есеп\n• Әр аптаның соңында атқарылған жұмыстар бойынша қысқаша есеп тапсырылады.\n• Түсірілген видеолар саны;\n• Жарияланған посттар мен Reels;\n• Instagram көрсеткіштері;\n• Орындалған тапсырмалар;\n• Келесі аптаға ұсыныстар мен идеялар.\n\nІріктеу қалай өтеді?\nБіз жауапкершілігі жоғары, ұзақ мерзім жұмыс істеуге дайын кандидаттарды қарастырамыз. Алдымен сұхбаттасу өткізіледі, кейін 1 апталық сынақ мерзімі болады.\nСынақ мерзімі барысында кандидаттың:\n• Контент түсіру қабілеті;\n• Жауапкершілігі;\n• Тапсырмаларды орындау сапасы;\n• Әлеуметтік желілермен жұмыс тәжірибесі бағаланады.\n\nЕгер сіз видео түсіруді ұнатсаңыз, дамуға дайын болсаңыз және нәтижеге жұмыс істегіңіз келсе, біздің командаға қош келдіңіз!\n\nТұрғылықты мекенжайы: ТЦ Малика, проезд 69,1а\n",
+    "createdAt": "2026-06-17T07:32:54.444Z",
+    "stats": {
+      "views": 68,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Мобилограф/smm",
+    "description": "Компаниямызды дамыту мақсатында мобилограф/smm іздейміз.\nБіздің мақсатымыз – әлеуметтік желілер арқылы брендті дамыту, контент сапасын арттыру және сатылым көлемін көбейту.\nAiloMarket — балалар мен үйге арналған тауарларды сататын компания. Біз клиенттерімізге сапалы тауарлар ұсынып, Қазақстан бойынша қызмет көрсетеміз. Қазіргі таңда Instagram және басқа да әлеуметтік желілердегі белсенділігімізді күшейту үшін командаға жаңа маман іздеудеміз.\n\nБіз кімді іздейміз?\nСіз видео түсіргенді ұнатасыз ба? Instagram, Reels, TikTok әлемі сізге жақын ба? Шығармашылық қабілетіңіз бар ма?\nОнда біз сізді іздеп жүрміз.\nБізге жауапты, белсенді және нәтижеге жұмыс істей алатын мобилограф/smm қажет.\n\nСіздің міндеттеріңіз:\n• Фото және видео контент түсіру;\n• Reels және Stories үшін материал дайындау;\n• Instagram парақшасын жүргізуге көмектесу;\n• Контент жоспарын орындау;\n• Апта сайын атқарылған жұмыстар бойынша есеп беру;\n• Компанияның сатылымын арттыруға үлес қосу.\n\nСізде қандай құралдар болады?\nКомпанияның Instagram аккаунты. \nКонтент үшін тауарлар. Барлық тауарлар түсірілім жасауға беріледі.\nТүсірілім локациялары. Складта, сыртқы локацияларда контент түсіру мүмкіндігі бар.\nДайын идеялар мен тапсырмалар. Контент жоспарымен және негізгі тапсырмалармен қамтамасыз етіледі.\n\nСіз не аласыз?\n• Мансаптық өсу мүмкіндігі;\n• Маркетинг, сату және контент жасау саласында тәжірибе;\n• Нәтижеге қарай табысты арттыру мүмкіндігі;\n• Компаниямен бірге даму мүмкіндігі;\n• Жаңа идеяларды ұсыну және жүзеге асыру еркіндігі;\n• Әлеуметтік желілерді жүргізу бойынша тәжірибе жинау.\n\nБіз үшін маңызды\n• Жауапкершілік;\n• Уақытында тапсырма орындау;\n• Шығармашылық көзқарас;\n• Үнемі даму және жаңа нәрсе үйренуге дайын болу;\n• Командамен жұмыс істей білу.\n\nАпталық есеп\n• Әр аптаның соңында атқарылған жұмыстар бойынша қысқаша есеп тапсырылады.\n• Түсірілген видеолар саны;\n• Жарияланған посттар мен Reels;\n• Instagram көрсеткіштері;\n• Орындалған тапсырмалар;\n• Келесі аптаға ұсыныстар мен идеялар.\n\nІріктеу қалай өтеді?\nБіз жауапкершілігі жоғары, ұзақ мерзім жұмыс істеуге дайын кандидаттарды қарастырамыз. Алдымен сұхбаттасу өткізіледі, кейін 1 апталық сынақ мерзімі болады.\nСынақ мерзімі барысында кандидаттың:\n• Контент түсіру қабілеті;\n• Жауапкершілігі;\n• Тапсырмаларды орындау сапасы;\n• Әлеуметтік желілермен жұмыс тәжірибесі бағаланады.\n\nЕгер сіз видео түсіруді ұнатсаңыз, дамуға дайын болсаңыз және нәтижеге жұмыс істегіңіз келсе, біздің командаға қош келдіңіз!\n\nТұрғылықты мекенжайы: ТЦ Малика, проезд 69,1а\n",
+    "datePosted": "2026-06-17",
+    "validThrough": "2026-07-17T07:32:54+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "AiloMarket",
+      "sameAs": "https://rabota.kz/company/6a3246cedf9bef002143f2ad"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

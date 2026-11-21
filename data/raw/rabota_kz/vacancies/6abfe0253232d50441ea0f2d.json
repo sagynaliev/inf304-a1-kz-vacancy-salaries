@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6abfe0253232d50441ea0f2d",
+  "fetched_at": "2026-11-21T11:44:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYmZlMDI1MzIzMmQ1MDQ0MWVhMGYyZA==",
+    "cabinetId": "6abd3f36312d6f00e22db9e4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-07T11:38:46.919Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abd42c03453fb00e1a33769",
+      "displayedName": "Кадровое агенство",
+      "name": "Марзал",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-10-02T11:08:11.066Z",
+      "cabinetId": "6abd3f36312d6f00e22db9e4",
+      "id": "Q29tcGFueTo2YWJkNDJjMDM0NTNmYjAwZTFhMzM3Njk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Виды отчетности",
+      "Ведение бухгалтерского учета",
+      "Формирование платежей , начисление зп "
+    ],
+    "_id": "6abfe0253232d50441ea0f2d",
+    "jobVisibility": "published",
+    "descriptionRaw": "Срочно вакансии бухгалтера в удаленном формате. Зп от 200.000 -400.000 тг. Трудоустройство платное.\n\nПишите на ватсап 87767284488",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmZlMDI1MzIzMmQ1MDQ0MWVhMGYyZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abfe0253232d50441ea0f2d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abfe0253232d50441ea0f2d",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhYmZlMDI1MzIzMmQ1MDQ0MWVhMGYyZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abd42c03453fb00e1a33769",
+    "description": "Срочно вакансии бухгалтера в удаленном формате. Зп от 200.000 -400.000 тг. Трудоустройство платное.\n\nПишите на ватсап 87767284488",
+    "createdAt": "2026-10-02T16:47:33.241Z",
+    "stats": {
+      "views": 158,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Срочно вакансии бухгалтера в удаленном формате. Зп от 200.000 -400.000 тг. Трудоустройство платное.\n\nПишите на ватсап 87767284488",
+    "datePosted": "2026-10-02",
+    "validThrough": "2026-11-02T16:47:33+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Кадровое агенство",
+      "sameAs": "https://rabota.kz/company/6abd42c03453fb00e1a33769"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

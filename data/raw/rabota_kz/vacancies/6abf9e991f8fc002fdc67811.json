@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20%7C%20%D0%A3%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE/6abf9e991f8fc002fdc67811",
+  "fetched_at": "2026-11-21T11:44:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYmY5ZTk5MWY4ZmMwMDJmZGM2NzgxMQ==",
+    "cabinetId": "69fb18d1a3443700210cf0f7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-02T12:07:53.742Z",
+    "position": "Специалист онлайн-поддержки | Удалённо",
+    "status": "approved",
+    "salary": {
+      "from": 500,
+      "to": 1200,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "69fb1d24bd155100bd78963d",
+      "displayedName": "АЛСИ ",
+      "name": "АЛСИ Торговая Сеть",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-02T12:27:55.756Z",
+      "cabinetId": "69fb18d1a3443700210cf0f7",
+      "id": "Q29tcGFueTo2OWZiMWQyNGJkMTU1MTAwYmQ3ODk2M2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Уверенное пользование ПК",
+      "Грамотная письменная речь",
+      "Внимательность и ответственность"
+    ],
+    "_id": "6abf9e991f8fc002fdc67811",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"abqfh\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9mf8j\",\"text\":\"В команду нужен специалист для работы с клиентскими обращениями в онлайн-формате. Подойдёт тем, кто любит общение, умеет быстро ориентироваться в информации и хочет развиваться в удалённой работе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"acl4e\",\"text\":\"Ваши задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cf6un\",\"text\":\"Обработка входящих обращений;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pfv2\",\"text\":\"Общение с клиентами в чате;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cgcj\",\"text\":\"Предоставление необходимой информации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aogun\",\"text\":\"Сопровождение клиентов в процессе работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1pjf0\",\"text\":\"Внесение данных в рабочие таблицы и системы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9ivi\",\"text\":\"Решение стандартных вопросов и передача сложных обращений ответственному специалисту.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cu52e\",\"text\":\"Что важно:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8966q\",\"text\":\"Грамотная письменная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mnlf\",\"text\":\"Уверенное владение ПК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"12h6u\",\"text\":\"Внимательность к деталям;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4brql\",\"text\":\"Ответственный подход к задачам;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"avfm7\",\"text\":\"Вежливость и умение находить общий язык с людьми;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffeqn\",\"text\":\"Опыт не обязателен — предусмотрено обучение.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c673p\",\"text\":\"Что предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpt3k\",\"text\":\"Полностью удалённый формат;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1g50\",\"text\":\"Понятное обучение перед началом работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9rp4n\",\"text\":\"Поддержку наставника;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bijgu\",\"text\":\"Дружелюбную рабочую атмосферу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jq0r\",\"text\":\"Возможность развиваться внутри команды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cc8ve\",\"text\":\"Работу из любой удобной локации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqo9l\",\"text\":\"Откликайтесь на вакансию — расскажем подробнее о работе и дальнейших этапах сотрудничества.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmY5ZTk5MWY4ZmMwMDJmZGM2NzgxMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abf9e991f8fc002fdc67811",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abf9e991f8fc002fdc67811",
+          "position": "Специалист онлайн-поддержки | Удалённо",
+          "id": "Sm9iOjZhYmY5ZTk5MWY4ZmMwMDJmZGM2NzgxMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69fb1d24bd155100bd78963d",
+    "description": " \nВ команду нужен специалист для работы с клиентскими обращениями в онлайн-формате. Подойдёт тем, кто любит общение, умеет быстро ориентироваться в информации и хочет развиваться в удалённой работе.\nВаши задачи:\nОбработка входящих обращений;\nОбщение с клиентами в чате;\nПредоставление необходимой информации;\nСопровождение клиентов в процессе работы;\nВнесение данных в рабочие таблицы и системы;\nРешение стандартных вопросов и передача сложных обращений ответственному специалисту.\nЧто важно:\nГрамотная письменная речь;\nУверенное владение ПК;\nВнимательность к деталям;\nОтветственный подход к задачам;\nВежливость и умение находить общий язык с людьми;\nОпыт не обязателен — предусмотрено обучение.\nЧто предлагаем:\nПолностью удалённый формат;\nПонятное обучение перед началом работы;\nПоддержку наставника;\nДружелюбную рабочую атмосферу;\nВозможность развиваться внутри команды;\nРаботу из любой удобной локации.\nОткликайтесь на вакансию — расскажем подробнее о работе и дальнейших этапах сотрудничества.",
+    "createdAt": "2026-10-02T12:07:53.737Z",
+    "stats": {
+      "views": 399,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист онлайн-поддержки | Удалённо",
+    "description": " \nВ команду нужен специалист для работы с клиентскими обращениями в онлайн-формате. Подойдёт тем, кто любит общение, умеет быстро ориентироваться в информации и хочет развиваться в удалённой работе.\nВаши задачи:\nОбработка входящих обращений;\nОбщение с клиентами в чате;\nПредоставление необходимой информации;\nСопровождение клиентов в процессе работы;\nВнесение данных в рабочие таблицы и системы;\nРешение стандартных вопросов и передача сложных обращений ответственному специалисту.\nЧто важно:\nГрамотная письменная речь;\nУверенное владение ПК;\nВнимательность к деталям;\nОтветственный подход к задачам;\nВежливость и умение находить общий язык с людьми;\nОпыт не обязателен — предусмотрено обучение.\nЧто предлагаем:\nПолностью удалённый формат;\nПонятное обучение перед началом работы;\nПоддержку наставника;\nДружелюбную рабочую атмосферу;\nВозможность развиваться внутри команды;\nРаботу из любой удобной локации.\nОткликайтесь на вакансию — расскажем подробнее о работе и дальнейших этапах сотрудничества.",
+    "datePosted": "2026-10-02",
+    "validThrough": "2026-11-02T12:07:53+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛСИ ",
+      "sameAs": "https://rabota.kz/company/69fb1d24bd155100bd78963d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1200
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

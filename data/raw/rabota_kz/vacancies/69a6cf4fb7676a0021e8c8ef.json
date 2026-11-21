@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69a6cf4fb7676a0021e8c8ef",
+  "fetched_at": "2026-11-21T12:06:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YTZjZjRmYjc2NzZhMDAyMWU4YzhlZg==",
+    "cabinetId": "6967321c78bae600454479c4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-03T12:08:47.801Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6967348baf872500bdc6aa20",
+      "displayedName": "CTCS Logistics",
+      "name": "CTCS Logistics",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-14T13:13:45.579Z",
+      "cabinetId": "6967321c78bae600454479c4",
+      "id": "Q29tcGFueTo2OTY3MzQ4YmFmODcyNTAwYmRjNmFhMjA=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Поиск и привлечение клиентов",
+      "Активные продажи",
+      "Подготовка коммерческих предложений"
+    ],
+    "_id": "69a6cf4fb7676a0021e8c8ef",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"edv5q\",\"text\":\"Обязанности:\\nАктивный поиск и привлечение клиентов\\nФормирование и ведение клиентской базы\\nПроведение переговоров и презентаций\\nПодготовка коммерческих предложений\\nЗаключение договоров\\nАнализ рынка и конкурентов\\nРазработка и реализация плана продаж\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvvvr\",\"text\":\"Требования:\\nОпыт продаж в B2B / B2C\\nУмение выстраивать долгосрочные отношения\\nОпыт в логистике, ВЭД или таможенном оформлении\\nПонимание Инкотермс и базовых логистических процессов\\nСамостоятельность и высокий уровень ответственности \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTZjZjRmYjc2NzZhMDAyMWU4YzhlZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a6cf4fb7676a0021e8c8ef",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a6cf4fb7676a0021e8c8ef",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5YTZjZjRmYjc2NzZhMDAyMWU4YzhlZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6967348baf872500bdc6aa20",
+    "description": "Обязанности:\nАктивный поиск и привлечение клиентов\nФормирование и ведение клиентской базы\nПроведение переговоров и презентаций\nПодготовка коммерческих предложений\nЗаключение договоров\nАнализ рынка и конкурентов\nРазработка и реализация плана продаж\n\nТребования:\nОпыт продаж в B2B / B2C\nУмение выстраивать долгосрочные отношения\nОпыт в логистике, ВЭД или таможенном оформлении\nПонимание Инкотермс и базовых логистических процессов\nСамостоятельность и высокий уровень ответственности ",
+    "createdAt": "2026-03-03T12:08:47.799Z",
+    "stats": {
+      "views": 101,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Обязанности:\nАктивный поиск и привлечение клиентов\nФормирование и ведение клиентской базы\nПроведение переговоров и презентаций\nПодготовка коммерческих предложений\nЗаключение договоров\nАнализ рынка и конкурентов\nРазработка и реализация плана продаж\n\nТребования:\nОпыт продаж в B2B / B2C\nУмение выстраивать долгосрочные отношения\nОпыт в логистике, ВЭД или таможенном оформлении\nПонимание Инкотермс и базовых логистических процессов\nСамостоятельность и высокий уровень ответственности ",
+    "datePosted": "2026-03-03",
+    "validThrough": "2026-04-03T12:08:47+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "CTCS Logistics",
+      "sameAs": "https://rabota.kz/company/6967348baf872500bdc6aa20"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

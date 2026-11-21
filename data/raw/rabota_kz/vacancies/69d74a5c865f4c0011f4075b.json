@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F/69d74a5c865f4c0011f4075b",
+  "fetched_at": "2026-11-21T12:04:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZDc0YTVjODY1ZjRjMDAxMWY0MDc1Yg==",
+    "cabinetId": "64ed83c60adfb60ab91ff359",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-09T06:44:05.601Z",
+    "position": "Ассистент руководителя",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "64ed87c2f8613e05c10fb038",
+      "displayedName": "АЛТЫН ОРДА СТРОЙМАРКЕТ",
+      "name": "КУВАЛДА",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "64ed83c60adfb60ab91ff359",
+      "id": "Q29tcGFueTo2NGVkODdjMmY4NjEzZTA1YzEwZmIwMzg=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Ответственность",
+      "Инициативность",
+      "Исполнительность"
+    ],
+    "_id": "69d74a5c865f4c0011f4075b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1dvj7\",\"text\":\" ALTOR строймаркет в поиске личного бизнес-ассистента руководителя \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":66,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9phh5\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0o34\",\"text\":\"Ведение отчетности и аналитики (Excel / Google Таблицы)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31kan\",\"text\":\"Составление таблиц, сводных отчетов, контроль показателей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nuqv\",\"text\":\"Подготовка аналитических данных для руководителя\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akbcu\",\"text\":\"Контроль выполнения задач и сроков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84i4o\",\"text\":\"Ведение деловой переписки и коммуникация с сотрудниками\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4i3s5\",\"text\":\"Организация встреч, задач и рабочего процесса руководителя\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"br04f\",\"text\":\"Работа с документами, систематизация информации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4j751\",\"text\":\"Оптимизация процессов (упрощение, автоматизация)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bsoh\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3vpsm\",\"text\":\"Опыт работы ассистентом / администратором / аналитиком\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8dor\",\"text\":\"Отличное знание Excel (формулы, сводные таблицы, фильтры)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6nrr2\",\"text\":\"Уверенное владение Google Таблицами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74c94\",\"text\":\"Навыки работы с отчетами и цифрами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1tci\",\"text\":\"Системное мышление и внимательность к деталям\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dm3l\",\"text\":\"Умение работать с большим объемом информации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"56sjj\",\"text\":\"Организованность и ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jlh4\",\"text\":\"Умение расставлять приоритеты и соблюдать сроки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8k3un\",\"text\":\"Коммуникабельность и грамотная речь\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcdbb\",\"text\":\"Самостоятельность и инициативность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffvnc\",\"text\":\"Будет плюсом:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"emors\",\"text\":\"Опыт в аналитике продаж / бизнес-показателей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8dt4d\",\"text\":\"Знание 1С\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8pp7c\",\"text\":\"Навыки автоматизации (формулы, базовые скрипты)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"euk0m\",\"text\":\"Работа с CRM / Bitrix / другими системами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1sjp\",\"text\":\"Опыт работы с руководителем напрямую\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5bmmd\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9obn2\",\"text\":\"График 5/2, с 09:00 до 18:00\\nОфициальное трудоустройство\\nЗаработная плата: 250 000 тенге + KPI (бонусы по результатам работы)\\nРабота напрямую с руководителем (опыт и быстрый рост)\\nВозможность карьерного и профессионального развития\\nКомфортный офис и сильная команда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":75,\"length\":50,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZDc0YTVjODY1ZjRjMDAxMWY0MDc1Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69d74a5c865f4c0011f4075b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69d74a5c865f4c0011f4075b",
+          "position": "Ассистент руководителя",
+          "id": "Sm9iOjY5ZDc0YTVjODY1ZjRjMDAxMWY0MDc1Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "64ed87c2f8613e05c10fb038",
+    "description": " ALTOR строймаркет в поиске личного бизнес-ассистента руководителя \nОбязанности:\nВедение отчетности и аналитики (Excel / Google Таблицы)\nСоставление таблиц, сводных отчетов, контроль показателей\nПодготовка аналитических данных для руководителя\nКонтроль выполнения задач и сроков\nВедение деловой переписки и коммуникация с сотрудниками\nОрганизация встреч, задач и рабочего процесса руководителя\nРабота с документами, систематизация информации\nОптимизация процессов (упрощение, автоматизация)\nТребования:\nОпыт работы ассистентом / администратором / аналитиком\nОтличное знание Excel (формулы, сводные таблицы, фильтры)\nУверенное владение Google Таблицами\nНавыки работы с отчетами и цифрами\nСистемное мышление и внимательность к деталям\nУмение работать с большим объемом информации\nОрганизованность и ответственность\nУмение расставлять приоритеты и соблюдать сроки\nКоммуникабельность и грамотная речь\nСамостоятельность и инициативность\nБудет плюсом:\nОпыт в аналитике продаж / бизнес-показателей\nЗнание 1С\nНавыки автоматизации (формулы, базовые скрипты)\nРабота с CRM / Bitrix / другими системами\nОпыт работы с руководителем напрямую\nУсловия:\nГрафик 5/2, с 09:00 до 18:00\nОфициальное трудоустройство\nЗаработная плата: 250 000 тенге + KPI (бонусы по результатам работы)\nРабота напрямую с руководителем (опыт и быстрый рост)\nВозможность карьерного и профессионального развития\nКомфортный офис и сильная команда",
+    "createdAt": "2026-04-09T06:42:36.865Z",
+    "stats": {
+      "views": 87,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент руководителя",
+    "description": " ALTOR строймаркет в поиске личного бизнес-ассистента руководителя \nОбязанности:\nВедение отчетности и аналитики (Excel / Google Таблицы)\nСоставление таблиц, сводных отчетов, контроль показателей\nПодготовка аналитических данных для руководителя\nКонтроль выполнения задач и сроков\nВедение деловой переписки и коммуникация с сотрудниками\nОрганизация встреч, задач и рабочего процесса руководителя\nРабота с документами, систематизация информации\nОптимизация процессов (упрощение, автоматизация)\nТребования:\nОпыт работы ассистентом / администратором / аналитиком\nОтличное знание Excel (формулы, сводные таблицы, фильтры)\nУверенное владение Google Таблицами\nНавыки работы с отчетами и цифрами\nСистемное мышление и внимательность к деталям\nУмение работать с большим объемом информации\nОрганизованность и ответственность\nУмение расставлять приоритеты и соблюдать сроки\nКоммуникабельность и грамотная речь\nСамостоятельность и инициативность\nБудет плюсом:\nОпыт в аналитике продаж / бизнес-показателей\nЗнание 1С\nНавыки автоматизации (формулы, базовые скрипты)\nРабота с CRM / Bitrix / другими системами\nОпыт работы с руководителем напрямую\nУсловия:\nГрафик 5/2, с 09:00 до 18:00\nОфициальное трудоустройство\nЗаработная плата: 250 000 тенге + KPI (бонусы по результатам работы)\nРабота напрямую с руководителем (опыт и быстрый рост)\nВозможность карьерного и профессионального развития\nКомфортный офис и сильная команда",
+    "datePosted": "2026-04-09",
+    "validThrough": "2026-05-09T06:42:36+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛТЫН ОРДА СТРОЙМАРКЕТ",
+      "sameAs": "https://rabota.kz/company/64ed87c2f8613e05c10fb038"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

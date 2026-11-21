@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69d41a5bfa096000a519fb13",
+  "fetched_at": "2026-11-21T12:04:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZDQxYTViZmEwOTYwMDBhNTE5ZmIxMw==",
+    "cabinetId": "69d4137e417f6400b1d245a4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-06T20:41:33.884Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 373000,
+      "to": 854000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69d416c4bb8b9b008d837827",
+      "displayedName": "Школа Google-рекламы Игоря Ивицкого",
+      "name": "Игорь Ивицкий",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69d4137e417f6400b1d245a4",
+      "id": "Q29tcGFueTo2OWQ0MTZjNGJiOGI5YjAwOGQ4Mzc4Mjc=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Навыки продаж и ведения переговоров",
+      "Работа с клиентами",
+      "Опыт в онлайн-продажах"
+    ],
+    "_id": "69d41a5bfa096000a519fb13",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9qfih\",\"text\":\"Менеджер по продажам (тёплые заявки, удалённо)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"alo66\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7aprk\",\"text\":\"Если тебе нравится общаться с людьми, ты умеешь слушать и находить решения — эта работа может стать твоей любимой.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bg9su\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4cpc\",\"text\":\"Мы — украинская онлайн-школа, которая помогает предпринимателям находить клиентов через Google Ads. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55iak\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1k0nd\",\"text\":\"Работаем удалённо и сотрудничаем с командами по всему миру. Наш продукт работает, клиенты это чувствуют — и именно поэтому заявки есть постоянно. Тебе не придётся никому «звонить в холодную» — люди уже заинтересованы, твоя задача помочь им сделать правильный шаг.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":59,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9hjed\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tg4\",\"text\":\"Что будешь делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mcke\",\"text\":\"\\t∙\\tОбщаться с тёплыми клиентами, которые уже оставили заявку.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9v9lh\",\"text\":\"\\t∙\\tПроводить консультации, выявлять потребности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"989qt\",\"text\":\"\\t∙\\tПодбирать решения и сопровождать до сделки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"26cc9\",\"text\":\"\\t∙\\tВыполнять план — и зарабатывать больше, когда перевыполняешь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"acons\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"i9t4\",\"text\":\"Ты наш человек, если:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"34a89\",\"text\":\"\\t∙\\tУже продавал(-а) и знаешь, каково это — когда клиент говорит «да»\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvp0i\",\"text\":\"\\t∙\\tНе сдаёшься после первого «подумаю», а ищешь подход.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bms\",\"text\":\"\\t∙\\tЛюбишь результат и хочешь, чтобы зарплата от него зависела.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8i8ed\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5km97\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8u1u9\",\"text\":\"\\t∙\\tДоход: 373 000 – 854 000+ тенге (ставка + % без потолка)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ldmr\",\"text\":\"\\t∙\\tПолностью удалённо, Пн– Пт 9:00–18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlh6t\",\"text\":\"\\t∙\\tСтабильный поток заявок — мы обеспечиваем, ты закрываешь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amoo5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc03e\",\"text\":\"Что получишь от нас:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"43o4h\",\"text\":\"\\t∙\\tОбучение и поддержку с первого дня.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"50oqp\",\"text\":\"\\t∙\\tОпыт работы с предпринимателями и владельцами бизнеса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"67rth\",\"text\":\"\\t∙\\tРеальное влияние на свой доход — без ограничений.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vj57\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6lff7\",\"text\":\"Готов(-а) попробовать?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9krke\",\"text\":\"Нажимай «Откликнуться» — рассмотрим резюме и свяжемся в течение 1–2 дней. Будем рады познакомиться! 👋\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZDQxYTViZmEwOTYwMDBhNTE5ZmIxMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69d41a5bfa096000a519fb13",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69d41a5bfa096000a519fb13",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5ZDQxYTViZmEwOTYwMDBhNTE5ZmIxMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69d416c4bb8b9b008d837827",
+    "description": "Менеджер по продажам (тёплые заявки, удалённо)\n\nЕсли тебе нравится общаться с людьми, ты умеешь слушать и находить решения — эта работа может стать твоей любимой.\n\nМы — украинская онлайн-школа, которая помогает предпринимателям находить клиентов через Google Ads. \n\nРаботаем удалённо и сотрудничаем с командами по всему миру. Наш продукт работает, клиенты это чувствуют — и именно поэтому заявки есть постоянно. Тебе не придётся никому «звонить в холодную» — люди уже заинтересованы, твоя задача помочь им сделать правильный шаг.\n\nЧто будешь делать:\n\t∙\tОбщаться с тёплыми клиентами, которые уже оставили заявку.\n\t∙\tПроводить консультации, выявлять потребности.\n\t∙\tПодбирать решения и сопровождать до сделки.\n\t∙\tВыполнять план — и зарабатывать больше, когда перевыполняешь.\n\nТы наш человек, если:\n\t∙\tУже продавал(-а) и знаешь, каково это — когда клиент говорит «да»\n\t∙\tНе сдаёшься после первого «подумаю», а ищешь подход.\n\t∙\tЛюбишь результат и хочешь, чтобы зарплата от него зависела.\n\nУсловия:\n\t∙\tДоход: 373 000 – 854 000+ тенге (ставка + % без потолка)\n\t∙\tПолностью удалённо, Пн– Пт 9:00–18:00\n\t∙\tСтабильный поток заявок — мы обеспечиваем, ты закрываешь.\n\nЧто получишь от нас:\n\t∙\tОбучение и поддержку с первого дня.\n\t∙\tОпыт работы с предпринимателями и владельцами бизнеса.\n\t∙\tРеальное влияние на свой доход — без ограничений.\n\nГотов(-а) попробовать?\nНажимай «Откликнуться» — рассмотрим резюме и свяжемся в течение 1–2 дней. Будем рады познакомиться! 👋",
+    "createdAt": "2026-04-06T20:40:59.223Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Менеджер по продажам (тёплые заявки, удалённо)\n\nЕсли тебе нравится общаться с людьми, ты умеешь слушать и находить решения — эта работа может стать твоей любимой.\n\nМы — украинская онлайн-школа, которая помогает предпринимателям находить клиентов через Google Ads. \n\nРаботаем удалённо и сотрудничаем с командами по всему миру. Наш продукт работает, клиенты это чувствуют — и именно поэтому заявки есть постоянно. Тебе не придётся никому «звонить в холодную» — люди уже заинтересованы, твоя задача помочь им сделать правильный шаг.\n\nЧто будешь делать:\n\t∙\tОбщаться с тёплыми клиентами, которые уже оставили заявку.\n\t∙\tПроводить консультации, выявлять потребности.\n\t∙\tПодбирать решения и сопровождать до сделки.\n\t∙\tВыполнять план — и зарабатывать больше, когда перевыполняешь.\n\nТы наш человек, если:\n\t∙\tУже продавал(-а) и знаешь, каково это — когда клиент говорит «да»\n\t∙\tНе сдаёшься после первого «подумаю», а ищешь подход.\n\t∙\tЛюбишь результат и хочешь, чтобы зарплата от него зависела.\n\nУсловия:\n\t∙\tДоход: 373 000 – 854 000+ тенге (ставка + % без потолка)\n\t∙\tПолностью удалённо, Пн– Пт 9:00–18:00\n\t∙\tСтабильный поток заявок — мы обеспечиваем, ты закрываешь.\n\nЧто получишь от нас:\n\t∙\tОбучение и поддержку с первого дня.\n\t∙\tОпыт работы с предпринимателями и владельцами бизнеса.\n\t∙\tРеальное влияние на свой доход — без ограничений.\n\nГотов(-а) попробовать?\nНажимай «Откликнуться» — рассмотрим резюме и свяжемся в течение 1–2 дней. Будем рады познакомиться! 👋",
+    "datePosted": "2026-04-06",
+    "validThrough": "2026-05-06T20:40:59+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Школа Google-рекламы Игоря Ивицкого",
+      "sameAs": "https://rabota.kz/company/69d416c4bb8b9b008d837827"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 854000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

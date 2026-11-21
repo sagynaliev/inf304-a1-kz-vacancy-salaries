@@ -628,3 +628,22 @@ def test_employment_ids_are_mapped_to_readable_labels():
     row, _, _ = parse_job_page(page_html(job, json_ld), job_url(vid), FIXED_NOW)
 
     assert row["employment"] == "Стажировка; Фриланс; Вахта"
+
+
+def test_archival_mode_keeps_a_public_expired_ad(tmp_path):
+    expired_id = vacancy_id(1)
+    url = job_url(expired_id)
+    client = FakeRabotaClient(
+        make_sitemap([(url, "2026-11-17T00:00:00Z")]),
+        {page_path(url): page_html(
+            make_job(expired_id, expired_at="2026-11-17T00:00:00Z"),
+            make_json_ld(expired_id),
+        )},
+    )
+    stats = run_rabota(client, tmp_path, limit=1, include_inactive=True)
+    assert stats["include_inactive"]
+    archive = csv_path(tmp_path).with_name("rabota_kz_archive.csv")
+    assert load_collected_ids(archive) == {expired_id}
+    assert not csv_path(tmp_path).exists()
+    saved = tmp_path / "data" / "raw" / "rabota_kz" / "vacancies" / f"{expired_id}.json"
+    assert saved.is_file()

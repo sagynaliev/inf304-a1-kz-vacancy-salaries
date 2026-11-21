@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D0%B2%D0%B5%D0%BD%D1%82%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D0%B8%20%D0%B8%20%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20/69dcb2e6db213c00113397ef",
+  "fetched_at": "2026-11-21T12:04:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZGNiMmU2ZGIyMTNjMDAxMTMzOTdlZg==",
+    "cabinetId": "69dcafe1c94c200321b0c504",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-13T09:09:58.851Z",
+    "position": "Специалист по обслуживанию систем вентиляции и кондиционирования ",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69dcb1b646b175008d73ca0f",
+      "displayedName": "International Safety Standard",
+      "name": "International Safety Standard",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-13T12:01:25.851Z",
+      "cabinetId": "69dcafe1c94c200321b0c504",
+      "id": "Q29tcGFueTo2OWRjYjFiNjQ2YjE3NTAwOGQ3M2NhMGY=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "project"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Обслуживание систем",
+      "Осмотр и проверка",
+      "Выявление неисправностей"
+    ],
+    "_id": "69dcb2e6db213c00113397ef",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2l3p8\",\"text\":\"Высшее образование по специальности «Теплогазоснабжение, вентиляция и охрана воздушного бассейна»;\\nлибо высшее образование по специальности «Строительство», если в приложении к диплому имеются профильные дисциплины по теплогазоснабжению, вентиляции и охране воздушного бассейна;\\nопыт работы от 1 года;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dg5qu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7v9g7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGNiMmU2ZGIyMTNjMDAxMTMzOTdlZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69dcb2e6db213c00113397ef",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69dcb2e6db213c00113397ef",
+          "position": "Специалист по обслуживанию систем вентиляции и кондиционирования ",
+          "id": "Sm9iOjY5ZGNiMmU2ZGIyMTNjMDAxMTMzOTdlZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69dcb1b646b175008d73ca0f",
+    "description": "Высшее образование по специальности «Теплогазоснабжение, вентиляция и охрана воздушного бассейна»;\nлибо высшее образование по специальности «Строительство», если в приложении к диплому имеются профильные дисциплины по теплогазоснабжению, вентиляции и охране воздушного бассейна;\nопыт работы от 1 года;\n\n",
+    "createdAt": "2026-04-13T09:09:58.848Z",
+    "stats": {
+      "views": 82,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по обслуживанию систем вентиляции и кондиционирования ",
+    "description": "Высшее образование по специальности «Теплогазоснабжение, вентиляция и охрана воздушного бассейна»;\nлибо высшее образование по специальности «Строительство», если в приложении к диплому имеются профильные дисциплины по теплогазоснабжению, вентиляции и охране воздушного бассейна;\nопыт работы от 1 года;\n\n",
+    "datePosted": "2026-04-13",
+    "validThrough": "2026-05-13T09:09:58+00:00",
+    "employmentType": [
+      "full",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "International Safety Standard",
+      "sameAs": "https://rabota.kz/company/69dcb1b646b175008d73ca0f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

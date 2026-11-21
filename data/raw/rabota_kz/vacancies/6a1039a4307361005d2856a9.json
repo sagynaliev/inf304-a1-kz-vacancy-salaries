@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20direct%20Instagram%20%E2%80%94%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE/6a1039a4307361005d2856a9",
+  "fetched_at": "2026-11-21T11:59:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMTAzOWE0MzA3MzYxMDA1ZDI4NTZhOQ==",
+    "cabinetId": "6a1036d672e4c20021301473",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-22T11:10:28.606Z",
+    "position": "Менеджер direct (Instagram) — удаленно",
+    "status": "approved",
+    "salary": {
+      "from": 470000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a10384b307361005d28562f",
+      "displayedName": "АДИС-ТУР",
+      "name": "АДИС-ТУР",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-22T13:04:00.838Z",
+      "cabinetId": "6a1036d672e4c20021301473",
+      "id": "Q29tcGFueTo2YTEwMzg0YjMwNzM2MTAwNWQyODU2MmY=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a1039a4307361005d2856a9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bm97v\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"147t9\",\"text\":\"ТОО «АДИС-ТУР» ищет человека, который будет держать под контролем наш Instagram Direct.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":87,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffvso\",\"text\":\"Мы — туристическая компания, которая помогает людям организовывать комфортные и безопасные путешествия. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frbv3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"br23a\",\"text\":\"Ваши задачи:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"pnpq\",\"text\":\"Отвечать на сообщения в Direct в спокойном, дружелюбном и понятном тоне. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3b5o4\",\"text\":\"Помогать клиентам разбираться в турах, услугах и деталях поездок, оставляя приятное впечатление от общения. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ee147\",\"text\":\"Передавать заявки и обращения профильным специалистам компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54jjd\",\"text\":\"Условия:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aaqrt\",\"text\":\"Формат работы: полностью удалённо \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5m9a4\",\"text\":\"Гибкий график: 5/2, 4/2 или 3/2 (обсуждается индивидуально) \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fjghs\",\"text\":\"Стабильная заработная плата: фикс + бонусная система за результат \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bb28h\",\"text\":\"Выплаты без задержек \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6e9jr\",\"text\":\"Обучение перед стартом и поддержка на всех этапах работы \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n1lm\",\"text\":\"Простые и понятные задачи без сложных технических требований\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0j43\",\"text\":\"Возьмите Direct под свой контроль — и покажите, как выглядит качественная онлайн-коммуникация в туристической сфере.\\n Мы ждем именно вас!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":137,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTAzOWE0MzA3MzYxMDA1ZDI4NTZhOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a1039a4307361005d2856a9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a1039a4307361005d2856a9",
+          "position": "Менеджер direct (Instagram) — удаленно",
+          "id": "Sm9iOjZhMTAzOWE0MzA3MzYxMDA1ZDI4NTZhOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a10384b307361005d28562f",
+    "description": " \nТОО «АДИС-ТУР» ищет человека, который будет держать под контролем наш Instagram Direct.\nМы — туристическая компания, которая помогает людям организовывать комфортные и безопасные путешествия. \n\nВаши задачи:\nОтвечать на сообщения в Direct в спокойном, дружелюбном и понятном тоне. \nПомогать клиентам разбираться в турах, услугах и деталях поездок, оставляя приятное впечатление от общения. \nПередавать заявки и обращения профильным специалистам компании.\nУсловия:\nФормат работы: полностью удалённо \nГибкий график: 5/2, 4/2 или 3/2 (обсуждается индивидуально) \nСтабильная заработная плата: фикс + бонусная система за результат \nВыплаты без задержек \nОбучение перед стартом и поддержка на всех этапах работы \nПростые и понятные задачи без сложных технических требований\nВозьмите Direct под свой контроль — и покажите, как выглядит качественная онлайн-коммуникация в туристической сфере.\n Мы ждем именно вас!",
+    "createdAt": "2026-05-22T11:10:28.596Z",
+    "stats": {
+      "views": 193,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер direct (Instagram) — удаленно",
+    "description": " \nТОО «АДИС-ТУР» ищет человека, который будет держать под контролем наш Instagram Direct.\nМы — туристическая компания, которая помогает людям организовывать комфортные и безопасные путешествия. \n\nВаши задачи:\nОтвечать на сообщения в Direct в спокойном, дружелюбном и понятном тоне. \nПомогать клиентам разбираться в турах, услугах и деталях поездок, оставляя приятное впечатление от общения. \nПередавать заявки и обращения профильным специалистам компании.\nУсловия:\nФормат работы: полностью удалённо \nГибкий график: 5/2, 4/2 или 3/2 (обсуждается индивидуально) \nСтабильная заработная плата: фикс + бонусная система за результат \nВыплаты без задержек \nОбучение перед стартом и поддержка на всех этапах работы \nПростые и понятные задачи без сложных технических требований\nВозьмите Direct под свой контроль — и покажите, как выглядит качественная онлайн-коммуникация в туристической сфере.\n Мы ждем именно вас!",
+    "datePosted": "2026-05-22",
+    "validThrough": "2026-06-22T11:10:28+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АДИС-ТУР",
+      "sameAs": "https://rabota.kz/company/6a10384b307361005d28562f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 470000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

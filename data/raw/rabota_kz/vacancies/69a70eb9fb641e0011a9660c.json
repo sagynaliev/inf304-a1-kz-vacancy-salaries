@@ -1,0 +1,99 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA/69a70eb9fb641e0011a9660c",
+  "fetched_at": "2026-11-21T12:06:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5YTcwZWI5ZmI2NDFlMDAxMWE5NjYwYw==",
+    "cabinetId": "69a70b5fb214e90021301871",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-03T16:39:21.693Z",
+    "position": "Электрик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a70d62b214e900213019d1",
+      "displayedName": "SILK ROAD AUTO",
+      "name": "SILK ROAD AUTO",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69a70b5fb214e90021301871",
+      "id": "Q29tcGFueTo2OWE3MGQ2MmIyMTRlOTAwMjEzMDE5ZDE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Электрик Моторист Коробочник 3Д Геометрист"
+    ],
+    "_id": "69a70eb9fb641e0011a9660c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"46knn\",\"text\":\"Требуются в Автосервис с опытом работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7eps\",\"text\":\"Электронщик\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d4o8\",\"text\":\"3Д Геометрист\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32p16\",\"text\":\"Коробочник\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64s31\",\"text\":\"Моторист \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qra3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTcwZWI5ZmI2NDFlMDAxMWE5NjYwYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a70eb9fb641e0011a9660c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a70eb9fb641e0011a9660c",
+          "position": "Электрик",
+          "id": "Sm9iOjY5YTcwZWI5ZmI2NDFlMDAxMWE5NjYwYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a70d62b214e900213019d1",
+    "description": "Требуются в Автосервис с опытом работы\nЭлектронщик\n3Д Геометрист\nКоробочник\nМоторист \n",
+    "createdAt": "2026-03-03T16:39:21.692Z",
+    "stats": {
+      "views": 87,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электрик",
+    "description": "Требуются в Автосервис с опытом работы\nЭлектронщик\n3Д Геометрист\nКоробочник\nМоторист \n",
+    "datePosted": "2026-03-03",
+    "validThrough": "2026-04-03T16:39:21+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SILK ROAD AUTO",
+      "sameAs": "https://rabota.kz/company/69a70d62b214e900213019d1"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

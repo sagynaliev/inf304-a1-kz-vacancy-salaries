@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Translator/69afd8b8447f8b0011d1467d",
+  "fetched_at": "2026-11-21T12:06:32+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YWZkOGI4NDQ3ZjhiMDAxMWQxNDY3ZA==",
+    "cabinetId": "689869bd5a78320011bbde54",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-10T08:39:20.922Z",
+    "position": "Translator",
+    "status": "approved",
+    "salary": {
+      "from": 1200,
+      "to": 1500,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "68987aee0cb57400bd3de33c",
+      "displayedName": "Горнодобывающая компания",
+      "name": "\"Kazakhstan Kincaid Tianshan Mining Company\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-08-11T12:35:40.878Z",
+      "cabinetId": "689869bd5a78320011bbde54",
+      "id": "Q29tcGFueTo2ODk4N2FlZTBjYjU3NDAwYmQzZGUzM2M=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "可以出差",
+      "商务谈判及日常事务",
+      "最好掌握中俄英哈四种语言"
+    ],
+    "_id": "69afd8b8447f8b0011d1467d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6cj8p\",\"text\":\"做五休二，出差有额外补助。日常每天要来公司上班。\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YWZkOGI4NDQ3ZjhiMDAxMWQxNDY3ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69afd8b8447f8b0011d1467d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69afd8b8447f8b0011d1467d",
+          "position": "Translator",
+          "id": "Sm9iOjY5YWZkOGI4NDQ3ZjhiMDAxMWQxNDY3ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68987aee0cb57400bd3de33c",
+    "description": "做五休二，出差有额外补助。日常每天要来公司上班。",
+    "createdAt": "2026-03-10T08:39:20.921Z",
+    "stats": {
+      "views": 136,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Translator",
+    "description": "做五休二，出差有额外补助。日常每天要来公司上班。",
+    "datePosted": "2026-03-10",
+    "validThrough": "2026-04-10T08:39:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Горнодобывающая компания",
+      "sameAs": "https://rabota.kz/company/68987aee0cb57400bd3de33c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1500
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

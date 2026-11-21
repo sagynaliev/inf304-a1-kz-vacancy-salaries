@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B5%D0%BD%D1%82%D0%B0%D1%83/%D0%90ccount-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/69a16792e29ea200459ccb0c",
+  "fetched_at": "2026-11-21T12:07:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjY5YTE2NzkyZTI5ZWEyMDA0NTljY2IwYw==",
+    "cabinetId": "69a16629e29ea200459cc91b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-27T09:44:50.206Z",
+    "position": "Аccount-менеджер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a1674397abdc00bdf382ae",
+      "displayedName": "Honeywell",
+      "name": "Honeywell",
+      "orgType": 30,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69a16629e29ea200459cc91b",
+      "id": "Q29tcGFueTo2OWExNjc0Mzk3YWJkYzAwYmRmMzgyYWU=",
+      "location": {
+        "name": "Кентау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кентау"
+    },
+    "skills": [],
+    "_id": "69a16792e29ea200459ccb0c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"emcj8\",\"text\":\"As a Sr Account Manager here at Honeywell, you will play a crucial role in driving the company's strategic growth and success. Your leadership and expertise in managing key accounts will enable you to build strong relationships with customers and provide innovative solutions to meet their evolving needs. By guiding and mentoring your team, you will foster a culture of excellence and drive revenue growth, positioning the company as a market leader in strategic account management.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egm6v\",\"text\":\"In this role, your impact on the company will be transformative. Your strategic vision and leadership will drive revenue growth, expand market presence, and strengthen customer relationships. By effectively managing key accounts and guiding your team, you will position the company for long-term success and establish it as a leader in the industry.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37q3e\",\"text\":\"Responsibilities\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g45e\",\"text\":\"KEY RESPONSIBILITIES\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"},{\"offset\":0,\"length\":20,\"style\":\"UNDERLINE\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqnfa\",\"text\":\"Manage and grow a portfolio of strategic accounts, serving as the primary point of contact for customer relationships\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecpcr\",\"text\":\"Develop and execute strategic account plans to drive revenue growth and achieve sales targets\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cist4\",\"text\":\"Build and maintain strong relationships with key stakeholders, understanding their business needs and providing tailored solutions\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4v21j\",\"text\":\"Identify new business opportunities within existing accounts and collaborate with cross-functional teams to deliver value-added solutions\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epgv1\",\"text\":\"Lead contract negotiations and ensure customer satisfaction through effective account management\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8rvce\",\"text\":\"Monitor market trends, competitor activities, and customer feedback to identify areas for improvement and drive continuous growth\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aukik\",\"text\":\"Qualifications\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"25vno\",\"text\":\"YOU MUST HAVE\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"},{\"offset\":0,\"length\":13,\"style\":\"UNDERLINE\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hrh8\",\"text\":\"Minimum of 8-10 years of experience and 5 years in account management or sales, business development, with a proven track record of managing key accounts and driving revenue growth\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"34ci5\",\"text\":\"Strong leadership and team management skills\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"693cl\",\"text\":\"Ability to build and maintain strong relationships with customers and internal stakeholders\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"apfbg\",\"text\":\"Strategic thinking and problem-solving abilities\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b2j7s\",\"text\":\"Excellent communication, negotiation, and presentation skills\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6td7o\",\"text\":\"Proficient in CRM software and Microsoft Office Suite\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1j5b4\",\"text\":\"Kazakh language as advantage\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnj8\",\"text\":\"WE VALUE\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"},{\"offset\":0,\"length\":8,\"style\":\"UNDERLINE\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4jdun\",\"text\":\"Bachelor's degree in Business Administration, Marketing, or a related field\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlu1f\",\"text\":\"Proven ability to drive revenue growth and achieve sales targets\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bja8e\",\"text\":\"Strong business acumen and understanding of market dynamics\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9ml6\",\"text\":\"Ability to effectively manage strategic accounts and navigate complex sales cycles\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"949iq\",\"text\":\"Customer-focused mindset with a passion for delivering exceptional service\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6pkb\",\"text\":\"Leadership skills to inspire and motivate a high-performing team\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79ftc\",\"text\":\"Continuous learning mindset and willingness to adapt to changing market trends\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTE2NzkyZTI5ZWEyMDA0NTljY2IwYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a16792e29ea200459ccb0c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a16792e29ea200459ccb0c",
+          "position": "Аccount-менеджер",
+          "id": "Sm9iOjY5YTE2NzkyZTI5ZWEyMDA0NTljY2IwYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a1674397abdc00bdf382ae",
+    "description": "As a Sr Account Manager here at Honeywell, you will play a crucial role in driving the company's strategic growth and success. Your leadership and expertise in managing key accounts will enable you to build strong relationships with customers and provide innovative solutions to meet their evolving needs. By guiding and mentoring your team, you will foster a culture of excellence and drive revenue growth, positioning the company as a market leader in strategic account management.\nIn this role, your impact on the company will be transformative. Your strategic vision and leadership will drive revenue growth, expand market presence, and strengthen customer relationships. By effectively managing key accounts and guiding your team, you will position the company for long-term success and establish it as a leader in the industry.\nResponsibilities\nKEY RESPONSIBILITIES\nManage and grow a portfolio of strategic accounts, serving as the primary point of contact for customer relationships\nDevelop and execute strategic account plans to drive revenue growth and achieve sales targets\nBuild and maintain strong relationships with key stakeholders, understanding their business needs and providing tailored solutions\nIdentify new business opportunities within existing accounts and collaborate with cross-functional teams to deliver value-added solutions\nLead contract negotiations and ensure customer satisfaction through effective account management\nMonitor market trends, competitor activities, and customer feedback to identify areas for improvement and drive continuous growth\nQualifications\nYOU MUST HAVE\nMinimum of 8-10 years of experience and 5 years in account management or sales, business development, with a proven track record of managing key accounts and driving revenue growth\nStrong leadership and team management skills\nAbility to build and maintain strong relationships with customers and internal stakeholders\nStrategic thinking and problem-solving abilities\nExcellent communication, negotiation, and presentation skills\nProficient in CRM software and Microsoft Office Suite\nKazakh language as advantage\nWE VALUE\nBachelor's degree in Business Administration, Marketing, or a related field\nProven ability to drive revenue growth and achieve sales targets\nStrong business acumen and understanding of market dynamics\nAbility to effectively manage strategic accounts and navigate complex sales cycles\nCustomer-focused mindset with a passion for delivering exceptional service\nLeadership skills to inspire and motivate a high-performing team\nContinuous learning mindset and willingness to adapt to changing market trends",
+    "createdAt": "2026-02-27T09:44:50.175Z",
+    "stats": {
+      "views": 81,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Аccount-менеджер",
+    "description": "As a Sr Account Manager here at Honeywell, you will play a crucial role in driving the company's strategic growth and success. Your leadership and expertise in managing key accounts will enable you to build strong relationships with customers and provide innovative solutions to meet their evolving needs. By guiding and mentoring your team, you will foster a culture of excellence and drive revenue growth, positioning the company as a market leader in strategic account management.\nIn this role, your impact on the company will be transformative. Your strategic vision and leadership will drive revenue growth, expand market presence, and strengthen customer relationships. By effectively managing key accounts and guiding your team, you will position the company for long-term success and establish it as a leader in the industry.\nResponsibilities\nKEY RESPONSIBILITIES\nManage and grow a portfolio of strategic accounts, serving as the primary point of contact for customer relationships\nDevelop and execute strategic account plans to drive revenue growth and achieve sales targets\nBuild and maintain strong relationships with key stakeholders, understanding their business needs and providing tailored solutions\nIdentify new business opportunities within existing accounts and collaborate with cross-functional teams to deliver value-added solutions\nLead contract negotiations and ensure customer satisfaction through effective account management\nMonitor market trends, competitor activities, and customer feedback to identify areas for improvement and drive continuous growth\nQualifications\nYOU MUST HAVE\nMinimum of 8-10 years of experience and 5 years in account management or sales, business development, with a proven track record of managing key accounts and driving revenue growth\nStrong leadership and team management skills\nAbility to build and maintain strong relationships with customers and internal stakeholders\nStrategic thinking and problem-solving abilities\nExcellent communication, negotiation, and presentation skills\nProficient in CRM software and Microsoft Office Suite\nKazakh language as advantage\nWE VALUE\nBachelor's degree in Business Administration, Marketing, or a related field\nProven ability to drive revenue growth and achieve sales targets\nStrong business acumen and understanding of market dynamics\nAbility to effectively manage strategic accounts and navigate complex sales cycles\nCustomer-focused mindset with a passion for delivering exceptional service\nLeadership skills to inspire and motivate a high-performing team\nContinuous learning mindset and willingness to adapt to changing market trends",
+    "datePosted": "2026-02-27",
+    "validThrough": "2026-03-27T09:44:50+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Honeywell",
+      "sameAs": "https://rabota.kz/company/69a1674397abdc00bdf382ae"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кентау"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86%20%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D0%B0/6a27af2f17597c00114f2f0b",
+  "fetched_at": "2026-11-21T11:58:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMjdhZjJmMTc1OTdjMDAxMTRmMmYwYg==",
+    "cabinetId": "6a2688bdfd83430011be222c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-09T06:14:07.607Z",
+    "position": "Продавец магазина",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a27ada3e239b8002199f2cc",
+      "displayedName": "магазин Renzoni",
+      "name": "Ascopi.P",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-09T12:35:23.370Z",
+      "cabinetId": "6a2688bdfd83430011be222c",
+      "id": "Q29tcGFueTo2YTI3YWRhM2UyMzliODAwMjE5OWYyY2M=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Консультирование покупателей",
+      "Помощь в подборе обуви "
+    ],
+    "_id": "6a27af2f17597c00114f2f0b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4d9kp\",\"text\":\"ответственность \\nподдержание порядка в зале\\nзнание казахского и русского языков\\nумение доводить сделку до конца\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjdhZjJmMTc1OTdjMDAxMTRmMmYwYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a27af2f17597c00114f2f0b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a27af2f17597c00114f2f0b",
+          "position": "Продавец магазина",
+          "id": "Sm9iOjZhMjdhZjJmMTc1OTdjMDAxMTRmMmYwYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a27ada3e239b8002199f2cc",
+    "description": "Ответственность \nподдержание порядка в зале\nзнание казахского и русского языков\nумение доводить сделку до конца",
+    "createdAt": "2026-06-09T06:14:07.607Z",
+    "stats": {
+      "views": 109,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец магазина",
+    "description": "Ответственность \nподдержание порядка в зале\nзнание казахского и русского языков\nумение доводить сделку до конца",
+    "datePosted": "2026-06-09",
+    "validThrough": "2026-07-09T06:14:07+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "магазин Renzoni",
+      "sameAs": "https://rabota.kz/company/6a27ada3e239b8002199f2cc"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

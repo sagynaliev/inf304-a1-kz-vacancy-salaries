@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/5d7f1f69bb1663000f46ed22",
+  "fetched_at": "2026-11-21T11:50:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjVkN2YxZjY5YmIxNjYzMDAwZjQ2ZWQyMg==",
+    "cabinetId": "5d51317100f9ac000f7dd6b5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-17T11:50:57.395Z",
+    "position": "Сварщик",
+    "status": "approved",
+    "salary": {
+      "from": 320000,
+      "to": 320000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d51317200f9ac000f7dd6b7",
+      "displayedName": "",
+      "name": "МеталлСпецСервис",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-17T13:06:25.453Z",
+      "cabinetId": "5d51317100f9ac000f7dd6b5",
+      "id": "Q29tcGFueTo1ZDUxMzE3MjAwZjlhYzAwMGY3ZGQ2Yjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "5d7f1f69bb1663000f46ed22",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5l34k\",\"text\":\"работа в цеху, график работы с 9:00 до 18:00 в субботу с 9:00 до 14:00. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mih7\",\"text\":\"Адрес: г. Алматы, Аршалы 58/11\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ilrr\",\"text\":\"контакты 8 771 022 44 99 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjVkN2YxZjY5YmIxNjYzMDAwZjQ2ZWQyMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "5d7f1f69bb1663000f46ed22",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "5d7f1f69bb1663000f46ed22",
+          "position": "Сварщик",
+          "id": "Sm9iOjVkN2YxZjY5YmIxNjYzMDAwZjQ2ZWQyMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d51317200f9ac000f7dd6b7",
+    "description": "Работа в цеху, график работы с 9:00 до 18:00 в субботу с 9:00 до 14:00. \nАдрес: г. Алматы, Аршалы 58/11\nконтакты 8 771 022 44 99 ",
+    "createdAt": "2019-09-16T05:36:41.407Z",
+    "stats": {
+      "views": 138,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сварщик",
+    "description": "Работа в цеху, график работы с 9:00 до 18:00 в субботу с 9:00 до 14:00. \nАдрес: г. Алматы, Аршалы 58/11\nконтакты 8 771 022 44 99 ",
+    "datePosted": "2019-09-16",
+    "validThrough": "2019-10-16T05:36:41+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "МеталлСпецСервис",
+      "sameAs": "https://rabota.kz/company/5d51317200f9ac000f7dd6b7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 320000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

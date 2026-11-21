@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9C%D0%B0%D0%BB%D1%8F%D1%80/69c0ff59289fb0005d224849",
+  "fetched_at": "2026-11-21T12:05:16+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5YzBmZjU5Mjg5ZmIwMDA1ZDIyNDg0OQ==",
+    "cabinetId": "69c0fdb7289fb0005d224763",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-28T10:16:30.139Z",
+    "position": "Маляр",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69c0febd7f77b40011093e69",
+      "displayedName": "TOO KSS",
+      "name": "Khimzaschita Stroy Service",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-26T12:16:27.826Z",
+      "cabinetId": "69c0fdb7289fb0005d224763",
+      "id": "Q29tcGFueTo2OWMwZmViZDdmNzdiNDAwMTEwOTNlNjk=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Нанесение лкм и огнезащитных покры",
+      "Ответственность, дисциплина"
+    ],
+    "_id": "69c0ff59289fb0005d224849",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2dlcu\",\"text\":\"Требуется маляр по нанесению лкм и огнезащиных покрытий на металлоконструкции.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YzBmZjU5Mjg5ZmIwMDA1ZDIyNDg0OQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69c0ff59289fb0005d224849",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69c0ff59289fb0005d224849",
+          "position": "Маляр",
+          "id": "Sm9iOjY5YzBmZjU5Mjg5ZmIwMDA1ZDIyNDg0OQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69c0febd7f77b40011093e69",
+    "description": "Требуется маляр по нанесению лкм и огнезащиных покрытий на металлоконструкции.",
+    "createdAt": "2026-03-23T08:52:41.087Z",
+    "stats": {
+      "views": 95,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Маляр",
+    "description": "Требуется маляр по нанесению лкм и огнезащиных покрытий на металлоконструкции.",
+    "datePosted": "2026-03-23",
+    "validThrough": "2026-04-23T08:52:41+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO KSS",
+      "sameAs": "https://rabota.kz/company/69c0febd7f77b40011093e69"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

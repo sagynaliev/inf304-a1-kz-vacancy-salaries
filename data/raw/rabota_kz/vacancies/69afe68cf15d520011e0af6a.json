@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D1%8D%D0%BA%D1%81%D0%BF%D0%BB%D1%83%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D0%B8%20%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B%20%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B./69afe68cf15d520011e0af6a",
+  "fetched_at": "2026-11-21T12:06:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YWZlNjhjZjE1ZDUyMDAxMWUwYWY2YQ==",
+    "cabinetId": "69afe43c3fa6fe00bd8d7600",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-10T09:38:30.065Z",
+    "position": "Специалист по эксплуатации платформы (вагонной платформы).",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69afe5772029c100c96e0bbf",
+      "displayedName": "LOZ GROUP",
+      "name": "LOZ GROUP",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-10T11:20:39.242Z",
+      "cabinetId": "69afe43c3fa6fe00bd8d7600",
+      "id": "Q29tcGFueTo2OWFmZTU3NzIwMjljMTAwYzk2ZTBiYmY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание АСУ ДКР"
+    ],
+    "_id": "69afe68cf15d520011e0af6a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4a2d9\",\"text\":\"работа с клиентами \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YWZlNjhjZjE1ZDUyMDAxMWUwYWY2YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69afe68cf15d520011e0af6a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69afe68cf15d520011e0af6a",
+          "position": "Специалист по эксплуатации платформы (вагонной платформы).",
+          "id": "Sm9iOjY5YWZlNjhjZjE1ZDUyMDAxMWUwYWY2YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69afe5772029c100c96e0bbf",
+    "description": "Работа с клиентами ",
+    "createdAt": "2026-03-10T09:38:20.714Z",
+    "stats": {
+      "views": 87,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по эксплуатации платформы (вагонной платформы).",
+    "description": "Работа с клиентами ",
+    "datePosted": "2026-03-10",
+    "validThrough": "2026-04-10T09:38:20+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "LOZ GROUP",
+      "sameAs": "https://rabota.kz/company/69afe5772029c100c96e0bbf"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

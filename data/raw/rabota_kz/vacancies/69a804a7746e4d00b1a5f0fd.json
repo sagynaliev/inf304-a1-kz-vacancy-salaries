@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/69a804a7746e4d00b1a5f0fd",
+  "fetched_at": "2026-11-21T12:06:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YTgwNGE3NzQ2ZTRkMDBiMWE1ZjBmZA==",
+    "cabinetId": "699ed4170fb857006932db65",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-05T16:24:56.918Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a803e14c559802491c4469",
+      "displayedName": "Qalan.kz",
+      "name": "QALANKZ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-04T12:42:11.846Z",
+      "cabinetId": "699ed4170fb857006932db65",
+      "id": "Q29tcGFueTo2OWE4MDNlMTRjNTU5ODAyNDkxYzQ0Njk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Умение находить общий язык с людьми",
+      "Навык межличностного общение"
+    ],
+    "_id": "69a804a7746e4d00b1a5f0fd",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"22pdl\",\"text\":\"QALAN - это инновационная EdTech-платформа по обучению математике, которая помогает школьникам улучшать знания по предмету через интерактивное обучение. Наша платформа пользуется большим спросом более 7 лет, так же хорошей репутации в Казахстане и России, Узбекистане, Азербайджане, Катаре, Египте и арабских странах. Мы ищем активного специалиста по продажам в нашу дружную команду.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":383,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cgnt\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"76ic\",\"text\":\"- Фиксированный оклад 100,000тг + бонусы от продаж еженедельно\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgrte\",\"text\":\"- Горячие заявки (не холодные звонки)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ch0m\",\"text\":\"- Обучение продукту и скриптам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d5oth\",\"text\":\"- Работа в быстрорастущем IT компаний\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4d42\",\"text\":\"- Возможность карьерного роста\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"el40i\",\"text\":\"График:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ceann\",\"text\":\"- 6/1, Дневная смена 10:00-19:00, вечерняя смена 15:00-23:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bhvq0\",\"text\":\"- Знание языка казахский и русский\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9qeqn\",\"text\":\"- Умение грамотно и уверенно общаться\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"76o5d\",\"text\":\"- Навык закрытие сделок\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2u4e\",\"text\":\"- Не боишься возражений и умеешь их отрабатывать\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ee9u4\",\"text\":\"- Ответственный и дисциплинированный\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7etij\",\"text\":\"- Ставишь перед собой конкретные цели и хочешь зарабатывать а не просто работать.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"990c9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84vfs\",\"text\":\"Опыт работы не является обязательным - мы предоставляем обучение с нуля. За короткий срок вы освоите необходимые навыки и станете профессионалом в сфере продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":12,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTgwNGE3NzQ2ZTRkMDBiMWE1ZjBmZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a804a7746e4d00b1a5f0fd",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a804a7746e4d00b1a5f0fd",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5YTgwNGE3NzQ2ZTRkMDBiMWE1ZjBmZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a803e14c559802491c4469",
+    "description": "QALAN - это инновационная EdTech-платформа по обучению математике, которая помогает школьникам улучшать знания по предмету через интерактивное обучение. Наша платформа пользуется большим спросом более 7 лет, так же хорошей репутации в Казахстане и России, Узбекистане, Азербайджане, Катаре, Египте и арабских странах. Мы ищем активного специалиста по продажам в нашу дружную команду.\nУсловия:\n- Фиксированный оклад 100,000тг + бонусы от продаж еженедельно\n- Горячие заявки (не холодные звонки)\n- Обучение продукту и скриптам\n- Работа в быстрорастущем IT компаний\n- Возможность карьерного роста\nГрафик:\n- 6/1, Дневная смена 10:00-19:00, вечерняя смена 15:00-23:00\n- Знание языка казахский и русский\n- Умение грамотно и уверенно общаться\n- Навык закрытие сделок\n- Не боишься возражений и умеешь их отрабатывать\n- Ответственный и дисциплинированный\n- Ставишь перед собой конкретные цели и хочешь зарабатывать а не просто работать.\n\nОпыт работы не является обязательным - мы предоставляем обучение с нуля. За короткий срок вы освоите необходимые навыки и станете профессионалом в сфере продаж.",
+    "createdAt": "2026-03-04T10:08:39.088Z",
+    "stats": {
+      "views": 196,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "QALAN - это инновационная EdTech-платформа по обучению математике, которая помогает школьникам улучшать знания по предмету через интерактивное обучение. Наша платформа пользуется большим спросом более 7 лет, так же хорошей репутации в Казахстане и России, Узбекистане, Азербайджане, Катаре, Египте и арабских странах. Мы ищем активного специалиста по продажам в нашу дружную команду.\nУсловия:\n- Фиксированный оклад 100,000тг + бонусы от продаж еженедельно\n- Горячие заявки (не холодные звонки)\n- Обучение продукту и скриптам\n- Работа в быстрорастущем IT компаний\n- Возможность карьерного роста\nГрафик:\n- 6/1, Дневная смена 10:00-19:00, вечерняя смена 15:00-23:00\n- Знание языка казахский и русский\n- Умение грамотно и уверенно общаться\n- Навык закрытие сделок\n- Не боишься возражений и умеешь их отрабатывать\n- Ответственный и дисциплинированный\n- Ставишь перед собой конкретные цели и хочешь зарабатывать а не просто работать.\n\nОпыт работы не является обязательным - мы предоставляем обучение с нуля. За короткий срок вы освоите необходимые навыки и станете профессионалом в сфере продаж.",
+    "datePosted": "2026-03-04",
+    "validThrough": "2026-04-04T10:08:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Qalan.kz",
+      "sameAs": "https://rabota.kz/company/69a803e14c559802491c4469"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0/6a9a9ca82e843f00219236c9",
+  "fetched_at": "2026-11-21T11:47:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOWE5Y2E4MmU4NDNmMDAyMTkyMzZjOQ==",
+    "cabinetId": "6a9a7cce1b2528005dff82a1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-04T10:25:44.661Z",
+    "position": "Преподаватель казахского языка",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9a80d55ce99801112605cb",
+      "displayedName": null,
+      "name": "IZDEN",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a9a7cce1b2528005dff82a1",
+      "id": "Q29tcGFueTo2YTlhODBkNTVjZTk5ODAxMTEyNjA1Y2I=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "full",
+      "remote",
+      "piecework",
+      "project",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грамотная и устная речь, коммуникабельность",
+      "Умение работать с учениками разного возраста",
+      "Профессиональное преподавание, знание метод"
+    ],
+    "_id": "6a9a9ca82e843f00219236c9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9u2qe\",\"text\":\"В связи с расширением образовательный центр приглашает в свою команду преподавателя казахского языка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c09ql\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0shf\",\"text\":\"Мы ищем грамотного, ответственного и современного специалиста, который любит свою профессию и умеет находить подход к ученикам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"147bb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ef6da\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"alqgk\",\"text\":\"• Проведение индивидуальных и групповых занятий по казахскому языку;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"46pb9\",\"text\":\"• Проведение занятий в онлайн и офлайн формате;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d732h\",\"text\":\"• Подготовка учеников различного уровня;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f99\",\"text\":\"• Использование современных методик преподавания;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ado7d\",\"text\":\"• Подготовка учебных материалов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cug1\",\"text\":\"• Контроль успеваемости и прогресса учеников.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"rpfn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"981nn\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4a5l\",\"text\":\"• Профильное образование;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"limu\",\"text\":\"• Отличное владение казахским языком;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpdn5\",\"text\":\"• Грамотная устная и письменная речь;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9c0u9\",\"text\":\"• Опыт преподавания приветствуется;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9mj4q\",\"text\":\"• Ответственность и пунктуальность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fuiu\",\"text\":\"• Умение работать индивидуально и с группами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"60m1g\",\"text\":\"• Владение современными методиками преподавания будет преимуществом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98u6g\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43d86\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqsr7\",\"text\":\"• Работу в развивающемся образовательном центре;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9fa14\",\"text\":\"• Возможность преподавать онлайн и офлайн;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l8s6\",\"text\":\"• Гибкий график;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2oliu\",\"text\":\"• Возможность совмещения;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pt99\",\"text\":\"• Работу с индивидуальными учениками и группами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32d9m\",\"text\":\"• Возможность профессионального развития;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"70nqr\",\"text\":\"• Дружный коллектив.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lfp7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qk73\",\"text\":\"Заработная плата и условия сотрудничества обсуждаются индивидуально на собеседовании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"av9gu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6aeb5\",\"text\":\"Будем рады видеть вас в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2e6ld\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWE5Y2E4MmU4NDNmMDAyMTkyMzZjOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9a9ca82e843f00219236c9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9a9ca82e843f00219236c9",
+          "position": "Преподаватель казахского языка",
+          "id": "Sm9iOjZhOWE5Y2E4MmU4NDNmMDAyMTkyMzZjOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9a80d55ce99801112605cb",
+    "description": "В связи с расширением образовательный центр приглашает в свою команду преподавателя казахского языка.\n\nМы ищем грамотного, ответственного и современного специалиста, который любит свою профессию и умеет находить подход к ученикам.\n\nОбязанности:\n• Проведение индивидуальных и групповых занятий по казахскому языку;\n• Проведение занятий в онлайн и офлайн формате;\n• Подготовка учеников различного уровня;\n• Использование современных методик преподавания;\n• Подготовка учебных материалов;\n• Контроль успеваемости и прогресса учеников.\n\nТребования:\n• Профильное образование;\n• Отличное владение казахским языком;\n• Грамотная устная и письменная речь;\n• Опыт преподавания приветствуется;\n• Ответственность и пунктуальность;\n• Умение работать индивидуально и с группами;\n• Владение современными методиками преподавания будет преимуществом.\n\nМы предлагаем:\n• Работу в развивающемся образовательном центре;\n• Возможность преподавать онлайн и офлайн;\n• Гибкий график;\n• Возможность совмещения;\n• Работу с индивидуальными учениками и группами;\n• Возможность профессионального развития;\n• Дружный коллектив.\n\nЗаработная плата и условия сотрудничества обсуждаются индивидуально на собеседовании.\n\nБудем рады видеть вас в нашей команде!\n",
+    "createdAt": "2026-09-04T10:25:44.651Z",
+    "stats": {
+      "views": 150,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Преподаватель казахского языка",
+    "description": "В связи с расширением образовательный центр приглашает в свою команду преподавателя казахского языка.\n\nМы ищем грамотного, ответственного и современного специалиста, который любит свою профессию и умеет находить подход к ученикам.\n\nОбязанности:\n• Проведение индивидуальных и групповых занятий по казахскому языку;\n• Проведение занятий в онлайн и офлайн формате;\n• Подготовка учеников различного уровня;\n• Использование современных методик преподавания;\n• Подготовка учебных материалов;\n• Контроль успеваемости и прогресса учеников.\n\nТребования:\n• Профильное образование;\n• Отличное владение казахским языком;\n• Грамотная устная и письменная речь;\n• Опыт преподавания приветствуется;\n• Ответственность и пунктуальность;\n• Умение работать индивидуально и с группами;\n• Владение современными методиками преподавания будет преимуществом.\n\nМы предлагаем:\n• Работу в развивающемся образовательном центре;\n• Возможность преподавать онлайн и офлайн;\n• Гибкий график;\n• Возможность совмещения;\n• Работу с индивидуальными учениками и группами;\n• Возможность профессионального развития;\n• Дружный коллектив.\n\nЗаработная плата и условия сотрудничества обсуждаются индивидуально на собеседовании.\n\nБудем рады видеть вас в нашей команде!\n",
+    "datePosted": "2026-09-04",
+    "validThrough": "2026-10-04T10:25:44+00:00",
+    "employmentType": [
+      "partial",
+      "full",
+      "remote",
+      "piecework",
+      "project",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "IZDEN",
+      "sameAs": "https://rabota.kz/company/6a9a80d55ce99801112605cb"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

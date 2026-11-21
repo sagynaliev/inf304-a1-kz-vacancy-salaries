@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80/6ab7f2e135e76b00b19e8dfe",
+  "fetched_at": "2026-11-21T11:44:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYjdmMmUxMzVlNzZiMDBiMTllOGRmZQ==",
+    "cabinetId": "6ab7f19815d185002133ece4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-26T16:29:21.251Z",
+    "position": "Кассир-оператор",
+    "status": "approved",
+    "salary": {
+      "from": 170000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab7f21815d185002133ed37",
+      "displayedName": "Qazaq Oil",
+      "name": "Qazaq Oil",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ab7f19815d185002133ece4",
+      "id": "Q29tcGFueTo2YWI3ZjIxODE1ZDE4NTAwMjEzM2VkMzc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работа с кассой, клиентами,ответственность,"
+    ],
+    "_id": "6ab7f2e135e76b00b19e8dfe",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3v2lu\",\"text\":\"Обслуживание клиентов на АЗС, работа с кассой и POS-терминалом, приём наличных и безналичных платежей, отпуск топлива, продажа товаров в магазине при АЗС, выкладка товара, контроль наличия и сроков годности продукции, участие в инвентаризации, поддержание порядка на рабочем месте и соблюдение стандартов обслуживания и безопасности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjdmMmUxMzVlNzZiMDBiMTllOGRmZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab7f2e135e76b00b19e8dfe",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab7f2e135e76b00b19e8dfe",
+          "position": "Кассир-оператор",
+          "id": "Sm9iOjZhYjdmMmUxMzVlNzZiMDBiMTllOGRmZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab7f21815d185002133ed37",
+    "description": "Обслуживание клиентов на АЗС, работа с кассой и POS-терминалом, приём наличных и безналичных платежей, отпуск топлива, продажа товаров в магазине при АЗС, выкладка товара, контроль наличия и сроков годности продукции, участие в инвентаризации, поддержание порядка на рабочем месте и соблюдение стандартов обслуживания и безопасности.",
+    "createdAt": "2026-09-26T16:29:21.251Z",
+    "stats": {
+      "views": 130,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир-оператор",
+    "description": "Обслуживание клиентов на АЗС, работа с кассой и POS-терминалом, приём наличных и безналичных платежей, отпуск топлива, продажа товаров в магазине при АЗС, выкладка товара, контроль наличия и сроков годности продукции, участие в инвентаризации, поддержание порядка на рабочем месте и соблюдение стандартов обслуживания и безопасности.",
+    "datePosted": "2026-09-26",
+    "validThrough": "2026-10-26T16:29:21+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Qazaq Oil",
+      "sameAs": "https://rabota.kz/company/6ab7f21815d185002133ed37"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

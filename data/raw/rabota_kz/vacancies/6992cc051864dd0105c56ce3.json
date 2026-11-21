@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D1%80%D0%B0%D0%B7/%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B8%D1%81%D1%82/6992cc051864dd0105c56ce3",
+  "fetched_at": "2026-11-21T12:08:22+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OTJjYzA1MTg2NGRkMDEwNWM1NmNlMw==",
+    "cabinetId": "6992c8c22e0dd8005dbdf622",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-16T07:49:25.916Z",
+    "position": "Телефонист",
+    "status": "approved",
+    "salary": {
+      "from": 170000,
+      "to": 170000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6992cb0d4cb68e0044fbe2a3",
+      "displayedName": null,
+      "name": "Карипов",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6992c8c22e0dd8005dbdf622",
+      "id": "Q29tcGFueTo2OTkyY2IwZDRjYjY4ZTAwNDRmYmUyYTM=",
+      "location": {
+        "name": "Тараз"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Тараз"
+    },
+    "skills": [
+      "Коммуникабельность ",
+      "Ответственность "
+    ],
+    "_id": "6992cc051864dd0105c56ce3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cilh2\",\"text\":\"Отвечать на звонки, ведение журнала по звонкам.\\nОтчётность и коммуникабельность.\\nВозможно совмещение и дружный коллектив.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTJjYzA1MTg2NGRkMDEwNWM1NmNlMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6992cc051864dd0105c56ce3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6992cc051864dd0105c56ce3",
+          "position": "Телефонист",
+          "id": "Sm9iOjY5OTJjYzA1MTg2NGRkMDEwNWM1NmNlMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6992cb0d4cb68e0044fbe2a3",
+    "description": "Отвечать на звонки, ведение журнала по звонкам.\nОтчётность и коммуникабельность.\nВозможно совмещение и дружный коллектив.",
+    "createdAt": "2026-02-16T07:49:25.916Z",
+    "stats": {
+      "views": 130,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Телефонист",
+    "description": "Отвечать на звонки, ведение журнала по звонкам.\nОтчётность и коммуникабельность.\nВозможно совмещение и дружный коллектив.",
+    "datePosted": "2026-02-16",
+    "validThrough": "2026-03-16T07:49:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Карипов",
+      "sameAs": "https://rabota.kz/company/6992cb0d4cb68e0044fbe2a3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 170000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Тараз"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%92%D0%B5%D0%B4%D1%83%D1%89%D0%B8%D0%B9%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F/6980ba96f3ad86008dc7308c",
+  "fetched_at": "2026-11-21T12:09:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ODBiYTk2ZjNhZDg2MDA4ZGM3MzA4Yw==",
+    "cabinetId": "696f3fe8f8771201591bc088",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-04T10:27:05.762Z",
+    "position": "Ведущий технический менеджер (отдел освещения)",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696f41bada2a3e0021995aa4",
+      "displayedName": "Торговый дом \"GQ-System Kazakhstan\"",
+      "name": "Торговый дом \"GQ-System Kazakhstan\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-20T12:29:01.214Z",
+      "cabinetId": "696f3fe8f8771201591bc088",
+      "id": "Q29tcGFueTo2OTZmNDFiYWRhMmEzZTAwMjE5OTVhYTQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Коммерческие предложения и счета",
+      "Подбор светотехники по ТЗ",
+      "Сопровождение проектов и поставок"
+    ],
+    "_id": "6980ba96f3ad86008dc7308c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4dde1\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3g4k7\",\"text\":\"Высшее техническое образование в области электроэнергетики, электрики. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f84je\",\"text\":\"Знание AutoCad на уровне уверенного пользователя. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6p5g\",\"text\":\"Опыт работы в данной сфере (можно не большой, всему научим)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"blrig\",\"text\":\"Легкообучаемость, стрессоутойчивость и внимательность. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9v3qu\",\"text\":\"Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"73fgd\",\"text\":\"1. Составление коммерческих предложений, счетов на оплату.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aj9s\",\"text\":\"2. Подбор светотехнического оборудования согласно техническим заданиям и спецификациям.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1aot\",\"text\":\"3. Отработка и сопровождение проектов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqm46\",\"text\":\"4. Контроль поставок товара.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ru8j\",\"text\":\"5. Работа с брендами – Philips, Световые технологии, In Home, ЭРА, Gauss.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dog9\",\"text\":\"6. Консультация клиентов и оперативная отработка текущих заявок.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dl4t\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c63hk\",\"text\":\"График 5/2 с 09:00 до 18:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chebg\",\"text\":\"Официальное оформление согласно ТК РК. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gp6p\",\"text\":\"Комфортный офис расположенный по Шоссе Коргалжын 3, БЦ Смарт. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ebdvm\",\"text\":\"Работа на современном оборудовании. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODBiYTk2ZjNhZDg2MDA4ZGM3MzA4Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6980ba96f3ad86008dc7308c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6980ba96f3ad86008dc7308c",
+          "position": "Ведущий технический менеджер (отдел освещения)",
+          "id": "Sm9iOjY5ODBiYTk2ZjNhZDg2MDA4ZGM3MzA4Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696f41bada2a3e0021995aa4",
+    "description": "Требования:\nВысшее техническое образование в области электроэнергетики, электрики. \nЗнание AutoCad на уровне уверенного пользователя. \nОпыт работы в данной сфере (можно не большой, всему научим)\nЛегкообучаемость, стрессоутойчивость и внимательность. \nОбязанности: \n1. Составление коммерческих предложений, счетов на оплату.\n2. Подбор светотехнического оборудования согласно техническим заданиям и спецификациям.\n3. Отработка и сопровождение проектов.\n4. Контроль поставок товара.\n5. Работа с брендами – Philips, Световые технологии, In Home, ЭРА, Gauss.\n6. Консультация клиентов и оперативная отработка текущих заявок.\nУсловия:\nГрафик 5/2 с 09:00 до 18:00.\nОфициальное оформление согласно ТК РК. \nКомфортный офис расположенный по Шоссе Коргалжын 3, БЦ Смарт. \nРабота на современном оборудовании. ",
+    "createdAt": "2026-02-02T14:54:14.252Z",
+    "stats": {
+      "views": 84,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ведущий технический менеджер (отдел освещения)",
+    "description": "Требования:\nВысшее техническое образование в области электроэнергетики, электрики. \nЗнание AutoCad на уровне уверенного пользователя. \nОпыт работы в данной сфере (можно не большой, всему научим)\nЛегкообучаемость, стрессоутойчивость и внимательность. \nОбязанности: \n1. Составление коммерческих предложений, счетов на оплату.\n2. Подбор светотехнического оборудования согласно техническим заданиям и спецификациям.\n3. Отработка и сопровождение проектов.\n4. Контроль поставок товара.\n5. Работа с брендами – Philips, Световые технологии, In Home, ЭРА, Gauss.\n6. Консультация клиентов и оперативная отработка текущих заявок.\nУсловия:\nГрафик 5/2 с 09:00 до 18:00.\nОфициальное оформление согласно ТК РК. \nКомфортный офис расположенный по Шоссе Коргалжын 3, БЦ Смарт. \nРабота на современном оборудовании. ",
+    "datePosted": "2026-02-02",
+    "validThrough": "2026-03-02T14:54:14+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Торговый дом \"GQ-System Kazakhstan\"",
+      "sameAs": "https://rabota.kz/company/696f41bada2a3e0021995aa4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%9E%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA/6a6876b73129610011a3c2ae",
+  "fetched_at": "2026-11-21T11:52:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjg3NmI3MzEyOTYxMDAxMWEzYzJhZQ==",
+    "cabinetId": "6a6300a6d07b8c00bd7c3868",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-28T09:30:58.203Z",
+    "position": "Охранник",
+    "status": "approved",
+    "salary": {
+      "from": 225000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a630277d07b8c00bd7c395e",
+      "displayedName": "ТРЦ \"Batyr mall\"",
+      "name": "БАТЫР-Павлодар",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-24T12:23:31.305Z",
+      "cabinetId": "6a6300a6d07b8c00bd7c3868",
+      "id": "Q29tcGFueTo2YTYzMDI3N2QwN2I4YzAwYmQ3YzM5NWU=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      " Следит за соблюдением общественного порядка"
+    ],
+    "_id": "6a6876b73129610011a3c2ae",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bjdtv\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3vlt\",\"text\":\"- Следит за соблюдением общественного порядка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9j72r\",\"text\":\"- Сообщает руководству о срабатывании сигнализации.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mc9n\",\"text\":\"- Следить за соблюдением мер противопожарной безопасности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2i0en\",\"text\":\"- Не допускает на территорию посетителей, находящихся в состоянии алкогольного опьянения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"883ik\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ah4r3\",\"text\":\"- Ответственность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cla0\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ahqh\",\"text\":\"- Стабильная, своевременная заработная плата;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3thsq\",\"text\":\"- Вечерняя развозка;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"83c9i\",\"text\":\"- Сменный график работы, 2/2.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjg3NmI3MzEyOTYxMDAxMWEzYzJhZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a6876b73129610011a3c2ae",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a6876b73129610011a3c2ae",
+          "position": "Охранник",
+          "id": "Sm9iOjZhNjg3NmI3MzEyOTYxMDAxMWEzYzJhZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a630277d07b8c00bd7c395e",
+    "description": "Обязанности:\n- Следит за соблюдением общественного порядка.\n- Сообщает руководству о срабатывании сигнализации.\n- Следить за соблюдением мер противопожарной безопасности.\n- Не допускает на территорию посетителей, находящихся в состоянии алкогольного опьянения.\nТребования:\n- Ответственность.\nУсловия:\n- Стабильная, своевременная заработная плата;\n- Вечерняя развозка;\n- Сменный график работы, 2/2.",
+    "createdAt": "2026-07-28T09:30:31.992Z",
+    "stats": {
+      "views": 98,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Охранник",
+    "description": "Обязанности:\n- Следит за соблюдением общественного порядка.\n- Сообщает руководству о срабатывании сигнализации.\n- Следить за соблюдением мер противопожарной безопасности.\n- Не допускает на территорию посетителей, находящихся в состоянии алкогольного опьянения.\nТребования:\n- Ответственность.\nУсловия:\n- Стабильная, своевременная заработная плата;\n- Вечерняя развозка;\n- Сменный график работы, 2/2.",
+    "datePosted": "2026-07-28",
+    "validThrough": "2026-08-28T09:30:31+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТРЦ \"Batyr mall\"",
+      "sameAs": "https://rabota.kz/company/6a630277d07b8c00bd7c395e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 225000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

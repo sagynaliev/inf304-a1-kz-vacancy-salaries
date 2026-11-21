@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/696dfffb6debb900bd18c331",
+  "fetched_at": "2026-11-21T12:10:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NmRmZmZiNmRlYmI5MDBiZDE4YzMzMQ==",
+    "cabinetId": "696dfc048d92dd00b1ed3773",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-19T09:57:15.459Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696dfdd3573be90011a56d3a",
+      "displayedName": "Мобильная оптика",
+      "name": "Мобильная оптика",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "696dfc048d92dd00b1ed3773",
+      "id": "Q29tcGFueTo2OTZkZmRkMzU3M2JlOTAwMTFhNTZkM2E=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Отличные коммуникативные навыки ",
+      "Умение вести переговоры",
+      "Нацеленность на результат"
+    ],
+    "_id": "696dfffb6debb900bd18c331",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5upjo\",\"text\":\"Менеджер по продажам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dg94\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gveu\",\"text\":\"- отличные коммуникативные навыки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cm62a\",\"text\":\"- умение вести переговоры и находить подход к клиентам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5cvf\",\"text\":\"- ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ise4\",\"text\":\"- организованность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2r2fs\",\"text\":\"- опрятность \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aenij\",\"text\":\"- привлечение новых клиентов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5p2ba\",\"text\":\"- выполнение планов и отчетности \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ddouv\",\"text\":\"- наличие прав категории В будет приветствуется \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hta0\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mog0\",\"text\":\"- конкурентоспособная зарплата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t7ef\",\"text\":\"- возможности для карьерного роста \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5nlh\",\"text\":\"- комфортные условия труда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NmRmZmZiNmRlYmI5MDBiZDE4YzMzMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696dfffb6debb900bd18c331",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696dfffb6debb900bd18c331",
+          "position": "Менеджер",
+          "id": "Sm9iOjY5NmRmZmZiNmRlYmI5MDBiZDE4YzMzMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696dfdd3573be90011a56d3a",
+    "description": "Менеджер по продажам.\nТребования:\n- отличные коммуникативные навыки\n- умение вести переговоры и находить подход к клиентам\n- ответственность\n- организованность\n- опрятность \n- привлечение новых клиентов \n- выполнение планов и отчетности \n- наличие прав категории В будет приветствуется \nУсловия:\n- конкурентоспособная зарплата\n- возможности для карьерного роста \n- комфортные условия труда",
+    "createdAt": "2026-01-19T09:57:15.456Z",
+    "stats": {
+      "views": 140,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Менеджер по продажам.\nТребования:\n- отличные коммуникативные навыки\n- умение вести переговоры и находить подход к клиентам\n- ответственность\n- организованность\n- опрятность \n- привлечение новых клиентов \n- выполнение планов и отчетности \n- наличие прав категории В будет приветствуется \nУсловия:\n- конкурентоспособная зарплата\n- возможности для карьерного роста \n- комфортные условия труда",
+    "datePosted": "2026-01-19",
+    "validThrough": "2026-02-19T09:57:15+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Мобильная оптика",
+      "sameAs": "https://rabota.kz/company/696dfdd3573be90011a56d3a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

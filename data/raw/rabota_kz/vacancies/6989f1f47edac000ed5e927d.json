@@ -1,0 +1,103 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80-%D0%B8%D0%BB%D0%BB%D1%8E%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/6989f1f47edac000ed5e927d",
+  "fetched_at": "2026-11-21T12:08:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ODlmMWY0N2VkYWMwMDBlZDVlOTI3ZA==",
+    "cabinetId": "6989f10ce2ee080141aae603",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-09T14:40:52.556Z",
+    "position": "Дизайнер-иллюстратор",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6989f17b1079df00bd8a8650",
+      "displayedName": null,
+      "name": "Емуранова Елена Викторовна",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6989f10ce2ee080141aae603",
+      "id": "Q29tcGFueTo2OTg5ZjE3YjEwNzlkZjAwYmQ4YTg2NTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "remote",
+      "freelance"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6989f1f47edac000ed5e927d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"acai3\",\"text\":\"Ищем иллюстратора для создания раскрасок по номерам\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"22i2b\",\"text\":\"Ищем иллюстратора для создания раскрасок по номерам с нуля.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5uula\",\"text\":\"Вся техническая часть, требования к файлам, форматам, цветам, шрифтам и полям — уже подробно описаны в ТЗ.\\nТакже прикладываю пример готовой работы, на который нужно ориентироваться.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5joio\",\"text\":\"Задачи:\\n— создание иллюстраций для раскрасок по номерам по готовому ТЗ;\\n— точное следование техническим требованиям;\\n— подготовка финальных файлов по инструкции.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1k98n\",\"text\":\"Результат:\\n— готовые файлы согласно ТЗ (цветная версия + версия по номерам).\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbm0d\",\"text\":\"Оплата:\\n— 8000 тенге за 1 картинку (их 30-40);\\n— 50% предоплата;\\n— при хорошем результате — долгосрочное сотрудничество.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b405c\",\"text\":\"Важно:\\n— внимательность и аккуратность;\\n— умение работать строго по заданию;\\n— материалы конфиденциальны, использование и передача третьим лицам запрещены.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODlmMWY0N2VkYWMwMDBlZDVlOTI3ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6989f1f47edac000ed5e927d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6989f1f47edac000ed5e927d",
+          "position": "Дизайнер-иллюстратор",
+          "id": "Sm9iOjY5ODlmMWY0N2VkYWMwMDBlZDVlOTI3ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6989f17b1079df00bd8a8650",
+    "description": "Ищем иллюстратора для создания раскрасок по номерам\n\nИщем иллюстратора для создания раскрасок по номерам с нуля.\n\nВся техническая часть, требования к файлам, форматам, цветам, шрифтам и полям — уже подробно описаны в ТЗ.\nТакже прикладываю пример готовой работы, на который нужно ориентироваться.\n\nЗадачи:\n— создание иллюстраций для раскрасок по номерам по готовому ТЗ;\n— точное следование техническим требованиям;\n— подготовка финальных файлов по инструкции.\n\nРезультат:\n— готовые файлы согласно ТЗ (цветная версия + версия по номерам).\n\nОплата:\n— 8000 тенге за 1 картинку (их 30-40);\n— 50% предоплата;\n— при хорошем результате — долгосрочное сотрудничество.\n\nВажно:\n— внимательность и аккуратность;\n— умение работать строго по заданию;\n— материалы конфиденциальны, использование и передача третьим лицам запрещены.",
+    "createdAt": "2026-02-09T14:40:52.555Z",
+    "stats": {
+      "views": 334,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Дизайнер-иллюстратор",
+    "description": "Ищем иллюстратора для создания раскрасок по номерам\n\nИщем иллюстратора для создания раскрасок по номерам с нуля.\n\nВся техническая часть, требования к файлам, форматам, цветам, шрифтам и полям — уже подробно описаны в ТЗ.\nТакже прикладываю пример готовой работы, на который нужно ориентироваться.\n\nЗадачи:\n— создание иллюстраций для раскрасок по номерам по готовому ТЗ;\n— точное следование техническим требованиям;\n— подготовка финальных файлов по инструкции.\n\nРезультат:\n— готовые файлы согласно ТЗ (цветная версия + версия по номерам).\n\nОплата:\n— 8000 тенге за 1 картинку (их 30-40);\n— 50% предоплата;\n— при хорошем результате — долгосрочное сотрудничество.\n\nВажно:\n— внимательность и аккуратность;\n— умение работать строго по заданию;\n— материалы конфиденциальны, использование и передача третьим лицам запрещены.",
+    "datePosted": "2026-02-09",
+    "validThrough": "2026-03-09T14:40:52+00:00",
+    "employmentType": [
+      "partial",
+      "remote",
+      "freelance"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Емуранова Елена Викторовна",
+      "sameAs": "https://rabota.kz/company/6989f17b1079df00bd8a8650"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

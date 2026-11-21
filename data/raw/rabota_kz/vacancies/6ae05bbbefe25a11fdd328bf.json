@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%BA%D0%BE%D0%BB%D0%BB%20-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0/6ae05bbbefe25a11fdd328bf",
+  "fetched_at": "2026-11-21T11:40:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhZTA1YmJiZWZlMjVhMTFmZGQzMjhiZg==",
+    "cabinetId": "6ae04d492ad50700399171f5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-27T08:07:23.416Z",
+    "position": "Оператор колл -центра",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae050f2e3c54a00694c575d",
+      "displayedName": "Шынай Групп",
+      "name": "Шынай Групп",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-27T07:51:12.635Z",
+      "cabinetId": "6ae04d492ad50700399171f5",
+      "id": "Q29tcGFueTo2YWUwNTBmMmUzYzU0YTAwNjk0YzU3NWQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грамотная речь",
+      "Обучаемость",
+      "Навык телефонных переговоров"
+    ],
+    "_id": "6ae05bbbefe25a11fdd328bf",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7oogh\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8d4eo\",\"text\":\"Мы расширяем команду и ищем оператора колл-центра, с отличным знанием казахского и русского языков, который будет работать с входящими заявками и позволит клиентам дойти до консультации у врача.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":28,\"length\":73,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"99tb7\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp82p\",\"text\":\"Обработка входящих заявок (WhatsApp, Direct)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":10,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9qk3p\",\"text\":\"Работа с теплой базой клиентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":9,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bl34r\",\"text\":\"Обзвон клиентов по старым заявкам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t6c8\",\"text\":\"Запись клиентов на консультацию в клинику\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fgkp5\",\"text\":\"Сопровождение клиента до фактического визита\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c0ses\",\"text\":\"Корректное и доброжелательное общение с клиентами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8j61c\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"46pri\",\"text\":\"Обучаемость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8g47k\",\"text\":\"Знание казахского и русского языка \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5thd6\",\"text\":\"Навыки общения с клиентами (приветствуется опыт работы в колл-центре, продажах, клинике)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3cglt\",\"text\":\"Ответственность, дисциплина, ориентация на результат\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3236v\",\"text\":\"Умение работать с мессенджерами и Instagram Direct\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fsb5\",\"text\":\"Желание заработать\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"il0n\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgu28\",\"text\":\"Оклад + бонус\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"325dl\",\"text\":\"Средний доход выше рынка при активной работе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6eb27\",\"text\":\"Работа в офисе в центре Алматы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":7,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ttvv\",\"text\":\"График обсуждается индивидуально\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a17ug\",\"text\":\"Обучение, скрипты и поддержка от команды\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10h64\",\"text\":\"Работа в премиальной клинике с растущим брендом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dn72\",\"text\":\"📩 Если вам стабильная работа + высокий доход и рост — ждём вашего интереса!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":73,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTA1YmJiZWZlMjVhMTFmZGQzMjhiZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae05bbbefe25a11fdd328bf",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae05bbbefe25a11fdd328bf",
+          "position": "Оператор колл -центра",
+          "id": "Sm9iOjZhZTA1YmJiZWZlMjVhMTFmZGQzMjhiZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae050f2e3c54a00694c575d",
+    "description": " \nМы расширяем команду и ищем оператора колл-центра, с отличным знанием казахского и русского языков, который будет работать с входящими заявками и позволит клиентам дойти до консультации у врача.\nОбязанности:\nОбработка входящих заявок (WhatsApp, Direct)\nРабота с теплой базой клиентов\nОбзвон клиентов по старым заявкам\nЗапись клиентов на консультацию в клинику\nСопровождение клиента до фактического визита\nКорректное и доброжелательное общение с клиентами\nТребования:\nОбучаемость\nЗнание казахского и русского языка \nНавыки общения с клиентами (приветствуется опыт работы в колл-центре, продажах, клинике)\nОтветственность, дисциплина, ориентация на результат\nУмение работать с мессенджерами и Instagram Direct\nЖелание заработать\nУсловия:\nОклад + бонус\nСредний доход выше рынка при активной работе\nРабота в офисе в центре Алматы\nГрафик обсуждается индивидуально\nОбучение, скрипты и поддержка от команды\nРабота в премиальной клинике с растущим брендом\n📩 Если вам стабильная работа + высокий доход и рост — ждём вашего интереса!",
+    "createdAt": "2026-10-27T08:07:23.410Z",
+    "stats": {
+      "views": 160,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор колл -центра",
+    "description": " \nМы расширяем команду и ищем оператора колл-центра, с отличным знанием казахского и русского языков, который будет работать с входящими заявками и позволит клиентам дойти до консультации у врача.\nОбязанности:\nОбработка входящих заявок (WhatsApp, Direct)\nРабота с теплой базой клиентов\nОбзвон клиентов по старым заявкам\nЗапись клиентов на консультацию в клинику\nСопровождение клиента до фактического визита\nКорректное и доброжелательное общение с клиентами\nТребования:\nОбучаемость\nЗнание казахского и русского языка \nНавыки общения с клиентами (приветствуется опыт работы в колл-центре, продажах, клинике)\nОтветственность, дисциплина, ориентация на результат\nУмение работать с мессенджерами и Instagram Direct\nЖелание заработать\nУсловия:\nОклад + бонус\nСредний доход выше рынка при активной работе\nРабота в офисе в центре Алматы\nГрафик обсуждается индивидуально\nОбучение, скрипты и поддержка от команды\nРабота в премиальной клинике с растущим брендом\n📩 Если вам стабильная работа + высокий доход и рост — ждём вашего интереса!",
+    "datePosted": "2026-10-27",
+    "validThrough": "2026-11-27T08:07:23+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Шынай Групп",
+      "sameAs": "https://rabota.kz/company/6ae050f2e3c54a00694c575d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

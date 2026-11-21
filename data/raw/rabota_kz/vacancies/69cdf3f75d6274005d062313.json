@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/69cdf3f75d6274005d062313",
+  "fetched_at": "2026-11-21T12:04:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5Y2RmM2Y3NWQ2Mjc0MDA1ZDA2MjMxMw==",
+    "cabinetId": "69cdef90ea8cf400118e107f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-02T04:43:54.594Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": 380000,
+      "to": 470000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69cdf08aea8cf400118e10fd",
+      "displayedName": "korean travel agency",
+      "name": "Tv1123",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69cdef90ea8cf400118e107f",
+      "id": "Q29tcGFueTo2OWNkZjA4YWVhOGNmNDAwMTE4ZTEwZmQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "freelance"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ағылшын немесе корей тілдерін білетіндер",
+      "Гид ретінде тәжірибе болғаны жақсы",
+      "Байланысқа оңай адам"
+    ],
+    "_id": "69cdf3f75d6274005d062313",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1pmcn\",\"text\":\"Здравствуйте :)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64jh6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bnnq9\",\"text\":\"Мы — стабильная туристическая компания из Южной Кореи, активно развивающаяся на международном рынке.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2afp3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1r76\",\"text\":\"Ищем сотрудника для работы в офисе в Алматы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"auqf7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5me81\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ero8g\",\"text\":\"- Работа с клиентами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3pv8m\",\"text\":\"- Выполнение базовых задач туристического агентства\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mma4\",\"text\":\"- Поддержка и сопровождение клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hfqe\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8v2ud\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a47ro\",\"text\":\"- Обязательное знание английского языка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gm3g\",\"text\":\"- Знание русского языка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"88ibk\",\"text\":\"- Знание корейского языка будет преимуществом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mfb3\",\"text\":\"- Опыт работы в туристической сфере или в качестве гида будет преимуществом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23mo\",\"text\":\"- Опыт работы с иностранными клиентами приветствуется\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5th1i\",\"text\":\"- Ответственность и коммуникабельность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6moen\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"455ed\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n79n\",\"text\":\"- Работа в офисе (г. Алматы)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cd6sa\",\"text\":\"- Планируется личная встреча в Алматы в апреле\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9k90r\",\"text\":\"- Заработная плата: 380,000 – 470,000 тенге\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftmbq\",\"text\":\"- Уровень заработной платы обсуждается индивидуально\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5eir8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1poe\",\"text\":\"Мы предлагаем стабильную работу в международной компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"an7er\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pvu1\",\"text\":\"Контакты:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rfcv\",\"text\":\"WhatsApp / Telegram: +82 10 2080 4975\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Y2RmM2Y3NWQ2Mjc0MDA1ZDA2MjMxMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69cdf3f75d6274005d062313",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69cdf3f75d6274005d062313",
+          "position": "Администратор",
+          "id": "Sm9iOjY5Y2RmM2Y3NWQ2Mjc0MDA1ZDA2MjMxMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69cdf08aea8cf400118e10fd",
+    "description": "Здравствуйте :)\n\nМы — стабильная туристическая компания из Южной Кореи, активно развивающаяся на международном рынке.\n\nИщем сотрудника для работы в офисе в Алматы.\n\nОбязанности:\n- Работа с клиентами\n- Выполнение базовых задач туристического агентства\n- Поддержка и сопровождение клиентов\n\nТребования:\n- Обязательное знание английского языка\n- Знание русского языка\n- Знание корейского языка будет преимуществом\n- Опыт работы в туристической сфере или в качестве гида будет преимуществом\n- Опыт работы с иностранными клиентами приветствуется\n- Ответственность и коммуникабельность\n\nУсловия:\n- Работа в офисе (г. Алматы)\n- Планируется личная встреча в Алматы в апреле\n- Заработная плата: 380,000 – 470,000 тенге\n- Уровень заработной платы обсуждается индивидуально\n\nМы предлагаем стабильную работу в международной компании.\n\nКонтакты:\nWhatsApp / Telegram: +82 10 2080 4975",
+    "createdAt": "2026-04-02T04:43:35.860Z",
+    "stats": {
+      "views": 158,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": "Здравствуйте :)\n\nМы — стабильная туристическая компания из Южной Кореи, активно развивающаяся на международном рынке.\n\nИщем сотрудника для работы в офисе в Алматы.\n\nОбязанности:\n- Работа с клиентами\n- Выполнение базовых задач туристического агентства\n- Поддержка и сопровождение клиентов\n\nТребования:\n- Обязательное знание английского языка\n- Знание русского языка\n- Знание корейского языка будет преимуществом\n- Опыт работы в туристической сфере или в качестве гида будет преимуществом\n- Опыт работы с иностранными клиентами приветствуется\n- Ответственность и коммуникабельность\n\nУсловия:\n- Работа в офисе (г. Алматы)\n- Планируется личная встреча в Алматы в апреле\n- Заработная плата: 380,000 – 470,000 тенге\n- Уровень заработной платы обсуждается индивидуально\n\nМы предлагаем стабильную работу в международной компании.\n\nКонтакты:\nWhatsApp / Telegram: +82 10 2080 4975",
+    "datePosted": "2026-04-02",
+    "validThrough": "2026-05-02T04:43:35+00:00",
+    "employmentType": [
+      "full",
+      "freelance"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "korean travel agency",
+      "sameAs": "https://rabota.kz/company/69cdf08aea8cf400118e10fd"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 470000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

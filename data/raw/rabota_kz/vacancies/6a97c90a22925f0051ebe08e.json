@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%B3%D0%B0%D0%B7%D0%BE%D1%81%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/6a97c90a22925f0051ebe08e",
+  "fetched_at": "2026-11-21T11:48:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhOTdjOTBhMjI5MjVmMDA1MWViZTA4ZQ==",
+    "cabinetId": "6a635919fce2f500d5f28f54",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-02T06:58:18.334Z",
+    "position": "Электрогазосварщик",
+    "status": "approved",
+    "salary": {
+      "from": 396000,
+      "to": 396000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a635a49236eba00110d394a",
+      "displayedName": "Ecoton Shygys",
+      "name": "Ecoton Shygys",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-24T12:31:06.148Z",
+      "cabinetId": "6a635919fce2f500d5f28f54",
+      "id": "Q29tcGFueTo2YTYzNWE0OTIzNmViYTAwMTEwZDM5NGE=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [],
+    "_id": "6a97c90a22925f0051ebe08e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1jd3t\",\"text\":\"1. Технические работы \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cirr8\",\"text\":\"Сварка и резка металлов газовой и электродуговой сваркой.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffdlj\",\"text\":\"Наплавка и заварка деталей, устранение дефектов сварных швов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqve8\",\"text\":\"Подготовка деталей и узлов к сварке (очистка, разделка кромок, прихватка)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81q9p\",\"text\":\"Ремонт и профилактика сварочного оборудования (аппараты, горелки, редукторы, баллоны)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fv7j1\",\"text\":\"Контроль качества сварных соединений в соответствии с техническими требованиями\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ql2c\",\"text\":\"2. Организация рабочего процесса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjjuk\",\"text\":\"Поддержание оборудования в исправном состоянии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jds\",\"text\":\"Соблюдение технологических режимов сварки и резки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3eego\",\"text\":\"Подбор электродов, режимов нагрева и расхода газов в зависимости от марки металов и толщины\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"433g0\",\"text\":\"3. Требования к знаниям.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6bht\",\"text\":\"Устройство газо-электросварочной аппаратуры\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ukpq\",\"text\":\"Способы резки металла болгаркой и газосваркой\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4v0a0\",\"text\":\"Правила охраны труда, пожарной безопасности и эксплуатации газовых баллонов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"97r0u\",\"text\":\"Основные типы сварных соединений и их обозначение в чертежах\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejkrh\",\"text\":\"4. Ответственность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5bdi\",\"text\":\"За исправность оборудования и инструментов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uujp\",\"text\":\"За качество выполненных сварочных работ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ik0g\",\"text\":\"За соблюдение норм охраны труда и техники безопасности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpa5o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1m99n\",\"text\":\"График работы: 5/2 с 8-17 часов, выходной - сб, вс.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d2aak\",\"text\":\"Усть-Каменогорск, ул. Согринская 225\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rtd4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTdjOTBhMjI5MjVmMDA1MWViZTA4ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a97c90a22925f0051ebe08e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a97c90a22925f0051ebe08e",
+          "position": "Электрогазосварщик",
+          "id": "Sm9iOjZhOTdjOTBhMjI5MjVmMDA1MWViZTA4ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a635a49236eba00110d394a",
+    "description": "1. Технические работы \nСварка и резка металлов газовой и электродуговой сваркой.\nНаплавка и заварка деталей, устранение дефектов сварных швов.\nПодготовка деталей и узлов к сварке (очистка, разделка кромок, прихватка)\nРемонт и профилактика сварочного оборудования (аппараты, горелки, редукторы, баллоны)\nКонтроль качества сварных соединений в соответствии с техническими требованиями\n2. Организация рабочего процесса.\nПоддержание оборудования в исправном состоянии\nСоблюдение технологических режимов сварки и резки\nПодбор электродов, режимов нагрева и расхода газов в зависимости от марки металов и толщины\n3. Требования к знаниям.\nУстройство газо-электросварочной аппаратуры\nСпособы резки металла болгаркой и газосваркой\nПравила охраны труда, пожарной безопасности и эксплуатации газовых баллонов\nОсновные типы сварных соединений и их обозначение в чертежах\n4. Ответственность.\nЗа исправность оборудования и инструментов\nЗа качество выполненных сварочных работ\nЗа соблюдение норм охраны труда и техники безопасности\n\nГрафик работы: 5/2 с 8-17 часов, выходной - сб, вс.\nУсть-Каменогорск, ул. Согринская 225\n",
+    "createdAt": "2026-09-02T06:58:18.298Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электрогазосварщик",
+    "description": "1. Технические работы \nСварка и резка металлов газовой и электродуговой сваркой.\nНаплавка и заварка деталей, устранение дефектов сварных швов.\nПодготовка деталей и узлов к сварке (очистка, разделка кромок, прихватка)\nРемонт и профилактика сварочного оборудования (аппараты, горелки, редукторы, баллоны)\nКонтроль качества сварных соединений в соответствии с техническими требованиями\n2. Организация рабочего процесса.\nПоддержание оборудования в исправном состоянии\nСоблюдение технологических режимов сварки и резки\nПодбор электродов, режимов нагрева и расхода газов в зависимости от марки металов и толщины\n3. Требования к знаниям.\nУстройство газо-электросварочной аппаратуры\nСпособы резки металла болгаркой и газосваркой\nПравила охраны труда, пожарной безопасности и эксплуатации газовых баллонов\nОсновные типы сварных соединений и их обозначение в чертежах\n4. Ответственность.\nЗа исправность оборудования и инструментов\nЗа качество выполненных сварочных работ\nЗа соблюдение норм охраны труда и техники безопасности\n\nГрафик работы: 5/2 с 8-17 часов, выходной - сб, вс.\nУсть-Каменогорск, ул. Согринская 225\n",
+    "datePosted": "2026-09-02",
+    "validThrough": "2026-10-02T06:58:18+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Ecoton Shygys",
+      "sameAs": "https://rabota.kz/company/6a635a49236eba00110d394a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 396000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

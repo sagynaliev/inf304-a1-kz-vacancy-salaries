@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a030460aff4a100984626af",
+  "fetched_at": "2026-11-21T12:01:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDMwNDYwYWZmNGExMDA5ODQ2MjZhZg==",
+    "cabinetId": "6a03020c9b78e90021af4877",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-12T10:43:44.322Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 222000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0303db82e44000111d7af8",
+      "displayedName": "Фирма Торговая Палата",
+      "name": "Фирма Торговая Палата",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a03020c9b78e90021af4877",
+      "id": "Q29tcGFueTo2YTAzMDNkYjgyZTQ0MDAwMTExZDdhZjg=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Переговоры",
+      "Навыки презентации",
+      "Активные продажи"
+    ],
+    "_id": "6a030460aff4a100984626af",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7j7pm\",\"text\":\"Мы в поиске «заряженного» менеджера по продажам в сфере сертификации!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adumo\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emman\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2ki8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1njk\",\"text\":\"1)Работать с B2B-клиентами (входящие + поиск новых);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ah2sh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctac6\",\"text\":\"2)Консультировать бизнес по вопросам сертификации;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tk78\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"649ak\",\"text\":\"3)Закрывать сделки и забирать свои бонусы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nrmk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4p80\",\"text\":\"Ты наш человек, если:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sftb\",\"text\":\"Активный, быстрый и любишь продажи;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2m0e\",\"text\":\"Не боишься «холодных» звонков;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bod0\",\"text\":\"Говоришь на русском и казахском 🇰🇿;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sp6l\",\"text\":\"Хочешь развиваться в серьезной нише.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5u95e\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6flvk\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ace5f\",\"text\":\"Доход: 220.000 фикс + бонусы KPI\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"829lr\",\"text\":\"Офис: Правый берег, пр. Абая, 13 (БЦ Iскер).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o7g5\",\"text\":\"График: 5/2, 09:00 – 18:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36pah\",\"text\":\"Оформление по ТК РК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDMwNDYwYWZmNGExMDA5ODQ2MjZhZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a030460aff4a100984626af",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a030460aff4a100984626af",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMDMwNDYwYWZmNGExMDA5ODQ2MjZhZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0303db82e44000111d7af8",
+    "description": "Мы в поиске «заряженного» менеджера по продажам в сфере сертификации!\n\nЧто нужно делать:\n\n1)Работать с B2B-клиентами (входящие + поиск новых);\n\n2)Консультировать бизнес по вопросам сертификации;\n\n3)Закрывать сделки и забирать свои бонусы.\n\nТы наш человек, если:\nАктивный, быстрый и любишь продажи;\nНе боишься «холодных» звонков;\nГоворишь на русском и казахском 🇰🇿;\nХочешь развиваться в серьезной нише.\n\nУсловия:\nДоход: 220.000 фикс + бонусы KPI\nОфис: Правый берег, пр. Абая, 13 (БЦ Iскер).\nГрафик: 5/2, 09:00 – 18:00.\nОформление по ТК РК.",
+    "createdAt": "2026-05-12T10:43:44.314Z",
+    "stats": {
+      "views": 117,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Мы в поиске «заряженного» менеджера по продажам в сфере сертификации!\n\nЧто нужно делать:\n\n1)Работать с B2B-клиентами (входящие + поиск новых);\n\n2)Консультировать бизнес по вопросам сертификации;\n\n3)Закрывать сделки и забирать свои бонусы.\n\nТы наш человек, если:\nАктивный, быстрый и любишь продажи;\nНе боишься «холодных» звонков;\nГоворишь на русском и казахском 🇰🇿;\nХочешь развиваться в серьезной нише.\n\nУсловия:\nДоход: 220.000 фикс + бонусы KPI\nОфис: Правый берег, пр. Абая, 13 (БЦ Iскер).\nГрафик: 5/2, 09:00 – 18:00.\nОформление по ТК РК.",
+    "datePosted": "2026-05-12",
+    "validThrough": "2026-06-12T10:43:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Фирма Торговая Палата",
+      "sameAs": "https://rabota.kz/company/6a0303db82e44000111d7af8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

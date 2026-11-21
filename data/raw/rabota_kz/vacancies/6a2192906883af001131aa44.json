@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A7%D0%B0%D1%82%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%A3%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82/6a2192906883af001131aa44",
+  "fetched_at": "2026-11-21T11:58:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMjE5MjkwNjg4M2FmMDAxMTMxYWE0NA==",
+    "cabinetId": "6a218daaacca74008df2a410",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-04T15:41:54.784Z",
+    "position": "Чат менеджер (Удалённый формат)",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a218f335912ac0010dd7d14",
+      "displayedName": "ТОО \"TRUCK AUTO SERVICE\"",
+      "name": "Попков Вадим",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-05T09:16:55.363Z",
+      "cabinetId": "6a218daaacca74008df2a410",
+      "id": "Q29tcGFueTo2YTIxOGYzMzU5MTJhYzAwMTBkZDdkMTQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Наличие ПК или ноутбука",
+      "Желание учиться",
+      "Ответственность"
+    ],
+    "_id": "6a2192906883af001131aa44",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4obfe\",\"text\":\"Наша компания «Truck Auto Service» ежедневно получает обращения от клиентов, партнёров и дилеров. Следующая часть этих запросов осуществляется в онлайн-формате, поэтому нам нужен человек, который возьмёт на себя ведение диалогов в мессенджерах.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47h54\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7hsc\",\"text\":\"Из чего состоит работа в чатах:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"40i9s\",\"text\":\"Ответы на сообщения клиентов в текстовом формате.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vcth\",\"text\":\"Предоставление условий информации об автомобилях и условиях сотрудничества.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvm29\",\"text\":\"Уточнение деталей каждого обращения для общего понимания запроса.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74u07\",\"text\":\"Передача особых применений соответствующим специалистам компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed0b5\",\"text\":\"Чтобы вы легко освоили эти процессы, предусмотрен этап оплачиваемой трудовой деятельности, в ходе которого мы вас всему научим.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":127,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9i5p\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1d5si\",\"text\":\"Что предлагается:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ef2i9\",\"text\":\"Финансовое вознаграждение от $1 000 и дополнительная система бонусов (начисляются за качество связи, своевременную обработку обращений).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmtf\",\"text\":\"Полностью дистанционный формат сотрудничества.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"csvca\",\"text\":\"Оплачиваемая стажировка с нуля.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"erq5o\",\"text\":\"Понятная система работы с чёткой организации внутренних процессов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsmhe\",\"text\":\"Процесс отбора включает просмотр резюме и короткое собеседование.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":65,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lm6i\",\"text\":\"Отправьте ответ на вакансию, чтобы мы могли отправить вам сообщение.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":68,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjE5MjkwNjg4M2FmMDAxMTMxYWE0NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2192906883af001131aa44",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2192906883af001131aa44",
+          "position": "Чат менеджер (Удалённый формат)",
+          "id": "Sm9iOjZhMjE5MjkwNjg4M2FmMDAxMTMxYWE0NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a218f335912ac0010dd7d14",
+    "description": "Наша компания «Truck Auto Service» ежедневно получает обращения от клиентов, партнёров и дилеров. Следующая часть этих запросов осуществляется в онлайн-формате, поэтому нам нужен человек, который возьмёт на себя ведение диалогов в мессенджерах.\n\nИз чего состоит работа в чатах:\nОтветы на сообщения клиентов в текстовом формате.\nПредоставление условий информации об автомобилях и условиях сотрудничества.\nУточнение деталей каждого обращения для общего понимания запроса.\nПередача особых применений соответствующим специалистам компании.\nЧтобы вы легко освоили эти процессы, предусмотрен этап оплачиваемой трудовой деятельности, в ходе которого мы вас всему научим.\n\nЧто предлагается:\nФинансовое вознаграждение от $1 000 и дополнительная система бонусов (начисляются за качество связи, своевременную обработку обращений).\nПолностью дистанционный формат сотрудничества.\nОплачиваемая стажировка с нуля.\nПонятная система работы с чёткой организации внутренних процессов.\nПроцесс отбора включает просмотр резюме и короткое собеседование.\nОтправьте ответ на вакансию, чтобы мы могли отправить вам сообщение.",
+    "createdAt": "2026-06-04T14:58:24.682Z",
+    "stats": {
+      "views": 456,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Чат менеджер (Удалённый формат)",
+    "description": "Наша компания «Truck Auto Service» ежедневно получает обращения от клиентов, партнёров и дилеров. Следующая часть этих запросов осуществляется в онлайн-формате, поэтому нам нужен человек, который возьмёт на себя ведение диалогов в мессенджерах.\n\nИз чего состоит работа в чатах:\nОтветы на сообщения клиентов в текстовом формате.\nПредоставление условий информации об автомобилях и условиях сотрудничества.\nУточнение деталей каждого обращения для общего понимания запроса.\nПередача особых применений соответствующим специалистам компании.\nЧтобы вы легко освоили эти процессы, предусмотрен этап оплачиваемой трудовой деятельности, в ходе которого мы вас всему научим.\n\nЧто предлагается:\nФинансовое вознаграждение от $1 000 и дополнительная система бонусов (начисляются за качество связи, своевременную обработку обращений).\nПолностью дистанционный формат сотрудничества.\nОплачиваемая стажировка с нуля.\nПонятная система работы с чёткой организации внутренних процессов.\nПроцесс отбора включает просмотр резюме и короткое собеседование.\nОтправьте ответ на вакансию, чтобы мы могли отправить вам сообщение.",
+    "datePosted": "2026-06-04",
+    "validThrough": "2026-07-04T14:58:24+00:00",
+    "employmentType": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"TRUCK AUTO SERVICE\"",
+      "sameAs": "https://rabota.kz/company/6a218f335912ac0010dd7d14"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

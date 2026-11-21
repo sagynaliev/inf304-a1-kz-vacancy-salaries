@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B0/69f1e30e0e2f930011438d88",
+  "fetched_at": "2026-11-21T12:02:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZjFlMzBlMGUyZjkzMDAxMTQzOGQ4OA==",
+    "cabinetId": "69f0728313a537005d27c05b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-30T07:01:42.852Z",
+    "position": "Мастер участка",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f0741084caad00512f088b",
+      "displayedName": "ТОО АрхВэтСтрой",
+      "name": "АрхВэтСтрой",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-28T12:29:54.554Z",
+      "cabinetId": "69f0728313a537005d27c05b",
+      "id": "Q29tcGFueTo2OWYwNzQxMDg0Y2FhZDAwNTEyZjA4OGI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Организация СМР",
+      "Технический контроль",
+      "Управление ресурсами"
+    ],
+    "_id": "69f1e30e0e2f930011438d88",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fr0qf\",\"text\":\" Работа в г. Усть-Каменогорск. Навыки мастера строительного участка (СМР) включают управление персоналом, знание технологий строительства, умение читать чертежи, контроль качества и соблюдение техники безопасности. Ключевые компетенции: планирование работ, учет материалов, работа с документацией (журналы работ) и ввод объектов в эксплуатацию. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tkpi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tl4o\",\"text\":\"Обратная связь: Виталий с. т. +7-705-502-59-75\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjFlMzBlMGUyZjkzMDAxMTQzOGQ4OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f1e30e0e2f930011438d88",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f1e30e0e2f930011438d88",
+          "position": "Мастер участка",
+          "id": "Sm9iOjY5ZjFlMzBlMGUyZjkzMDAxMTQzOGQ4OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f0741084caad00512f088b",
+    "description": " Работа в г. Усть-Каменогорск. Навыки мастера строительного участка (СМР) включают управление персоналом, знание технологий строительства, умение читать чертежи, контроль качества и соблюдение техники безопасности. Ключевые компетенции: планирование работ, учет материалов, работа с документацией (журналы работ) и ввод объектов в эксплуатацию. \n\nОбратная связь: Виталий с. т. +7-705-502-59-75",
+    "createdAt": "2026-04-29T10:53:02.648Z",
+    "stats": {
+      "views": 46,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Мастер участка",
+    "description": " Работа в г. Усть-Каменогорск. Навыки мастера строительного участка (СМР) включают управление персоналом, знание технологий строительства, умение читать чертежи, контроль качества и соблюдение техники безопасности. Ключевые компетенции: планирование работ, учет материалов, работа с документацией (журналы работ) и ввод объектов в эксплуатацию. \n\nОбратная связь: Виталий с. т. +7-705-502-59-75",
+    "datePosted": "2026-04-29",
+    "validThrough": "2026-05-29T10:53:02+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО АрхВэтСтрой",
+      "sameAs": "https://rabota.kz/company/69f0741084caad00512f088b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

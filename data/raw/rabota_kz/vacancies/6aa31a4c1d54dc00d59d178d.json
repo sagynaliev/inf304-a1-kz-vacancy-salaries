@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6aa31a4c1d54dc00d59d178d",
+  "fetched_at": "2026-11-21T11:46:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYTMxYTRjMWQ1NGRjMDBkNTlkMTc4ZA==",
+    "cabinetId": "6aa3197e1d54dc00d59d16e8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-10T21:01:13.255Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa319b20bdd25002d4624d8",
+      "displayedName": null,
+      "name": "Koledr",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aa3197e1d54dc00d59d16e8",
+      "id": "Q29tcGFueTo2YWEzMTliMjBiZGQyNTAwMmQ0NjI0ZDg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Телефонные переговоры",
+      "Холодные продажи",
+      "Навык общения"
+    ],
+    "_id": "6aa31a4c1d54dc00d59d178d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"87bu8\",\"text\":\" Ищем энергичного и коммуникабельного сотрудника для работы с клиентами по телефону с использованием свободного английского языка\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dv7hf\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8vn1j\",\"text\":\"Совершение исходящих звонков клиентам\\n\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2f5f7\",\"text\":\"Консультирование и предоставление информации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c976e\",\"text\":\"Ведение отчетности по звонкам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cfnod\",\"text\":\"Соблюдение стандартов общения и скриптов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"615k3\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"uo67\",\"text\":\"Свободное владение английским языком\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5q6qc\",\"text\":\"Коммуникабельность и стрессоустойчивость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbin4\",\"text\":\"Ответственность и внимательность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9fdtj\",\"text\":\"Опыт работы в колл-центре приветствуется, но не обязателен\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3r58d\",\"text\":\"Готовность к обучению и развитию\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpkpm\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2clbv\",\"text\":\"Официальное оформление отсутствует\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fumq\",\"text\":\"Стабильный график работы с 6-часовым рабочим днем\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgav8\",\"text\":\"Работа удаленно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62hce\",\"text\":\"Возможности для профессионального роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTMxYTRjMWQ1NGRjMDBkNTlkMTc4ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa31a4c1d54dc00d59d178d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa31a4c1d54dc00d59d178d",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYTMxYTRjMWQ1NGRjMDBkNTlkMTc4ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa319b20bdd25002d4624d8",
+    "description": " Ищем энергичного и коммуникабельного сотрудника для работы с клиентами по телефону с использованием свободного английского языка\n\nОбязанности\nСовершение исходящих звонков клиентам\n\nКонсультирование и предоставление информации\nВедение отчетности по звонкам\nСоблюдение стандартов общения и скриптов\nТребования\nСвободное владение английским языком\nКоммуникабельность и стрессоустойчивость\nОтветственность и внимательность\nОпыт работы в колл-центре приветствуется, но не обязателен\nГотовность к обучению и развитию\nУсловия\nОфициальное оформление отсутствует\nСтабильный график работы с 6-часовым рабочим днем\nРабота удаленно\nВозможности для профессионального роста",
+    "createdAt": "2026-09-10T20:59:56.226Z",
+    "stats": {
+      "views": 279,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": " Ищем энергичного и коммуникабельного сотрудника для работы с клиентами по телефону с использованием свободного английского языка\n\nОбязанности\nСовершение исходящих звонков клиентам\n\nКонсультирование и предоставление информации\nВедение отчетности по звонкам\nСоблюдение стандартов общения и скриптов\nТребования\nСвободное владение английским языком\nКоммуникабельность и стрессоустойчивость\nОтветственность и внимательность\nОпыт работы в колл-центре приветствуется, но не обязателен\nГотовность к обучению и развитию\nУсловия\nОфициальное оформление отсутствует\nСтабильный график работы с 6-часовым рабочим днем\nРабота удаленно\nВозможности для профессионального роста",
+    "datePosted": "2026-09-10",
+    "validThrough": "2026-10-10T20:59:56+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Koledr",
+      "sameAs": "https://rabota.kz/company/6aa319b20bdd25002d4624d8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

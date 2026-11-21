@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B5%D0%BC%D0%B8%D1%80%D1%82%D0%B0%D1%83/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/697b6bb6e5f26200b1f696d1",
+  "fetched_at": "2026-11-21T12:09:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5N2I2YmI2ZTVmMjYyMDBiMWY2OTZkMQ==",
+    "cabinetId": "697b67368d8eb40081b6726c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-29T14:16:22.408Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "697b6914934dd40045741150",
+      "displayedName": "СП Евротехногаз",
+      "name": "СП Евротехногаз",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "697b67368d8eb40081b6726c",
+      "id": "Q29tcGFueTo2OTdiNjkxNDkzNGRkNDAwNDU3NDExNTA=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Темиртау"
+    },
+    "skills": [
+      "Без аварийное вождение ",
+      "Знание документооборота",
+      "Категория Е"
+    ],
+    "_id": "697b6bb6e5f26200b1f696d1",
+    "jobVisibility": "published",
+    "descriptionRaw": "Приглашаем на перевозку сжиженного газа водителей категории СЕ. Работа по Казахстану на новых тягачах марки MAN Volvo Mercedes. База находится вТемиртау.\nЕсть также работа на шторе по Казахстану России Европа. База в Караганде.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5N2I2YmI2ZTVmMjYyMDBiMWY2OTZkMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "697b6bb6e5f26200b1f696d1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "697b6bb6e5f26200b1f696d1",
+          "position": "Водитель",
+          "id": "Sm9iOjY5N2I2YmI2ZTVmMjYyMDBiMWY2OTZkMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "697b6914934dd40045741150",
+    "description": "Приглашаем на перевозку сжиженного газа водителей категории СЕ. Работа по Казахстану на новых тягачах марки MAN Volvo Mercedes. База находится вТемиртау.\nЕсть также работа на шторе по Казахстану России Европа. База в Караганде.",
+    "createdAt": "2026-01-29T14:16:22.407Z",
+    "stats": {
+      "views": 120,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Приглашаем на перевозку сжиженного газа водителей категории СЕ. Работа по Казахстану на новых тягачах марки MAN Volvo Mercedes. База находится вТемиртау.\nЕсть также работа на шторе по Казахстану России Европа. База в Караганде.",
+    "datePosted": "2026-01-29",
+    "validThrough": "2026-02-28T14:16:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "СП Евротехногаз",
+      "sameAs": "https://rabota.kz/company/697b6914934dd40045741150"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Темиртау"
+      }
+    }
+  }
+}

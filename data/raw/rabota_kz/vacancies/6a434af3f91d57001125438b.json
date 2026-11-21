@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/6a434af3f91d57001125438b",
+  "fetched_at": "2026-11-21T11:55:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNDM0YWYzZjkxZDU3MDAxMTI1NDM4Yg==",
+    "cabinetId": "6a434851041dfc00b1c80781",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-30T04:49:55.936Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": 0,
+      "to": 190000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a434a0cb2888f008d4325f1",
+      "displayedName": "Сервисный центр ",
+      "name": "Мериоара А.А.",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-30T12:13:15.735Z",
+      "cabinetId": "6a434851041dfc00b1c80781",
+      "id": "Q29tcGFueTo2YTQzNGEwY2IyODg4ZjAwOGQ0MzI1ZjE=",
+      "location": {
+        "name": "Костанай"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [
+      "Работа с клиентами",
+      "Знание техники",
+      "Знание ПК"
+    ],
+    "_id": "6a434af3f91d57001125438b",
+    "jobVisibility": "published",
+    "descriptionRaw": "График работы \nПн-пт 10:00-19:00\nСб 10:00-15:00\nУмение работать с клиентами, приём звонков, знание ПК, ответственность ",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDM0YWYzZjkxZDU3MDAxMTI1NDM4Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a434af3f91d57001125438b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a434af3f91d57001125438b",
+          "position": "Администратор",
+          "id": "Sm9iOjZhNDM0YWYzZjkxZDU3MDAxMTI1NDM4Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a434a0cb2888f008d4325f1",
+    "description": "График работы \nПн-пт 10:00-19:00\nСб 10:00-15:00\nУмение работать с клиентами, приём звонков, знание ПК, ответственность ",
+    "createdAt": "2026-06-30T04:49:55.935Z",
+    "stats": {
+      "views": 88,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": "График работы \nПн-пт 10:00-19:00\nСб 10:00-15:00\nУмение работать с клиентами, приём звонков, знание ПК, ответственность ",
+    "datePosted": "2026-06-30",
+    "validThrough": "2026-07-30T04:49:55+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Сервисный центр ",
+      "sameAs": "https://rabota.kz/company/6a434a0cb2888f008d4325f1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 190000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

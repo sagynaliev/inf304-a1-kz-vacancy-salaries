@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/SAT%20tutor/6ac23f917903aa072ac79faa",
+  "fetched_at": "2026-11-21T11:44:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYzIzZjkxNzkwM2FhMDcyYWM3OWZhYQ==",
+    "cabinetId": "68e2711b92f45d002113f6f8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-04T11:59:13.426Z",
+    "position": "SAT tutor",
+    "status": "approved",
+    "salary": {
+      "from": 50000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68e2725b3ac85b002102f3d6",
+      "displayedName": "Школа английского языка \"JTS\"",
+      "name": "JUST TO STUDY",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-10-06T11:29:49.605Z",
+      "cabinetId": "68e2711b92f45d002113f6f8",
+      "id": "Q29tcGFueTo2OGUyNzI1YjNhYzg1YjAwMjEwMmYzZDY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "freelance",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность ",
+      "Знания языка",
+      "Гибкость"
+    ],
+    "_id": "6ac23f917903aa072ac79faa",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"e6tnb\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2fqa\",\"text\":\"SAT TUTOR — MATH + READING & WRITING\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nprc\",\"text\":\"JTS — Just To Study ищет сильных преподавателей для подготовки студентов к Digital SAT.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5181j\",\"text\":\"📍 Формат: онлайн\\n⏰ График: гибкий, по доступности преподавателя\\n💰 Оплата: 4 500 ₸ за занятие 90 минут\\n👥 Студенты: предоставляются школой\\n📚 Формат занятий: индивидуально и/или в группах\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":74,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2q513\",\"text\":\"Кого мы ищем?\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3ov\",\"text\":\"Нам нужен преподаватель, который уверенно ведёт обе секции Digital SAT:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":48,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"61dht\",\"text\":\"• Math\\n• Reading & Writing\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c53s8\",\"text\":\"Наши требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6dab\",\"text\":\"✅ SAT 1400+\\n✅ минимум 680 по каждой секции\\nили альтернативно IELTS 7.5+ и сильная математическая база\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":6,\"length\":5,\"style\":\"BOLD\"},{\"offset\":22,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6orit\",\"text\":\"✅ обязательное подтверждение результата SAT\\n✅ знание формата Digital SAT\\n✅ уверенное владение Math: Algebra, Advanced Math, Problem-Solving & Data Analysis, Geometry & Trigonometry\\n✅ уверенное владение Reading & Writing\\n✅ английский на уровне C1+\\n✅ способность понятно объяснять материал на русском и/или казахском\\n✅ опыт преподавания SAT — преимущество\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amijq\",\"text\":\"Особенно важно: преподаватель должен быть одинаково сильным в Math и Reading & Writing.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":42,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9fcae\",\"text\":\"Что предлагаем:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mr6g\",\"text\":\"• онлайн-работа из любой точки\\n• гибкий график\\n• готовый поток студентов от школы\\n• оплата 4 500 ₸ за 90 минут\\n• официальное оформление: ГПХ / ИП / самозанятость\\n• методическая поддержка\\n• программа и материалы JTS для обеих секций будут доступны с середины октября\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30j9a\",\"text\":\"До готовности программы преподаватель работает с официальными материалами College Board, Bluebook, Question Bank и собственными материалами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3tsdr\",\"text\":\"Как проходит отбор?\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64q3k\",\"text\":\"1️⃣ Анкета / CV + подтверждение SAT\\n2️⃣ Тестовое задание — 4 Math + 4 R&W\\n3️⃣ Интервью в Google Meet\\n4️⃣ Решение по кандидату\\n5️⃣ Оформление и onboarding\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jv0h\",\"text\":\"Весь процесс отбора занимает ориентировочно до 7 дней.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b13vh\",\"text\":\"📩 Если вам интересно, отправьте CV и подтверждение SAT в личные сообщения / заполните анкету по ссылке.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rt2c\",\"text\":\"Будем рады преподавателям, которые не просто знают SAT, а умеют действительно объяснять его студентам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":102,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzIzZjkxNzkwM2FhMDcyYWM3OWZhYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac23f917903aa072ac79faa",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac23f917903aa072ac79faa",
+          "position": "SAT tutor",
+          "id": "Sm9iOjZhYzIzZjkxNzkwM2FhMDcyYWM3OWZhYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68e2725b3ac85b002102f3d6",
+    "description": " \nSAT TUTOR — MATH + READING & WRITING\nJTS — Just To Study ищет сильных преподавателей для подготовки студентов к Digital SAT.\n📍 Формат: онлайн\n⏰ График: гибкий, по доступности преподавателя\n💰 Оплата: 4 500 ₸ за занятие 90 минут\n👥 Студенты: предоставляются школой\n📚 Формат занятий: индивидуально и/или в группах\nКого мы ищем?\nНам нужен преподаватель, который уверенно ведёт обе секции Digital SAT:\n• Math\n• Reading & Writing\nНаши требования:\n✅ SAT 1400+\n✅ минимум 680 по каждой секции\nили альтернативно IELTS 7.5+ и сильная математическая база\n✅ обязательное подтверждение результата SAT\n✅ знание формата Digital SAT\n✅ уверенное владение Math: Algebra, Advanced Math, Problem-Solving & Data Analysis, Geometry & Trigonometry\n✅ уверенное владение Reading & Writing\n✅ английский на уровне C1+\n✅ способность понятно объяснять материал на русском и/или казахском\n✅ опыт преподавания SAT — преимущество\nОсобенно важно: преподаватель должен быть одинаково сильным в Math и Reading & Writing.\nЧто предлагаем:\n• онлайн-работа из любой точки\n• гибкий график\n• готовый поток студентов от школы\n• оплата 4 500 ₸ за 90 минут\n• официальное оформление: ГПХ / ИП / самозанятость\n• методическая поддержка\n• программа и материалы JTS для обеих секций будут доступны с середины октября\nДо готовности программы преподаватель работает с официальными материалами College Board, Bluebook, Question Bank и собственными материалами.\nКак проходит отбор?\n1️⃣ Анкета / CV + подтверждение SAT\n2️⃣ Тестовое задание — 4 Math + 4 R&W\n3️⃣ Интервью в Google Meet\n4️⃣ Решение по кандидату\n5️⃣ Оформление и onboarding\nВесь процесс отбора занимает ориентировочно до 7 дней.\n📩 Если вам интересно, отправьте CV и подтверждение SAT в личные сообщения / заполните анкету по ссылке.\nБудем рады преподавателям, которые не просто знают SAT, а умеют действительно объяснять его студентам.",
+    "createdAt": "2026-10-04T11:59:13.382Z",
+    "stats": {
+      "views": 74,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "SAT tutor",
+    "description": " \nSAT TUTOR — MATH + READING & WRITING\nJTS — Just To Study ищет сильных преподавателей для подготовки студентов к Digital SAT.\n📍 Формат: онлайн\n⏰ График: гибкий, по доступности преподавателя\n💰 Оплата: 4 500 ₸ за занятие 90 минут\n👥 Студенты: предоставляются школой\n📚 Формат занятий: индивидуально и/или в группах\nКого мы ищем?\nНам нужен преподаватель, который уверенно ведёт обе секции Digital SAT:\n• Math\n• Reading & Writing\nНаши требования:\n✅ SAT 1400+\n✅ минимум 680 по каждой секции\nили альтернативно IELTS 7.5+ и сильная математическая база\n✅ обязательное подтверждение результата SAT\n✅ знание формата Digital SAT\n✅ уверенное владение Math: Algebra, Advanced Math, Problem-Solving & Data Analysis, Geometry & Trigonometry\n✅ уверенное владение Reading & Writing\n✅ английский на уровне C1+\n✅ способность понятно объяснять материал на русском и/или казахском\n✅ опыт преподавания SAT — преимущество\nОсобенно важно: преподаватель должен быть одинаково сильным в Math и Reading & Writing.\nЧто предлагаем:\n• онлайн-работа из любой точки\n• гибкий график\n• готовый поток студентов от школы\n• оплата 4 500 ₸ за 90 минут\n• официальное оформление: ГПХ / ИП / самозанятость\n• методическая поддержка\n• программа и материалы JTS для обеих секций будут доступны с середины октября\nДо готовности программы преподаватель работает с официальными материалами College Board, Bluebook, Question Bank и собственными материалами.\nКак проходит отбор?\n1️⃣ Анкета / CV + подтверждение SAT\n2️⃣ Тестовое задание — 4 Math + 4 R&W\n3️⃣ Интервью в Google Meet\n4️⃣ Решение по кандидату\n5️⃣ Оформление и onboarding\nВесь процесс отбора занимает ориентировочно до 7 дней.\n📩 Если вам интересно, отправьте CV и подтверждение SAT в личные сообщения / заполните анкету по ссылке.\nБудем рады преподавателям, которые не просто знают SAT, а умеют действительно объяснять его студентам.",
+    "datePosted": "2026-10-04",
+    "validThrough": "2026-11-04T11:59:13+00:00",
+    "employmentType": [
+      "partial",
+      "freelance",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Школа английского языка \"JTS\"",
+      "sameAs": "https://rabota.kz/company/68e2725b3ac85b002102f3d6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

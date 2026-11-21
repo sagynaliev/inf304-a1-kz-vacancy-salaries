@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/69d4fd4f850e270261fb9314",
+  "fetched_at": "2026-11-21T12:04:23+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZDRmZDRmODUwZTI3MDI2MWZiOTMxNA==",
+    "cabinetId": "69d4fc064a3db800bdd2d201",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-07T12:49:19.845Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69d4fca84a3db800bdd2d255",
+      "displayedName": "ТОО \"Автобусный парк№5\"",
+      "name": "Автобусный парк №5",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-07T13:02:38.107Z",
+      "cabinetId": "69d4fc064a3db800bdd2d201",
+      "id": "Q29tcGFueTo2OWQ0ZmNhODRhM2RiODAwYmRkMmQyNTU=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      " 1С: Бухгалтерия, СОНО"
+    ],
+    "_id": "69d4fd4f850e270261fb9314",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dc68h\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fut1g\",\"text\":\"В городской автобусный парк требуется бухгалтер.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fm7g7\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"63t8f\",\"text\":\"- Ведение бухгалтерского учета всех хозяйственных операций ТОО\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsvqn\",\"text\":\"- Контроль дебиторской и кредиторской задолженности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9h8h9\",\"text\":\"- Организация и контроль инвентаризации ТМЗ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"863kf\",\"text\":\"- Начисление заработной платы, расчет налогов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7f8v7\",\"text\":\"Требования к кандидату:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ee2t\",\"text\":\"- Высшее экономическое образование (бухгалтерский учет, аудит, финансы)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmjjl\",\"text\":\"- Опыт работы бухгалтером не менее 3 лет в компаниях с численностью от 200 человек\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":26,\"length\":14,\"style\":\"BOLD\"},{\"offset\":68,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7eq4\",\"text\":\"- Уверенное владение: 1С: Бухгалтерия, СОНО, Кабинет налогоплательщика, Банк-клиент, Excel\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":22,\"length\":68,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jsu1\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b2450\",\"text\":\"- Официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74oh9\",\"text\":\"- Конкурентоспособную заработную плату (по итогам собеседования)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8mir\",\"text\":\"- ЗП обсуждается по результатам собеседования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZDRmZDRmODUwZTI3MDI2MWZiOTMxNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69d4fd4f850e270261fb9314",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69d4fd4f850e270261fb9314",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5ZDRmZDRmODUwZTI3MDI2MWZiOTMxNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69d4fca84a3db800bdd2d255",
+    "description": " \nВ городской автобусный парк требуется бухгалтер.\nОбязанности:\n- Ведение бухгалтерского учета всех хозяйственных операций ТОО\n- Контроль дебиторской и кредиторской задолженности\n- Организация и контроль инвентаризации ТМЗ\n- Начисление заработной платы, расчет налогов\nТребования к кандидату:\n- Высшее экономическое образование (бухгалтерский учет, аудит, финансы)\n- Опыт работы бухгалтером не менее 3 лет в компаниях с численностью от 200 человек\n- Уверенное владение: 1С: Бухгалтерия, СОНО, Кабинет налогоплательщика, Банк-клиент, Excel\nМы предлагаем:\n- Официальное трудоустройство\n- Конкурентоспособную заработную плату (по итогам собеседования)\n- ЗП обсуждается по результатам собеседования",
+    "createdAt": "2026-04-07T12:49:19.826Z",
+    "stats": {
+      "views": 126,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": " \nВ городской автобусный парк требуется бухгалтер.\nОбязанности:\n- Ведение бухгалтерского учета всех хозяйственных операций ТОО\n- Контроль дебиторской и кредиторской задолженности\n- Организация и контроль инвентаризации ТМЗ\n- Начисление заработной платы, расчет налогов\nТребования к кандидату:\n- Высшее экономическое образование (бухгалтерский учет, аудит, финансы)\n- Опыт работы бухгалтером не менее 3 лет в компаниях с численностью от 200 человек\n- Уверенное владение: 1С: Бухгалтерия, СОНО, Кабинет налогоплательщика, Банк-клиент, Excel\nМы предлагаем:\n- Официальное трудоустройство\n- Конкурентоспособную заработную плату (по итогам собеседования)\n- ЗП обсуждается по результатам собеседования",
+    "datePosted": "2026-04-07",
+    "validThrough": "2026-05-07T12:49:19+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Автобусный парк№5\"",
+      "sameAs": "https://rabota.kz/company/69d4fca84a3db800bdd2d255"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

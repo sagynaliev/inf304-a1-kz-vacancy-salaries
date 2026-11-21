@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D0%BA%D0%BE%D0%BB%D1%8C/%D0%9E%D0%B2%D0%BE%D1%89%D0%B5%D0%B2%D0%BE%D0%B4/6ad839dab27bd0008df84cdd",
+  "fetched_at": "2026-11-21T11:43:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhZDgzOWRhYjI3YmQwMDA4ZGY4NGNkZA==",
+    "cabinetId": "6ad83793758eca1ea5e34d0e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-21T04:04:42.201Z",
+    "position": "Овощевод",
+    "status": "approved",
+    "salary": {
+      "from": 700000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ad838864b007b0e79c4d3c5",
+      "displayedName": "ТОО карлыс",
+      "name": "Курлыс 2020",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-21T12:30:58.619Z",
+      "cabinetId": "6ad83793758eca1ea5e34d0e",
+      "id": "Q29tcGFueTo2YWQ4Mzg4NjRiMDA3YjBlNzljNGQzYzU=",
+      "location": {
+        "name": "Акколь"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Акколь"
+    },
+    "skills": [
+      "Опыт 30 га +, расчет ТЗ полива,техкарты с н"
+    ],
+    "_id": "6ad839dab27bd0008df84cdd",
+    "jobVisibility": "published",
+    "descriptionRaw": null,
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDgzOWRhYjI3YmQwMDA4ZGY4NGNkZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad839dab27bd0008df84cdd",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad839dab27bd0008df84cdd",
+          "position": "Овощевод",
+          "id": "Sm9iOjZhZDgzOWRhYjI3YmQwMDA4ZGY4NGNkZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ad838864b007b0e79c4d3c5",
+    "description": null,
+    "createdAt": "2026-10-21T04:04:42.200Z",
+    "stats": {
+      "views": 28,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Овощевод",
+    "description": null,
+    "datePosted": "2026-10-21",
+    "validThrough": "2026-11-21T04:04:42+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО карлыс",
+      "sameAs": "https://rabota.kz/company/6ad838864b007b0e79c4d3c5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Акколь"
+      }
+    }
+  }
+}

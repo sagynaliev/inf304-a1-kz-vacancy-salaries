@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%20%D0%BF%D0%BE%20%D1%81%D0%B2%D0%B0%D1%8F%D0%BC/6a41f1baf2e2550195cda0a2",
+  "fetched_at": "2026-11-21T11:55:33+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNDFmMWJhZjJlMjU1MDE5NWNkYTBhMg==",
+    "cabinetId": "6a2b88fba15d9a001118cbeb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-29T04:17:24.713Z",
+    "position": "Инженер по сваям",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a41f06d981fff00115fc7ad",
+      "displayedName": "AccuTest",
+      "name": "AccuTest",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-29T12:23:08.103Z",
+      "cabinetId": "6a2b88fba15d9a001118cbeb",
+      "id": "Q29tcGFueTo2YTQxZjA2ZDk4MWZmZjAwMTE1ZmM3YWQ=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Испытание и контроль свай",
+      "Работа с гидродомкратами",
+      "Подготовка протоколов и отчетов"
+    ],
+    "_id": "6a41f1baf2e2550195cda0a2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5ceuk\",\"text\":\"Должностные обязанности инженера по испытаниям свай:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":52,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4skin\",\"text\":\"Участие в монтаже и проверке испытательного стенда, пригрузочной платформы и оборудования. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72adu\",\"text\":\"Проведение испытаний свай согласно утвержденной программе. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8r2hh\",\"text\":\"Контроль работы гидродомкратов, датчиков, манометров и других измерительных приборов. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"50pv1\",\"text\":\"Фиксация показаний, контроль этапов нагружения и качества испытаний. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ecuu\",\"text\":\"Соблюдение требований техники безопасности на объекте. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjb4o\",\"text\":\"Ведение журналов, протоколов, актов и другой исполнительной документации. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a3f22\",\"text\":\"Подготовка отчетов по результатам испытаний и передача документации заказчику.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bjp80\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hs9k\",\"text\":\"Требования к инженеру по испытаниям свай:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5m01e\",\"text\":\"Техническое образование: ПГС, строительство, геотехника. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"crfk8\",\"text\":\"Опыт работы со свайными фундаментами или испытаниями свай. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdfba\",\"text\":\"Знание работы гидродомкратов, датчиков, манометров и измерительных приборов. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6diir\",\"text\":\"Понимание порядка проведения статических испытаний свай. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cerbh\",\"text\":\"Умение вести журналы, протоколы, акты и технические отчеты. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dj681\",\"text\":\"Знание техники безопасности на строительном объекте. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4hs7\",\"text\":\"Готовность к работе на объекте и командировкам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDFmMWJhZjJlMjU1MDE5NWNkYTBhMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a41f1baf2e2550195cda0a2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a41f1baf2e2550195cda0a2",
+          "position": "Инженер по сваям",
+          "id": "Sm9iOjZhNDFmMWJhZjJlMjU1MDE5NWNkYTBhMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a41f06d981fff00115fc7ad",
+    "description": "Должностные обязанности инженера по испытаниям свай:\nУчастие в монтаже и проверке испытательного стенда, пригрузочной платформы и оборудования. \nПроведение испытаний свай согласно утвержденной программе. \nКонтроль работы гидродомкратов, датчиков, манометров и других измерительных приборов. \nФиксация показаний, контроль этапов нагружения и качества испытаний. \nСоблюдение требований техники безопасности на объекте. \nВедение журналов, протоколов, актов и другой исполнительной документации. \nПодготовка отчетов по результатам испытаний и передача документации заказчику.\n\nТребования к инженеру по испытаниям свай:\nТехническое образование: ПГС, строительство, геотехника. \nОпыт работы со свайными фундаментами или испытаниями свай. \nЗнание работы гидродомкратов, датчиков, манометров и измерительных приборов. \nПонимание порядка проведения статических испытаний свай. \nУмение вести журналы, протоколы, акты и технические отчеты. \nЗнание техники безопасности на строительном объекте. \nГотовность к работе на объекте и командировкам.",
+    "createdAt": "2026-06-29T04:16:58.589Z",
+    "stats": {
+      "views": 40,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер по сваям",
+    "description": "Должностные обязанности инженера по испытаниям свай:\nУчастие в монтаже и проверке испытательного стенда, пригрузочной платформы и оборудования. \nПроведение испытаний свай согласно утвержденной программе. \nКонтроль работы гидродомкратов, датчиков, манометров и других измерительных приборов. \nФиксация показаний, контроль этапов нагружения и качества испытаний. \nСоблюдение требований техники безопасности на объекте. \nВедение журналов, протоколов, актов и другой исполнительной документации. \nПодготовка отчетов по результатам испытаний и передача документации заказчику.\n\nТребования к инженеру по испытаниям свай:\nТехническое образование: ПГС, строительство, геотехника. \nОпыт работы со свайными фундаментами или испытаниями свай. \nЗнание работы гидродомкратов, датчиков, манометров и измерительных приборов. \nПонимание порядка проведения статических испытаний свай. \nУмение вести журналы, протоколы, акты и технические отчеты. \nЗнание техники безопасности на строительном объекте. \nГотовность к работе на объекте и командировкам.",
+    "datePosted": "2026-06-29",
+    "validThrough": "2026-07-29T04:16:58+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "AccuTest",
+      "sameAs": "https://rabota.kz/company/6a41f06d981fff00115fc7ad"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

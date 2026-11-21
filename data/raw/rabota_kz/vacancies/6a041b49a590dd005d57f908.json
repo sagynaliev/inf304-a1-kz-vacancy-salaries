@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D1%89%D0%B8%D0%BA/6a041b49a590dd005d57f908",
+  "fetched_at": "2026-11-21T12:01:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDQxYjQ5YTU5MGRkMDA1ZDU3ZjkwOA==",
+    "cabinetId": "6a04182538caa80011dd0d69",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-13T06:33:45.899Z",
+    "position": "Арматурщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0418bd9aedf900119e7afb",
+      "displayedName": null,
+      "name": "Бизнес Монтаж",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-13T12:45:52.530Z",
+      "cabinetId": "6a04182538caa80011dd0d69",
+      "id": "Q29tcGFueTo2YTA0MThiZDlhZWRmOTAwMTE5ZTdhZmI=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [],
+    "_id": "6a041b49a590dd005d57f908",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ah4ot\",\"text\":\"ТРЕБУЮТСЯ СПЕЦИАЛИСТЫ В ЦЕХ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fjioh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35vlo\",\"text\":\"В стабильную компанию (г. Атырау)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a48g\",\"text\":\"на постоянную работу приглашаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"608v8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4jsb4\",\"text\":\"Арматурщиков\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6m5ki\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fd6c6\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdjqp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"70ds\",\"text\":\"Стабильную работу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62a85\",\"text\":\"Достойную заработную плату\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dr5d\",\"text\":\"Своевременные выплаты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aj5qu\",\"text\":\"Питание проживание \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"50r0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"k4na\",\"text\":\"Работа в цеху (г. Атырау)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ad8t0\",\"text\":\"График: 6/1\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6fkq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"471s3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDQxYjQ5YTU5MGRkMDA1ZDU3ZjkwOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a041b49a590dd005d57f908",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a041b49a590dd005d57f908",
+          "position": "Арматурщик",
+          "id": "Sm9iOjZhMDQxYjQ5YTU5MGRkMDA1ZDU3ZjkwOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0418bd9aedf900119e7afb",
+    "description": "ТРЕБУЮТСЯ СПЕЦИАЛИСТЫ В ЦЕХ\n\nВ стабильную компанию (г. Атырау)\nна постоянную работу приглашаем:\n\nАрматурщиков\n\nМы предлагаем:\n\nСтабильную работу\nДостойную заработную плату\nСвоевременные выплаты\nПитание проживание \n\nРабота в цеху (г. Атырау)\nГрафик: 6/1\n\n",
+    "createdAt": "2026-05-13T06:33:45.896Z",
+    "stats": {
+      "views": 92,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Арматурщик",
+    "description": "ТРЕБУЮТСЯ СПЕЦИАЛИСТЫ В ЦЕХ\n\nВ стабильную компанию (г. Атырау)\nна постоянную работу приглашаем:\n\nАрматурщиков\n\nМы предлагаем:\n\nСтабильную работу\nДостойную заработную плату\nСвоевременные выплаты\nПитание проживание \n\nРабота в цеху (г. Атырау)\nГрафик: 6/1\n\n",
+    "datePosted": "2026-05-13",
+    "validThrough": "2026-06-13T06:33:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Бизнес Монтаж",
+      "sameAs": "https://rabota.kz/company/6a0418bd9aedf900119e7afb"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

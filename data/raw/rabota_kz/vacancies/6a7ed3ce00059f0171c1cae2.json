@@ -1,0 +1,100 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%A1%D0%BC%D0%B5%D1%82%D1%87%D0%B8%D0%BA/6a7ed3ce00059f0171c1cae2",
+  "fetched_at": "2026-11-21T11:50:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhN2VkM2NlMDAwNTlmMDE3MWMxY2FlMg==",
+    "cabinetId": "6a7ec88930d4380039a1587c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-14T08:37:34.632Z",
+    "position": "Сметчик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7ec8c5a856db0165001959",
+      "displayedName": null,
+      "name": "Филиал TOO SCHACHTBAU KASACHSTAN / ШАХТБАУ КАЗАХСТА",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a7ec88930d4380039a1587c",
+      "id": "Q29tcGFueTo2YTdlYzhjNWE4NTZkYjAxNjUwMDE5NTk=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Состовление и проверка  ",
+      "КС-2, КС-3"
+    ],
+    "_id": "6a7ed3ce00059f0171c1cae2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7g44o\",\"text\":\"1. Сметно-экономическая работа:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"nliu\",\"text\":\"составление и проверка локальных, объектных и сводных смет, а также актов выполненных работ КС-2, КС-3.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2u6cv\",\"text\":\"расчет стоимости СМР на основе проектной документации, спецификаций, чертежей.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6v3qg\",\"text\":\"подготовка дефектных ведомостей, калькуляций, дополнительных смет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7u5mp\",\"text\":\"проверка сметных расчетов от подрядных организаций, анализ объемов работ.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4upm\",\"text\":\"корректировка смет в процессе строительства.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2VkM2NlMDAwNTlmMDE3MWMxY2FlMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7ed3ce00059f0171c1cae2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7ed3ce00059f0171c1cae2",
+          "position": "Сметчик",
+          "id": "Sm9iOjZhN2VkM2NlMDAwNTlmMDE3MWMxY2FlMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7ec8c5a856db0165001959",
+    "description": "1. Сметно-экономическая работа:\nсоставление и проверка локальных, объектных и сводных смет, а также актов выполненных работ КС-2, КС-3.\nрасчет стоимости СМР на основе проектной документации, спецификаций, чертежей.\nподготовка дефектных ведомостей, калькуляций, дополнительных смет.\nпроверка сметных расчетов от подрядных организаций, анализ объемов работ.\nкорректировка смет в процессе строительства.",
+    "createdAt": "2026-08-14T08:37:34.628Z",
+    "stats": {
+      "views": 83,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сметчик",
+    "description": "1. Сметно-экономическая работа:\nсоставление и проверка локальных, объектных и сводных смет, а также актов выполненных работ КС-2, КС-3.\nрасчет стоимости СМР на основе проектной документации, спецификаций, чертежей.\nподготовка дефектных ведомостей, калькуляций, дополнительных смет.\nпроверка сметных расчетов от подрядных организаций, анализ объемов работ.\nкорректировка смет в процессе строительства.",
+    "datePosted": "2026-08-14",
+    "validThrough": "2026-09-14T08:37:34+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Филиал TOO SCHACHTBAU KASACHSTAN / ШАХТБАУ КАЗАХСТА",
+      "sameAs": "https://rabota.kz/company/6a7ec8c5a856db0165001959"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

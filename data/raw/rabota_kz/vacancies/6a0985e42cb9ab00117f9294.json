@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/6a0985e42cb9ab00117f9294",
+  "fetched_at": "2026-11-21T12:00:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMDk4NWU0MmNiOWFiMDAxMTdmOTI5NA==",
+    "cabinetId": "6a0983b0f229970011723ee4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-17T09:09:56.811Z",
+    "position": "Помощник",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0984ee59ed62001166b1e1",
+      "displayedName": "PROGRUZ QAZAQSTAN ",
+      "name": "ИП КАСЫМБАЕВ",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0983b0f229970011723ee4",
+      "id": "Q29tcGFueTo2YTA5ODRlZTU5ZWQ2MjAwMTE2NmIxZTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "project"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a0985e42cb9ab00117f9294",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"60s7d\",\"text\":\"В прокатную компанию требуются сотрудники на монтаж/демонтаж сцен и работу с аппаратурой!\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ah161\",\"text\":\"Что входит в работу:\\n— монтаж и демонтаж сцен\\n— погрузка/разгрузка аппаратуры\\n— загрузка и выгрузка фур\\n— работа на концертах, фестивалях, мероприятиях\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qpio\",\"text\":\"Оплата:\\n— монтажи: от 30 000 тг за 10 часов\\n— при больших объёмах работы и суточных сменах можно зарабатывать 70 000–80 000 тг в сутки\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4op6\",\"text\":\"Работа есть постоянно, всё зависит от объёма и желания работать.\\nОпыт приветствуется, но можем обучить на месте.\\nНужны ответственные и шустрые ребята.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDk4NWU0MmNiOWFiMDAxMTdmOTI5NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0985e42cb9ab00117f9294",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0985e42cb9ab00117f9294",
+          "position": "Помощник",
+          "id": "Sm9iOjZhMDk4NWU0MmNiOWFiMDAxMTdmOTI5NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0984ee59ed62001166b1e1",
+    "description": "В прокатную компанию требуются сотрудники на монтаж/демонтаж сцен и работу с аппаратурой!\n\nЧто входит в работу:\n— монтаж и демонтаж сцен\n— погрузка/разгрузка аппаратуры\n— загрузка и выгрузка фур\n— работа на концертах, фестивалях, мероприятиях\n\nОплата:\n— монтажи: от 30 000 тг за 10 часов\n— при больших объёмах работы и суточных сменах можно зарабатывать 70 000–80 000 тг в сутки\n\nРабота есть постоянно, всё зависит от объёма и желания работать.\nОпыт приветствуется, но можем обучить на месте.\nНужны ответственные и шустрые ребята.\n",
+    "createdAt": "2026-05-17T09:09:56.810Z",
+    "stats": {
+      "views": 476,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник",
+    "description": "В прокатную компанию требуются сотрудники на монтаж/демонтаж сцен и работу с аппаратурой!\n\nЧто входит в работу:\n— монтаж и демонтаж сцен\n— погрузка/разгрузка аппаратуры\n— загрузка и выгрузка фур\n— работа на концертах, фестивалях, мероприятиях\n\nОплата:\n— монтажи: от 30 000 тг за 10 часов\n— при больших объёмах работы и суточных сменах можно зарабатывать 70 000–80 000 тг в сутки\n\nРабота есть постоянно, всё зависит от объёма и желания работать.\nОпыт приветствуется, но можем обучить на месте.\nНужны ответственные и шустрые ребята.\n",
+    "datePosted": "2026-05-17",
+    "validThrough": "2026-06-17T09:09:56+00:00",
+    "employmentType": [
+      "partial",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "PROGRUZ QAZAQSTAN ",
+      "sameAs": "https://rabota.kz/company/6a0984ee59ed62001166b1e1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

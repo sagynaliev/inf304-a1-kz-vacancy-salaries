@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/69665dcf9d2af20081d1ba70",
+  "fetched_at": "2026-11-21T12:11:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NjY1ZGNmOWQyYWYyMDA4MWQxYmE3MA==",
+    "cabinetId": "658bd28b96fff413358fd8dd",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-13T14:59:27.763Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "658bd44ff2923848bd42ddfe",
+      "displayedName": "Arcon Industries Kazakhstan",
+      "name": "Arcon Industries Kazakhstan",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2023-12-27T11:04:50.923Z",
+      "cabinetId": "658bd28b96fff413358fd8dd",
+      "id": "Q29tcGFueTo2NThiZDQ0ZmYyOTIzODQ4YmQ0MmRkZmU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Высшее образование",
+      "Английский на ниже начального"
+    ],
+    "_id": "69665dcf9d2af20081d1ba70",
+    "jobVisibility": "published",
+    "descriptionRaw": null,
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjY1ZGNmOWQyYWYyMDA4MWQxYmE3MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69665dcf9d2af20081d1ba70",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69665dcf9d2af20081d1ba70",
+          "position": "Администратор",
+          "id": "Sm9iOjY5NjY1ZGNmOWQyYWYyMDA4MWQxYmE3MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "658bd44ff2923848bd42ddfe",
+    "description": null,
+    "createdAt": "2026-01-13T14:59:27.753Z",
+    "stats": {
+      "views": 110,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": null,
+    "datePosted": "2026-01-13",
+    "validThrough": "2026-02-13T14:59:27+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Arcon Industries Kazakhstan",
+      "sameAs": "https://rabota.kz/company/658bd44ff2923848bd42ddfe"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

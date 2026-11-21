@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A4%D0%BE%D1%80%D0%BC%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/69e848f2252e700135c7b7cb",
+  "fetched_at": "2026-11-21T12:02:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZTg0OGYyMjUyZTcwMDEzNWM3YjdjYg==",
+    "cabinetId": "69e0673015a5880021a90136",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-22T04:05:06.810Z",
+    "position": "Формовщик",
+    "status": "approved",
+    "salary": {
+      "from": 270000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e068eed4e53a00115c895e",
+      "displayedName": null,
+      "name": "Бейбіт Строй Сервис",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-16T12:38:50.125Z",
+      "cabinetId": "69e0673015a5880021a90136",
+      "id": "Q29tcGFueTo2OWUwNjhlZWQ0ZTUzYTAwMTE1Yzg5NWU=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Заливка форм раствором"
+    ],
+    "_id": "69e848f2252e700135c7b7cb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f7df0\",\"text\":\"- выполнение вспомогательных работ при формовании железобетонных изделий и конструкций; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rd70\",\"text\":\"- перемещение арматурных сеток, каркасов, закладных деталей и монтажных петель с укладкой их в форму; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"771ag\",\"text\":\"- основные свойства бетонной смеси;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dt624\",\"text\":\"- порядок транспортировки арматуры.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTg0OGYyMjUyZTcwMDEzNWM3YjdjYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e848f2252e700135c7b7cb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e848f2252e700135c7b7cb",
+          "position": "Формовщик",
+          "id": "Sm9iOjY5ZTg0OGYyMjUyZTcwMDEzNWM3YjdjYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e068eed4e53a00115c895e",
+    "description": "- выполнение вспомогательных работ при формовании железобетонных изделий и конструкций; \n- перемещение арматурных сеток, каркасов, закладных деталей и монтажных петель с укладкой их в форму; \n- основные свойства бетонной смеси;\n- порядок транспортировки арматуры.",
+    "createdAt": "2026-04-22T04:05:06.808Z",
+    "stats": {
+      "views": 69,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Формовщик",
+    "description": "- выполнение вспомогательных работ при формовании железобетонных изделий и конструкций; \n- перемещение арматурных сеток, каркасов, закладных деталей и монтажных петель с укладкой их в форму; \n- основные свойства бетонной смеси;\n- порядок транспортировки арматуры.",
+    "datePosted": "2026-04-22",
+    "validThrough": "2026-05-22T04:05:06+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Бейбіт Строй Сервис",
+      "sameAs": "https://rabota.kz/company/69e068eed4e53a00115c895e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 270000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

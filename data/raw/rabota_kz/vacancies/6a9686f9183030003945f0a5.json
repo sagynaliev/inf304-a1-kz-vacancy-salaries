@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9A%D0%BB%D0%B0%D0%B4%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a9686f9183030003945f0a5",
+  "fetched_at": "2026-11-21T11:48:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOTY4NmY5MTgzMDMwMDAzOTQ1ZjBhNQ==",
+    "cabinetId": "6a9682a2ab66a60011c01133",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-01T08:04:09.391Z",
+    "position": "Кладовщик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a96855bbaf7a8001116de60",
+      "displayedName": "Строитель плюс",
+      "name": "Беспалов",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-09-01T12:26:47.674Z",
+      "cabinetId": "6a9682a2ab66a60011c01133",
+      "id": "Q29tcGFueTo2YTk2ODU1YmJhZjdhODAwMTExNmRlNjA=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Учет товара",
+      "Умение управлять вилочным погрузчиком",
+      "Опыт"
+    ],
+    "_id": "6a9686f9183030003945f0a5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ku1b\",\"text\":\"Умение принять и учитывать товар. Желательно умение управлять вилочным погрузчиком. Коммуникабельность без вредных привычек. Условия работы: Знание склада где что лежит, порядок на складе помощь продавцам в погрузке и загрузке товара.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTY4NmY5MTgzMDMwMDAzOTQ1ZjBhNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9686f9183030003945f0a5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9686f9183030003945f0a5",
+          "position": "Кладовщик",
+          "id": "Sm9iOjZhOTY4NmY5MTgzMDMwMDAzOTQ1ZjBhNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a96855bbaf7a8001116de60",
+    "description": "Умение принять и учитывать товар. Желательно умение управлять вилочным погрузчиком. Коммуникабельность без вредных привычек. Условия работы: Знание склада где что лежит, порядок на складе помощь продавцам в погрузке и загрузке товара.",
+    "createdAt": "2026-09-01T08:04:09.390Z",
+    "stats": {
+      "views": 117,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кладовщик",
+    "description": "Умение принять и учитывать товар. Желательно умение управлять вилочным погрузчиком. Коммуникабельность без вредных привычек. Условия работы: Знание склада где что лежит, порядок на складе помощь продавцам в погрузке и загрузке товара.",
+    "datePosted": "2026-09-01",
+    "validThrough": "2026-10-01T08:04:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Строитель плюс",
+      "sameAs": "https://rabota.kz/company/6a96855bbaf7a8001116de60"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

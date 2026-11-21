@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%94%D0%BE%D0%BC%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D1%86%D0%B0/69c23b81cb338d00119151ab",
+  "fetched_at": "2026-11-21T12:05:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YzIzYjgxY2IzMzhkMDAxMTkxNTFhYg==",
+    "cabinetId": "69c21d2cec39c000219a4633",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-24T08:02:23.383Z",
+    "position": "Домработница",
+    "status": "approved",
+    "salary": {
+      "from": 120000,
+      "to": null,
+      "currency": "RUB"
+    },
+    "info": [],
+    "company": {
+      "_id": "69c23882bf3fed0011f29d54",
+      "displayedName": "Единый Центр домашнего персонала «Моя Семья»",
+      "name": "Олимп Александра Эдуардовна",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69c21d2cec39c000219a4633",
+      "id": "Q29tcGFueTo2OWMyMzg4MmJmM2ZlZDAwMTFmMjlkNTQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "69c23b81cb338d00119151ab",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5n9uv\",\"text\":\"Вакансия Единого центра \\\"Моя Семья\\\". Услуги для соискателей бесплатные.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":71,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2mjch\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"805ih\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p7f4\",\"text\":\"Квартира 250 кв. м. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3eo76\",\"text\":\"График работы: 5/2 или 6/1, с проживанием \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fii8v\",\"text\":\"Место работы: г. Москва, м. Краснопресненская\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"661as\",\"text\":\"Оплата: от 15 000 рублей в день и выше по кандидату\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"91d31\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"arjnh\",\"text\":\"Уборка, стирка, глажка, уход за деликатными поверхностями, уход за вип-гардеробом, контроль за наличием бытовых средств, мойка окон и зеркал. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hjd4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5utg2\",\"text\":\"Для кандидатов, которые не имеют опыт работы в семьях предлагаются курсы повышения квалификации, позволяющие быстро устроиться на работу с высокой заработной платой.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fu69p\",\"text\":\"Не теряйте время и не ждите пока мы посмотрим Ваше резюме, лучше сразу звоните! Вакансии закрываются очень быстро. Мы с Вами пообщаемся и запишем сразу на собеседование/ бесплатное анкетирование. Телефоны работают по будням с 9:00 до 18:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":194,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"mtpi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"de3b6\",\"text\":\"Единый Центр по трудоустройству домашнего персонала \\\"Моя семья\\\". Услуги для соискателей бесплатные.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YzIzYjgxY2IzMzhkMDAxMTkxNTFhYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69c23b81cb338d00119151ab",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69c23b81cb338d00119151ab",
+          "position": "Домработница",
+          "id": "Sm9iOjY5YzIzYjgxY2IzMzhkMDAxMTkxNTFhYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69c23882bf3fed0011f29d54",
+    "description": "Вакансия Единого центра \"Моя Семья\". Услуги для соискателей бесплатные.\n\nУсловия:\nКвартира 250 кв. м. \nГрафик работы: 5/2 или 6/1, с проживанием \nМесто работы: г. Москва, м. Краснопресненская\nОплата: от 15 000 рублей в день и выше по кандидату\nОбязанности:\nУборка, стирка, глажка, уход за деликатными поверхностями, уход за вип-гардеробом, контроль за наличием бытовых средств, мойка окон и зеркал. \n\nДля кандидатов, которые не имеют опыт работы в семьях предлагаются курсы повышения квалификации, позволяющие быстро устроиться на работу с высокой заработной платой.\nНе теряйте время и не ждите пока мы посмотрим Ваше резюме, лучше сразу звоните! Вакансии закрываются очень быстро. Мы с Вами пообщаемся и запишем сразу на собеседование/ бесплатное анкетирование. Телефоны работают по будням с 9:00 до 18:00.\n\nЕдиный Центр по трудоустройству домашнего персонала \"Моя семья\". Услуги для соискателей бесплатные.",
+    "createdAt": "2026-03-24T07:21:37.366Z",
+    "stats": {
+      "views": 79,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Домработница",
+    "description": "Вакансия Единого центра \"Моя Семья\". Услуги для соискателей бесплатные.\n\nУсловия:\nКвартира 250 кв. м. \nГрафик работы: 5/2 или 6/1, с проживанием \nМесто работы: г. Москва, м. Краснопресненская\nОплата: от 15 000 рублей в день и выше по кандидату\nОбязанности:\nУборка, стирка, глажка, уход за деликатными поверхностями, уход за вип-гардеробом, контроль за наличием бытовых средств, мойка окон и зеркал. \n\nДля кандидатов, которые не имеют опыт работы в семьях предлагаются курсы повышения квалификации, позволяющие быстро устроиться на работу с высокой заработной платой.\nНе теряйте время и не ждите пока мы посмотрим Ваше резюме, лучше сразу звоните! Вакансии закрываются очень быстро. Мы с Вами пообщаемся и запишем сразу на собеседование/ бесплатное анкетирование. Телефоны работают по будням с 9:00 до 18:00.\n\nЕдиный Центр по трудоустройству домашнего персонала \"Моя семья\". Услуги для соискателей бесплатные.",
+    "datePosted": "2026-03-24",
+    "validThrough": "2026-04-24T07:21:37+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Единый Центр домашнего персонала «Моя Семья»",
+      "sameAs": "https://rabota.kz/company/69c23882bf3fed0011f29d54"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "RUB",
+      "value": 120000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

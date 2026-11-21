@@ -1,0 +1,109 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6a9e3cb0c849e300699aaed9",
+  "fetched_at": "2026-11-21T11:47:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhOWUzY2IwYzg0OWUzMDA2OTlhYWVkOQ==",
+    "cabinetId": "6a9e3a58c849e300699aad39",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-07T04:25:20.519Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9e3c2cd3821a01359537d5",
+      "displayedName": "Агентство по подбору персонала ",
+      "name": "МОД",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a9e3a58c849e300699aad39",
+      "id": "Q29tcGFueTo2YTllM2MyY2QzODIxYTAxMzU5NTM3ZDU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность ",
+      "Выносливость "
+    ],
+    "_id": "6a9e3cb0c849e300699aaed9",
+    "jobVisibility": "published",
+    "descriptionRaw": "Требуется разнорабочий\n\nИщем сотрудника на полный рабочий день. Опыт не требуется, всему необходимому обучим на месте.\n\nРабота несложная, задачи разные. Главное — ответственность и желание работать.\n\nЗарплата: 550 000 ₸\n\nОставляйте отклик, расскажем подробнее об условиях работы.\n",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWUzY2IwYzg0OWUzMDA2OTlhYWVkOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9e3cb0c849e300699aaed9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9e3cb0c849e300699aaed9",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhOWUzY2IwYzg0OWUzMDA2OTlhYWVkOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9e3c2cd3821a01359537d5",
+    "description": "Требуется разнорабочий\n\nИщем сотрудника на полный рабочий день. Опыт не требуется, всему необходимому обучим на месте.\n\nРабота несложная, задачи разные. Главное — ответственность и желание работать.\n\nЗарплата: 550 000 ₸\n\nОставляйте отклик, расскажем подробнее об условиях работы.\n",
+    "createdAt": "2026-09-07T04:25:20.519Z",
+    "stats": {
+      "views": 403,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "Требуется разнорабочий\n\nИщем сотрудника на полный рабочий день. Опыт не требуется, всему необходимому обучим на месте.\n\nРабота несложная, задачи разные. Главное — ответственность и желание работать.\n\nЗарплата: 550 000 ₸\n\nОставляйте отклик, расскажем подробнее об условиях работы.\n",
+    "datePosted": "2026-09-07",
+    "validThrough": "2026-10-07T04:25:20+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Агентство по подбору персонала ",
+      "sameAs": "https://rabota.kz/company/6a9e3c2cd3821a01359537d5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

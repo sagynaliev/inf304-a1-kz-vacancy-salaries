@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA/%D0%9C%D0%B5%D1%80%D1%87%D0%B0%D0%BD%D0%B4%D0%B0%D0%B9%D0%B7%D0%B5%D1%80/6a9a4c4aaa1464009918bcd7",
+  "fetched_at": "2026-11-21T11:47:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOWE0YzRhYWExNDY0MDA5OTE4YmNkNw==",
+    "cabinetId": "6a99171265f89b0010ca372f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-04T04:42:50.973Z",
+    "position": "Мерчандайзер",
+    "status": "approved",
+    "salary": {
+      "from": 9500,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a991af025a05000218c24d2",
+      "displayedName": "UniGroup",
+      "name": "UniGroup",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-03T12:36:46.104Z",
+      "cabinetId": "6a99171265f89b0010ca372f",
+      "id": "Q29tcGFueTo2YTk5MWFmMDI1YTA1MDAwMjE4YzI0ZDI=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Петропавловск"
+    },
+    "skills": [
+      "Ответственный",
+      "Исполнительный",
+      "Внимательный"
+    ],
+    "_id": "6a9a4c4aaa1464009918bcd7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8ap5b\",\"text\":\"Требуется мерчендайзеры-парни \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1010m\",\"text\":\"От 18 лет (не студенты)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c7e1n\",\"text\":\"График работы 5/2 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aesa5\",\"text\":\"с 09:00 до 18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bq4\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c24lp\",\"text\":\"Приём товара и разгрузка машины (1-2 раза в неделю)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":51,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6u8p\",\"text\":\"Выкладывать товар на полки в соответствии с планограмой компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":64,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"79fb4\",\"text\":\"Ротация товара (контроль сроков годности)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1rd5\",\"text\":\"Проверять наличие и актуальность ценников для каждого товара. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":62,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6h7i\",\"text\":\"Рассматриваем кандидатов с опытом и без опыта работы. (проводится стажировка)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":77,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqcfp\",\"text\":\"Оплата два раза в неделю.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9o9rk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWE0YzRhYWExNDY0MDA5OTE4YmNkNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9a4c4aaa1464009918bcd7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9a4c4aaa1464009918bcd7",
+          "position": "Мерчандайзер",
+          "id": "Sm9iOjZhOWE0YzRhYWExNDY0MDA5OTE4YmNkNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a991af025a05000218c24d2",
+    "description": "Требуется мерчендайзеры-парни \nОт 18 лет (не студенты)\nГрафик работы 5/2 \nс 09:00 до 18:00\nОбязанности:\nПриём товара и разгрузка машины (1-2 раза в неделю)\nВыкладывать товар на полки в соответствии с планограмой компании\nРотация товара (контроль сроков годности)\nПроверять наличие и актуальность ценников для каждого товара. \nРассматриваем кандидатов с опытом и без опыта работы. (проводится стажировка)\nОплата два раза в неделю.\n",
+    "createdAt": "2026-09-04T04:42:50.959Z",
+    "stats": {
+      "views": 107,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Мерчандайзер",
+    "description": "Требуется мерчендайзеры-парни \nОт 18 лет (не студенты)\nГрафик работы 5/2 \nс 09:00 до 18:00\nОбязанности:\nПриём товара и разгрузка машины (1-2 раза в неделю)\nВыкладывать товар на полки в соответствии с планограмой компании\nРотация товара (контроль сроков годности)\nПроверять наличие и актуальность ценников для каждого товара. \nРассматриваем кандидатов с опытом и без опыта работы. (проводится стажировка)\nОплата два раза в неделю.\n",
+    "datePosted": "2026-09-04",
+    "validThrough": "2026-10-04T04:42:50+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "UniGroup",
+      "sameAs": "https://rabota.kz/company/6a991af025a05000218c24d2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 9500
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Петропавловск"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/694a6474cbf52d002dd29f9d",
+  "fetched_at": "2026-11-21T12:14:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NGE2NDc0Y2JmNTJkMDAyZGQyOWY5ZA==",
+    "cabinetId": "694a6067f56b66005dc21c1d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-23T09:44:20.649Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 1200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "694a62b74fe4ed005163faba",
+      "displayedName": "АНТИГРАВИЙНЫЕ ПЛЕНКИ SUNTEK",
+      "name": "ОРАЛСАР",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-12-23T12:48:00.513Z",
+      "cabinetId": "694a6067f56b66005dc21c1d",
+      "id": "Q29tcGFueTo2OTRhNjJiNzRmZTRlZDAwNTE2M2ZhYmE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт в продажах В2В",
+      "Настойчивость и нацеленность на результат",
+      "Умение вести переговоры и убеждать"
+    ],
+    "_id": "694a6474cbf52d002dd29f9d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"epssr\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"966c6\",\"text\":\"— Ведение и развитие существующей клиентской базы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"684fu\",\"text\":\"— Активный поиск и привлечение новых клиентов (B2B)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"828me\",\"text\":\"— Проведение переговоров и заключение договоров\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ld50\",\"text\":\"— Контроль заказов, отгрузок и расчетов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"88sgc\",\"text\":\"— Планирование продаж и анализ рынка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7pnrf\",\"text\":\"— Участие в разработке коммерческих предложений\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fl4bo\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"df38l\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"br2da\",\"text\":\"— Опыт в продажах от 3 лет (B2B приветствуется)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"750oc\",\"text\":\"— Умение вести переговоры и убеждать\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3mk8\",\"text\":\"— Грамотная устная и письменная речь\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52ecp\",\"text\":\"— Настойчивость и нацеленность на результат\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2q08\",\"text\":\"— Ответственность и внимательность к деталям\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9c5ki\",\"text\":\"— Опыт работы с автотоварами — будет преимуществом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NGE2NDc0Y2JmNTJkMDAyZGQyOWY5ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "694a6474cbf52d002dd29f9d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "694a6474cbf52d002dd29f9d",
+          "position": "Менеджер",
+          "id": "Sm9iOjY5NGE2NDc0Y2JmNTJkMDAyZGQyOWY5ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "694a62b74fe4ed005163faba",
+    "description": "Обязанности:\n— Ведение и развитие существующей клиентской базы\n— Активный поиск и привлечение новых клиентов (B2B)\n— Проведение переговоров и заключение договоров\n— Контроль заказов, отгрузок и расчетов\n— Планирование продаж и анализ рынка\n— Участие в разработке коммерческих предложений\n\nТребования:\n— Опыт в продажах от 3 лет (B2B приветствуется)\n— Умение вести переговоры и убеждать\n— Грамотная устная и письменная речь\n— Настойчивость и нацеленность на результат\n— Ответственность и внимательность к деталям\n— Опыт работы с автотоварами — будет преимуществом",
+    "createdAt": "2025-12-23T09:44:20.647Z",
+    "stats": {
+      "views": 73,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Обязанности:\n— Ведение и развитие существующей клиентской базы\n— Активный поиск и привлечение новых клиентов (B2B)\n— Проведение переговоров и заключение договоров\n— Контроль заказов, отгрузок и расчетов\n— Планирование продаж и анализ рынка\n— Участие в разработке коммерческих предложений\n\nТребования:\n— Опыт в продажах от 3 лет (B2B приветствуется)\n— Умение вести переговоры и убеждать\n— Грамотная устная и письменная речь\n— Настойчивость и нацеленность на результат\n— Ответственность и внимательность к деталям\n— Опыт работы с автотоварами — будет преимуществом",
+    "datePosted": "2025-12-23",
+    "validThrough": "2026-01-23T09:44:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АНТИГРАВИЙНЫЕ ПЛЕНКИ SUNTEK",
+      "sameAs": "https://rabota.kz/company/694a62b74fe4ed005163faba"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

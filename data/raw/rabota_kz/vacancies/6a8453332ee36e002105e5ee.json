@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA/6a8453332ee36e002105e5ee",
+  "fetched_at": "2026-11-21T11:49:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODQ1MzMzMmVlMzZlMDAyMTA1ZTVlZQ==",
+    "cabinetId": "6a8451e1c0657b0011186166",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-18T19:08:11.852Z",
+    "position": "Доставщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8452644954e80051f5c77d",
+      "displayedName": "Яндекс партнер",
+      "name": "Яндекс партнер",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a8451e1c0657b0011186166",
+      "id": "Q29tcGFueTo2YTg0NTI2NDQ5NTRlODAwNTFmNWM3N2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a8453332ee36e002105e5ee",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dflvh\",\"text\":\"Приглашаем пеших /авто/вело курьеров- партнеров к сотрудничеству с сервисом Яндекс. Еда.\\nБыстрый старт ( оформление от 5 до 15 минут)\\nВозможность получать ежедневные / еженедельные выплаты;\\nГибкое расписание (Минимальный слот от 4 часов).\\nВозможность выбора локаций доставок в твоем районе проживания;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODQ1MzMzMmVlMzZlMDAyMTA1ZTVlZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8453332ee36e002105e5ee",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8453332ee36e002105e5ee",
+          "position": "Доставщик",
+          "id": "Sm9iOjZhODQ1MzMzMmVlMzZlMDAyMTA1ZTVlZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8452644954e80051f5c77d",
+    "description": "Приглашаем пеших /авто/вело курьеров- партнеров к сотрудничеству с сервисом Яндекс. Еда.\nБыстрый старт ( оформление от 5 до 15 минут)\nВозможность получать ежедневные / еженедельные выплаты;\nГибкое расписание (Минимальный слот от 4 часов).\nВозможность выбора локаций доставок в твоем районе проживания;",
+    "createdAt": "2026-08-18T12:42:27.405Z",
+    "stats": {
+      "views": 138,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Доставщик",
+    "description": "Приглашаем пеших /авто/вело курьеров- партнеров к сотрудничеству с сервисом Яндекс. Еда.\nБыстрый старт ( оформление от 5 до 15 минут)\nВозможность получать ежедневные / еженедельные выплаты;\nГибкое расписание (Минимальный слот от 4 часов).\nВозможность выбора локаций доставок в твоем районе проживания;",
+    "datePosted": "2026-08-18",
+    "validThrough": "2026-09-18T12:42:27+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Яндекс партнер",
+      "sameAs": "https://rabota.kz/company/6a8452644954e80051f5c77d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

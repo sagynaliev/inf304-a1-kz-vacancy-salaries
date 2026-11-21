@@ -1,0 +1,109 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/69ba0829c6504200c986c765",
+  "fetched_at": "2026-11-21T12:05:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YmEwODI5YzY1MDQyMDBjOTg2Yzc2NQ==",
+    "cabinetId": "69ba065a471cf00021d7316e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-18T02:04:25.183Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ba07740a118e0075342ba1",
+      "displayedName": "Express Doner",
+      "name": "Grand Life Food",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-18T12:48:34.119Z",
+      "cabinetId": "69ba065a471cf00021d7316e",
+      "id": "Q29tcGFueTo2OWJhMDc3NDBhMTE4ZTAwNzUzNDJiYTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Опыт"
+    ],
+    "_id": "69ba0829c6504200c986c765",
+    "jobVisibility": "published",
+    "descriptionRaw": "В общепит (донерная) требуется бухгалтер с опытом работы в данной сфере. Обязанности: ведение бухгалтерского учёта и отчетности",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YmEwODI5YzY1MDQyMDBjOTg2Yzc2NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ba0829c6504200c986c765",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ba0829c6504200c986c765",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5YmEwODI5YzY1MDQyMDBjOTg2Yzc2NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ba07740a118e0075342ba1",
+    "description": "В общепит (донерная) требуется бухгалтер с опытом работы в данной сфере. Обязанности: ведение бухгалтерского учёта и отчетности",
+    "createdAt": "2026-03-18T02:04:25.182Z",
+    "stats": {
+      "views": 396,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "В общепит (донерная) требуется бухгалтер с опытом работы в данной сфере. Обязанности: ведение бухгалтерского учёта и отчетности",
+    "datePosted": "2026-03-18",
+    "validThrough": "2026-04-18T02:04:25+00:00",
+    "employmentType": [
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Express Doner",
+      "sameAs": "https://rabota.kz/company/69ba07740a118e0075342ba1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

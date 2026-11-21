@@ -1,0 +1,111 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/69858d86d3bc0d002156b5a7",
+  "fetched_at": "2026-11-21T12:09:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5ODU4ZDg2ZDNiYzBkMDAyMTU2YjVhNw==",
+    "cabinetId": "698582399131d300a55bc632",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-06T06:43:18.236Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69858d16a6c33000215fe70e",
+      "displayedName": "ABiTech",
+      "name": "ABiTech",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-06T12:33:46.242Z",
+      "cabinetId": "698582399131d300a55bc632",
+      "id": "Q29tcGFueTo2OTg1OGQxNmE2YzMzMDAwMjE1ZmU3MGU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "freelance",
+      "piecework",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "DevOps",
+      "Администрирование ИТ систем"
+    ],
+    "_id": "69858d86d3bc0d002156b5a7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5cfjh\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sofu\",\"text\":\"Анализировать ИТ инфраструктуру предприятия и соответственно обновлять, улучшать и развивать ее.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98fbq\",\"text\":\"Поддерживать существующую ИТ инфраструктуру:\\nустранять неисправности, контролировать резервирование данных и настроек,\\nустанавливать, удалять, модифицировать ПО в соответствии с требованиями бизнеса предприятия.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65pp3\",\"text\":\"Разворачивать и поддерживать ИТ инфраструктуру клиентов в рамках поддержки продуктов предприятия.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bfh8\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1h67\",\"text\":\"Сетевые протоколы: HTTP/S, UDP. Маршрутизация сетевых потоков. Настройка в Linux и Window. Firewall.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3maed\",\"text\":\"Операционные системы Linux, Windows. Архитектура, ядро, файловая структура, процессы, сетевые службы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"18ujm\",\"text\":\"Работа с командными оболочками, управление пользователями, файлами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bb1i\",\"text\":\"Резервирование и бэкапирование. RAID.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9475e\",\"text\":\"Виртуализация. Контейниризация. Оркестрация. Dockerfile.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejmok\",\"text\":\"Управление СУБД: MySQL, PostgreSQL.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5paqr\",\"text\":\"Основы информационной безопасности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"61nje\",\"text\":\"CI/CD. GitLab CI/CD.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n86m\",\"text\":\"Аппаратные серверные решения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8d5p\",\"text\":\"Знание настроек AD\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9d7iq\",\"text\":\"Мониторинговые сервисы (Zabbix)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rk1o\",\"text\":\"Hardware firewalls.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODU4ZDg2ZDNiYzBkMDAyMTU2YjVhNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69858d86d3bc0d002156b5a7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69858d86d3bc0d002156b5a7",
+          "position": "Администратор",
+          "id": "Sm9iOjY5ODU4ZDg2ZDNiYzBkMDAyMTU2YjVhNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69858d16a6c33000215fe70e",
+    "description": " Обязанности:\nАнализировать ИТ инфраструктуру предприятия и соответственно обновлять, улучшать и развивать ее.\nПоддерживать существующую ИТ инфраструктуру:\nустранять неисправности, контролировать резервирование данных и настроек,\nустанавливать, удалять, модифицировать ПО в соответствии с требованиями бизнеса предприятия.\nРазворачивать и поддерживать ИТ инфраструктуру клиентов в рамках поддержки продуктов предприятия.\nТребования:\nСетевые протоколы: HTTP/S, UDP. Маршрутизация сетевых потоков. Настройка в Linux и Window. Firewall.\nОперационные системы Linux, Windows. Архитектура, ядро, файловая структура, процессы, сетевые службы.\nРабота с командными оболочками, управление пользователями, файлами.\nРезервирование и бэкапирование. RAID.\nВиртуализация. Контейниризация. Оркестрация. Dockerfile.\nУправление СУБД: MySQL, PostgreSQL.\nОсновы информационной безопасности.\nCI/CD. GitLab CI/CD.\nАппаратные серверные решения.\nЗнание настроек AD\nМониторинговые сервисы (Zabbix)\nHardware firewalls.",
+    "createdAt": "2026-02-06T06:43:18.231Z",
+    "stats": {
+      "views": 161,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": " Обязанности:\nАнализировать ИТ инфраструктуру предприятия и соответственно обновлять, улучшать и развивать ее.\nПоддерживать существующую ИТ инфраструктуру:\nустранять неисправности, контролировать резервирование данных и настроек,\nустанавливать, удалять, модифицировать ПО в соответствии с требованиями бизнеса предприятия.\nРазворачивать и поддерживать ИТ инфраструктуру клиентов в рамках поддержки продуктов предприятия.\nТребования:\nСетевые протоколы: HTTP/S, UDP. Маршрутизация сетевых потоков. Настройка в Linux и Window. Firewall.\nОперационные системы Linux, Windows. Архитектура, ядро, файловая структура, процессы, сетевые службы.\nРабота с командными оболочками, управление пользователями, файлами.\nРезервирование и бэкапирование. RAID.\nВиртуализация. Контейниризация. Оркестрация. Dockerfile.\nУправление СУБД: MySQL, PostgreSQL.\nОсновы информационной безопасности.\nCI/CD. GitLab CI/CD.\nАппаратные серверные решения.\nЗнание настроек AD\nМониторинговые сервисы (Zabbix)\nHardware firewalls.",
+    "datePosted": "2026-02-06",
+    "validThrough": "2026-03-06T06:43:18+00:00",
+    "employmentType": [
+      "freelance",
+      "piecework",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ABiTech",
+      "sameAs": "https://rabota.kz/company/69858d16a6c33000215fe70e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

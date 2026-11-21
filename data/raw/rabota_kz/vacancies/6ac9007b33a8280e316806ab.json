@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6ac9007b33a8280e316806ab",
+  "fetched_at": "2026-11-21T11:43:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYzkwMDdiMzNhODI4MGUzMTY4MDZhYg==",
+    "cabinetId": "6ac8fbf8fd720f004551d339",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-09T14:56:11.515Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 320000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ac8fc6ee506f30011c1a3de",
+      "displayedName": null,
+      "name": "Салайдинов",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ac8fbf8fd720f004551d339",
+      "id": "Q29tcGFueTo2YWM4ZmM2ZWU1MDZmMzAwMTFjMWEzZGU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грамотная письменная речь",
+      "Эмпатия",
+      "Активное слушание (в переписке)"
+    ],
+    "_id": "6ac9007b33a8280e316806ab",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1j30q\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hbqn\",\"text\":\"О компании:\\nМы — аутсорсинговая компания, которая занимается профессиональным ведением деловой переписки для бизнеса на различных платформах.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"23uac\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2lfuq\",\"text\":\"Своевременная обработка входящих сообщений от клиентов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0cv\",\"text\":\"Консультирование по продуктам и услугам компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hojg\",\"text\":\"Оформление заявок и ведение простой отчётности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"16jnn\",\"text\":\"Передача сложных вопросов профильным специалистам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79gea\",\"text\":\"Поддержание доброжелательного и делового тона общения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3q87q\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3jc2p\",\"text\":\"Грамотная письменная речь (русский язык).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7agu4\",\"text\":\"Внимательность и умение работать с большим объёмом информации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"duffo\",\"text\":\"Базовые навыки работы с компьютером и мессенджерами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9li0k\",\"text\":\"Опыт в переписке с клиентами приветствуется, но не обязателен — мы обучаем.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ak7sv\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6uo7\",\"text\":\"Формат сотрудничества и график обсуждаются индивидуально.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"11p7k\",\"text\":\"Стабильная загрузка и понятные инструкции.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tbk8\",\"text\":\"Поддержка на всех этапах работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d5s6\",\"text\":\"Своевременная выплата вознаграждения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"g9u6\",\"text\":\"Как откликнуться:\\nОтправьте отклик на вакансию, и мы свяжемся с вами для уточнения деталей.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fjvha\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzkwMDdiMzNhODI4MGUzMTY4MDZhYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac9007b33a8280e316806ab",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac9007b33a8280e316806ab",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYzkwMDdiMzNhODI4MGUzMTY4MDZhYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ac8fc6ee506f30011c1a3de",
+    "description": " \nО компании:\nМы — аутсорсинговая компания, которая занимается профессиональным ведением деловой переписки для бизнеса на различных платформах.\nОбязанности:\nСвоевременная обработка входящих сообщений от клиентов.\nКонсультирование по продуктам и услугам компании.\nОформление заявок и ведение простой отчётности.\nПередача сложных вопросов профильным специалистам.\nПоддержание доброжелательного и делового тона общения.\nТребования:\nГрамотная письменная речь (русский язык).\nВнимательность и умение работать с большим объёмом информации.\nБазовые навыки работы с компьютером и мессенджерами.\nОпыт в переписке с клиентами приветствуется, но не обязателен — мы обучаем.\nУсловия:\nФормат сотрудничества и график обсуждаются индивидуально.\nСтабильная загрузка и понятные инструкции.\nПоддержка на всех этапах работы.\nСвоевременная выплата вознаграждения.\nКак откликнуться:\nОтправьте отклик на вакансию, и мы свяжемся с вами для уточнения деталей.\n",
+    "createdAt": "2026-10-09T14:55:55.829Z",
+    "stats": {
+      "views": 152,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": " \nО компании:\nМы — аутсорсинговая компания, которая занимается профессиональным ведением деловой переписки для бизнеса на различных платформах.\nОбязанности:\nСвоевременная обработка входящих сообщений от клиентов.\nКонсультирование по продуктам и услугам компании.\nОформление заявок и ведение простой отчётности.\nПередача сложных вопросов профильным специалистам.\nПоддержание доброжелательного и делового тона общения.\nТребования:\nГрамотная письменная речь (русский язык).\nВнимательность и умение работать с большим объёмом информации.\nБазовые навыки работы с компьютером и мессенджерами.\nОпыт в переписке с клиентами приветствуется, но не обязателен — мы обучаем.\nУсловия:\nФормат сотрудничества и график обсуждаются индивидуально.\nСтабильная загрузка и понятные инструкции.\nПоддержка на всех этапах работы.\nСвоевременная выплата вознаграждения.\nКак откликнуться:\nОтправьте отклик на вакансию, и мы свяжемся с вами для уточнения деталей.\n",
+    "datePosted": "2026-10-09",
+    "validThrough": "2026-11-09T14:55:55+00:00",
+    "employmentType": [
+      "remote",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Салайдинов",
+      "sameAs": "https://rabota.kz/company/6ac8fc6ee506f30011c1a3de"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

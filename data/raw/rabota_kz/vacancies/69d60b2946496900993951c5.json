@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B0%D0%BF%D1%82%D0%B5%D1%87%D0%BD%D1%8B%D0%B9%20%D1%81%D0%B5%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%20%22%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B5%20%D1%82%D1%80%D0%B0%D0%B2%D1%8B%22/69d60b2946496900993951c5",
+  "fetched_at": "2026-11-21T12:04:20+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZDYwYjI5NDY0OTY5MDA5OTM5NTFjNQ==",
+    "cabinetId": "69d60a3d384fce00391686ef",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-08T08:01:14.161Z",
+    "position": "Медицинский представитель (аптечный сегмент \"Алтайские травы\")",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69d60acfbbe8990045ea42f5",
+      "displayedName": null,
+      "name": "Аманат",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69d60a3d384fce00391686ef",
+      "id": "Q29tcGFueTo2OWQ2MGFjZmJiZTg5OTAwNDVlYTQyZjU=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69d60b2946496900993951c5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8m0to\",\"text\":\"Бренд «Алтайские травы» - это живое общение с клиентами, обучение и продукты, которые помогают людям.\\nМы работаем на рынке с 2016 года — за это время нас знают, нам доверяют, и у нас уже есть своя база клиентов и лояльных фармацевтов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dhm6\",\"text\":\"С нами работают: Фармаком, Биосфера, Гаухартас фарм, Центральная аптека.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eg3ak\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"as4cv\",\"text\":\"Оформление согласно ТК РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1bur\",\"text\":\"Стабильная заработная плата + премирование по итогам успешной работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mj6v\",\"text\":\"Полный социальный пакет (транспортные расходы, сотовая связь, интернет, питание).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pmuc\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5s2vm\",\"text\":\"Активное продвижение продукции;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"beq3t\",\"text\":\"Работать в программе CRM;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9a8m0\",\"text\":\"Осуществлять маркетинговые активности, контроль над выкладкой и обеспечивать клиента промо-материалами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amu75\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"373j2\",\"text\":\"Опыт работы медицинским представителем - плюс, но важнее энергия и подход к работе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7n3oj\",\"text\":\"Обучаемость;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36jla\",\"text\":\"Базовые навыки работы с компьютером, планшетом, телефоном на уровне пользователя (переписка в мессенджерах, использование приложений).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2uir1\",\"text\":\"Только полная занятость.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6sv26\",\"text\":\"Если тебе нравится общаться и обучать людей,\\nты уверенно чувствуешь себя перед аудиторией и не боишься быть в центре внимания —\\nбудем рады увидеть твой отклик на вакансию!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":44,\"style\":\"BOLD\"},{\"offset\":45,\"length\":82,\"style\":\"BOLD\"},{\"offset\":128,\"length\":43,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZDYwYjI5NDY0OTY5MDA5OTM5NTFjNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69d60b2946496900993951c5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69d60b2946496900993951c5",
+          "position": "Медицинский представитель (аптечный сегмент \"Алтайские травы\")",
+          "id": "Sm9iOjY5ZDYwYjI5NDY0OTY5MDA5OTM5NTFjNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69d60acfbbe8990045ea42f5",
+    "description": "Бренд «Алтайские травы» - это живое общение с клиентами, обучение и продукты, которые помогают людям.\nМы работаем на рынке с 2016 года — за это время нас знают, нам доверяют, и у нас уже есть своя база клиентов и лояльных фармацевтов.\nС нами работают: Фармаком, Биосфера, Гаухартас фарм, Центральная аптека.\n\nУсловия:\nОформление согласно ТК РК;\nСтабильная заработная плата + премирование по итогам успешной работы;\nПолный социальный пакет (транспортные расходы, сотовая связь, интернет, питание).\nОбязанности:\nАктивное продвижение продукции;\nРаботать в программе CRM;\nОсуществлять маркетинговые активности, контроль над выкладкой и обеспечивать клиента промо-материалами;\nТребования:\nОпыт работы медицинским представителем - плюс, но важнее энергия и подход к работе;\nОбучаемость;\nБазовые навыки работы с компьютером, планшетом, телефоном на уровне пользователя (переписка в мессенджерах, использование приложений).\nТолько полная занятость.\nЕсли тебе нравится общаться и обучать людей,\nты уверенно чувствуешь себя перед аудиторией и не боишься быть в центре внимания —\nбудем рады увидеть твой отклик на вакансию!",
+    "createdAt": "2026-04-08T08:00:41.715Z",
+    "stats": {
+      "views": 85,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Медицинский представитель (аптечный сегмент \"Алтайские травы\")",
+    "description": "Бренд «Алтайские травы» - это живое общение с клиентами, обучение и продукты, которые помогают людям.\nМы работаем на рынке с 2016 года — за это время нас знают, нам доверяют, и у нас уже есть своя база клиентов и лояльных фармацевтов.\nС нами работают: Фармаком, Биосфера, Гаухартас фарм, Центральная аптека.\n\nУсловия:\nОформление согласно ТК РК;\nСтабильная заработная плата + премирование по итогам успешной работы;\nПолный социальный пакет (транспортные расходы, сотовая связь, интернет, питание).\nОбязанности:\nАктивное продвижение продукции;\nРаботать в программе CRM;\nОсуществлять маркетинговые активности, контроль над выкладкой и обеспечивать клиента промо-материалами;\nТребования:\nОпыт работы медицинским представителем - плюс, но важнее энергия и подход к работе;\nОбучаемость;\nБазовые навыки работы с компьютером, планшетом, телефоном на уровне пользователя (переписка в мессенджерах, использование приложений).\nТолько полная занятость.\nЕсли тебе нравится общаться и обучать людей,\nты уверенно чувствуешь себя перед аудиторией и не боишься быть в центре внимания —\nбудем рады увидеть твой отклик на вакансию!",
+    "datePosted": "2026-04-08",
+    "validThrough": "2026-05-08T08:00:41+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Аманат",
+      "sameAs": "https://rabota.kz/company/69d60acfbbe8990045ea42f5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

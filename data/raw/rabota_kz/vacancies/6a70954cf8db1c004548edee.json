@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20%D0%B2%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%922%D0%A1/6a70954cf8db1c004548edee",
+  "fetched_at": "2026-11-21T11:51:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNzA5NTRjZjhkYjFjMDA0NTQ4ZWRlZQ==",
+    "cabinetId": "6a706e180bc3140069bbb4a4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-03T13:21:52.264Z",
+    "position": "Менеджер по продажам в образовательный центр (В2С)",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 1200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a707124a9d9010081c79491",
+      "displayedName": "Professional Education Company",
+      "name": "Professional Education Company",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-03T11:39:22.814Z",
+      "cabinetId": "6a706e180bc3140069bbb4a4",
+      "id": "Q29tcGFueTo2YTcwNzEyNGE5ZDkwMTAwODFjNzk0OTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Телефонные переговоры",
+      "Активные продажи",
+      "Теплые продажи"
+    ],
+    "_id": "6a70954cf8db1c004548edee",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a26uk\",\"text\":\"Менеджер по продажам (B2C) | Теплые заявки\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ebs\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1l1rk\",\"text\":\"Привет! Меня зовут Наталья, я из FINMASTER.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":33,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1iqj8\",\"text\":\"Ищем менеджера по продажам, который хочет хорошо зарабатывать и развиваться в сильной команде.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rsn0\",\"text\":\"Кому подойдет вакансия?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"efuq2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ecka\",\"text\":\"· Тем, кто хочет выйти на высокий доход уже в первые месяцы работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6njgk\",\"text\":\"· Тем, кто устал от холодных звонков и хочет работать с заинтересованными клиентами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9mtpe\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f8io1\",\"text\":\"Что предстоит делать?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"65sbe\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"farnv\",\"text\":\"· Работать только с теплыми входящими заявками (200–250 качественных лидов в месяц на одного менеджера).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":20,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9fpbp\",\"text\":\"· Отработка возражения с первого касания по входящим заявкам (телефон, чат, WhatsApp) и последующая продажа;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbgha\",\"text\":\"· Быстрая и качественная обработка поступающих лидов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"m960\",\"text\":\"· Доведение клиентов до продаж;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0onu\",\"text\":\"· Ведение ежедневной отчетности по клиентам;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bf7v8\",\"text\":\"· Выполнение план продаж (спойлер: его правда реально сделать);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"12ndm\",\"text\":\"· Умение выстраивать коммуникацию между отделами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f35qc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8iq2r\",\"text\":\"О компании FINMASTER\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bciio\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e41lt\",\"text\":\"· Более 11 лет на рынке Казахстана.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":8,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ml9n\",\"text\":\"· Обучаем финансам, бухгалтерии и кадровому делу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egi4k\",\"text\":\"· Более 5 000 выпускников по всему Казахстану.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":8,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9h08s\",\"text\":\"· Нам доверяют 1Fit, Rich Family, Toimart, Telko Kazakhstan и многие другие компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":15,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1b55f\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bne74\",\"text\":\"Доход\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aekq3\",\"text\":\"Оклад 220 000 теңге на руки + % от продаж (5–8%) + KPI до 110 000 теңге\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":71,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"72a4s\",\"text\":\"Средний доход:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7cl4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ghb\",\"text\":\"· 450 000–500 000теңге — в первые месяцы;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejjm3\",\"text\":\"· 500 000–700 000теңге — после адаптации;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2slsv\",\"text\":\"· 800 000 теңге и выше 1 000 000 теңге— у лучших менеджеров.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33lh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vekf\",\"text\":\"Что мы предлагаем?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftdos\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eb3nn\",\"text\":\"· График 5/2 (начало рабочего дня в 09:00 или 10:00).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":9,\"length\":3,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dum4k\",\"text\":\"· Современный офис в центре Алматы (пр. Достык, 134).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8or2l\",\"text\":\"· Оплачиваемое обучение и наставника с первого дня.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9t136\",\"text\":\"· Только официальное трудоустройство и своевременную выплату заработной платы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6t6lq\",\"text\":\"· Реальный план продаж, карьерный рост и систему бонусов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"csuue\",\"text\":\"· Лиды: только тёплые, поддержка наставника.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"574qd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6dtvp\",\"text\":\"Кого мы ищем?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"hdtn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9239\",\"text\":\"· Опыт в продажах будет преимуществом, но не обязателен.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":42,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t5pi\",\"text\":\"· Если продажами еще не занимались, важен опыт работы в любой сфере и готовность быстро учиться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"27dh3\",\"text\":\"· Грамотная устная и письменная речь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"56q5p\",\"text\":\"· Желание много зарабатывать, развиваться и работать на результат.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhpof\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dspbm\",\"text\":\"Если ты ищешь место, где можно «отсидеться», — мы не подойдем друг другу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbvlr\",\"text\":\"Если хочешь достойно зарабатывать, развиваться и продавать продукт, который действительно приносит пользу людям, — будем рады познакомиться!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":140,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9du6c\",\"text\":\"Как попасть в команду?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"410sh\",\"text\":\"Нажимай «Откликнуться» — возможно, совсем скоро мы будем работать вместе! \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":8,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzA5NTRjZjhkYjFjMDA0NTQ4ZWRlZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a70954cf8db1c004548edee",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a70954cf8db1c004548edee",
+          "position": "Менеджер по продажам в образовательный центр (В2С)",
+          "id": "Sm9iOjZhNzA5NTRjZjhkYjFjMDA0NTQ4ZWRlZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a707124a9d9010081c79491",
+    "description": "Менеджер по продажам (B2C) | Теплые заявки\n\nПривет! Меня зовут Наталья, я из FINMASTER.\nИщем менеджера по продажам, который хочет хорошо зарабатывать и развиваться в сильной команде.\nКому подойдет вакансия?\n\n· Тем, кто хочет выйти на высокий доход уже в первые месяцы работы.\n· Тем, кто устал от холодных звонков и хочет работать с заинтересованными клиентами.\n\nЧто предстоит делать?\n\n· Работать только с теплыми входящими заявками (200–250 качественных лидов в месяц на одного менеджера).\n· Отработка возражения с первого касания по входящим заявкам (телефон, чат, WhatsApp) и последующая продажа;\n· Быстрая и качественная обработка поступающих лидов;\n· Доведение клиентов до продаж;\n· Ведение ежедневной отчетности по клиентам;\n· Выполнение план продаж (спойлер: его правда реально сделать);\n· Умение выстраивать коммуникацию между отделами.\n\nО компании FINMASTER\n\n· Более 11 лет на рынке Казахстана.\n· Обучаем финансам, бухгалтерии и кадровому делу.\n· Более 5 000 выпускников по всему Казахстану.\n· Нам доверяют 1Fit, Rich Family, Toimart, Telko Kazakhstan и многие другие компании.\n\nДоход\nОклад 220 000 теңге на руки + % от продаж (5–8%) + KPI до 110 000 теңге\nСредний доход:\n\n· 450 000–500 000теңге — в первые месяцы;\n· 500 000–700 000теңге — после адаптации;\n· 800 000 теңге и выше 1 000 000 теңге— у лучших менеджеров.\n\nЧто мы предлагаем?\n\n· График 5/2 (начало рабочего дня в 09:00 или 10:00).\n· Современный офис в центре Алматы (пр. Достык, 134).\n· Оплачиваемое обучение и наставника с первого дня.\n· Только официальное трудоустройство и своевременную выплату заработной платы.\n· Реальный план продаж, карьерный рост и систему бонусов\n· Лиды: только тёплые, поддержка наставника.\n\nКого мы ищем?\n\n· Опыт в продажах будет преимуществом, но не обязателен.\n· Если продажами еще не занимались, важен опыт работы в любой сфере и готовность быстро учиться.\n· Грамотная устная и письменная речь.\n· Желание много зарабатывать, развиваться и работать на результат.\n\nЕсли ты ищешь место, где можно «отсидеться», — мы не подойдем друг другу.\nЕсли хочешь достойно зарабатывать, развиваться и продавать продукт, который действительно приносит пользу людям, — будем рады познакомиться!\nКак попасть в команду?\nНажимай «Откликнуться» — возможно, совсем скоро мы будем работать вместе! ",
+    "createdAt": "2026-08-03T13:19:08.818Z",
+    "stats": {
+      "views": 176,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам в образовательный центр (В2С)",
+    "description": "Менеджер по продажам (B2C) | Теплые заявки\n\nПривет! Меня зовут Наталья, я из FINMASTER.\nИщем менеджера по продажам, который хочет хорошо зарабатывать и развиваться в сильной команде.\nКому подойдет вакансия?\n\n· Тем, кто хочет выйти на высокий доход уже в первые месяцы работы.\n· Тем, кто устал от холодных звонков и хочет работать с заинтересованными клиентами.\n\nЧто предстоит делать?\n\n· Работать только с теплыми входящими заявками (200–250 качественных лидов в месяц на одного менеджера).\n· Отработка возражения с первого касания по входящим заявкам (телефон, чат, WhatsApp) и последующая продажа;\n· Быстрая и качественная обработка поступающих лидов;\n· Доведение клиентов до продаж;\n· Ведение ежедневной отчетности по клиентам;\n· Выполнение план продаж (спойлер: его правда реально сделать);\n· Умение выстраивать коммуникацию между отделами.\n\nО компании FINMASTER\n\n· Более 11 лет на рынке Казахстана.\n· Обучаем финансам, бухгалтерии и кадровому делу.\n· Более 5 000 выпускников по всему Казахстану.\n· Нам доверяют 1Fit, Rich Family, Toimart, Telko Kazakhstan и многие другие компании.\n\nДоход\nОклад 220 000 теңге на руки + % от продаж (5–8%) + KPI до 110 000 теңге\nСредний доход:\n\n· 450 000–500 000теңге — в первые месяцы;\n· 500 000–700 000теңге — после адаптации;\n· 800 000 теңге и выше 1 000 000 теңге— у лучших менеджеров.\n\nЧто мы предлагаем?\n\n· График 5/2 (начало рабочего дня в 09:00 или 10:00).\n· Современный офис в центре Алматы (пр. Достык, 134).\n· Оплачиваемое обучение и наставника с первого дня.\n· Только официальное трудоустройство и своевременную выплату заработной платы.\n· Реальный план продаж, карьерный рост и систему бонусов\n· Лиды: только тёплые, поддержка наставника.\n\nКого мы ищем?\n\n· Опыт в продажах будет преимуществом, но не обязателен.\n· Если продажами еще не занимались, важен опыт работы в любой сфере и готовность быстро учиться.\n· Грамотная устная и письменная речь.\n· Желание много зарабатывать, развиваться и работать на результат.\n\nЕсли ты ищешь место, где можно «отсидеться», — мы не подойдем друг другу.\nЕсли хочешь достойно зарабатывать, развиваться и продавать продукт, который действительно приносит пользу людям, — будем рады познакомиться!\nКак попасть в команду?\nНажимай «Откликнуться» — возможно, совсем скоро мы будем работать вместе! ",
+    "datePosted": "2026-08-03",
+    "validThrough": "2026-09-03T13:19:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Professional Education Company",
+      "sameAs": "https://rabota.kz/company/6a707124a9d9010081c79491"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

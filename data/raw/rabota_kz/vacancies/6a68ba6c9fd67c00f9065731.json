@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a68ba6c9fd67c00f9065731",
+  "fetched_at": "2026-11-21T11:52:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjhiYTZjOWZkNjdjMDBmOTA2NTczMQ==",
+    "cabinetId": "6a68b96836a23d00110c48da",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-28T14:19:24.858Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a68b9f836a23d00110c494e",
+      "displayedName": null,
+      "name": "DProduction",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a68b96836a23d00110c48da",
+      "id": "Q29tcGFueTo2YTY4YjlmODM2YTIzZDAwMTEwYzQ5NGU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "shift",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a68ba6c9fd67c00f9065731",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2qhpk\",\"text\":\"Требуется водитель с личным авто в службу яндекс такси.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2cppn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aefrm\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57dfd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hgib\",\"text\":\"1. Работа в свободное время. Можете подключиться после работы и заработать или подвезти попутчиков.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"53meu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fip1s\",\"text\":\"2.средний заработок от 2500 в час есть чаевые\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2sfba\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chnga\",\"text\":\"3.Ежедневные выплаты можно сегодня выйти сегодня заработать.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff92d\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40c38\",\"text\":\"4. Онлайн регистрация\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccg1g\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akn6m\",\"text\":\"5. Если не хотите работать с пассажирами или вы пеший у меня есть другие проекты как яндекс еда вольт халык маркет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ni9m\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"csfg6\",\"text\":\"6.Гибкий график\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgj24\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7p0rd\",\"text\":\"Требование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qjf2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1k0p\",\"text\":\"Легковой автомобиль\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehe96\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ciool\",\"text\":\"Мы не таксопарк работаю на яндекс и по этому если вы уже работаете в яндекс такси то должно проити 45 дней с последнего заказа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjhiYTZjOWZkNjdjMDBmOTA2NTczMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a68ba6c9fd67c00f9065731",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a68ba6c9fd67c00f9065731",
+          "position": "Водитель",
+          "id": "Sm9iOjZhNjhiYTZjOWZkNjdjMDBmOTA2NTczMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a68b9f836a23d00110c494e",
+    "description": "Требуется водитель с личным авто в службу яндекс такси.\n\nУсловия\n\n1. Работа в свободное время. Можете подключиться после работы и заработать или подвезти попутчиков.\n\n2.средний заработок от 2500 в час есть чаевые\n\n3.Ежедневные выплаты можно сегодня выйти сегодня заработать.\n\n4. Онлайн регистрация\n\n5. Если не хотите работать с пассажирами или вы пеший у меня есть другие проекты как яндекс еда вольт халык маркет.\n\n6.Гибкий график\n\nТребование\n\nЛегковой автомобиль\n\nМы не таксопарк работаю на яндекс и по этому если вы уже работаете в яндекс такси то должно проити 45 дней с последнего заказа",
+    "createdAt": "2026-07-28T14:19:24.854Z",
+    "stats": {
+      "views": 293,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Требуется водитель с личным авто в службу яндекс такси.\n\nУсловия\n\n1. Работа в свободное время. Можете подключиться после работы и заработать или подвезти попутчиков.\n\n2.средний заработок от 2500 в час есть чаевые\n\n3.Ежедневные выплаты можно сегодня выйти сегодня заработать.\n\n4. Онлайн регистрация\n\n5. Если не хотите работать с пассажирами или вы пеший у меня есть другие проекты как яндекс еда вольт халык маркет.\n\n6.Гибкий график\n\nТребование\n\nЛегковой автомобиль\n\nМы не таксопарк работаю на яндекс и по этому если вы уже работаете в яндекс такси то должно проити 45 дней с последнего заказа",
+    "datePosted": "2026-07-28",
+    "validThrough": "2026-08-28T14:19:24+00:00",
+    "employmentType": [
+      "partial",
+      "shift",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "DProduction",
+      "sameAs": "https://rabota.kz/company/6a68b9f836a23d00110c494e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

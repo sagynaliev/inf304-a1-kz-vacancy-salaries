@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6ad1c3a3dc04e600b238b063",
+  "fetched_at": "2026-11-21T11:43:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZDFjM2EzZGMwNGU2MDBiMjM4YjA2Mw==",
+    "cabinetId": "6ad1b360b1036c00a6581d7c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-16T06:26:43.221Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 1200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ad1b539e1d6181335846926",
+      "displayedName": "COMFORT",
+      "name": "ТАНАТАРОВ \"Comfort\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ad1b360b1036c00a6581d7c",
+      "id": "Q29tcGFueTo2YWQxYjUzOWUxZDYxODEzMzU4NDY5MjY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6ad1c3a3dc04e600b238b063",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"296lc\",\"text\":\"Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fries\",\"text\":\"Консультирование клиентов по вопросам покупки и продажи недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81ats\",\"text\":\"Подбор объектов недвижимости под запросы клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73gtt\",\"text\":\"Организация и проведение показов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8883\",\"text\":\"Ведение переговоров с клиентами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9dk90\",\"text\":\"Сопровождение сделок совместно с опытными специалистами компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a66i4\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"feggl\",\"text\":\"Опыт работы не обязателен — всему обучаем с нуля;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4ohb\",\"text\":\"Коммуникабельность и желание развиваться;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52v80\",\"text\":\"Ответственность и готовность обучаться;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"527u7\",\"text\":\"Желание зарабатывать и работать на результат;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8490l\",\"text\":\"Возраст: 20–45 лет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"lfu8\",\"text\":\"Студентов не рассматриваем.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"alia1\",\"text\":\"Условия работы:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2v0o7\",\"text\":\"Доход от 350 000 ₸ (зависит от количества закрытых сделок);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ee8i9\",\"text\":\"Высокий процент от сделок — до 70%;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b832n\",\"text\":\"График 6/1, суббота — сокращённый день;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3d2id\",\"text\":\"Первый месяц — стажировка и обучение;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f14pq\",\"text\":\"Бесплатное обучение с нуля и поддержка наставника;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1vg8\",\"text\":\"Работа в офисе и выезды на объекты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4jop\",\"text\":\"Возможность карьерного и финансового роста;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10elj\",\"text\":\"Работа в компании, официально сотрудничающей с BI Group.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDFjM2EzZGMwNGU2MDBiMjM4YjA2Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad1c3a3dc04e600b238b063",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad1c3a3dc04e600b238b063",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhZDFjM2EzZGMwNGU2MDBiMjM4YjA2Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ad1b539e1d6181335846926",
+    "description": "Обязанности:\nКонсультирование клиентов по вопросам покупки и продажи недвижимости;\nПодбор объектов недвижимости под запросы клиентов;\nОрганизация и проведение показов;\nВедение переговоров с клиентами;\nСопровождение сделок совместно с опытными специалистами компании.\nТребования:\nОпыт работы не обязателен — всему обучаем с нуля;\nКоммуникабельность и желание развиваться;\nОтветственность и готовность обучаться;\nЖелание зарабатывать и работать на результат;\nВозраст: 20–45 лет;\nСтудентов не рассматриваем.\nУсловия работы:\nДоход от 350 000 ₸ (зависит от количества закрытых сделок);\nВысокий процент от сделок — до 70%;\nГрафик 6/1, суббота — сокращённый день;\nПервый месяц — стажировка и обучение;\nБесплатное обучение с нуля и поддержка наставника;\nРабота в офисе и выезды на объекты;\nВозможность карьерного и финансового роста;\nРабота в компании, официально сотрудничающей с BI Group.",
+    "createdAt": "2026-10-16T06:26:43.191Z",
+    "stats": {
+      "views": 185,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Обязанности:\nКонсультирование клиентов по вопросам покупки и продажи недвижимости;\nПодбор объектов недвижимости под запросы клиентов;\nОрганизация и проведение показов;\nВедение переговоров с клиентами;\nСопровождение сделок совместно с опытными специалистами компании.\nТребования:\nОпыт работы не обязателен — всему обучаем с нуля;\nКоммуникабельность и желание развиваться;\nОтветственность и готовность обучаться;\nЖелание зарабатывать и работать на результат;\nВозраст: 20–45 лет;\nСтудентов не рассматриваем.\nУсловия работы:\nДоход от 350 000 ₸ (зависит от количества закрытых сделок);\nВысокий процент от сделок — до 70%;\nГрафик 6/1, суббота — сокращённый день;\nПервый месяц — стажировка и обучение;\nБесплатное обучение с нуля и поддержка наставника;\nРабота в офисе и выезды на объекты;\nВозможность карьерного и финансового роста;\nРабота в компании, официально сотрудничающей с BI Group.",
+    "datePosted": "2026-10-16",
+    "validThrough": "2026-11-16T06:26:43+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "COMFORT",
+      "sameAs": "https://rabota.kz/company/6ad1b539e1d6181335846926"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

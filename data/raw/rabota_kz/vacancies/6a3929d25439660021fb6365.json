@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6a3929d25439660021fb6365",
+  "fetched_at": "2026-11-21T11:56:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMzkyOWQyNTQzOTY2MDAyMWZiNjM2NQ==",
+    "cabinetId": "6a292b373a782d0011cf8063",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-24T05:33:58.366Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a39296f5439660021fb6333",
+      "displayedName": "Logos academy",
+      "name": "Рачковская",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a292b373a782d0011cf8063",
+      "id": "Q29tcGFueTo2YTM5Mjk2ZjU0Mzk2NjAwMjFmYjYzMzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Емпатия",
+      "Ответственность"
+    ],
+    "_id": "6a3929d25439660021fb6365",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"69ucc\",\"text\":\"Детский учебный центр \\\"Logos academy\\\" приглашает в команду менеджера по работе с клиентами! \\nГрафик работы: со вторника по субботу, с 10:00 до 19:00\\nОклад 200.000 тенге + премии\\nМы предлагаем:\\n- профессиональное обучение (развитие навыков продаж и коммуникации);\\n- дружная команда, поддержка наставника и руководителя.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7q3qv\",\"text\":\"Что вы будете делать:\\n- входящие/исходящие звонки;\\n- консультировать родителей и детей, помогать им выбрать обучающие программы;\\n- осуществлять продажу услуг учебного центра;\\n- вести клиентскую базу и кассовую отчетность.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ahc2\",\"text\":\"Адрес: г. Алматы, улица Розыбакиева, дом 247, корпус 2\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzkyOWQyNTQzOTY2MDAyMWZiNjM2NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3929d25439660021fb6365",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3929d25439660021fb6365",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhMzkyOWQyNTQzOTY2MDAyMWZiNjM2NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a39296f5439660021fb6333",
+    "description": "Детский учебный центр \"Logos academy\" приглашает в команду менеджера по работе с клиентами! \nГрафик работы: со вторника по субботу, с 10:00 до 19:00\nОклад 200.000 тенге + премии\nМы предлагаем:\n- профессиональное обучение (развитие навыков продаж и коммуникации);\n- дружная команда, поддержка наставника и руководителя.\n\nЧто вы будете делать:\n- входящие/исходящие звонки;\n- консультировать родителей и детей, помогать им выбрать обучающие программы;\n- осуществлять продажу услуг учебного центра;\n- вести клиентскую базу и кассовую отчетность.\n\nАдрес: г. Алматы, улица Розыбакиева, дом 247, корпус 2\n",
+    "createdAt": "2026-06-22T12:25:54.728Z",
+    "stats": {
+      "views": 125,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Детский учебный центр \"Logos academy\" приглашает в команду менеджера по работе с клиентами! \nГрафик работы: со вторника по субботу, с 10:00 до 19:00\nОклад 200.000 тенге + премии\nМы предлагаем:\n- профессиональное обучение (развитие навыков продаж и коммуникации);\n- дружная команда, поддержка наставника и руководителя.\n\nЧто вы будете делать:\n- входящие/исходящие звонки;\n- консультировать родителей и детей, помогать им выбрать обучающие программы;\n- осуществлять продажу услуг учебного центра;\n- вести клиентскую базу и кассовую отчетность.\n\nАдрес: г. Алматы, улица Розыбакиева, дом 247, корпус 2\n",
+    "datePosted": "2026-06-22",
+    "validThrough": "2026-07-22T12:25:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Logos academy",
+      "sameAs": "https://rabota.kz/company/6a39296f5439660021fb6333"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

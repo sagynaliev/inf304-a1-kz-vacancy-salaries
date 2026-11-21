@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/69a47469f55cb4003935b30b",
+  "fetched_at": "2026-11-21T12:07:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YTQ3NDY5ZjU1Y2I0MDAzOTM1YjMwYg==",
+    "cabinetId": "69a473628ae537002dbfb76f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-01T17:16:25.622Z",
+    "position": "Помощник",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a473c9817d820011585967",
+      "displayedName": null,
+      "name": "Ardalel",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69a473628ae537002dbfb76f",
+      "id": "Q29tcGFueTo2OWE0NzNjOTgxN2Q4MjAwMTE1ODU5Njc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "freelance",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Китайский язык",
+      "Английский язык"
+    ],
+    "_id": "69a47469f55cb4003935b30b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8725s\",\"text\":\"Ищу китайскоговорящего специалиста для сопровождения переговоров с иностранными компаниями, работа по % от сделки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTQ3NDY5ZjU1Y2I0MDAzOTM1YjMwYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a47469f55cb4003935b30b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a47469f55cb4003935b30b",
+          "position": "Помощник",
+          "id": "Sm9iOjY5YTQ3NDY5ZjU1Y2I0MDAzOTM1YjMwYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a473c9817d820011585967",
+    "description": "Ищу китайскоговорящего специалиста для сопровождения переговоров с иностранными компаниями, работа по % от сделки.",
+    "createdAt": "2026-03-01T17:16:25.617Z",
+    "stats": {
+      "views": 176,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник",
+    "description": "Ищу китайскоговорящего специалиста для сопровождения переговоров с иностранными компаниями, работа по % от сделки.",
+    "datePosted": "2026-03-01",
+    "validThrough": "2026-04-01T17:16:25+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "freelance",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Ardalel",
+      "sameAs": "https://rabota.kz/company/69a473c9817d820011585967"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

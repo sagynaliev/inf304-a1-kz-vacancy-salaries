@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6a0be3957e7e990069a9a6a4",
+  "fetched_at": "2026-11-21T11:59:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMGJlMzk1N2U3ZTk5MDA2OWE5YTZhNA==",
+    "cabinetId": "69fb20c8f5593d07c5554354",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-21T06:43:22.471Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 450000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0be1dc4b79ec0021fdc5b5",
+      "displayedName": "ТОО Туран-Сталь",
+      "name": "Туран-Сталь",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-19T12:45:26.475Z",
+      "cabinetId": "69fb20c8f5593d07c5554354",
+      "id": "Q29tcGFueTo2YTBiZTFkYzRiNzllYzAwMjFmZGM1YjU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Умение работать с клиентом",
+      "Обучаемость"
+    ],
+    "_id": "6a0be3957e7e990069a9a6a4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"e51v2\",\"text\":\"В динамично развивающуюся компанию требуется менеджер по продажам металлопроката, возраст от 23 лет до 35 лет, желательно девушки, на постоянную работу, можно без опыта. Научим всему.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"59fd0\",\"text\":\"Условия работы: рабочий день с 8:30 до 17:00, 5 дней в неделю. Выходные праздничные дни согласно закону РК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6k9d\",\"text\":\"Выплаты два раза в месяц.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fedb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7obpc\",\"text\":\"Ждем соискателей на собеседование.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fj6gn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGJlMzk1N2U3ZTk5MDA2OWE5YTZhNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0be3957e7e990069a9a6a4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0be3957e7e990069a9a6a4",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhMGJlMzk1N2U3ZTk5MDA2OWE5YTZhNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0be1dc4b79ec0021fdc5b5",
+    "description": "В динамично развивающуюся компанию требуется менеджер по продажам металлопроката, возраст от 23 лет до 35 лет, желательно девушки, на постоянную работу, можно без опыта. Научим всему.\nУсловия работы: рабочий день с 8:30 до 17:00, 5 дней в неделю. Выходные праздничные дни согласно закону РК.\nВыплаты два раза в месяц.\n\nЖдем соискателей на собеседование.\n",
+    "createdAt": "2026-05-19T04:14:13.940Z",
+    "stats": {
+      "views": 260,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "В динамично развивающуюся компанию требуется менеджер по продажам металлопроката, возраст от 23 лет до 35 лет, желательно девушки, на постоянную работу, можно без опыта. Научим всему.\nУсловия работы: рабочий день с 8:30 до 17:00, 5 дней в неделю. Выходные праздничные дни согласно закону РК.\nВыплаты два раза в месяц.\n\nЖдем соискателей на собеседование.\n",
+    "datePosted": "2026-05-19",
+    "validThrough": "2026-06-19T04:14:13+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Туран-Сталь",
+      "sameAs": "https://rabota.kz/company/6a0be1dc4b79ec0021fdc5b5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

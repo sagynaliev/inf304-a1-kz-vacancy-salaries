@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A1%D0%B0%D1%80%D1%8B%D0%B0%D0%B3%D0%B0%D1%88/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%20%D0%9A%D0%98%D0%9F%D0%B8%D0%90%20%D1%8D%D0%BA%D1%81%D0%BF%D0%BB%D1%83%D0%B0%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20/6996f754d3f2630051ba338f",
+  "fetched_at": "2026-11-21T12:07:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OTZmNzU0ZDNmMjYzMDA1MWJhMzM4Zg==",
+    "cabinetId": "6996e9c2491b5d0081670c04",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-20T05:56:14.239Z",
+    "position": "Инженер КИПиА эксплуатация оборудования ",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6996f263b9c2d100e13bf1f9",
+      "displayedName": "ТОО СП «Екафарма»",
+      "name": "СП «Екафарма»",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-19T12:27:47.758Z",
+      "cabinetId": "6996e9c2491b5d0081670c04",
+      "id": "Q29tcGFueTo2OTk2ZjI2M2I5YzJkMTAwZTEzYmYxZjk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Сарыагаш"
+    },
+    "skills": [
+      "Наладка систем автоматического управления ",
+      "Обеспечение безаварийной работы систем КИПиА",
+      "Диагностика неисправностей КИПиА"
+    ],
+    "_id": "6996f754d3f2630051ba338f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d2s0s\",\"text\":\"Наладка и эксплуатация оборудования по розливу воды, выдув ПЭТ бутылок\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTZmNzU0ZDNmMjYzMDA1MWJhMzM4Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6996f754d3f2630051ba338f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6996f754d3f2630051ba338f",
+          "position": "Инженер КИПиА эксплуатация оборудования ",
+          "id": "Sm9iOjY5OTZmNzU0ZDNmMjYzMDA1MWJhMzM4Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6996f263b9c2d100e13bf1f9",
+    "description": "Наладка и эксплуатация оборудования по розливу воды, выдув ПЭТ бутылок",
+    "createdAt": "2026-02-19T11:43:16.963Z",
+    "stats": {
+      "views": 84,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер КИПиА эксплуатация оборудования ",
+    "description": "Наладка и эксплуатация оборудования по розливу воды, выдув ПЭТ бутылок",
+    "datePosted": "2026-02-19",
+    "validThrough": "2026-03-19T11:43:16+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО СП «Екафарма»",
+      "sameAs": "https://rabota.kz/company/6996f263b9c2d100e13bf1f9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Сарыагаш"
+      }
+    }
+  }
+}

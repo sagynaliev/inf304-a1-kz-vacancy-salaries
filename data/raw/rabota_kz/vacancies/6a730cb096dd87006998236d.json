@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Hr-%C2%A0%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6a730cb096dd87006998236d",
+  "fetched_at": "2026-11-21T11:51:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNzMwY2IwOTZkZDg3MDA2OTk4MjM2ZA==",
+    "cabinetId": "6a730a3ec6bb9a00212c0218",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-05T10:13:04.919Z",
+    "position": "Hr- менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a730ad41bc0960021f67c46",
+      "displayedName": "One Corporated",
+      "name": "One Corporated",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-05T10:24:37.933Z",
+      "cabinetId": "6a730a3ec6bb9a00212c0218",
+      "id": "Q29tcGFueTo2YTczMGFkNDFiYzA5NjAwMjFmNjdjNDY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "partial",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Своя база кандидатов (менеджеров по продажам",
+      "Коммуникабельность",
+      "Ответственность"
+    ],
+    "_id": "6a730cb096dd87006998236d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ejh0b\",\"text\":\"Здравствуйте!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o79o\",\"text\":\"Мы - One Corporated — группа компаний в сфере IT-разработки, digital-маркетинга, онлайн-образования и travel-направлений. Мы создаём продукты и сервисы, которые автоматизируют коммуникации и продажи, развивают образовательные проекты и помогают людям получать практические навыки и экономить ресурсы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"},{\"offset\":46,\"length\":74,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e81pd\",\"text\":\"В состав One Corporated входят: OneDev, EasyBot, El Course, TravelHacking и TravelTours.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":32,\"length\":6,\"style\":\"BOLD\"},{\"offset\":40,\"length\":7,\"style\":\"BOLD\"},{\"offset\":49,\"length\":9,\"style\":\"BOLD\"},{\"offset\":60,\"length\":13,\"style\":\"BOLD\"},{\"offset\":76,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"16bav\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1542j\",\"text\":\"Мы в поисках рекрутера с собственной базой кандидатов, в основном менеджеров по продажам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49fgv\",\"text\":\"Оплата договорная.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzMwY2IwOTZkZDg3MDA2OTk4MjM2ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a730cb096dd87006998236d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a730cb096dd87006998236d",
+          "position": "Hr- менеджер",
+          "id": "Sm9iOjZhNzMwY2IwOTZkZDg3MDA2OTk4MjM2ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a730ad41bc0960021f67c46",
+    "description": "Здравствуйте!\nМы - One Corporated — группа компаний в сфере IT-разработки, digital-маркетинга, онлайн-образования и travel-направлений. Мы создаём продукты и сервисы, которые автоматизируют коммуникации и продажи, развивают образовательные проекты и помогают людям получать практические навыки и экономить ресурсы.\nВ состав One Corporated входят: OneDev, EasyBot, El Course, TravelHacking и TravelTours.\n\nМы в поисках рекрутера с собственной базой кандидатов, в основном менеджеров по продажам.\nОплата договорная.",
+    "createdAt": "2026-08-05T10:13:04.901Z",
+    "stats": {
+      "views": 128,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Hr- менеджер",
+    "description": "Здравствуйте!\nМы - One Corporated — группа компаний в сфере IT-разработки, digital-маркетинга, онлайн-образования и travel-направлений. Мы создаём продукты и сервисы, которые автоматизируют коммуникации и продажи, развивают образовательные проекты и помогают людям получать практические навыки и экономить ресурсы.\nВ состав One Corporated входят: OneDev, EasyBot, El Course, TravelHacking и TravelTours.\n\nМы в поисках рекрутера с собственной базой кандидатов, в основном менеджеров по продажам.\nОплата договорная.",
+    "datePosted": "2026-08-05",
+    "validThrough": "2026-09-05T10:13:04+00:00",
+    "employmentType": [
+      "remote",
+      "partial",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "One Corporated",
+      "sameAs": "https://rabota.kz/company/6a730ad41bc0960021f67c46"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 100000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

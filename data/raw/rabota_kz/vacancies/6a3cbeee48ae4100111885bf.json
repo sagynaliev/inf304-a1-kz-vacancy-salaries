@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80/6a3cbeee48ae4100111885bf",
+  "fetched_at": "2026-11-21T11:55:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhM2NiZWVlNDhhZTQxMDAxMTE4ODViZg==",
+    "cabinetId": "65250b082981c30951e7d888",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-25T05:38:54.164Z",
+    "position": "Водитель-экспедитор",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "65250b95038e3519b9cfad59",
+      "displayedName": "ИП INTELLPACK",
+      "name": "INTELLPACK",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "65250b082981c30951e7d888",
+      "id": "Q29tcGFueTo2NTI1MGI5NTAzOGUzNTE5YjljZmFkNTk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грузоперевозки ",
+      "Автомобильные перевозки",
+      "Экспедирование"
+    ],
+    "_id": "6a3cbeee48ae4100111885bf",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3crqd\",\"text\":\"В связи с расширением компании приглашаем в команду ответственного водителя-экспедитора. Если вы любите дорогу, уверенно управляете автомобилем и ответственно относитесь к доставке товара, мы будем рады видеть вас в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":230,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dh3oe\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"451bp\",\"text\":\"Обеспечение сохранности груза во время транспортировки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"593gn\",\"text\":\"Погрузка и разгрузка товара \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"coife\",\"text\":\"Работа с сопроводительной документацией (накладные, акты, доверенности).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nevh\",\"text\":\"Своевременное информирование руководства о возникающих проблемах в пути.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgcqe\",\"text\":\"Поддержание автомобиля в чистом и исправном состоянии.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ncie\",\"text\":\"Требования: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6lnad\",\"text\":\"Опыт работы водителем-экспедитором от 1 года.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gg52\",\"text\":\"Опыт работы с товарно-сопроводительными документами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8hm5i\",\"text\":\"Знание правил перевозки грузов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ojln\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ehsv\",\"text\":\"Официальное трудоустройство согласно ТК РК.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aisv1\",\"text\":\"Стабильную заработную плату без задержек.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c09s8\",\"text\":\"График работы 5/2 8:00-17:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87a69\",\"text\":\"Оклад + премии по результатам работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2NiZWVlNDhhZTQxMDAxMTE4ODViZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3cbeee48ae4100111885bf",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3cbeee48ae4100111885bf",
+          "position": "Водитель-экспедитор",
+          "id": "Sm9iOjZhM2NiZWVlNDhhZTQxMDAxMTE4ODViZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "65250b95038e3519b9cfad59",
+    "description": "В связи с расширением компании приглашаем в команду ответственного водителя-экспедитора. Если вы любите дорогу, уверенно управляете автомобилем и ответственно относитесь к доставке товара, мы будем рады видеть вас в нашей команде!\nОбязанности:\nОбеспечение сохранности груза во время транспортировки.\nПогрузка и разгрузка товара \nРабота с сопроводительной документацией (накладные, акты, доверенности).\nСвоевременное информирование руководства о возникающих проблемах в пути.\nПоддержание автомобиля в чистом и исправном состоянии.\nТребования: \nОпыт работы водителем-экспедитором от 1 года.\nОпыт работы с товарно-сопроводительными документами.\nЗнание правил перевозки грузов.\nМы предлагаем:\nОфициальное трудоустройство согласно ТК РК.\nСтабильную заработную плату без задержек.\nГрафик работы 5/2 8:00-17:00\nОклад + премии по результатам работы.",
+    "createdAt": "2026-06-25T05:38:54.156Z",
+    "stats": {
+      "views": 144,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-экспедитор",
+    "description": "В связи с расширением компании приглашаем в команду ответственного водителя-экспедитора. Если вы любите дорогу, уверенно управляете автомобилем и ответственно относитесь к доставке товара, мы будем рады видеть вас в нашей команде!\nОбязанности:\nОбеспечение сохранности груза во время транспортировки.\nПогрузка и разгрузка товара \nРабота с сопроводительной документацией (накладные, акты, доверенности).\nСвоевременное информирование руководства о возникающих проблемах в пути.\nПоддержание автомобиля в чистом и исправном состоянии.\nТребования: \nОпыт работы водителем-экспедитором от 1 года.\nОпыт работы с товарно-сопроводительными документами.\nЗнание правил перевозки грузов.\nМы предлагаем:\nОфициальное трудоустройство согласно ТК РК.\nСтабильную заработную плату без задержек.\nГрафик работы 5/2 8:00-17:00\nОклад + премии по результатам работы.",
+    "datePosted": "2026-06-25",
+    "validThrough": "2026-07-25T05:38:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП INTELLPACK",
+      "sameAs": "https://rabota.kz/company/65250b95038e3519b9cfad59"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

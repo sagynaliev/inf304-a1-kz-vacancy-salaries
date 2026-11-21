@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8/6a8a7908714e51005dd5d950",
+  "fetched_at": "2026-11-21T11:49:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOGE3OTA4NzE0ZTUxMDA1ZGQ1ZDk1MA==",
+    "cabinetId": "6a8a775a9f331501054a4908",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-23T04:38:15.661Z",
+    "position": "Оператор установки",
+    "status": "approved",
+    "salary": {
+      "from": 600000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8a7882a5f354005d91265e",
+      "displayedName": "СМР ГРУПП ",
+      "name": "СМР ГРУПП",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a8a775a9f331501054a4908",
+      "id": "Q29tcGFueTo2YThhNzg4MmE1ZjM1NDAwNWQ5MTI2NWU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Оператор погрузчика ",
+      "Оператор бульдозера ",
+      "Оператор экскаватора "
+    ],
+    "_id": "6a8a7908714e51005dd5d950",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5qgvb\",\"text\":\"Погрузка, планировка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGE3OTA4NzE0ZTUxMDA1ZGQ1ZDk1MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8a7908714e51005dd5d950",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8a7908714e51005dd5d950",
+          "position": "Оператор установки",
+          "id": "Sm9iOjZhOGE3OTA4NzE0ZTUxMDA1ZGQ1ZDk1MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8a7882a5f354005d91265e",
+    "description": "Погрузка, планировка",
+    "createdAt": "2026-08-23T04:37:28.500Z",
+    "stats": {
+      "views": 178,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор установки",
+    "description": "Погрузка, планировка",
+    "datePosted": "2026-08-23",
+    "validThrough": "2026-09-23T04:37:28+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "СМР ГРУПП ",
+      "sameAs": "https://rabota.kz/company/6a8a7882a5f354005d91265e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

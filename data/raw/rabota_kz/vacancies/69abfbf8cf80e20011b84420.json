@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D0%BD%D1%82/69abfbf8cf80e20011b84420",
+  "fetched_at": "2026-11-21T12:06:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YWJmYmY4Y2Y4MGUyMDAxMWI4NDQyMA==",
+    "cabinetId": "69919190306ae20075ecb796",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-07T10:20:40.384Z",
+    "position": "Декларант",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699192c945d6700099d031b8",
+      "displayedName": "Мерит кемикалс",
+      "name": "Merit chemicals",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-16T12:55:56.241Z",
+      "cabinetId": "69919190306ae20075ecb796",
+      "id": "Q29tcGFueTo2OTkxOTJjOTQ1ZDY3MDAwOTlkMDMxYjg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание Таможенную законодательства РК",
+      "Знание правила получения сертификатов "
+    ],
+    "_id": "69abfbf8cf80e20011b84420",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"br14j\",\"text\":\"Вакансия - Декларант, менеджер по ВЭД. Сотрудник должен растаможивать грузы поступающие в адрес компании. Со всеми касающийся документации данного процесса. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YWJmYmY4Y2Y4MGUyMDAxMWI4NDQyMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69abfbf8cf80e20011b84420",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69abfbf8cf80e20011b84420",
+          "position": "Декларант",
+          "id": "Sm9iOjY5YWJmYmY4Y2Y4MGUyMDAxMWI4NDQyMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699192c945d6700099d031b8",
+    "description": "Вакансия - Декларант, менеджер по ВЭД. Сотрудник должен растаможивать грузы поступающие в адрес компании. Со всеми касающийся документации данного процесса. ",
+    "createdAt": "2026-03-07T10:20:40.382Z",
+    "stats": {
+      "views": 185,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Декларант",
+    "description": "Вакансия - Декларант, менеджер по ВЭД. Сотрудник должен растаможивать грузы поступающие в адрес компании. Со всеми касающийся документации данного процесса. ",
+    "datePosted": "2026-03-07",
+    "validThrough": "2026-04-07T10:20:40+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Мерит кемикалс",
+      "sameAs": "https://rabota.kz/company/699192c945d6700099d031b8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%9C%D0%B0%D1%80%D0%BA%D1%88%D0%B5%D0%B9%D0%B4%D0%B5%D1%80/6ac75f74ecef1200119ee9c2",
+  "fetched_at": "2026-11-21T11:44:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYzc1Zjc0ZWNlZjEyMDAxMTllZTljMg==",
+    "cabinetId": "6ac74aa15d523e002df771e3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-08T09:16:36.620Z",
+    "position": "Маркшейдер",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ac75e12765f2c00454c4044",
+      "displayedName": "ТОО \"GeoLineService\"",
+      "name": "\"GeoLineService\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-08T10:25:23.743Z",
+      "cabinetId": "6ac74aa15d523e002df771e3",
+      "id": "Q29tcGFueTo2YWM3NWUxMjc2NWYyYzAwNDU0YzQwNDQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "AutoCAD, Micromine, Surpac",
+      "GPS/GNSS, электронный тахометр, нивелир",
+      "Коммуникабельность"
+    ],
+    "_id": "6ac75f74ecef1200119ee9c2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7mmag\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgtd4\",\"text\":\"Вахта 15/15\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcn9q\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eivdf\",\"text\":\"- контроль ведения горных работ в карьере и на породном отвале;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"di8s0\",\"text\":\"- маркшейдерская съёмка карьера, отвалов, рудных штабелей и хвостохранилища;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7v34d\",\"text\":\"- съёмка и учёт наблюдательных реперов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jq46\",\"text\":\"- вынос проектных данных в натуру;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqs8j\",\"text\":\"- выполнение геодезических работ при разведке месторождений и строительстве объектов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1f157\",\"text\":\"- контроль соответствия горных работ проекту и плану развития;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvli0\",\"text\":\"- камеральная обработка данных в Surpac, оформление в Autocad;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6qc05\",\"text\":\"- расчёт объёмов и ведение учёта выполненных горных работ;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7a4f\",\"text\":\"- закрытие месяца, подсчёт и учёт отработанных блоков;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5nd9q\",\"text\":\"- работа с маркшейдерскими, геодезическими и GPS-приборами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b80o\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f0ik\",\"text\":\"- стаж работы маркшейдером не менее 5 лет;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rcrp\",\"text\":\"- знание нормативных требований Республики Казахстан в области маркшейдерского обеспечения;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f194o\",\"text\":\"- опыт работы в программах AutoCAD, Micromine, Surpac или аналогичных;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8rau\",\"text\":\"- уверенный пользователь MS Office.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5uick\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqb41\",\"text\":\"- официальное трудоустройство;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bdnu\",\"text\":\"- обеспечение проживанием и питанием;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vo5e\",\"text\":\"- возмещение расходов по проезду (ж/д транспорт, автобус);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"324ph\",\"text\":\"обеспечение спецодеждой.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzc1Zjc0ZWNlZjEyMDAxMTllZTljMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac75f74ecef1200119ee9c2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac75f74ecef1200119ee9c2",
+          "position": "Маркшейдер",
+          "id": "Sm9iOjZhYzc1Zjc0ZWNlZjEyMDAxMTllZTljMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ac75e12765f2c00454c4044",
+    "description": " \nВахта 15/15\nОбязанности:\n- контроль ведения горных работ в карьере и на породном отвале;\n- маркшейдерская съёмка карьера, отвалов, рудных штабелей и хвостохранилища;\n- съёмка и учёт наблюдательных реперов;\n- вынос проектных данных в натуру;\n- выполнение геодезических работ при разведке месторождений и строительстве объектов;\n- контроль соответствия горных работ проекту и плану развития;\n- камеральная обработка данных в Surpac, оформление в Autocad;\n- расчёт объёмов и ведение учёта выполненных горных работ;\n- закрытие месяца, подсчёт и учёт отработанных блоков;\n- работа с маркшейдерскими, геодезическими и GPS-приборами.\nТребования:\n- стаж работы маркшейдером не менее 5 лет;\n- знание нормативных требований Республики Казахстан в области маркшейдерского обеспечения;\n- опыт работы в программах AutoCAD, Micromine, Surpac или аналогичных;\n- уверенный пользователь MS Office.\nУсловия:\n- официальное трудоустройство;\n- обеспечение проживанием и питанием;\n- возмещение расходов по проезду (ж/д транспорт, автобус);\nобеспечение спецодеждой.",
+    "createdAt": "2026-10-08T09:16:36.604Z",
+    "stats": {
+      "views": 56,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Маркшейдер",
+    "description": " \nВахта 15/15\nОбязанности:\n- контроль ведения горных работ в карьере и на породном отвале;\n- маркшейдерская съёмка карьера, отвалов, рудных штабелей и хвостохранилища;\n- съёмка и учёт наблюдательных реперов;\n- вынос проектных данных в натуру;\n- выполнение геодезических работ при разведке месторождений и строительстве объектов;\n- контроль соответствия горных работ проекту и плану развития;\n- камеральная обработка данных в Surpac, оформление в Autocad;\n- расчёт объёмов и ведение учёта выполненных горных работ;\n- закрытие месяца, подсчёт и учёт отработанных блоков;\n- работа с маркшейдерскими, геодезическими и GPS-приборами.\nТребования:\n- стаж работы маркшейдером не менее 5 лет;\n- знание нормативных требований Республики Казахстан в области маркшейдерского обеспечения;\n- опыт работы в программах AutoCAD, Micromine, Surpac или аналогичных;\n- уверенный пользователь MS Office.\nУсловия:\n- официальное трудоустройство;\n- обеспечение проживанием и питанием;\n- возмещение расходов по проезду (ж/д транспорт, автобус);\nобеспечение спецодеждой.",
+    "datePosted": "2026-10-08",
+    "validThrough": "2026-11-08T09:16:36+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"GeoLineService\"",
+      "sameAs": "https://rabota.kz/company/6ac75e12765f2c00454c4044"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

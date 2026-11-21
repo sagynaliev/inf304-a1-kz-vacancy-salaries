@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%B2%D0%B0%D1%80%20%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%86%D0%B5%D1%85%D0%B0/6aba66faaac5da019504debb",
+  "fetched_at": "2026-11-21T11:44:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYmE2NmZhYWFjNWRhMDE5NTA0ZGViYg==",
+    "cabinetId": "6ab3d1a8f1c22100116065c1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-28T13:09:14.066Z",
+    "position": "Повар холодного цеха",
+    "status": "approved",
+    "salary": {
+      "from": 396000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab3d2ffef82b701d12f1486",
+      "displayedName": "Сеть ресторанов \"Алазани\"",
+      "name": "Алазани",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-09-24T11:44:17.824Z",
+      "cabinetId": "6ab3d1a8f1c22100116065c1",
+      "id": "Q29tcGFueTo2YWIzZDJmZmVmODJiNzAxZDEyZjE0ODY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт приготовления салатов и закусок",
+      "Скорость отдачи блюд",
+      "Производственная санитария и гигиена"
+    ],
+    "_id": "6aba66faaac5da019504debb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5o7dk\",\"text\":\"ВАКАНСИЯ: ПОВАР ХОЛОДНОГО ЦЕХА\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"99btn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5b46\",\"text\":\"Опыт работы от 3 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7emki\",\"text\":\"Возраст до 45 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gnnl\",\"text\":\"График работы: 2/2,5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsr1a\",\"text\":\"с 10:00-24:00,в выходные с 14.00.-02.00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dc1ep\",\"text\":\"Оплата: 1 месяц-18 000 тг/смену, далее 19 000 тг/смена\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9edhc\",\"text\":\"Выплата два раза в месяц плюс авансы \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"75rv0\",\"text\":\"+7 7010177003\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmE2NmZhYWFjNWRhMDE5NTA0ZGViYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aba66faaac5da019504debb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aba66faaac5da019504debb",
+          "position": "Повар холодного цеха",
+          "id": "Sm9iOjZhYmE2NmZhYWFjNWRhMDE5NTA0ZGViYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab3d2ffef82b701d12f1486",
+    "description": "ВАКАНСИЯ: ПОВАР ХОЛОДНОГО ЦЕХА\n\nОпыт работы от 3 лет\nВозраст до 45 лет\nГрафик работы: 2/2,5/2\nс 10:00-24:00,в выходные с 14.00.-02.00.\nОплата: 1 месяц-18 000 тг/смену, далее 19 000 тг/смена\nВыплата два раза в месяц плюс авансы \n+7 7010177003",
+    "createdAt": "2026-09-28T13:09:14.062Z",
+    "stats": {
+      "views": 61,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Повар холодного цеха",
+    "description": "ВАКАНСИЯ: ПОВАР ХОЛОДНОГО ЦЕХА\n\nОпыт работы от 3 лет\nВозраст до 45 лет\nГрафик работы: 2/2,5/2\nс 10:00-24:00,в выходные с 14.00.-02.00.\nОплата: 1 месяц-18 000 тг/смену, далее 19 000 тг/смена\nВыплата два раза в месяц плюс авансы \n+7 7010177003",
+    "datePosted": "2026-09-28",
+    "validThrough": "2026-10-28T13:09:14+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Сеть ресторанов \"Алазани\"",
+      "sameAs": "https://rabota.kz/company/6ab3d2ffef82b701d12f1486"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 396000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

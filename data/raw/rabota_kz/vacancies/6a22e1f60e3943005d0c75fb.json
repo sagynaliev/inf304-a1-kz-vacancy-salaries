@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82/6a22e1f60e3943005d0c75fb",
+  "fetched_at": "2026-11-21T11:58:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMjJlMWY2MGUzOTQzMDA1ZDBjNzVmYg==",
+    "cabinetId": "6a22de150e3943005d0c741f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-05T14:49:35.978Z",
+    "position": "Менеджер по продажам (онлайн формат)",
+    "status": "approved",
+    "salary": {
+      "from": 1100,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a22dff909066e01c50602a7",
+      "displayedName": "ТОО \"ПЕРНО РИКАР КАЗАХСТАН\"",
+      "name": "Аракелян Игнатий",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-08T12:25:56.602Z",
+      "cabinetId": "6a22de150e3943005d0c741f",
+      "id": "Q29tcGFueTo2YTIyZGZmOTA5MDY2ZTAxYzUwNjAyYTc=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность",
+      "Желание учиться",
+      "Наличие ПК или ноутбука"
+    ],
+    "_id": "6a22e1f60e3943005d0c75fb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bgj52\",\"text\":\" Вас интересует торговля и вы хотите добиться успеха именно в этом направлении? «Перно Рикар Казахстан» — мы компания, специализирующаяся на оптовой торговле напитками. Ищем человека, который умеет или учится работать с клиентами онлайн.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9dg95\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qq1a\",\"text\":\"Что вообще насчёт ваших условий?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"18frf\",\"text\":\"Самое главное: заработная плата от $1 100;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":35,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fg4nm\",\"text\":\"График работы 4/2 или 5/2 (на выбор);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2oh8r\",\"text\":\"Оплачиваемый отпуск;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fa2r7\",\"text\":\"Карьерный рост и повышение заработной платы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"50uml\",\"text\":\"Без звонков — только входящие чатовые обращения от клиентов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"asi69\",\"text\":\"Готовы рассмотреть без опыта. Но если есть предыдущий опыт в продажах — будет плюсом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":85,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"971l1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1c0bv\",\"text\":\"Теперь о вашей работе:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gekl\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54sof\",\"text\":\"Консультация клиентов — ответы на вопросы по ассортименту напитков, условиям оптовых поставок и актуальным предложениям компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"278m8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dfal\",\"text\":\"Помощь клиентам — помощь с оформлением заказов, сопроводительными документами и вопросами оплаты.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"424r8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bgfpl\",\"text\":\"Продажи — подбор клиентского решения и закрытие сделки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8s7eg\",\"text\":\"Оставить ответ — это минуты дела, всё остальное за нами. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":57,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjJlMWY2MGUzOTQzMDA1ZDBjNzVmYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a22e1f60e3943005d0c75fb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a22e1f60e3943005d0c75fb",
+          "position": "Менеджер по продажам (онлайн формат)",
+          "id": "Sm9iOjZhMjJlMWY2MGUzOTQzMDA1ZDBjNzVmYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a22dff909066e01c50602a7",
+    "description": " Вас интересует торговля и вы хотите добиться успеха именно в этом направлении? «Перно Рикар Казахстан» — мы компания, специализирующаяся на оптовой торговле напитками. Ищем человека, который умеет или учится работать с клиентами онлайн.\n\nЧто вообще насчёт ваших условий?\nСамое главное: заработная плата от $1 100;\nГрафик работы 4/2 или 5/2 (на выбор);\nОплачиваемый отпуск;\nКарьерный рост и повышение заработной платы;\nБез звонков — только входящие чатовые обращения от клиентов.\nГотовы рассмотреть без опыта. Но если есть предыдущий опыт в продажах — будет плюсом.\n\nТеперь о вашей работе:\n\nКонсультация клиентов — ответы на вопросы по ассортименту напитков, условиям оптовых поставок и актуальным предложениям компании.\n\nПомощь клиентам — помощь с оформлением заказов, сопроводительными документами и вопросами оплаты.\n\nПродажи — подбор клиентского решения и закрытие сделки.\nОставить ответ — это минуты дела, всё остальное за нами. ",
+    "createdAt": "2026-06-05T14:49:26.214Z",
+    "stats": {
+      "views": 327,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам (онлайн формат)",
+    "description": " Вас интересует торговля и вы хотите добиться успеха именно в этом направлении? «Перно Рикар Казахстан» — мы компания, специализирующаяся на оптовой торговле напитками. Ищем человека, который умеет или учится работать с клиентами онлайн.\n\nЧто вообще насчёт ваших условий?\nСамое главное: заработная плата от $1 100;\nГрафик работы 4/2 или 5/2 (на выбор);\nОплачиваемый отпуск;\nКарьерный рост и повышение заработной платы;\nБез звонков — только входящие чатовые обращения от клиентов.\nГотовы рассмотреть без опыта. Но если есть предыдущий опыт в продажах — будет плюсом.\n\nТеперь о вашей работе:\n\nКонсультация клиентов — ответы на вопросы по ассортименту напитков, условиям оптовых поставок и актуальным предложениям компании.\n\nПомощь клиентам — помощь с оформлением заказов, сопроводительными документами и вопросами оплаты.\n\nПродажи — подбор клиентского решения и закрытие сделки.\nОставить ответ — это минуты дела, всё остальное за нами. ",
+    "datePosted": "2026-06-05",
+    "validThrough": "2026-07-05T14:49:26+00:00",
+    "employmentType": [
+      "full",
+      "intern",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ПЕРНО РИКАР КАЗАХСТАН\"",
+      "sameAs": "https://rabota.kz/company/6a22dff909066e01c50602a7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1100
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

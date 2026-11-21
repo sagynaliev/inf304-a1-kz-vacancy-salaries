@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B8%20%D0%A3%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE/6a102d2dc0e2d100114b73b3",
+  "fetched_at": "2026-11-21T11:59:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMTAyZDJkYzBlMmQxMDAxMTRiNzNiMw==",
+    "cabinetId": "6a10284e48ab940011358faf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-22T10:23:36.630Z",
+    "position": "Оператор технической поддержки (Удаленно)",
+    "status": "approved",
+    "salary": {
+      "from": 380000,
+      "to": 470000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a102c818146bb00111bb408",
+      "displayedName": "SALMON MEDIA",
+      "name": "SALMON MEDIA",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-22T12:47:57.001Z",
+      "cabinetId": "6a10284e48ab940011358faf",
+      "id": "Q29tcGFueTo2YTEwMmM4MTgxNDZiYjAwMTExYmI0MDg=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a102d2dc0e2d100114b73b3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"aathi\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4b230\",\"text\":\"Salmon Media — рекламное агентство, мы ведем крупные коммерческие и государственные проекты. Сейчас мы расширяем команду поддержки и ищем ответственного человека на удаленку, который будет помогать нашим пользователям и клиентам решать технические и организационные вопросы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6c812\",\"text\":\"Заработная плата: 380 000 – 470 000 ₸ на руки (обсуждается индивидуально по результатам собеседования).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8prlb\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4c0ub\",\"text\":\"Принимать и обрабатывать входящие обращения (чат, тикеты, реже — звонки);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fi5pe\",\"text\":\"Консультировать пользователей по работе наших сервисов и проектов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3d66p\",\"text\":\"Регистрировать технические сбои и передавать их разработчикам;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d6n8\",\"text\":\"Контролировать, чтобы проблема клиента была решена до конца.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7eree\",\"text\":\"Что мы ждем от вас:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"92beq\",\"text\":\"Грамотный русский язык (устный и письменный)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55r5f\",\"text\":\"Наличие надежного интернета, компьютера/ноутбука и гарнитуры для работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2rg2\",\"text\":\"Спокойствие, вежливость и желание реально помочь человеку на том конце провода;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rn12\",\"text\":\"Опыт в техподдержке приветствуется, но если опыта нет — всему научим.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6u4lk\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"epkcq\",\"text\":\"Полностью удаленная работа (из любого города Казахстана);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eejek\",\"text\":\"Стабильная и своевременная оплата;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kgs3\",\"text\":\"Обучение на старте и адекватное руководство, которое всегда на связи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5v99j\",\"text\":\"Если вы умеете объяснять сложные вещи простыми словами и хотите работать в стабильной компании — откликайтесь, обсудим детали!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTAyZDJkYzBlMmQxMDAxMTRiNzNiMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a102d2dc0e2d100114b73b3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a102d2dc0e2d100114b73b3",
+          "position": "Оператор технической поддержки (Удаленно)",
+          "id": "Sm9iOjZhMTAyZDJkYzBlMmQxMDAxMTRiNzNiMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a102c818146bb00111bb408",
+    "description": " \nSalmon Media — рекламное агентство, мы ведем крупные коммерческие и государственные проекты. Сейчас мы расширяем команду поддержки и ищем ответственного человека на удаленку, который будет помогать нашим пользователям и клиентам решать технические и организационные вопросы.\nЗаработная плата: 380 000 – 470 000 ₸ на руки (обсуждается индивидуально по результатам собеседования).\nЧто нужно делать:\nПринимать и обрабатывать входящие обращения (чат, тикеты, реже — звонки);\nКонсультировать пользователей по работе наших сервисов и проектов;\nРегистрировать технические сбои и передавать их разработчикам;\nКонтролировать, чтобы проблема клиента была решена до конца.\nЧто мы ждем от вас:\nГрамотный русский язык (устный и письменный)\nНаличие надежного интернета, компьютера/ноутбука и гарнитуры для работы;\nСпокойствие, вежливость и желание реально помочь человеку на том конце провода;\nОпыт в техподдержке приветствуется, но если опыта нет — всему научим.\nЧто мы предлагаем:\nПолностью удаленная работа (из любого города Казахстана);\nСтабильная и своевременная оплата;\nОбучение на старте и адекватное руководство, которое всегда на связи.\nЕсли вы умеете объяснять сложные вещи простыми словами и хотите работать в стабильной компании — откликайтесь, обсудим детали!",
+    "createdAt": "2026-05-22T10:17:17.489Z",
+    "stats": {
+      "views": 486,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор технической поддержки (Удаленно)",
+    "description": " \nSalmon Media — рекламное агентство, мы ведем крупные коммерческие и государственные проекты. Сейчас мы расширяем команду поддержки и ищем ответственного человека на удаленку, который будет помогать нашим пользователям и клиентам решать технические и организационные вопросы.\nЗаработная плата: 380 000 – 470 000 ₸ на руки (обсуждается индивидуально по результатам собеседования).\nЧто нужно делать:\nПринимать и обрабатывать входящие обращения (чат, тикеты, реже — звонки);\nКонсультировать пользователей по работе наших сервисов и проектов;\nРегистрировать технические сбои и передавать их разработчикам;\nКонтролировать, чтобы проблема клиента была решена до конца.\nЧто мы ждем от вас:\nГрамотный русский язык (устный и письменный)\nНаличие надежного интернета, компьютера/ноутбука и гарнитуры для работы;\nСпокойствие, вежливость и желание реально помочь человеку на том конце провода;\nОпыт в техподдержке приветствуется, но если опыта нет — всему научим.\nЧто мы предлагаем:\nПолностью удаленная работа (из любого города Казахстана);\nСтабильная и своевременная оплата;\nОбучение на старте и адекватное руководство, которое всегда на связи.\nЕсли вы умеете объяснять сложные вещи простыми словами и хотите работать в стабильной компании — откликайтесь, обсудим детали!",
+    "datePosted": "2026-05-22",
+    "validThrough": "2026-06-22T10:17:17+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SALMON MEDIA",
+      "sameAs": "https://rabota.kz/company/6a102c818146bb00111bb408"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 470000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

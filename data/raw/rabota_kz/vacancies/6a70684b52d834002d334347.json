@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F/6a70684b52d834002d334347",
+  "fetched_at": "2026-11-21T11:52:01+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNzA2ODRiNTJkODM0MDAyZDMzNDM0Nw==",
+    "cabinetId": "6a706769cdcbc3005daf0337",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-03T10:07:07.523Z",
+    "position": "Ассистент руководителя",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 1400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7067aca9d9010081c78ed0",
+      "displayedName": "Ev Volt Technologies ",
+      "name": "Ev Volt Technologies",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a706769cdcbc3005daf0337",
+      "id": "Q29tcGFueTo2YTcwNjdhY2E5ZDkwMTAwODFjNzhlZDA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Пунктуальность Многозадачность "
+    ],
+    "_id": "6a70684b52d834002d334347",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f13vg\",\"text\":\"Обязанности\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f3d5o\",\"text\":\"Планирование рабочего дня руководителя, ведение календаря.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tub6\",\"text\":\"Организация встреч, переговоров и деловых мероприятий.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"efcjd\",\"text\":\"Контроль исполнения поручений и соблюдения сроков.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vtq2\",\"text\":\"Подготовка документов, презентаций, отчетов и таблиц.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0p0u\",\"text\":\"Ведение деловой переписки и телефонных коммуникаций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vct6\",\"text\":\"Организация командировок (авиабилеты, гостиницы, трансфер).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aur1g\",\"text\":\"Поиск, анализ и структурирование информации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"euiv5\",\"text\":\"Взаимодействие с сотрудниками, поставщиками и партнерами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ei433\",\"text\":\"Выполнение личных и бизнес-поручений руководителя.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"12ggp\",\"text\":\"Координация текущих проектов и административных задач.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"jurj\",\"text\":\"Обеспечение полной конфиденциальности информации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"488uj\",\"text\":\"Требования\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9g61q\",\"text\":\"Опыт работы личным или бизнес-ассистентом от 1 года.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3aumb\",\"text\":\"Высшее образование будет преимуществом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvge5\",\"text\":\"Свободное владение русским и узбекским языками.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5f13e\",\"text\":\"Английский язык — будет преимуществом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b197u\",\"text\":\"Уверенное владение Microsoft Office (особенно Excel), Google Workspace.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"i2ob\",\"text\":\"Высокий уровень грамотности и деловой переписки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"373f\",\"text\":\"Навыки работы с ChatGPT и другими AI-инструментами будут преимуществом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6lmao\",\"text\":\"Умение быстро находить и анализировать информацию.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ec5t8\",\"text\":\"Отличные организаторские способности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2deve\",\"text\":\"Готовность работать в режиме многозадачности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"66amp\",\"text\":\"Личные качества\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6tcj\",\"text\":\"Ответственность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7mepg\",\"text\":\"Пунктуальность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e796a\",\"text\":\"Исполнительность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1ps7\",\"text\":\"Внимательность к деталям.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hg4n\",\"text\":\"Стрессоустойчивость.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"417mg\",\"text\":\"Инициативность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2igka\",\"text\":\"Самостоятельность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eeoj4\",\"text\":\"Быстрая обучаемость.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cmvcl\",\"text\":\"Высокий уровень самоорганизации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3u6t\",\"text\":\"Умение соблюдать конфиденциальность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"r9jb\",\"text\":\"Мы предлагаем\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2m99p\",\"text\":\"Работу напрямую с руководителем компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffced\",\"text\":\"Интересные и разнообразные задачи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1r8ag\",\"text\":\"Возможность профессионального роста.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdes5\",\"text\":\"Дружный коллектив.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6tm3q\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"euk1i\",\"text\":\"Конкурентную заработную плату.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24iiv\",\"text\":\"Комфортный современный офис.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3n0jr\",\"text\":\"Будет преимуществом:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6s1nd\",\"text\":\"Готовность к командировкам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"89u60\",\"text\":\"Опыт работы с CRM/ERP-системами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fal9m\",\"text\":\"Опыт организации мероприятий и ведения нескольких проектов одновременно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzA2ODRiNTJkODM0MDAyZDMzNDM0Nw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a70684b52d834002d334347",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a70684b52d834002d334347",
+          "position": "Ассистент руководителя",
+          "id": "Sm9iOjZhNzA2ODRiNTJkODM0MDAyZDMzNDM0Nw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7067aca9d9010081c78ed0",
+    "description": "Обязанности\nПланирование рабочего дня руководителя, ведение календаря.\nОрганизация встреч, переговоров и деловых мероприятий.\nКонтроль исполнения поручений и соблюдения сроков.\nПодготовка документов, презентаций, отчетов и таблиц.\nВедение деловой переписки и телефонных коммуникаций.\nОрганизация командировок (авиабилеты, гостиницы, трансфер).\nПоиск, анализ и структурирование информации.\nВзаимодействие с сотрудниками, поставщиками и партнерами.\nВыполнение личных и бизнес-поручений руководителя.\nКоординация текущих проектов и административных задач.\nОбеспечение полной конфиденциальности информации.\nТребования\nОпыт работы личным или бизнес-ассистентом от 1 года.\nВысшее образование будет преимуществом.\nСвободное владение русским и узбекским языками.\nАнглийский язык — будет преимуществом.\nУверенное владение Microsoft Office (особенно Excel), Google Workspace.\nВысокий уровень грамотности и деловой переписки.\nНавыки работы с ChatGPT и другими AI-инструментами будут преимуществом.\nУмение быстро находить и анализировать информацию.\nОтличные организаторские способности.\nГотовность работать в режиме многозадачности.\nЛичные качества\nОтветственность.\nПунктуальность.\nИсполнительность.\nВнимательность к деталям.\nСтрессоустойчивость.\nИнициативность.\nСамостоятельность.\nБыстрая обучаемость.\nВысокий уровень самоорганизации.\nУмение соблюдать конфиденциальность.\nМы предлагаем\nРаботу напрямую с руководителем компании.\nИнтересные и разнообразные задачи.\nВозможность профессионального роста.\nДружный коллектив.\nОфициальное трудоустройство.\nКонкурентную заработную плату.\nКомфортный современный офис.\nБудет преимуществом:\nГотовность к командировкам.\nОпыт работы с CRM/ERP-системами.\nОпыт организации мероприятий и ведения нескольких проектов одновременно.",
+    "createdAt": "2026-08-03T10:07:07.503Z",
+    "stats": {
+      "views": 267,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент руководителя",
+    "description": "Обязанности\nПланирование рабочего дня руководителя, ведение календаря.\nОрганизация встреч, переговоров и деловых мероприятий.\nКонтроль исполнения поручений и соблюдения сроков.\nПодготовка документов, презентаций, отчетов и таблиц.\nВедение деловой переписки и телефонных коммуникаций.\nОрганизация командировок (авиабилеты, гостиницы, трансфер).\nПоиск, анализ и структурирование информации.\nВзаимодействие с сотрудниками, поставщиками и партнерами.\nВыполнение личных и бизнес-поручений руководителя.\nКоординация текущих проектов и административных задач.\nОбеспечение полной конфиденциальности информации.\nТребования\nОпыт работы личным или бизнес-ассистентом от 1 года.\nВысшее образование будет преимуществом.\nСвободное владение русским и узбекским языками.\nАнглийский язык — будет преимуществом.\nУверенное владение Microsoft Office (особенно Excel), Google Workspace.\nВысокий уровень грамотности и деловой переписки.\nНавыки работы с ChatGPT и другими AI-инструментами будут преимуществом.\nУмение быстро находить и анализировать информацию.\nОтличные организаторские способности.\nГотовность работать в режиме многозадачности.\nЛичные качества\nОтветственность.\nПунктуальность.\nИсполнительность.\nВнимательность к деталям.\nСтрессоустойчивость.\nИнициативность.\nСамостоятельность.\nБыстрая обучаемость.\nВысокий уровень самоорганизации.\nУмение соблюдать конфиденциальность.\nМы предлагаем\nРаботу напрямую с руководителем компании.\nИнтересные и разнообразные задачи.\nВозможность профессионального роста.\nДружный коллектив.\nОфициальное трудоустройство.\nКонкурентную заработную плату.\nКомфортный современный офис.\nБудет преимуществом:\nГотовность к командировкам.\nОпыт работы с CRM/ERP-системами.\nОпыт организации мероприятий и ведения нескольких проектов одновременно.",
+    "datePosted": "2026-08-03",
+    "validThrough": "2026-09-03T10:07:07+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Ev Volt Technologies ",
+      "sameAs": "https://rabota.kz/company/6a7067aca9d9010081c78ed0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

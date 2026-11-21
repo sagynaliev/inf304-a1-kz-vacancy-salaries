@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F%20%D1%81%20%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B5%D0%B9%20%D0%BE%D1%84%D0%B8%D1%81-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D0%B0/6a10578ded27af00112ced5d",
+  "fetched_at": "2026-11-21T11:59:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMTA1NzhkZWQyN2FmMDAxMTJjZWQ1ZA==",
+    "cabinetId": "6a0f048e090eba00218b4aa3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-22T13:18:05.409Z",
+    "position": "Помощник руководителя с функцией офис-менеджера",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a105077ece7cd0075e1b242",
+      "displayedName": "ТОО ЕвразианТек",
+      "name": "ЕвразианТек",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-22T12:52:38.873Z",
+      "cabinetId": "6a0f048e090eba00218b4aa3",
+      "id": "Q29tcGFueTo2YTEwNTA3N2VjZTdjZDAwNzVlMWIyNDI=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Организация работы руководителя",
+      "Организация работы офиса",
+      "Сопровождение HR инициатив"
+    ],
+    "_id": "6a10578ded27af00112ced5d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f3tie\",\"text\":\"Ищем в команду энергичного молодого специалиста готового приступить к должности помощника руководителя с функциями офис-менеджера\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6qil\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2runk\",\"text\":\"Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"du8k0\",\"text\":\"Помощь и сопровождение в организации рабочего графика руководителя\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cp5j5\",\"text\":\"Поддержка сотрудников в обеспечении корпоративных сервисов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7edug\",\"text\":\"Организация служебных командировок под ключ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8pvdq\",\"text\":\"Поддержка чистоты и порядка в офисе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3d4m0\",\"text\":\"Онбординг новых сотрудников\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30bnl\",\"text\":\"Регистрация документов и ведение реестров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7e0oj\",\"text\":\"Организация внутренних мероприятий\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35rli\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6s5cr\",\"text\":\"Внимательность к деталям\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fltn\",\"text\":\"Умение работать в режиме многозадачности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"147un\",\"text\":\"Грамотная устная речь\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dp3og\",\"text\":\"Деловая этика\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bfvh\",\"text\":\"Желание развиваться, улучшать процессы по кругу обязанностей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2m1qd\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"asehs\",\"text\":\"График 5/2, 09:00-18:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b90s5\",\"text\":\"Своевременная заработная плата\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mi5u\",\"text\":\"Развитая корпоративная культура и социальные плюшки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9agl1\",\"text\":\"Развитие и рост внутри компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTA1NzhkZWQyN2FmMDAxMTJjZWQ1ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a10578ded27af00112ced5d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a10578ded27af00112ced5d",
+          "position": "Помощник руководителя с функцией офис-менеджера",
+          "id": "Sm9iOjZhMTA1NzhkZWQyN2FmMDAxMTJjZWQ1ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a105077ece7cd0075e1b242",
+    "description": "Ищем в команду энергичного молодого специалиста готового приступить к должности помощника руководителя с функциями офис-менеджера\n\nОбязанности: \nПомощь и сопровождение в организации рабочего графика руководителя\nПоддержка сотрудников в обеспечении корпоративных сервисов\nОрганизация служебных командировок под ключ\nПоддержка чистоты и порядка в офисе\nОнбординг новых сотрудников\nРегистрация документов и ведение реестров\nОрганизация внутренних мероприятий\nТребования:\nВнимательность к деталям\nУмение работать в режиме многозадачности\nГрамотная устная речь\nДеловая этика\nЖелание развиваться, улучшать процессы по кругу обязанностей\nУсловия:\nГрафик 5/2, 09:00-18:00\nСвоевременная заработная плата\nРазвитая корпоративная культура и социальные плюшки\nРазвитие и рост внутри компании",
+    "createdAt": "2026-05-22T13:18:05.405Z",
+    "stats": {
+      "views": 195,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник руководителя с функцией офис-менеджера",
+    "description": "Ищем в команду энергичного молодого специалиста готового приступить к должности помощника руководителя с функциями офис-менеджера\n\nОбязанности: \nПомощь и сопровождение в организации рабочего графика руководителя\nПоддержка сотрудников в обеспечении корпоративных сервисов\nОрганизация служебных командировок под ключ\nПоддержка чистоты и порядка в офисе\nОнбординг новых сотрудников\nРегистрация документов и ведение реестров\nОрганизация внутренних мероприятий\nТребования:\nВнимательность к деталям\nУмение работать в режиме многозадачности\nГрамотная устная речь\nДеловая этика\nЖелание развиваться, улучшать процессы по кругу обязанностей\nУсловия:\nГрафик 5/2, 09:00-18:00\nСвоевременная заработная плата\nРазвитая корпоративная культура и социальные плюшки\nРазвитие и рост внутри компании",
+    "datePosted": "2026-05-22",
+    "validThrough": "2026-06-22T13:18:05+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО ЕвразианТек",
+      "sameAs": "https://rabota.kz/company/6a105077ece7cd0075e1b242"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

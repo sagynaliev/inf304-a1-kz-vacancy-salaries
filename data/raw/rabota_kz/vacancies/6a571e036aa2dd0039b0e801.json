@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a571e036aa2dd0039b0e801",
+  "fetched_at": "2026-11-21T11:54:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNTcxZTAzNmFhMmRkMDAzOWIwZTgwMQ==",
+    "cabinetId": "6a571bb5f5c32900114ab4f8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-15T05:43:31.195Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a571d399075420039e3da99",
+      "displayedName": null,
+      "name": "ЖБИ",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a571bb5f5c32900114ab4f8",
+      "id": "Q29tcGFueTo2YTU3MWQzOTkwNzU0MjAwMzllM2RhOTk=",
+      "location": {
+        "name": "Семей"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Семей"
+    },
+    "skills": [],
+    "_id": "6a571e036aa2dd0039b0e801",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7m16l\",\"text\":\"Требуется водитель бетономешалки \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTcxZTAzNmFhMmRkMDAzOWIwZTgwMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a571e036aa2dd0039b0e801",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a571e036aa2dd0039b0e801",
+          "position": "Водитель",
+          "id": "Sm9iOjZhNTcxZTAzNmFhMmRkMDAzOWIwZTgwMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a571d399075420039e3da99",
+    "description": "Требуется водитель бетономешалки ",
+    "createdAt": "2026-07-15T05:43:31.193Z",
+    "stats": {
+      "views": 155,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Требуется водитель бетономешалки ",
+    "datePosted": "2026-07-15",
+    "validThrough": "2026-08-15T05:43:31+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ЖБИ",
+      "sameAs": "https://rabota.kz/company/6a571d399075420039e3da99"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Семей"
+      }
+    }
+  }
+}

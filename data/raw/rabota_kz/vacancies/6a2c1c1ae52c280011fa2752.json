@@ -1,0 +1,111 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5%20%D1%81%20%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8%20%D0%A3%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82/6a2c1c1ae52c280011fa2752",
+  "fetched_at": "2026-11-21T11:57:29+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMmMxYzFhZTUyYzI4MDAxMWZhMjc1Mg==",
+    "cabinetId": "6a202cbeb5170e00c966e195",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-12T14:48:10.862Z",
+    "position": "Менеджер по работе с клиентами (Удаленный формат)",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a202df29afebf0021e27d8a",
+      "displayedName": null,
+      "name": "SUN TRAVEL AVIA",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-04T12:28:05.577Z",
+      "cabinetId": "6a202cbeb5170e00c966e195",
+      "id": "Q29tcGFueTo2YTIwMmRmMjlhZmViZjAwMjFlMjdkOGE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Умение адаптироватся",
+      "Желание и умение учится"
+    ],
+    "_id": "6a2c1c1ae52c280011fa2752",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d1788\",\"text\":\"SUN TRAVEL AVIA — развивающаяся компания в сфере туризма и авиационных услуг, специализирующаяся на организации путешествий, бронировании авиабилетов. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"nq27\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2kfv6\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc558\",\"text\":\"Консультировать клиентов в текстовом режиме (чат на сайте / мессенджеры).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsq0b\",\"text\":\"Работать по готовым простым скриптам и инструкциям.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cn0q\",\"text\":\"Отвечать на входящие сообщения в корпоративных мессенджерах и на сайте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nckr\",\"text\":\"Без звонков! Только переписка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1hbu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aibel\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"18lnf\",\"text\":\"Стабильный доход: от 1000$.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":18,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"72dtu\",\"text\":\"Обучение: полное сопровождение куратора на этапе стажировки и адаптации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5e3gm\",\"text\":\"Своевременная оплата труда.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bak63\",\"text\":\"Карьерный рост.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1nrd3\",\"text\":\"Оплачиваемый отпуск.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahph4\",\"text\":\"Требования: грамотность, стабильный интернет, наличие ПК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2svqt\",\"text\":\"Для получения подробной информации — оставляйте отклик, и мы с вами свяжемся!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":77,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmMxYzFhZTUyYzI4MDAxMWZhMjc1Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2c1c1ae52c280011fa2752",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2c1c1ae52c280011fa2752",
+          "position": "Менеджер по работе с клиентами (Удаленный формат)",
+          "id": "Sm9iOjZhMmMxYzFhZTUyYzI4MDAxMWZhMjc1Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a202df29afebf0021e27d8a",
+    "description": "SUN TRAVEL AVIA — развивающаяся компания в сфере туризма и авиационных услуг, специализирующаяся на организации путешествий, бронировании авиабилетов. \n\nЧто нужно делать:\nКонсультировать клиентов в текстовом режиме (чат на сайте / мессенджеры).\nРаботать по готовым простым скриптам и инструкциям.\nОтвечать на входящие сообщения в корпоративных мессенджерах и на сайте.\nБез звонков! Только переписка.\n\nМы предлагаем:\nСтабильный доход: от 1000$.\nОбучение: полное сопровождение куратора на этапе стажировки и адаптации.\nСвоевременная оплата труда.\nКарьерный рост.\nОплачиваемый отпуск.\nТребования: грамотность, стабильный интернет, наличие ПК.\nДля получения подробной информации — оставляйте отклик, и мы с вами свяжемся!",
+    "createdAt": "2026-06-12T14:47:54.065Z",
+    "stats": {
+      "views": 668,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по работе с клиентами (Удаленный формат)",
+    "description": "SUN TRAVEL AVIA — развивающаяся компания в сфере туризма и авиационных услуг, специализирующаяся на организации путешествий, бронировании авиабилетов. \n\nЧто нужно делать:\nКонсультировать клиентов в текстовом режиме (чат на сайте / мессенджеры).\nРаботать по готовым простым скриптам и инструкциям.\nОтвечать на входящие сообщения в корпоративных мессенджерах и на сайте.\nБез звонков! Только переписка.\n\nМы предлагаем:\nСтабильный доход: от 1000$.\nОбучение: полное сопровождение куратора на этапе стажировки и адаптации.\nСвоевременная оплата труда.\nКарьерный рост.\nОплачиваемый отпуск.\nТребования: грамотность, стабильный интернет, наличие ПК.\nДля получения подробной информации — оставляйте отклик, и мы с вами свяжемся!",
+    "datePosted": "2026-06-12",
+    "validThrough": "2026-07-12T14:47:54+00:00",
+    "employmentType": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SUN TRAVEL AVIA",
+      "sameAs": "https://rabota.kz/company/6a202df29afebf0021e27d8a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D2%AE%D0%B9%D0%B4%D0%B5%D0%BD%20%D0%B6%D2%B1%D0%BC%D1%8B%D1%81%20%D1%96%D1%81%D1%82%D0%B5%D1%83/6a236966edc1b500393005a2",
+  "fetched_at": "2026-11-21T11:58:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMjM2OTY2ZWRjMWI1MDAzOTMwMDVhMg==",
+    "cabinetId": "6a2365a009b83c00113e131b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-06T18:40:10.890Z",
+    "position": "Үйден жұмыс істеу",
+    "status": "approved",
+    "salary": {
+      "from": 850000,
+      "to": 920000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a236674f12b0d00391b2696",
+      "displayedName": "Star Global",
+      "name": "Tan",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a2365a009b83c00113e131b",
+      "id": "Q29tcGFueTo2YTIzNjY3NGYxMmIwZDAwMzkxYjI2OTY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "partial",
+      "freelance"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Деректерді енгізу",
+      "Жеке көмекші"
+    ],
+    "_id": "6a236966edc1b500393005a2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dc3og\",\"text\":\"Лауазымдық міндеттері:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"68co2\",\"text\":\"-Күнделікті жүйелік деректерді енгізуге жауапты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4m7jn\",\"text\":\"-Жалпы кеңсе жұмыстарын орындау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"borig\",\"text\":\"-Үйден тағайындалған кеңселік міндеттерге көмектесу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ne71\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fufjh\",\"text\":\"Жартылай уақыттық/Уақытша\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfivv\",\"text\":\"Жалақы: Аптасына 220 000 теңге\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d377b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ampg\",\"text\":\"Рақмет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjM2OTY2ZWRjMWI1MDAzOTMwMDVhMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a236966edc1b500393005a2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a236966edc1b500393005a2",
+          "position": "Үйден жұмыс істеу",
+          "id": "Sm9iOjZhMjM2OTY2ZWRjMWI1MDAzOTMwMDVhMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a236674f12b0d00391b2696",
+    "description": "Лауазымдық міндеттері:\n-Күнделікті жүйелік деректерді енгізуге жауапты\n-Жалпы кеңсе жұмыстарын орындау\n-Үйден тағайындалған кеңселік міндеттерге көмектесу\n\nЖартылай уақыттық/Уақытша\nЖалақы: Аптасына 220 000 теңге\n\nРақмет.",
+    "createdAt": "2026-06-06T00:27:18.226Z",
+    "stats": {
+      "views": 479,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Үйден жұмыс істеу",
+    "description": "Лауазымдық міндеттері:\n-Күнделікті жүйелік деректерді енгізуге жауапты\n-Жалпы кеңсе жұмыстарын орындау\n-Үйден тағайындалған кеңселік міндеттерге көмектесу\n\nЖартылай уақыттық/Уақытша\nЖалақы: Аптасына 220 000 теңге\n\nРақмет.",
+    "datePosted": "2026-06-06",
+    "validThrough": "2026-07-06T00:27:18+00:00",
+    "employmentType": [
+      "remote",
+      "partial",
+      "freelance"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Star Global",
+      "sameAs": "https://rabota.kz/company/6a236674f12b0d00391b2696"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 920000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

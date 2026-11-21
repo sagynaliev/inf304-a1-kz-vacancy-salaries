@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%96%D0%B5%D1%81%D1%82%D1%8F%D0%BD%D1%89%D0%B8%D0%BA/6a68820801c925008122d1a0",
+  "fetched_at": "2026-11-21T11:52:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNjg4MjA4MDFjOTI1MDA4MTIyZDFhMA==",
+    "cabinetId": "6a55f9d136e73d0039cf7eba",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-28T10:18:48.165Z",
+    "position": "Жестянщик",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a55fc9f4b13030021b2e83d",
+      "displayedName": "TOO \"Altai Mai\"",
+      "name": "Altai Mai",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-15T13:24:50.130Z",
+      "cabinetId": "6a55f9d136e73d0039cf7eba",
+      "id": "Q29tcGFueTo2YTU1ZmM5ZjRiMTMwMzAwMjFiMmU4M2Q=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Слесарные работы",
+      "Монтаж оборудования",
+      "Монтаж металлоконструкций"
+    ],
+    "_id": "6a68820801c925008122d1a0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9uvps\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ki56\",\"text\":\"Изготовление, ремонт и монтаж изделий и конструкций из листового металла.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6l2vt\",\"text\":\"Выполнение раскроя, гибки, вальцовки и сборки металлических деталей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9oorl\",\"text\":\"Ремонт и изготовление воздуховодов, коробов, кожухов, емкостей и других металлических изделий.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6s1g6\",\"text\":\"Работа с ручным, электрическим и пневматическим инструментом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5acej\",\"text\":\"Выполнение слесарных работ по обслуживанию оборудования и металлоконструкций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjg4MjA4MDFjOTI1MDA4MTIyZDFhMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a68820801c925008122d1a0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a68820801c925008122d1a0",
+          "position": "Жестянщик",
+          "id": "Sm9iOjZhNjg4MjA4MDFjOTI1MDA4MTIyZDFhMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a55fc9f4b13030021b2e83d",
+    "description": "Обязанности:\nИзготовление, ремонт и монтаж изделий и конструкций из листового металла.\nВыполнение раскроя, гибки, вальцовки и сборки металлических деталей.\nРемонт и изготовление воздуховодов, коробов, кожухов, емкостей и других металлических изделий.\nРабота с ручным, электрическим и пневматическим инструментом.\nВыполнение слесарных работ по обслуживанию оборудования и металлоконструкций.",
+    "createdAt": "2026-07-28T10:18:48.162Z",
+    "stats": {
+      "views": 103,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Жестянщик",
+    "description": "Обязанности:\nИзготовление, ремонт и монтаж изделий и конструкций из листового металла.\nВыполнение раскроя, гибки, вальцовки и сборки металлических деталей.\nРемонт и изготовление воздуховодов, коробов, кожухов, емкостей и других металлических изделий.\nРабота с ручным, электрическим и пневматическим инструментом.\nВыполнение слесарных работ по обслуживанию оборудования и металлоконструкций.",
+    "datePosted": "2026-07-28",
+    "validThrough": "2026-08-28T10:18:48+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO \"Altai Mai\"",
+      "sameAs": "https://rabota.kz/company/6a55fc9f4b13030021b2e83d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

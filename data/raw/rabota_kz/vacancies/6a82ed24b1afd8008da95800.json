@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6a82ed24b1afd8008da95800",
+  "fetched_at": "2026-11-21T11:50:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODJlZDI0YjFhZmQ4MDA4ZGE5NTgwMA==",
+    "cabinetId": "5d51317100f9ac000f7dd6b5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-17T11:49:17.968Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 280000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d51317200f9ac000f7dd6b7",
+      "displayedName": "",
+      "name": "МеталлСпецСервис",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-17T13:06:25.453Z",
+      "cabinetId": "5d51317100f9ac000f7dd6b5",
+      "id": "Q29tcGFueTo1ZDUxMzE3MjAwZjlhYzAwMGY3ZGQ2Yjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a82ed24b1afd8008da95800",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9cch6\",\"text\":\"Работа в цеху, по адресу г. Алматы, ул. Аршалы 58/11\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhip0\",\"text\":\"контакты 8 771 022 44 99 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODJlZDI0YjFhZmQ4MDA4ZGE5NTgwMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a82ed24b1afd8008da95800",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a82ed24b1afd8008da95800",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhODJlZDI0YjFhZmQ4MDA4ZGE5NTgwMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d51317200f9ac000f7dd6b7",
+    "description": "Работа в цеху, по адресу г. Алматы, ул. Аршалы 58/11\nконтакты 8 771 022 44 99 ",
+    "createdAt": "2026-08-17T11:14:44.315Z",
+    "stats": {
+      "views": 111,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "Работа в цеху, по адресу г. Алматы, ул. Аршалы 58/11\nконтакты 8 771 022 44 99 ",
+    "datePosted": "2026-08-17",
+    "validThrough": "2026-09-17T11:14:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "МеталлСпецСервис",
+      "sameAs": "https://rabota.kz/company/5d51317200f9ac000f7dd6b7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

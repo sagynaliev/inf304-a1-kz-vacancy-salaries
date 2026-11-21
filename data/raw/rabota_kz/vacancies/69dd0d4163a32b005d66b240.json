@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/69dd0d4163a32b005d66b240",
+  "fetched_at": "2026-11-21T12:03:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZGQwZDQxNjNhMzJiMDA1ZDY2YjI0MA==",
+    "cabinetId": "69dd0b697a092100e11564a2",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-13T15:35:29.842Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69dd0c27c95a90037521afdc",
+      "displayedName": "Revessance",
+      "name": "Revessance",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69dd0b697a092100e11564a2",
+      "id": "Q29tcGFueTo2OWRkMGMyN2M5NWE5MDAzNzUyMWFmZGM=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Грамотная речь и уверенная коммуникация",
+      "Умеет выстраивать доверие с первых секунд",
+      "Аккуратность, чувство стиля"
+    ],
+    "_id": "69dd0d4163a32b005d66b240",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6svdt\",\"text\":\"О нас\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ps34\",\"text\":\"Revessence — это современная клиника нового поколения, объединяющая эстетику, медицину и внутреннюю трансформацию.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdogc\",\"text\":\"Мы раскрываем естественную красоту человека через передовые европейские технологии, инновационные аппараты и премиальные уходовые линии из Израиля, США и Европы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5281l\",\"text\":\"Миссия - Дарить людям красоту, здоровье и энергию, раскрывая их внутренний потенциал и помогая им чувствовать себя сильными, уверенными и сияющими\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ablbg\",\"text\":\"Цель - Создать пространство, где каждый человек получает комплексное обновление — внешнее и внутреннее:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32o7b\",\"text\":\"от эстетической красоты до глубокого восстановления на клеточном уровне.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bd55k\",\"text\":\"Кого мы ищем\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5o9pt\",\"text\":\"Не просто администратора, а лицо клиники, человека, который:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":28,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8qng\",\"text\":\"умеет выстраивать доверие с первых секунд\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"erk2c\",\"text\":\"чувствует клиента и предугадывает его ожидания\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23glk\",\"text\":\"любит продажи через заботу, а не «навязывание»\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bfv7\",\"text\":\"умеет держать высокий темп и при этом сохранять сервис\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"nfjm\",\"text\":\"Ваши задачи\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cbd5\",\"text\":\"Создавать премиальный сервис на каждом этапе взаимодействия\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e43ic\",\"text\":\"Вести запись клиентов и управлять расписанием специалистов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgo01\",\"text\":\"Консультировать по услугам и помогать подобрать решения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpffr\",\"text\":\"Работать с возвратными клиентами и увеличивать их лояльность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bkkcd\",\"text\":\"Продавать услуги и профессиональную косметику\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2iv0g\",\"text\":\"Работать с кассой и отчетностью\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"elb9\",\"text\":\"Решать нестандартные ситуации и сохранять высокий уровень сервиса\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmbg3\",\"text\":\"KPI (ключевые показатели)\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpab0\",\"text\":\"Ваш доход напрямую зависит от результатов:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"brlg3\",\"text\":\"Конверсия записи → визит\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atlfd\",\"text\":\"Средний чек (услуги + продукция)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c906n\",\"text\":\"Возвратность клиентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3lkh\",\"text\":\"Уровень сервиса (отзывы / оценки клиентов)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5tj1\",\"text\":\"Заполняемость расписания\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sbsq\",\"text\":\"Система дохода\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cehaq\",\"text\":\"Фиксированный оклад\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7r5o1\",\"text\":\"% от личных продаж (услуги + продукция)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ek986\",\"text\":\"Бонус за выполнение KPI\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"nc63\",\"text\":\"Дополнительные премии за:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"focbm\",\"text\":\"перевыполнение плана\",\"type\":\"unordered-list-item\",\"depth\":1,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"412j\",\"text\":\"высокий уровень сервиса\",\"type\":\"unordered-list-item\",\"depth\":1,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ddtrs\",\"text\":\"отсутствие ошибок в записи и кассе\",\"type\":\"unordered-list-item\",\"depth\":1,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ft2jc\",\"text\":\"Наши ожидания\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fi3e7\",\"text\":\"Опыт работы в сервисе / продажах от 1 года\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"l5bo\",\"text\":\"Опыт в премиум-сегменте — будет преимуществом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55u77\",\"text\":\"Умение работать с клиентами высокого уровня\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57ve0\",\"text\":\"Грамотная речь и уверенная коммуникация\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bp1vt\",\"text\":\"Любовь к эстетике, аккуратность, чувство стиля\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6it93\",\"text\":\"Умение работать в режиме многозадачности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jqk6\",\"text\":\"Мы предлагаем\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bu5b8\",\"text\":\"Работу в сильном и современном проекте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1u967\",\"text\":\"Обучение продажам и сервису премиум-уровня\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7tgta\",\"text\":\"Возможность карьерного роста (старший администратор / управляющий )\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eq1j1\",\"text\":\"Скидки на услуги клиники\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9lii\",\"text\":\"Команду, где ценят результат и вклад\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGQwZDQxNjNhMzJiMDA1ZDY2YjI0MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69dd0d4163a32b005d66b240",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69dd0d4163a32b005d66b240",
+          "position": "Администратор",
+          "id": "Sm9iOjY5ZGQwZDQxNjNhMzJiMDA1ZDY2YjI0MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69dd0c27c95a90037521afdc",
+    "description": "О нас\nRevessence — это современная клиника нового поколения, объединяющая эстетику, медицину и внутреннюю трансформацию.\nМы раскрываем естественную красоту человека через передовые европейские технологии, инновационные аппараты и премиальные уходовые линии из Израиля, США и Европы.\nМиссия - Дарить людям красоту, здоровье и энергию, раскрывая их внутренний потенциал и помогая им чувствовать себя сильными, уверенными и сияющими\nЦель - Создать пространство, где каждый человек получает комплексное обновление — внешнее и внутреннее:\nот эстетической красоты до глубокого восстановления на клеточном уровне.\nКого мы ищем\nНе просто администратора, а лицо клиники, человека, который:\nумеет выстраивать доверие с первых секунд\nчувствует клиента и предугадывает его ожидания\nлюбит продажи через заботу, а не «навязывание»\nумеет держать высокий темп и при этом сохранять сервис\nВаши задачи\nСоздавать премиальный сервис на каждом этапе взаимодействия\nВести запись клиентов и управлять расписанием специалистов\nКонсультировать по услугам и помогать подобрать решения\nРаботать с возвратными клиентами и увеличивать их лояльность\nПродавать услуги и профессиональную косметику\nРаботать с кассой и отчетностью\nРешать нестандартные ситуации и сохранять высокий уровень сервиса\nKPI (ключевые показатели)\nВаш доход напрямую зависит от результатов:\nКонверсия записи → визит\nСредний чек (услуги + продукция)\nВозвратность клиентов\nУровень сервиса (отзывы / оценки клиентов)\nЗаполняемость расписания\nСистема дохода\nФиксированный оклад\n% от личных продаж (услуги + продукция)\nБонус за выполнение KPI\nДополнительные премии за:\nперевыполнение плана\nвысокий уровень сервиса\nотсутствие ошибок в записи и кассе\nНаши ожидания\nОпыт работы в сервисе / продажах от 1 года\nОпыт в премиум-сегменте — будет преимуществом\nУмение работать с клиентами высокого уровня\nГрамотная речь и уверенная коммуникация\nЛюбовь к эстетике, аккуратность, чувство стиля\nУмение работать в режиме многозадачности\nМы предлагаем\nРаботу в сильном и современном проекте\nОбучение продажам и сервису премиум-уровня\nВозможность карьерного роста (старший администратор / управляющий )\nСкидки на услуги клиники\nКоманду, где ценят результат и вклад",
+    "createdAt": "2026-04-13T15:35:29.826Z",
+    "stats": {
+      "views": 139,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": "О нас\nRevessence — это современная клиника нового поколения, объединяющая эстетику, медицину и внутреннюю трансформацию.\nМы раскрываем естественную красоту человека через передовые европейские технологии, инновационные аппараты и премиальные уходовые линии из Израиля, США и Европы.\nМиссия - Дарить людям красоту, здоровье и энергию, раскрывая их внутренний потенциал и помогая им чувствовать себя сильными, уверенными и сияющими\nЦель - Создать пространство, где каждый человек получает комплексное обновление — внешнее и внутреннее:\nот эстетической красоты до глубокого восстановления на клеточном уровне.\nКого мы ищем\nНе просто администратора, а лицо клиники, человека, который:\nумеет выстраивать доверие с первых секунд\nчувствует клиента и предугадывает его ожидания\nлюбит продажи через заботу, а не «навязывание»\nумеет держать высокий темп и при этом сохранять сервис\nВаши задачи\nСоздавать премиальный сервис на каждом этапе взаимодействия\nВести запись клиентов и управлять расписанием специалистов\nКонсультировать по услугам и помогать подобрать решения\nРаботать с возвратными клиентами и увеличивать их лояльность\nПродавать услуги и профессиональную косметику\nРаботать с кассой и отчетностью\nРешать нестандартные ситуации и сохранять высокий уровень сервиса\nKPI (ключевые показатели)\nВаш доход напрямую зависит от результатов:\nКонверсия записи → визит\nСредний чек (услуги + продукция)\nВозвратность клиентов\nУровень сервиса (отзывы / оценки клиентов)\nЗаполняемость расписания\nСистема дохода\nФиксированный оклад\n% от личных продаж (услуги + продукция)\nБонус за выполнение KPI\nДополнительные премии за:\nперевыполнение плана\nвысокий уровень сервиса\nотсутствие ошибок в записи и кассе\nНаши ожидания\nОпыт работы в сервисе / продажах от 1 года\nОпыт в премиум-сегменте — будет преимуществом\nУмение работать с клиентами высокого уровня\nГрамотная речь и уверенная коммуникация\nЛюбовь к эстетике, аккуратность, чувство стиля\nУмение работать в режиме многозадачности\nМы предлагаем\nРаботу в сильном и современном проекте\nОбучение продажам и сервису премиум-уровня\nВозможность карьерного роста (старший администратор / управляющий )\nСкидки на услуги клиники\nКоманду, где ценят результат и вклад",
+    "datePosted": "2026-04-13",
+    "validThrough": "2026-05-13T15:35:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Revessance",
+      "sameAs": "https://rabota.kz/company/69dd0c27c95a90037521afdc"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

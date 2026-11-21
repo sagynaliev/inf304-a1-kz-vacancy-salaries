@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/6a22bf04f60ecb00398edd22",
+  "fetched_at": "2026-11-21T11:58:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMjJiZjA0ZjYwZWNiMDAzOThlZGQyMg==",
+    "cabinetId": "6a22bd4df60ecb00398edc48",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-05T12:21:00.182Z",
+    "position": "Электросварщик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a22bea5f60ecb00398edd00",
+      "displayedName": "ТОО Теплодом Алматы",
+      "name": "Теплодом Алматы",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-05T12:30:41.508Z",
+      "cabinetId": "6a22bd4df60ecb00398edc48",
+      "id": "Q29tcGFueTo2YTIyYmVhNWY2MGVjYjAwMzk4ZWRkMDA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Сварка трубопроводов",
+      "Пайка пластиковых труб",
+      "Водоснабжение/канализация"
+    ],
+    "_id": "6a22bf04f60ecb00398edd22",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7arca\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5jfh0\",\"text\":\"Выполнение сварочных работ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qusq\",\"text\":\"Демонтаж/монтаж труб, покраска, изоляция, уборка, сдача\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6h3qq\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6klpc\",\"text\":\"опыт в области: КСК, ОСИ (нужно понимание систем отопления, водоснабжения, канализации, ремонта элеваторных узлов в технических помещениях многоквартирных домов)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bp66\",\"text\":\"Умение работать со сварочным оборудованием\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2plmg\",\"text\":\"Ответственность и дисциплинированность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ognc\",\"text\":\"Свой инструмент (желательно)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37jqj\",\"text\":\"Скорость, аккуратность в работе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b523i\",\"text\":\"Готовность к работе на разных объектах по городу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fprj\",\"text\":\"Готовность работать и зарабатывать\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ej977\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ak8bo\",\"text\":\"Стабильную работу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7h9m\",\"text\":\"Своевременную выплату заработной платы без задержек\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8i0gd\",\"text\":\"Работа есть круглый год, без сезонных простоев\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eq8d5\",\"text\":\"Дружный коллектив и адекватное руководство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbke4\",\"text\":\"Возможность профессионального роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekuuj\",\"text\":\"Заработная плата на испытательный срок 300.000, после испытательного срока до 500.000 тг.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjJiZjA0ZjYwZWNiMDAzOThlZGQyMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a22bf04f60ecb00398edd22",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a22bf04f60ecb00398edd22",
+          "position": "Электросварщик",
+          "id": "Sm9iOjZhMjJiZjA0ZjYwZWNiMDAzOThlZGQyMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a22bea5f60ecb00398edd00",
+    "description": "Обязанности:\nВыполнение сварочных работ\nДемонтаж/монтаж труб, покраска, изоляция, уборка, сдача\nТребования:\nопыт в области: КСК, ОСИ (нужно понимание систем отопления, водоснабжения, канализации, ремонта элеваторных узлов в технических помещениях многоквартирных домов)\nУмение работать со сварочным оборудованием\nОтветственность и дисциплинированность\nСвой инструмент (желательно)\nСкорость, аккуратность в работе\nГотовность к работе на разных объектах по городу\nГотовность работать и зарабатывать\nУсловия:\nСтабильную работу\nСвоевременную выплату заработной платы без задержек\nРабота есть круглый год, без сезонных простоев\nДружный коллектив и адекватное руководство\nВозможность профессионального роста\nЗаработная плата на испытательный срок 300.000, после испытательного срока до 500.000 тг.",
+    "createdAt": "2026-06-05T12:20:20.549Z",
+    "stats": {
+      "views": 70,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электросварщик",
+    "description": "Обязанности:\nВыполнение сварочных работ\nДемонтаж/монтаж труб, покраска, изоляция, уборка, сдача\nТребования:\nопыт в области: КСК, ОСИ (нужно понимание систем отопления, водоснабжения, канализации, ремонта элеваторных узлов в технических помещениях многоквартирных домов)\nУмение работать со сварочным оборудованием\nОтветственность и дисциплинированность\nСвой инструмент (желательно)\nСкорость, аккуратность в работе\nГотовность к работе на разных объектах по городу\nГотовность работать и зарабатывать\nУсловия:\nСтабильную работу\nСвоевременную выплату заработной платы без задержек\nРабота есть круглый год, без сезонных простоев\nДружный коллектив и адекватное руководство\nВозможность профессионального роста\nЗаработная плата на испытательный срок 300.000, после испытательного срока до 500.000 тг.",
+    "datePosted": "2026-06-05",
+    "validThrough": "2026-07-05T12:20:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Теплодом Алматы",
+      "sameAs": "https://rabota.kz/company/6a22bea5f60ecb00398edd00"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

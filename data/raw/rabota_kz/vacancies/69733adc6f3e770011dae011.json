@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%AD%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA/69733adc6f3e770011dae011",
+  "fetched_at": "2026-11-21T12:10:07+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NzMzYWRjNmYzZTc3MDAxMWRhZTAxMQ==",
+    "cabinetId": "69731d89f74ccd0021e2e71f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-23T09:10:24.013Z",
+    "position": "Эколог-разработчик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69732308f9332a00450efb15",
+      "displayedName": "ТОО \"KAZHADA PROJECTS\"",
+      "name": "KAZHADA PROJECTS",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-23T12:33:29.944Z",
+      "cabinetId": "69731d89f74ccd0021e2e71f",
+      "id": "Q29tcGFueTo2OTczMjMwOGY5MzMyYTAwNDUwZWZiMTU=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Разработка раздела ООС, отчетов",
+      "Проведение общественных слушаний",
+      "Умение работать на Эре"
+    ],
+    "_id": "69733adc6f3e770011dae011",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7mk79\",\"text\":\"Требуется эколог-разработчик с опытом работы!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"910lj\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c189h\",\"text\":\"Разработка раздела ООС, отчетов о возможных воздействиях, ПУО, ПЭК, НДВ, НДС;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0c3j\",\"text\":\"Организация и проведение общественных слушаний;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7937p\",\"text\":\"Получение экологического разрешения для I и II категорий.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4jbcu\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d26pf\",\"text\":\"Знание законов РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bjjus\",\"text\":\"Умение работать на Эре;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mcoo\",\"text\":\"Умение составлять письма;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3dibr\",\"text\":\"Владение русским и казахским языками.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"rve1\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7uve4\",\"text\":\"График работы: 09:00-1830\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"97vc1\",\"text\":\"Пятидневка, СБ и ВС - выходные;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9eia4\",\"text\":\"Тип занятости - Постоянная работа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10ijf\",\"text\":\"Заработная плата договорная, после собеседования.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzMzYWRjNmYzZTc3MDAxMWRhZTAxMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69733adc6f3e770011dae011",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69733adc6f3e770011dae011",
+          "position": "Эколог-разработчик",
+          "id": "Sm9iOjY5NzMzYWRjNmYzZTc3MDAxMWRhZTAxMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69732308f9332a00450efb15",
+    "description": "Требуется эколог-разработчик с опытом работы!\nОбязанности:\nРазработка раздела ООС, отчетов о возможных воздействиях, ПУО, ПЭК, НДВ, НДС;\nОрганизация и проведение общественных слушаний;\nПолучение экологического разрешения для I и II категорий.\nТребования:\nЗнание законов РК;\nУмение работать на Эре;\nУмение составлять письма;\nВладение русским и казахским языками.\nУсловия:\nГрафик работы: 09:00-1830\nПятидневка, СБ и ВС - выходные;\nТип занятости - Постоянная работа.\nЗаработная плата договорная, после собеседования.",
+    "createdAt": "2026-01-23T09:09:48.677Z",
+    "stats": {
+      "views": 79,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Эколог-разработчик",
+    "description": "Требуется эколог-разработчик с опытом работы!\nОбязанности:\nРазработка раздела ООС, отчетов о возможных воздействиях, ПУО, ПЭК, НДВ, НДС;\nОрганизация и проведение общественных слушаний;\nПолучение экологического разрешения для I и II категорий.\nТребования:\nЗнание законов РК;\nУмение работать на Эре;\nУмение составлять письма;\nВладение русским и казахским языками.\nУсловия:\nГрафик работы: 09:00-1830\nПятидневка, СБ и ВС - выходные;\nТип занятости - Постоянная работа.\nЗаработная плата договорная, после собеседования.",
+    "datePosted": "2026-01-23",
+    "validThrough": "2026-02-23T09:09:48+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"KAZHADA PROJECTS\"",
+      "sameAs": "https://rabota.kz/company/69732308f9332a00450efb15"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

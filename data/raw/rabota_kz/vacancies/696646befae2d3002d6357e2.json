@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/696646befae2d3002d6357e2",
+  "fetched_at": "2026-11-21T12:11:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NjY0NmJlZmFlMmQzMDAyZDYzNTdlMg==",
+    "cabinetId": "68cbe18080831c0011fc64f6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-13T13:21:02.049Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696641d101553d00396861cf",
+      "displayedName": null,
+      "name": "Qazbankrot.kz",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68cbe18080831c0011fc64f6",
+      "id": "Q29tcGFueTo2OTY2NDFkMTAxNTUzZDAwMzk2ODYxY2Y=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Казахский и русский язык в совершенстве",
+      "Умение работать по скрипту",
+      "Навыки работы в CRM"
+    ],
+    "_id": "696646befae2d3002d6357e2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dfpmp\",\"text\":\"Задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"154gf\",\"text\":\"Работа только с теплыми лидами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ptld\",\"text\":\"Консультирование клиентов офлайн и онлайн, не менее 10 в день;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5r14e\",\"text\":\"Заключение договоров на оказание услуг;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1f46m\",\"text\":\"Выполнение плана продаж;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7obao\",\"text\":\"Учет и работа в системе CRM.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5s3j0\",\"text\":\"Ожидания:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ba7ar\",\"text\":\"Энергичность, высокий уровень эмпатии и уверенность в себе, стрессоустойчивость;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"88mvk\",\"text\":\"Опыт в продажах от 1 года (услуг и онлайн будет преимуществом)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jrqt\",\"text\":\"Навык пользования ПК (google docs, CRM);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gc0\",\"text\":\"Умение работать по скрипту, слышать и слушать клиента;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ube3\",\"text\":\"Свободное владение русским и казахским языками;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"34p94\",\"text\":\"В нашей компании Вас ждут:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t8br\",\"text\":\"Формат работы: офлайн, г. Алматы, пр. Абая, 109в​, офис 313\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7iv\",\"text\":\"Выплаты: 1 раз в месяц, официальное \\\"белое\\\" вознаграждение, бонусы, 13-е вознаграждение \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54t7q\",\"text\":\"Дивиденды с 25-го месяца работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c31ih\",\"text\":\"Перспектива карьерного роста\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3lcjp\",\"text\":\"Обучающая программа стоимостью 300К тенге за счет Компании, чтобы стать топовым специалистом;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8p094\",\"text\":\"Вознаграждение от 400 000 до 1 000 000 ₸ на руки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62jv9\",\"text\":\"Если Ты - отлично умеешь продавать, умеешь найти подход к каждому, тогда тебе точно к нам!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":90,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjY0NmJlZmFlMmQzMDAyZDYzNTdlMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696646befae2d3002d6357e2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696646befae2d3002d6357e2",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5NjY0NmJlZmFlMmQzMDAyZDYzNTdlMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696641d101553d00396861cf",
+    "description": "Задачи:\nРабота только с теплыми лидами;\nКонсультирование клиентов офлайн и онлайн, не менее 10 в день;\nЗаключение договоров на оказание услуг;\nВыполнение плана продаж;\nУчет и работа в системе CRM.\nОжидания:\nЭнергичность, высокий уровень эмпатии и уверенность в себе, стрессоустойчивость;\nОпыт в продажах от 1 года (услуг и онлайн будет преимуществом)\nНавык пользования ПК (google docs, CRM);\nУмение работать по скрипту, слышать и слушать клиента;\nСвободное владение русским и казахским языками;\nВ нашей компании Вас ждут:\nФормат работы: офлайн, г. Алматы, пр. Абая, 109в​, офис 313\nВыплаты: 1 раз в месяц, официальное \"белое\" вознаграждение, бонусы, 13-е вознаграждение \nДивиденды с 25-го месяца работы\nПерспектива карьерного роста\nОбучающая программа стоимостью 300К тенге за счет Компании, чтобы стать топовым специалистом;\nВознаграждение от 400 000 до 1 000 000 ₸ на руки\nЕсли Ты - отлично умеешь продавать, умеешь найти подход к каждому, тогда тебе точно к нам!",
+    "createdAt": "2026-01-13T13:21:02.040Z",
+    "stats": {
+      "views": 88,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Задачи:\nРабота только с теплыми лидами;\nКонсультирование клиентов офлайн и онлайн, не менее 10 в день;\nЗаключение договоров на оказание услуг;\nВыполнение плана продаж;\nУчет и работа в системе CRM.\nОжидания:\nЭнергичность, высокий уровень эмпатии и уверенность в себе, стрессоустойчивость;\nОпыт в продажах от 1 года (услуг и онлайн будет преимуществом)\nНавык пользования ПК (google docs, CRM);\nУмение работать по скрипту, слышать и слушать клиента;\nСвободное владение русским и казахским языками;\nВ нашей компании Вас ждут:\nФормат работы: офлайн, г. Алматы, пр. Абая, 109в​, офис 313\nВыплаты: 1 раз в месяц, официальное \"белое\" вознаграждение, бонусы, 13-е вознаграждение \nДивиденды с 25-го месяца работы\nПерспектива карьерного роста\nОбучающая программа стоимостью 300К тенге за счет Компании, чтобы стать топовым специалистом;\nВознаграждение от 400 000 до 1 000 000 ₸ на руки\nЕсли Ты - отлично умеешь продавать, умеешь найти подход к каждому, тогда тебе точно к нам!",
+    "datePosted": "2026-01-13",
+    "validThrough": "2026-02-13T13:21:02+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Qazbankrot.kz",
+      "sameAs": "https://rabota.kz/company/696641d101553d00396861cf"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

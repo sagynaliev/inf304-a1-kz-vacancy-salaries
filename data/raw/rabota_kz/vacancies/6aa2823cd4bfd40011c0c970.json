@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6aa2823cd4bfd40011c0c970",
+  "fetched_at": "2026-11-21T11:47:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYTI4MjNjZDRiZmQ0MDAxMWMwYzk3MA==",
+    "cabinetId": "6a9e4b475e76d40081f33fe0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-10T10:11:08.619Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 480000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9e4d1f5e76d40081f34113",
+      "displayedName": "Green Pin Truck",
+      "name": "Green Pin Truck",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-07T11:44:13.999Z",
+      "cabinetId": "6a9e4b475e76d40081f33fe0",
+      "id": "Q29tcGFueTo2YTllNGQxZjVlNzZkNDAwODFmMzQxMTM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "watch",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Права категории С и выше",
+      "Опыт работы на самосвале от 3 лет",
+      "Знание устройства грузового автомобиля"
+    ],
+    "_id": "6aa2823cd4bfd40011c0c970",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7lj9o\",\"text\":\"Требуется водитель самосвала (25 тонн) до 480 000 тг за смену/вахту\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":67,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ac3g9\",\"text\":\"В транспортную компанию требуется водитель на самосвал грузоподъёмностью 25 тонн.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":81,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"40m9l\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fmjp6\",\"text\":\"• вахтовый метод работы: 20/10\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dauf\",\"text\":\"• сменный график\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7etm3\",\"text\":\"• официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d96rl\",\"text\":\"• стабильная своевременная заработная плата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jf76\",\"text\":\"• сдельно-премиальная оплата труда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0ofm\",\"text\":\"• предоставление спецодежды\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hjjm\",\"text\":\"• техническое обслуживание транспорта за счёт компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":52,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2609s\",\"text\":\"• проживание, питание, дорога на вахту и обратно за счёт работодателя\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":67,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b72cj\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9coih\",\"text\":\"• управление самосвалом 25 тонн\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3la9\",\"text\":\"• перевозка сыпучих материалов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7d82s\",\"text\":\"• контроль технического состояния автомобиля\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":42,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1krqj\",\"text\":\"• соблюдение правил эксплуатации техники\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1t5j\",\"text\":\"• соблюдение правил техники безопасности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"105au\",\"text\":\"• ведение путевой документации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5scmp\",\"text\":\"• своевременная передача информации о неисправностях\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":50,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4s1gm\",\"text\":\"• проведение ТО1\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dq2r6\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4re1\",\"text\":\"• водительское удостоверение категории С и выше\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":45,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"39pld\",\"text\":\"• опыт работы на самосвале от 3 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":33,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9sfj3\",\"text\":\"• знание устройства грузового автомобиля\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aqq13\",\"text\":\"• ответственность, дисциплинированность, пунктуальность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":53,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qce4\",\"text\":\"• бережное отношение к технике\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6k0c0\",\"text\":\"• готовность к работе вахтовым методом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":36,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbm5b\",\"text\":\"• обязателен опыт вождения грузового автотранспорта\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":49,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5aib1\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9pkua\",\"text\":\"• график работы сменный по 12 часов (включая время на обед/отдых)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":63,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vujd\",\"text\":\"• полный соц. пакет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0ahg\",\"text\":\"• своевременная заработная плата после окончания вахты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":52,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sdo\",\"text\":\"• предоставляются самосвалы Самосвал – XCMG грузоподъемность – 25 000 кг, год выпуска – 2025\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":90,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dkd9\",\"text\":\"• Местоположение: карьер в районе г. Экибастуз\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ibpf\",\"text\":\"Заработная плата:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5036q\",\"text\":\"• Заработная плата сдельно-премиальная 480 000 тг до вычета налогов (обсуждается по итогам собеседования)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":103,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e12ri\",\"text\":\"Место работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c9csl\",\"text\":\"• Карьер в районе г. Экибастуз\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"},{\"offset\":2,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7cgft\",\"text\":\"Для собеседования свяжитесь с нами по телефону или WhatsApp:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3i042\",\"text\":\"+7 707 5193286; +7 705 4942001; +77015407780\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTI4MjNjZDRiZmQ0MDAxMWMwYzk3MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa2823cd4bfd40011c0c970",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa2823cd4bfd40011c0c970",
+          "position": "Водитель",
+          "id": "Sm9iOjZhYTI4MjNjZDRiZmQ0MDAxMWMwYzk3MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9e4d1f5e76d40081f34113",
+    "description": "Требуется водитель самосвала (25 тонн) до 480 000 тг за смену/вахту\nВ транспортную компанию требуется водитель на самосвал грузоподъёмностью 25 тонн.\nУсловия работы:\n• вахтовый метод работы: 20/10\n• сменный график\n• официальное трудоустройство\n• стабильная своевременная заработная плата\n• сдельно-премиальная оплата труда\n• предоставление спецодежды\n• техническое обслуживание транспорта за счёт компании\n• проживание, питание, дорога на вахту и обратно за счёт работодателя\nОбязанности:\n• управление самосвалом 25 тонн\n• перевозка сыпучих материалов\n• контроль технического состояния автомобиля\n• соблюдение правил эксплуатации техники\n• соблюдение правил техники безопасности\n• ведение путевой документации\n• своевременная передача информации о неисправностях\n• проведение ТО1\nТребования:\n• водительское удостоверение категории С и выше\n• опыт работы на самосвале от 3 лет\n• знание устройства грузового автомобиля\n• ответственность, дисциплинированность, пунктуальность\n• бережное отношение к технике\n• готовность к работе вахтовым методом\n• обязателен опыт вождения грузового автотранспорта\nУсловия:\n• график работы сменный по 12 часов (включая время на обед/отдых)\n• полный соц. пакет\n• своевременная заработная плата после окончания вахты\n• предоставляются самосвалы Самосвал – XCMG грузоподъемность – 25 000 кг, год выпуска – 2025\n• Местоположение: карьер в районе г. Экибастуз\nЗаработная плата:\n• Заработная плата сдельно-премиальная 480 000 тг до вычета налогов (обсуждается по итогам собеседования)\nМесто работы:\n• Карьер в районе г. Экибастуз\nДля собеседования свяжитесь с нами по телефону или WhatsApp:\n+7 707 5193286; +7 705 4942001; +77015407780",
+    "createdAt": "2026-09-10T10:11:08.531Z",
+    "stats": {
+      "views": 267,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Требуется водитель самосвала (25 тонн) до 480 000 тг за смену/вахту\nВ транспортную компанию требуется водитель на самосвал грузоподъёмностью 25 тонн.\nУсловия работы:\n• вахтовый метод работы: 20/10\n• сменный график\n• официальное трудоустройство\n• стабильная своевременная заработная плата\n• сдельно-премиальная оплата труда\n• предоставление спецодежды\n• техническое обслуживание транспорта за счёт компании\n• проживание, питание, дорога на вахту и обратно за счёт работодателя\nОбязанности:\n• управление самосвалом 25 тонн\n• перевозка сыпучих материалов\n• контроль технического состояния автомобиля\n• соблюдение правил эксплуатации техники\n• соблюдение правил техники безопасности\n• ведение путевой документации\n• своевременная передача информации о неисправностях\n• проведение ТО1\nТребования:\n• водительское удостоверение категории С и выше\n• опыт работы на самосвале от 3 лет\n• знание устройства грузового автомобиля\n• ответственность, дисциплинированность, пунктуальность\n• бережное отношение к технике\n• готовность к работе вахтовым методом\n• обязателен опыт вождения грузового автотранспорта\nУсловия:\n• график работы сменный по 12 часов (включая время на обед/отдых)\n• полный соц. пакет\n• своевременная заработная плата после окончания вахты\n• предоставляются самосвалы Самосвал – XCMG грузоподъемность – 25 000 кг, год выпуска – 2025\n• Местоположение: карьер в районе г. Экибастуз\nЗаработная плата:\n• Заработная плата сдельно-премиальная 480 000 тг до вычета налогов (обсуждается по итогам собеседования)\nМесто работы:\n• Карьер в районе г. Экибастуз\nДля собеседования свяжитесь с нами по телефону или WhatsApp:\n+7 707 5193286; +7 705 4942001; +77015407780",
+    "datePosted": "2026-09-10",
+    "validThrough": "2026-10-10T10:11:08+00:00",
+    "employmentType": [
+      "watch",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Green Pin Truck",
+      "sameAs": "https://rabota.kz/company/6a9e4d1f5e76d40081f34113"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 480000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

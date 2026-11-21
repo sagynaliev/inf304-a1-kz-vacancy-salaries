@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D0%B0%D0%BB%D0%BA%D0%B0%D1%80/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C-%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D0%BA/6a351c8643522900b1d14da2",
+  "fetched_at": "2026-11-21T11:56:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMzUxYzg2NDM1MjI5MDBiMWQxNGRhMg==",
+    "cabinetId": "6942846833041e0011728ede",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-19T10:40:06.532Z",
+    "position": "Слесарь-электрик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6942871c5c585d0011c26c2c",
+      "displayedName": "СТМС-С.К.",
+      "name": "СТМС-С.К.",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-12-17T13:02:48.719Z",
+      "cabinetId": "6942846833041e0011728ede",
+      "id": "Q29tcGFueTo2OTQyODcxYzVjNTg1ZDAwMTFjMjZjMmM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шалкар"
+    },
+    "skills": [
+      "Контроль режимов электрических сетей",
+      "Настройка устройств релейной защиты",
+      "Расчет токов короткого замыкания"
+    ],
+    "_id": "6a351c8643522900b1d14da2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9j102\",\"text\":\"Требуемый опыт: От 3 до 6 лет\\nГрафик работы: Полный день\\nГород и адрес: п. Шалкар Алматинская область, АКХ Ленинский.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"devq7\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6u95\",\"text\":\"Требования и обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cphc\",\"text\":\"Обеспечение бесперебойной работы энергооборудования (электросети, освещение, электродвигатели), техническое обслуживание и ремонт электрооборудования.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzUxYzg2NDM1MjI5MDBiMWQxNGRhMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a351c8643522900b1d14da2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a351c8643522900b1d14da2",
+          "position": "Слесарь-электрик",
+          "id": "Sm9iOjZhMzUxYzg2NDM1MjI5MDBiMWQxNGRhMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6942871c5c585d0011c26c2c",
+    "description": "Требуемый опыт: От 3 до 6 лет\nГрафик работы: Полный день\nГород и адрес: п. Шалкар Алматинская область, АКХ Ленинский.\n \nТребования и обязанности:\nОбеспечение бесперебойной работы энергооборудования (электросети, освещение, электродвигатели), техническое обслуживание и ремонт электрооборудования.",
+    "createdAt": "2026-06-19T10:40:06.528Z",
+    "stats": {
+      "views": 43,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь-электрик",
+    "description": "Требуемый опыт: От 3 до 6 лет\nГрафик работы: Полный день\nГород и адрес: п. Шалкар Алматинская область, АКХ Ленинский.\n \nТребования и обязанности:\nОбеспечение бесперебойной работы энергооборудования (электросети, освещение, электродвигатели), техническое обслуживание и ремонт электрооборудования.",
+    "datePosted": "2026-06-19",
+    "validThrough": "2026-07-19T10:40:06+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "СТМС-С.К.",
+      "sameAs": "https://rabota.kz/company/6942871c5c585d0011c26c2c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шалкар"
+      }
+    }
+  }
+}

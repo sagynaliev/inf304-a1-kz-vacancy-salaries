@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9A%D0%BE%D1%81%D0%BC%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3/69f088fe60949a005d4e5b8f",
+  "fetched_at": "2026-11-21T12:02:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5ZjA4OGZlNjA5NDlhMDA1ZDRlNWI4Zg==",
+    "cabinetId": "69f0871f3902b10069edd278",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-28T10:16:30.263Z",
+    "position": "Косметолог",
+    "status": "approved",
+    "salary": {
+      "from": 800000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f0878e3902b10069edd29e",
+      "displayedName": null,
+      "name": "Формат 2020",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69f0871f3902b10069edd278",
+      "id": "Q29tcGFueTo2OWYwODc4ZTM5MDJiMTAwNjllZGQyOWU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Высшее медицинское образование",
+      "Наличие действующего сертификата ",
+      "Опыт работы: более 3 лет"
+    ],
+    "_id": "69f088fe60949a005d4e5b8f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fe244\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5art0\",\"text\":\"Врач-дерматокосметолог\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1v4hb\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4p2c\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fti7u\",\"text\":\"инъекционная косметология (ботулинотерапия, биоревитализация, биоармирование, биорепарация, мезотерапия, контурная пластика, мезотрихология, дерматоскопия);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"554c\",\"text\":\"проведение всех видов процедур в эстетической косметологии (чистки, пилинги, уходы);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cd4ls\",\"text\":\"проведение процедур с использование аппаратных методов лечения;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5afiq\",\"text\":\"ведение медицинской документации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqvtc\",\"text\":\"разработка индивидуальных программ;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"varg\",\"text\":\"консультирование пациентов и составление плана лечения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctn5h\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dd2d6\",\"text\":\"высшее медицинское образование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"20e0e\",\"text\":\"наличие действующего сертификата врача дерматовенеролога/дерматокосметолога\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"etoi7\",\"text\":\"опыт работы: более 3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjA4OGZlNjA5NDlhMDA1ZDRlNWI4Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f088fe60949a005d4e5b8f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f088fe60949a005d4e5b8f",
+          "position": "Косметолог",
+          "id": "Sm9iOjY5ZjA4OGZlNjA5NDlhMDA1ZDRlNWI4Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f0878e3902b10069edd29e",
+    "description": " \nВрач-дерматокосметолог\n \nОбязанности:\nинъекционная косметология (ботулинотерапия, биоревитализация, биоармирование, биорепарация, мезотерапия, контурная пластика, мезотрихология, дерматоскопия);\nпроведение всех видов процедур в эстетической косметологии (чистки, пилинги, уходы);\nпроведение процедур с использование аппаратных методов лечения;\nведение медицинской документации;\nразработка индивидуальных программ;\nконсультирование пациентов и составление плана лечения\nТребования:\nвысшее медицинское образование\nналичие действующего сертификата врача дерматовенеролога/дерматокосметолога\nопыт работы: более 3 лет",
+    "createdAt": "2026-04-28T10:16:30.261Z",
+    "stats": {
+      "views": 70,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Косметолог",
+    "description": " \nВрач-дерматокосметолог\n \nОбязанности:\nинъекционная косметология (ботулинотерапия, биоревитализация, биоармирование, биорепарация, мезотерапия, контурная пластика, мезотрихология, дерматоскопия);\nпроведение всех видов процедур в эстетической косметологии (чистки, пилинги, уходы);\nпроведение процедур с использование аппаратных методов лечения;\nведение медицинской документации;\nразработка индивидуальных программ;\nконсультирование пациентов и составление плана лечения\nТребования:\nвысшее медицинское образование\nналичие действующего сертификата врача дерматовенеролога/дерматокосметолога\nопыт работы: более 3 лет",
+    "datePosted": "2026-04-28",
+    "validThrough": "2026-05-28T10:16:30+00:00",
+    "employmentType": [
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Формат 2020",
+      "sameAs": "https://rabota.kz/company/69f0878e3902b10069edd29e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

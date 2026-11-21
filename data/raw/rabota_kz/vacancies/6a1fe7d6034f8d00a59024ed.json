@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a1fe7d6034f8d00a59024ed",
+  "fetched_at": "2026-11-21T11:58:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMWZlN2Q2MDM0ZjhkMDBhNTkwMjRlZA==",
+    "cabinetId": "68622727417e4d0011de6f65",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-03T08:37:42.772Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 1000000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "686229d72e86730011d884a0",
+      "displayedName": "ООО \"КазЕвроТрак\"",
+      "name": "КазЕвроТрак",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68622727417e4d0011de6f65",
+      "id": "Q29tcGFueTo2ODYyMjlkNzJlODY3MzAwMTFkODg0YTA=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Профессионализм",
+      "Ответственность",
+      "Трудолюбие"
+    ],
+    "_id": "6a1fe7d6034f8d00a59024ed",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8n0m7\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9omf4\",\"text\":\"Мы гарантируем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8hkrq\",\"text\":\"Конкурентный уровень дохода(окладная часть /командировочные /премирование ). \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2i4qo\",\"text\":\"Медицинское страхование от несчастных случаев за счет компании(Мы заботимся о здоровье наших водителей!)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6aqpd\",\"text\":\"Официальное трудоустройство с первого дня работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84mnm\",\"text\":\"Полный социальный пакет (отпуска, больничные и т. д.);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eu4bd\",\"text\":\"Доплаты за стаж работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6g4h7\",\"text\":\"Выдача аванса перед выездом в рейс;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9plq7\",\"text\":\"Социальные выплаты к значимым событиям (свадьба, юбилей, рождение ребенка и т. п)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8f0j4\",\"text\":\"Списание топлива на кондиционер и автономный отопитель;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6gv8t\",\"text\":\"Профессиональная поддержка 24/7;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3e40v\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":2,\"style\":\"BOLD\"},{\"offset\":3,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mads\",\"text\":\"Новые машины Euro-5 (MAN, VOLVO);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3udba\",\"text\":\"Постоянные маршруты (Китай, ТЛЦ Брест);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49vp4\",\"text\":\"Работу на закрепленных автомобилях (2 водителя 1 машина);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a74p8\",\"text\":\"Служебный смартфон и корпоративную мобильную связь.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctauj\",\"text\":\"Нам важно:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":3,\"style\":\"BOLD\"},{\"offset\":4,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9897g\",\"text\":\"Наличие карты водителя;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpudk\",\"text\":\"Наличие АДР (или готовность получить в кратчайшие сроки);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bilij\",\"text\":\"Желание работать в сфере грузоперевозок;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4m5e8\",\"text\":\"Ответственность, дисциплинированность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32pbk\",\"text\":\"Наличие опыта по СЕ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMWZlN2Q2MDM0ZjhkMDBhNTkwMjRlZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a1fe7d6034f8d00a59024ed",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a1fe7d6034f8d00a59024ed",
+          "position": "Водитель",
+          "id": "Sm9iOjZhMWZlN2Q2MDM0ZjhkMDBhNTkwMjRlZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "686229d72e86730011d884a0",
+    "description": " \nМы гарантируем:\nКонкурентный уровень дохода(окладная часть /командировочные /премирование ). \nМедицинское страхование от несчастных случаев за счет компании(Мы заботимся о здоровье наших водителей!)\nОфициальное трудоустройство с первого дня работы;\nПолный социальный пакет (отпуска, больничные и т. д.);\nДоплаты за стаж работы;\nВыдача аванса перед выездом в рейс;\nСоциальные выплаты к значимым событиям (свадьба, юбилей, рождение ребенка и т. п)\nСписание топлива на кондиционер и автономный отопитель;\nПрофессиональная поддержка 24/7;\nМы предлагаем:\nНовые машины Euro-5 (MAN, VOLVO);\nПостоянные маршруты (Китай, ТЛЦ Брест);\nРаботу на закрепленных автомобилях (2 водителя 1 машина);\nСлужебный смартфон и корпоративную мобильную связь.\nНам важно:\nНаличие карты водителя;\nНаличие АДР (или готовность получить в кратчайшие сроки);\nЖелание работать в сфере грузоперевозок;\nОтветственность, дисциплинированность.\nНаличие опыта по СЕ",
+    "createdAt": "2026-06-03T08:37:42.768Z",
+    "stats": {
+      "views": 392,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": " \nМы гарантируем:\nКонкурентный уровень дохода(окладная часть /командировочные /премирование ). \nМедицинское страхование от несчастных случаев за счет компании(Мы заботимся о здоровье наших водителей!)\nОфициальное трудоустройство с первого дня работы;\nПолный социальный пакет (отпуска, больничные и т. д.);\nДоплаты за стаж работы;\nВыдача аванса перед выездом в рейс;\nСоциальные выплаты к значимым событиям (свадьба, юбилей, рождение ребенка и т. п)\nСписание топлива на кондиционер и автономный отопитель;\nПрофессиональная поддержка 24/7;\nМы предлагаем:\nНовые машины Euro-5 (MAN, VOLVO);\nПостоянные маршруты (Китай, ТЛЦ Брест);\nРаботу на закрепленных автомобилях (2 водителя 1 машина);\nСлужебный смартфон и корпоративную мобильную связь.\nНам важно:\nНаличие карты водителя;\nНаличие АДР (или готовность получить в кратчайшие сроки);\nЖелание работать в сфере грузоперевозок;\nОтветственность, дисциплинированность.\nНаличие опыта по СЕ",
+    "datePosted": "2026-06-03",
+    "validThrough": "2026-07-03T08:37:42+00:00",
+    "employmentType": [
+      "full",
+      "watch",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ООО \"КазЕвроТрак\"",
+      "sameAs": "https://rabota.kz/company/686229d72e86730011d884a0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

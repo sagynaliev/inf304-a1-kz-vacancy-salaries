@@ -1,0 +1,109 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9A%D1%80%D0%B0%D0%BD%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a3bd74ef3032100991e3a0f",
+  "fetched_at": "2026-11-21T11:55:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhM2JkNzRlZjMwMzIxMDA5OTFlM2EwZg==",
+    "cabinetId": "68ca418af536920012d51790",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-24T13:10:38.498Z",
+    "position": "Крановщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68ca4369f536920012d51884",
+      "displayedName": "Elevate Kazakhstan",
+      "name": "Elevate Kazakhstan",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-09-17T11:14:53.142Z",
+      "cabinetId": "68ca418af536920012d51790",
+      "id": "Q29tcGFueTo2OGNhNDM2OWY1MzY5MjAwMTJkNTE4ODQ=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "watch"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Разрешительные документы",
+      "Опыт работы"
+    ],
+    "_id": "6a3bd74ef3032100991e3a0f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8jgtm\",\"text\":\"Локация: Химзавод, Карабатан\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"uog1\",\"text\":\"График работы: 28/28\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7trvb\",\"text\":\"Условия: Развозка, питание\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"q4c6\",\"text\":\"проживания нет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tcqi\",\"text\":\"Требования: образование по специальности, опыт работ от 5 лет, наличие разрешительных документов на работу с грузоподъемными механизмами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2JkNzRlZjMwMzIxMDA5OTFlM2EwZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3bd74ef3032100991e3a0f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3bd74ef3032100991e3a0f",
+          "position": "Крановщик",
+          "id": "Sm9iOjZhM2JkNzRlZjMwMzIxMDA5OTFlM2EwZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68ca4369f536920012d51884",
+    "description": "Локация: Химзавод, Карабатан\nГрафик работы: 28/28\nУсловия: Развозка, питание\nпроживания нет\nТребования: образование по специальности, опыт работ от 5 лет, наличие разрешительных документов на работу с грузоподъемными механизмами",
+    "createdAt": "2026-06-24T13:10:38.496Z",
+    "stats": {
+      "views": 95,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Крановщик",
+    "description": "Локация: Химзавод, Карабатан\nГрафик работы: 28/28\nУсловия: Развозка, питание\nпроживания нет\nТребования: образование по специальности, опыт работ от 5 лет, наличие разрешительных документов на работу с грузоподъемными механизмами",
+    "datePosted": "2026-06-24",
+    "validThrough": "2026-07-24T13:10:38+00:00",
+    "employmentType": [
+      "partial",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Elevate Kazakhstan",
+      "sameAs": "https://rabota.kz/company/68ca4369f536920012d51884"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

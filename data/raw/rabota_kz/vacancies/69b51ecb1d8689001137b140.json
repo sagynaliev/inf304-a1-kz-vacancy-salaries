@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/69b51ecb1d8689001137b140",
+  "fetched_at": "2026-11-21T12:06:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YjUxZWNiMWQ4Njg5MDAxMTM3YjE0MA==",
+    "cabinetId": "69b51d22caad5a026144fa1b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-14T08:39:39.926Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b51e6a0db9b0002db5104a",
+      "displayedName": "ИП Пастух ВП",
+      "name": "MASUMA",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-03-16T12:55:08.247Z",
+      "cabinetId": "69b51d22caad5a026144fa1b",
+      "id": "Q29tcGFueTo2OWI1MWU2YTBkYjliMDAwMmRiNTEwNGE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "69b51ecb1d8689001137b140",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"h34e\",\"text\":\"Общеустановленный режим. ИП.ЭСФ.1С 8,3\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YjUxZWNiMWQ4Njg5MDAxMTM3YjE0MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69b51ecb1d8689001137b140",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69b51ecb1d8689001137b140",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5YjUxZWNiMWQ4Njg5MDAxMTM3YjE0MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b51e6a0db9b0002db5104a",
+    "description": "Общеустановленный режим. ИП.ЭСФ.1С 8,3",
+    "createdAt": "2026-03-14T08:39:39.925Z",
+    "stats": {
+      "views": 217,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Общеустановленный режим. ИП.ЭСФ.1С 8,3",
+    "datePosted": "2026-03-14",
+    "validThrough": "2026-04-14T08:39:39+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Пастух ВП",
+      "sameAs": "https://rabota.kz/company/69b51e6a0db9b0002db5104a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

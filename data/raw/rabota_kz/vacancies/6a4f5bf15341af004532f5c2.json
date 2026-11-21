@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6a4f5bf15341af004532f5c2",
+  "fetched_at": "2026-11-21T11:54:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNGY1YmYxNTM0MWFmMDA0NTMyZjVjMg==",
+    "cabinetId": "6a4f5680e0e72c002df45c80",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-09T08:29:37.227Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a4f5a0ce6e682005dcc7dc6",
+      "displayedName": "Compressor Systems",
+      "name": "Компрессор Системс",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-09T11:42:15.376Z",
+      "cabinetId": "6a4f5680e0e72c002df45c80",
+      "id": "Q29tcGFueTo2YTRmNWEwY2U2ZTY4MjAwNWRjYzdkYzY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Деловое общение",
+      "Подготовка коммерческих предложений",
+      "Microsoft office"
+    ],
+    "_id": "6a4f5bf15341af004532f5c2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5q3ji\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cg10s\",\"text\":\"Ведение отчетности перед заказчиком\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc1ce\",\"text\":\"Свод ведомостей и подготовка отчетов по реализации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dt38\",\"text\":\"Подготовка писем и звонки контрагентам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f347v\",\"text\":\"Помощь бухгалтеру в сборе первичных документов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fm1qf\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8h98j\",\"text\":\"Знание китайского языка будет плюсом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dkb00\",\"text\":\"Опыт работы с отчетностью и документооборотом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51daf\",\"text\":\"Коммуникабельность и умение работать с контрагентами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qdpo\",\"text\":\"Внимательность и ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8efmd\",\"text\":\"знание компьютера и офисных программ, работа с оргтехникой\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bb0mo\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bh25\",\"text\":\"Работа в офисе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4gk9\",\"text\":\"Полный рабочий день, график 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"740ed\",\"text\":\"Стабильная заработная плата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ev41h\",\"text\":\"Ключевые навыки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8inmd\",\"text\":\"Деловое общение\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aj977\",\"text\":\"Подготовка коммерческих предложений\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dctlp\",\"text\":\"Знание языков; Китайский, Английский \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNGY1YmYxNTM0MWFmMDA0NTMyZjVjMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4f5bf15341af004532f5c2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4f5bf15341af004532f5c2",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhNGY1YmYxNTM0MWFmMDA0NTMyZjVjMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a4f5a0ce6e682005dcc7dc6",
+    "description": "Обязанности\nВедение отчетности перед заказчиком\nСвод ведомостей и подготовка отчетов по реализации\nПодготовка писем и звонки контрагентам\nПомощь бухгалтеру в сборе первичных документов\nТребования\nЗнание китайского языка будет плюсом\nОпыт работы с отчетностью и документооборотом\nКоммуникабельность и умение работать с контрагентами\nВнимательность и ответственность\nзнание компьютера и офисных программ, работа с оргтехникой\nУсловия\nРабота в офисе\nПолный рабочий день, график 5/2\nСтабильная заработная плата\nКлючевые навыки\nДеловое общение\nПодготовка коммерческих предложений\nЗнание языков; Китайский, Английский ",
+    "createdAt": "2026-07-09T08:29:37.219Z",
+    "stats": {
+      "views": 194,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Обязанности\nВедение отчетности перед заказчиком\nСвод ведомостей и подготовка отчетов по реализации\nПодготовка писем и звонки контрагентам\nПомощь бухгалтеру в сборе первичных документов\nТребования\nЗнание китайского языка будет плюсом\nОпыт работы с отчетностью и документооборотом\nКоммуникабельность и умение работать с контрагентами\nВнимательность и ответственность\nзнание компьютера и офисных программ, работа с оргтехникой\nУсловия\nРабота в офисе\nПолный рабочий день, график 5/2\nСтабильная заработная плата\nКлючевые навыки\nДеловое общение\nПодготовка коммерческих предложений\nЗнание языков; Китайский, Английский ",
+    "datePosted": "2026-07-09",
+    "validThrough": "2026-08-09T08:29:37+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Compressor Systems",
+      "sameAs": "https://rabota.kz/company/6a4f5a0ce6e682005dcc7dc6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

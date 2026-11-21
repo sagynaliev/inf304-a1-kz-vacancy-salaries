@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6ac76ec125cd4d0cb1900fdd",
+  "fetched_at": "2026-11-21T11:43:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYzc2ZWMxMjVjZDRkMGNiMTkwMGZkZA==",
+    "cabinetId": "6ac65a673b2cf00ba919fb19",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-08T10:21:53.987Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 175000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ac76bc8b6561607c54ee1b1",
+      "displayedName": "Otelms",
+      "name": "Otelms",
+      "orgType": 27,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ac65a673b2cf00ba919fb19",
+      "id": "Q29tcGFueTo2YWM3NmJjOGI2NTYxNjA3YzU0ZWUxYjE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Переговоры и работа с возражениями клиентов",
+      "Выявление потребностей клиента",
+      "Знание продукта и ведение CRM"
+    ],
+    "_id": "6ac76ec125cd4d0cb1900fdd",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bf3si\",\"text\":\"В марте 2013 года компания «OtelMS» открыла доступ к системе своим первым клиентам, в первую очередь малым и средним отелям. Доступная цена и ориентированность на наш рынок дала возможность автоматизации процессов тем отельерам, которые не могли себе позволить дорогостоящие зарубежные решения. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"834o8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpsnu\",\"text\":\"Чем предстоит заниматься\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0ek9\",\"text\":\"Поиск и привлечение новых клиентов (холодные/теплые звонки, работа по готовой базе, лиды с входящих заявок).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ceerr\",\"text\":\"Проведение переговоров и презентаций продукта по телефону и на встречах\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4p3mf\",\"text\":\"Выявление потребностей клиентов и подбор оптимального решения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"rg6g\",\"text\":\"Подготовка коммерческих предложений (КП) и согласование договоров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ev1cn\",\"text\":\"Ведение сделок в CRM-системе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"308g5\",\"text\":\"Выполнение плана продаж и ведение отчетности по итогам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"61nrp\",\"text\":\"Что мы ожидаем от кандидата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dehvq\",\"text\":\"Опыт работы в продажах от 1 года\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"511ig\",\"text\":\"Грамотная устная и письменная речь, развитые коммуникативные навыки (обязательное знание казахского и русского языков)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ergjd\",\"text\":\"Умение работать с возражениями и нацеленность на результат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fv26\",\"text\":\"Знание техник продаж и базовый опыт работы в CRM будет преимуществом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"i6ot\",\"text\":\"Активная жизненная позиция и желание зарабатывать. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4fjk3\",\"text\":\"Что мы предлагаем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8to7e\",\"text\":\"Формат работы: удаленно, график 5/2 с [10:00] до [19:00].\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6tom9\",\"text\":\"Прозрачная система мотивации: оклад + % от продаж.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rgs2\",\"text\":\"Обучение: наставничество на старте, тренинги по продукту и продажам за счет компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzc2ZWMxMjVjZDRkMGNiMTkwMGZkZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac76ec125cd4d0cb1900fdd",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac76ec125cd4d0cb1900fdd",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhYzc2ZWMxMjVjZDRkMGNiMTkwMGZkZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ac76bc8b6561607c54ee1b1",
+    "description": "В марте 2013 года компания «OtelMS» открыла доступ к системе своим первым клиентам, в первую очередь малым и средним отелям. Доступная цена и ориентированность на наш рынок дала возможность автоматизации процессов тем отельерам, которые не могли себе позволить дорогостоящие зарубежные решения. \n\nЧем предстоит заниматься\nПоиск и привлечение новых клиентов (холодные/теплые звонки, работа по готовой базе, лиды с входящих заявок).\nПроведение переговоров и презентаций продукта по телефону и на встречах\nВыявление потребностей клиентов и подбор оптимального решения.\nПодготовка коммерческих предложений (КП) и согласование договоров.\nВедение сделок в CRM-системе\nВыполнение плана продаж и ведение отчетности по итогам\nЧто мы ожидаем от кандидата\nОпыт работы в продажах от 1 года\nГрамотная устная и письменная речь, развитые коммуникативные навыки (обязательное знание казахского и русского языков)\nУмение работать с возражениями и нацеленность на результат.\nЗнание техник продаж и базовый опыт работы в CRM будет преимуществом.\nАктивная жизненная позиция и желание зарабатывать. \nЧто мы предлагаем\nФормат работы: удаленно, график 5/2 с [10:00] до [19:00].\nПрозрачная система мотивации: оклад + % от продаж.\nОбучение: наставничество на старте, тренинги по продукту и продажам за счет компании.",
+    "createdAt": "2026-10-08T10:21:53.970Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "В марте 2013 года компания «OtelMS» открыла доступ к системе своим первым клиентам, в первую очередь малым и средним отелям. Доступная цена и ориентированность на наш рынок дала возможность автоматизации процессов тем отельерам, которые не могли себе позволить дорогостоящие зарубежные решения. \n\nЧем предстоит заниматься\nПоиск и привлечение новых клиентов (холодные/теплые звонки, работа по готовой базе, лиды с входящих заявок).\nПроведение переговоров и презентаций продукта по телефону и на встречах\nВыявление потребностей клиентов и подбор оптимального решения.\nПодготовка коммерческих предложений (КП) и согласование договоров.\nВедение сделок в CRM-системе\nВыполнение плана продаж и ведение отчетности по итогам\nЧто мы ожидаем от кандидата\nОпыт работы в продажах от 1 года\nГрамотная устная и письменная речь, развитые коммуникативные навыки (обязательное знание казахского и русского языков)\nУмение работать с возражениями и нацеленность на результат.\nЗнание техник продаж и базовый опыт работы в CRM будет преимуществом.\nАктивная жизненная позиция и желание зарабатывать. \nЧто мы предлагаем\nФормат работы: удаленно, график 5/2 с [10:00] до [19:00].\nПрозрачная система мотивации: оклад + % от продаж.\nОбучение: наставничество на старте, тренинги по продукту и продажам за счет компании.",
+    "datePosted": "2026-10-08",
+    "validThrough": "2026-11-08T10:21:53+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Otelms",
+      "sameAs": "https://rabota.kz/company/6ac76bc8b6561607c54ee1b1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 175000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

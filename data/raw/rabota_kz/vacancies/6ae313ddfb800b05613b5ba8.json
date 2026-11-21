@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F/6ae313ddfb800b05613b5ba8",
+  "fetched_at": "2026-11-21T11:40:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhZTMxM2RkZmI4MDBiMDU2MTNiNWJhOA==",
+    "cabinetId": "6242ce9a4aad6f000f88e9b7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-29T09:46:59.104Z",
+    "position": "Водитель руководителя",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6242cf59c47514000f219ec3",
+      "displayedName": "ТОО \"КАПИТАЛПРОФСНАБ\"",
+      "name": "КАПИТАЛПРОФСНАБ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2022-03-30T10:11:37.484Z",
+      "cabinetId": "6242ce9a4aad6f000f88e9b7",
+      "id": "Q29tcGFueTo2MjQyY2Y1OWM0NzUxNDAwMGYyMTllYzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Безопасное вождение",
+      "Поддержание чистоты и исправности авто",
+      "Соблюдение графика поездок"
+    ],
+    "_id": "6ae313ddfb800b05613b5ba8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3n2m6\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"45u2u\",\"text\":\"Мы ищем ответственного и пунктуального водителя для руководителя компании. Работа на автомобиле работодателя.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5jla3\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"49gll\",\"text\":\"Своевременная и безопасная перевозка руководителя \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8o9uc\",\"text\":\"Профессиональное вождение с соблюдением ПДД, выбор оптимальных маршрутов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccf03\",\"text\":\"Доставка/забор документов и малогабаритных товаров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71omq\",\"text\":\"Выполнение служебных поручений руководителя\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4u0t8\",\"text\":\"Поддержание автомобиля в чистоте и исправном состоянии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1usn9\",\"text\":\"Своевременное прохождение ТО и техосмотра\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72dap\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9cg27\",\"text\":\"Водительское удостоверение категории «B»\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fq7aq\",\"text\":\"Стаж вождения от 5 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"df11s\",\"text\":\"Обязательно опыт работы персональным или семейным водителем \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fgfip\",\"text\":\"Отличное знание г. Алматы \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9bbk\",\"text\":\"Безаварийное вождение\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3q0db\",\"text\":\"Пунктуальность, ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rcqd\",\"text\":\"Опрятный внешний вид\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"452jj\",\"text\":\"Отсутствие вредных привычек, строго некурящий (в том числе электронные сигареты)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":29,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9fu00\",\"text\":\"Умение соблюдать конфиденциальность, корректность и тактичность в общении\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhrfr\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"jufh\",\"text\":\"Заработная плата 350 000 тг /мес.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bu9\",\"text\":\"График: пн– пт с 07:00 до 19:00, \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftnce\",\"text\":\"📲 По всем вопросам писать на WhatsApp:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"410f3\",\"text\":\"‪+7 707 81 000 65\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"891ae\",\"text\":\"Будем благодарны за рекомендации знакомым, которые также рассматривают вакансии.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTMxM2RkZmI4MDBiMDU2MTNiNWJhOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae313ddfb800b05613b5ba8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae313ddfb800b05613b5ba8",
+          "position": "Водитель руководителя",
+          "id": "Sm9iOjZhZTMxM2RkZmI4MDBiMDU2MTNiNWJhOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6242cf59c47514000f219ec3",
+    "description": " \nМы ищем ответственного и пунктуального водителя для руководителя компании. Работа на автомобиле работодателя.\nОбязанности\nСвоевременная и безопасная перевозка руководителя \nПрофессиональное вождение с соблюдением ПДД, выбор оптимальных маршрутов\nДоставка/забор документов и малогабаритных товаров\nВыполнение служебных поручений руководителя\nПоддержание автомобиля в чистоте и исправном состоянии\nСвоевременное прохождение ТО и техосмотра\nТребования\nВодительское удостоверение категории «B»\nСтаж вождения от 5 лет\nОбязательно опыт работы персональным или семейным водителем \nОтличное знание г. Алматы \nБезаварийное вождение\nПунктуальность, ответственность\nОпрятный внешний вид\nОтсутствие вредных привычек, строго некурящий (в том числе электронные сигареты)\nУмение соблюдать конфиденциальность, корректность и тактичность в общении\nУсловия\nЗаработная плата 350 000 тг /мес.\nГрафик: пн– пт с 07:00 до 19:00, \n📲 По всем вопросам писать на WhatsApp:\n‪+7 707 81 000 65\nБудем благодарны за рекомендации знакомым, которые также рассматривают вакансии.",
+    "createdAt": "2026-10-29T09:37:33.290Z",
+    "stats": {
+      "views": 81,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель руководителя",
+    "description": " \nМы ищем ответственного и пунктуального водителя для руководителя компании. Работа на автомобиле работодателя.\nОбязанности\nСвоевременная и безопасная перевозка руководителя \nПрофессиональное вождение с соблюдением ПДД, выбор оптимальных маршрутов\nДоставка/забор документов и малогабаритных товаров\nВыполнение служебных поручений руководителя\nПоддержание автомобиля в чистоте и исправном состоянии\nСвоевременное прохождение ТО и техосмотра\nТребования\nВодительское удостоверение категории «B»\nСтаж вождения от 5 лет\nОбязательно опыт работы персональным или семейным водителем \nОтличное знание г. Алматы \nБезаварийное вождение\nПунктуальность, ответственность\nОпрятный внешний вид\nОтсутствие вредных привычек, строго некурящий (в том числе электронные сигареты)\nУмение соблюдать конфиденциальность, корректность и тактичность в общении\nУсловия\nЗаработная плата 350 000 тг /мес.\nГрафик: пн– пт с 07:00 до 19:00, \n📲 По всем вопросам писать на WhatsApp:\n‪+7 707 81 000 65\nБудем благодарны за рекомендации знакомым, которые также рассматривают вакансии.",
+    "datePosted": "2026-10-29",
+    "validThrough": "2026-11-29T09:37:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"КАПИТАЛПРОФСНАБ\"",
+      "sameAs": "https://rabota.kz/company/6242cf59c47514000f219ec3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

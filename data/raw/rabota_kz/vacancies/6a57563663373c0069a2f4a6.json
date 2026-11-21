@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a57563663373c0069a2f4a6",
+  "fetched_at": "2026-11-21T11:54:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNTc1NjM2NjMzNzNjMDA2OWEyZjRhNg==",
+    "cabinetId": "6343946dc7cbc306387d4237",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-15T09:43:18.014Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 0,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "634395f4a783f50644544c5c",
+      "displayedName": null,
+      "name": "Universal Business Systems establishment",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6343946dc7cbc306387d4237",
+      "id": "Q29tcGFueTo2MzQzOTVmNGE3ODNmNTA2NDQ1NDRjNWM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Водитель-экспедитор",
+      "Ответственность",
+      "Опыт работы"
+    ],
+    "_id": "6a57563663373c0069a2f4a6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1uodn\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j4cs\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"baus0\",\"text\":\"Доставка товара клиентам (компьютерное оборудование)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"11pd6\",\"text\":\"Забор товара от поставщиков (компьютерное оборудование)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cv2nk\",\"text\":\"Доставка корреспонденции\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hlun\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64n3c\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"450ge\",\"text\":\"Водительский стаж не менее 5-ти лет (Категории В, С)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8sd6f\",\"text\":\"Пунктуальность, исполнительность, порядочность, честность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7smki\",\"text\":\"Аккуратный стиль вождения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cm1oq\",\"text\":\"Знание ПДД\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dk2tn\",\"text\":\"Знание города\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2uvu2\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2p3s\",\"text\":\"Пн. - пт. с 09:00 до 18:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fru86\",\"text\":\"На авто работодателя\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTc1NjM2NjMzNzNjMDA2OWEyZjRhNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a57563663373c0069a2f4a6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a57563663373c0069a2f4a6",
+          "position": "Водитель",
+          "id": "Sm9iOjZhNTc1NjM2NjMzNzNjMDA2OWEyZjRhNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "634395f4a783f50644544c5c",
+    "description": " \nОбязанности:\nДоставка товара клиентам (компьютерное оборудование)\nЗабор товара от поставщиков (компьютерное оборудование)\nДоставка корреспонденции\n \nТребования:\nВодительский стаж не менее 5-ти лет (Категории В, С)\nПунктуальность, исполнительность, порядочность, честность\nАккуратный стиль вождения\nЗнание ПДД\nЗнание города\nУсловия:\nПн. - пт. с 09:00 до 18:00\nНа авто работодателя",
+    "createdAt": "2026-07-15T09:43:18.011Z",
+    "stats": {
+      "views": 171,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": " \nОбязанности:\nДоставка товара клиентам (компьютерное оборудование)\nЗабор товара от поставщиков (компьютерное оборудование)\nДоставка корреспонденции\n \nТребования:\nВодительский стаж не менее 5-ти лет (Категории В, С)\nПунктуальность, исполнительность, порядочность, честность\nАккуратный стиль вождения\nЗнание ПДД\nЗнание города\nУсловия:\nПн. - пт. с 09:00 до 18:00\nНа авто работодателя",
+    "datePosted": "2026-07-15",
+    "validThrough": "2026-08-15T09:43:18+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Universal Business Systems establishment",
+      "sameAs": "https://rabota.kz/company/634395f4a783f50644544c5c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

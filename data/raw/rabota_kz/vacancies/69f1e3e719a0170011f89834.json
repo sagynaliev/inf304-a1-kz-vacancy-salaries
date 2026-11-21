@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9F%D1%80%D0%BE%D1%80%D0%B0%D0%B1/69f1e3e719a0170011f89834",
+  "fetched_at": "2026-11-21T12:02:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZjFlM2U3MTlhMDE3MDAxMWY4OTgzNA==",
+    "cabinetId": "69f0728313a537005d27c05b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-30T07:01:24.765Z",
+    "position": "Прораб",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f0741084caad00512f088b",
+      "displayedName": "ТОО АрхВэтСтрой",
+      "name": "АрхВэтСтрой",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-28T12:29:54.554Z",
+      "cabinetId": "69f0728313a537005d27c05b",
+      "id": "Q29tcGFueTo2OWYwNzQxMDg0Y2FhZDAwNTEyZjA4OGI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Чтение чертежей и проектной документации",
+      "Знание технологий строительства",
+      "Строительные нормы (СНиП, ГОСТ)"
+    ],
+    "_id": "69f1e3e719a0170011f89834",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"98s8k\",\"text\":\"Работа в г. Усть-Каменогорск. Ключевые навыки прораба включают умение читать чертежи, знание СНиП/ГОСТ, планирование работ, управление бригадами, контроль качества, соблюдение техники безопасности. Необходимы лидерские качества, стрессоустойчивость и умение работать со сметами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j9fh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ru8b\",\"text\":\"Обратная связь: Виталий с. т. +7-705-502-59-75 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjFlM2U3MTlhMDE3MDAxMWY4OTgzNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f1e3e719a0170011f89834",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f1e3e719a0170011f89834",
+          "position": "Прораб",
+          "id": "Sm9iOjY5ZjFlM2U3MTlhMDE3MDAxMWY4OTgzNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f0741084caad00512f088b",
+    "description": "Работа в г. Усть-Каменогорск. Ключевые навыки прораба включают умение читать чертежи, знание СНиП/ГОСТ, планирование работ, управление бригадами, контроль качества, соблюдение техники безопасности. Необходимы лидерские качества, стрессоустойчивость и умение работать со сметами.\n\nОбратная связь: Виталий с. т. +7-705-502-59-75 ",
+    "createdAt": "2026-04-29T10:56:39.304Z",
+    "stats": {
+      "views": 51,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Прораб",
+    "description": "Работа в г. Усть-Каменогорск. Ключевые навыки прораба включают умение читать чертежи, знание СНиП/ГОСТ, планирование работ, управление бригадами, контроль качества, соблюдение техники безопасности. Необходимы лидерские качества, стрессоустойчивость и умение работать со сметами.\n\nОбратная связь: Виталий с. т. +7-705-502-59-75 ",
+    "datePosted": "2026-04-29",
+    "validThrough": "2026-05-29T10:56:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО АрхВэтСтрой",
+      "sameAs": "https://rabota.kz/company/69f0741084caad00512f088b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

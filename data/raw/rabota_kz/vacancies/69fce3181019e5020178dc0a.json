@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A4%D0%B0%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/69fce3181019e5020178dc0a",
+  "fetched_at": "2026-11-21T12:01:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZmNlMzE4MTAxOWU1MDIwMTc4ZGMwYQ==",
+    "cabinetId": "69fcdd451dfb0b00510faf62",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-07T19:28:09.526Z",
+    "position": "Фасовщик",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 2000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69fce0081019e5020178db66",
+      "displayedName": "",
+      "name": "МДО",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69fcdd451dfb0b00510faf62",
+      "id": "Q29tcGFueTo2OWZjZTAwODEwMTllNTAyMDE3OGRiNjY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69fce3181019e5020178dc0a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"10u37\",\"text\":\"ВАХТА | СМОЛЕНСК \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dh8u\",\"text\":\"Питание + проживание + проезд за счет компании!\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1r84\",\"text\":\"Срочно нужны:\\nУпаковщик/упаковщица\\nФасовщик/Фасовщица\\nГрузчики\\nМойщики\\nУборщики \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"61n27\",\"text\":\"Стабильная зарплата + аванс каждую неделю \\n3-разовое питание \\nБесплатное проживание \\nВыезд из любого города \\nПолность организуем вам проезд до вахты\\nГрафик 6/1\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3med\",\"text\":\"Работа на мясокомбинате (халяль)\\n\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZmNlMzE4MTAxOWU1MDIwMTc4ZGMwYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69fce3181019e5020178dc0a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69fce3181019e5020178dc0a",
+          "position": "Фасовщик",
+          "id": "Sm9iOjY5ZmNlMzE4MTAxOWU1MDIwMTc4ZGMwYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69fce0081019e5020178db66",
+    "description": "ВАХТА | СМОЛЕНСК \n\nПитание + проживание + проезд за счет компании!\n\nСрочно нужны:\nУпаковщик/упаковщица\nФасовщик/Фасовщица\nГрузчики\nМойщики\nУборщики \n\nСтабильная зарплата + аванс каждую неделю \n3-разовое питание \nБесплатное проживание \nВыезд из любого города \nПолность организуем вам проезд до вахты\nГрафик 6/1\n\nРабота на мясокомбинате (халяль)\n\n",
+    "createdAt": "2026-05-07T19:08:08.254Z",
+    "stats": {
+      "views": 434,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Фасовщик",
+    "description": "ВАХТА | СМОЛЕНСК \n\nПитание + проживание + проезд за счет компании!\n\nСрочно нужны:\nУпаковщик/упаковщица\nФасовщик/Фасовщица\nГрузчики\nМойщики\nУборщики \n\nСтабильная зарплата + аванс каждую неделю \n3-разовое питание \nБесплатное проживание \nВыезд из любого города \nПолность организуем вам проезд до вахты\nГрафик 6/1\n\nРабота на мясокомбинате (халяль)\n\n",
+    "datePosted": "2026-05-07",
+    "validThrough": "2026-06-07T19:08:08+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "МДО",
+      "sameAs": "https://rabota.kz/company/69fce0081019e5020178db66"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 2000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%A8%D0%BB%D0%B8%D1%84%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%2C%20%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%2C%20%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%20%D0%BD%D0%B0%20%D0%93%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C/6ae8705cf434e70b8560c76d",
+  "fetched_at": "2026-11-21T11:40:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZTg3MDVjZjQzNGU3MGI4NTYwYzc2ZA==",
+    "cabinetId": "6ae8380c652e7b01899b33a7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-02T11:17:44.104Z",
+    "position": "Шлифовщик, Универсальный мастер, Водитель-доставщик на Газель",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae86e59d51af90a4d8cab69",
+      "displayedName": "МАРГУЛАН МЕБЕЛЬ",
+      "name": "МАРГУЛАН МЕБЕЛЬ",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-11-03T07:41:36.877Z",
+      "cabinetId": "6ae8380c652e7b01899b33a7",
+      "id": "Q29tcGFueTo2YWU4NmU1OWQ1MWFmOTBhNGQ4Y2FiNjk=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "watch",
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Обязателен опыт работы",
+      "Заработная плата обсуждается",
+      "Стабильная работа"
+    ],
+    "_id": "6ae8705cf434e70b8560c76d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9o8q2\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c71hg\",\"text\":\"В МЕБЕЛЬНЫЙ ЦЕХ ТРЕБУЮТСЯ СОТРУДНИКИ!\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5eob9\",\"text\":\"В связи с расширением производства приглашаем на работу ответственных и трудолюбивых сотрудников.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b2f49\",\"text\":\"Открытые вакансии:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"l3du\",\"text\":\"Универсальный мастер мебельного цеха\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":36,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ibu3\",\"text\":\"Шлифовщик (шкурщик)\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"m55q\",\"text\":\"Водитель-доставщик на Газель\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2136\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aath1\",\"text\":\"Стабильную работу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lls\",\"text\":\"Своевременную оплату труда;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"83vp6\",\"text\":\"Дружный коллектив;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30c5e\",\"text\":\"Комфортные условия работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ev6k4\",\"text\":\"Требования: ответственность, исполнительность и добросовестное отношение к работе. Опыт работы приветствуется.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4v60f\",\"text\":\"📍 Место работы: г. Кызылорда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ls7m\",\"text\":\"📞 По вопросам трудоустройства обращаться по телефону:8-708-980-59-04\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTg3MDVjZjQzNGU3MGI4NTYwYzc2ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae8705cf434e70b8560c76d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae8705cf434e70b8560c76d",
+          "position": "Шлифовщик, Универсальный мастер, Водитель-доставщик на Газель",
+          "id": "Sm9iOjZhZTg3MDVjZjQzNGU3MGI4NTYwYzc2ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae86e59d51af90a4d8cab69",
+    "description": " \nВ МЕБЕЛЬНЫЙ ЦЕХ ТРЕБУЮТСЯ СОТРУДНИКИ!\nВ связи с расширением производства приглашаем на работу ответственных и трудолюбивых сотрудников.\nОткрытые вакансии:\nУниверсальный мастер мебельного цеха\nШлифовщик (шкурщик)\nВодитель-доставщик на Газель\nМы предлагаем:\nСтабильную работу;\nСвоевременную оплату труда;\nДружный коллектив;\nКомфортные условия работы.\nТребования: ответственность, исполнительность и добросовестное отношение к работе. Опыт работы приветствуется.\n📍 Место работы: г. Кызылорда\n📞 По вопросам трудоустройства обращаться по телефону:8-708-980-59-04",
+    "createdAt": "2026-11-02T11:13:32.925Z",
+    "stats": {
+      "views": 34,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Шлифовщик, Универсальный мастер, Водитель-доставщик на Газель",
+    "description": " \nВ МЕБЕЛЬНЫЙ ЦЕХ ТРЕБУЮТСЯ СОТРУДНИКИ!\nВ связи с расширением производства приглашаем на работу ответственных и трудолюбивых сотрудников.\nОткрытые вакансии:\nУниверсальный мастер мебельного цеха\nШлифовщик (шкурщик)\nВодитель-доставщик на Газель\nМы предлагаем:\nСтабильную работу;\nСвоевременную оплату труда;\nДружный коллектив;\nКомфортные условия работы.\nТребования: ответственность, исполнительность и добросовестное отношение к работе. Опыт работы приветствуется.\n📍 Место работы: г. Кызылорда\n📞 По вопросам трудоустройства обращаться по телефону:8-708-980-59-04",
+    "datePosted": "2026-11-02",
+    "validThrough": "2026-12-02T11:13:32+00:00",
+    "employmentType": [
+      "watch",
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "МАРГУЛАН МЕБЕЛЬ",
+      "sameAs": "https://rabota.kz/company/6ae86e59d51af90a4d8cab69"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

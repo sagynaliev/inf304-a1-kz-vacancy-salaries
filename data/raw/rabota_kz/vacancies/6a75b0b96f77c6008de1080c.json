@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%92%D0%B5%D0%B4%D1%83%D1%89%D0%B8%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D1%8B%D0%BC%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a75b0b96f77c6008de1080c",
+  "fetched_at": "2026-11-21T11:51:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNzViMGI5NmY3N2M2MDA4ZGUxMDgwYw==",
+    "cabinetId": "6a75ac3821b65600693f7fef",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-07T10:17:46.233Z",
+    "position": "Ведущий менеджер по проектным продажам",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a75b00d714c300039016769",
+      "displayedName": null,
+      "name": "«AQUAKIP engineering Shymkent»,",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-07T12:25:33.360Z",
+      "cabinetId": "6a75ac3821b65600693f7fef",
+      "id": "Q29tcGFueTo2YTc1YjAwZDcxNGMzMDAwMzkwMTY3Njk=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [],
+    "_id": "6a75b0b96f77c6008de1080c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"60gpr\",\"text\":\"Основные задачи\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6gsih\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51gog\",\"text\":\"поиск и развитие новых проектов;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ce2k\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ujht\",\"text\":\"работа с девелоперами, генподрядчиками, техническими заказчиками и проектными организациями;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g446\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"63c2j\",\"text\":\"выявление объектов на стадии проектирования и строительства;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ence8\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8lbur\",\"text\":\"проведение встреч, презентаций и переговоров;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0eop\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3s8ao\",\"text\":\"подготовка коммерческих предложений совместно с инженерами;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ecnf\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"11hf6\",\"text\":\"продвижение оборудования Aqua Kip в проекты;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpa3o\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5dbha\",\"text\":\"сопровождение сделки от первого контакта до заключения договора;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9j3ir\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7f6mo\",\"text\":\"развитие существующей клиентской базы;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eq9rh\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvddb\",\"text\":\"ведение воронки продаж и работа в CRM;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1ljh\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jp5\",\"text\":\"выполнение плана по продажам и валовой прибыли.\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41n53\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1h6ka\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"uhb1\",\"text\":\"Требования\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbep0\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4o78\",\"text\":\"опыт B2B-продаж от 3–5 лет;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qeaq\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dd86b\",\"text\":\"опыт работы с инженерным, строительным или промышленным оборудованием;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1oup\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6q1pt\",\"text\":\"знание рынка строительства Южного Казахстана;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8vo5p\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8139n\",\"text\":\"опыт работы с девелоперами, генподрядчиками или проектировщиками;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3nbut\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rnsp\",\"text\":\"умение вести крупные и длительные сделки;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a96rm\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cp8m6\",\"text\":\"навыки переговоров с руководителями и техническими специалистами;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4jdr0\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccnnk\",\"text\":\"готовность к регулярным встречам и командировкам;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"28rff\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp1c8\",\"text\":\"ответственность за конечный результат.\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pdua\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ajtv\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"errue\",\"text\":\"Преимуществом будет\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fpd2\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bnnjm\",\"text\":\"опыт продаж насосного оборудования;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cphs7\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4437g\",\"text\":\"знание систем отопления, водоснабжения и автоматизации;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9hd9s\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5ap7\",\"text\":\"собственная клиентская база;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a5ca\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bd3sg\",\"text\":\"опыт работы с проектными институтами;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"896ei\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ios5\",\"text\":\"техническое образование.\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fh8vh\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emgp8\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6729e\",\"text\":\"Мы предлагаем\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f40o\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bh09m\",\"text\":\"официальное трудоустройство;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"abdco\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fs6la\",\"text\":\"оклад 600 000–800 000 ₸;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31guc\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5gpv\",\"text\":\"бонусы от продаж и прибыльности проектов;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuiqd\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b61mj\",\"text\":\"совокупный доход сильного менеджера от 1 200 000 ₸;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bi389\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egcmp\",\"text\":\"инженерную и техническую поддержку;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a32ur\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fe4af\",\"text\":\"готовую продуктовую линейку;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fivr\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bv4us\",\"text\":\"участие в крупных проектах;\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"lb6e\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hbj6\",\"text\":\"возможность карьерного роста до руководителя направления.\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54k6c\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p0is\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzViMGI5NmY3N2M2MDA4ZGUxMDgwYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a75b0b96f77c6008de1080c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a75b0b96f77c6008de1080c",
+          "position": "Ведущий менеджер по проектным продажам",
+          "id": "Sm9iOjZhNzViMGI5NmY3N2M2MDA4ZGUxMDgwYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a75b00d714c300039016769",
+    "description": "Основные задачи\n\nпоиск и развитие новых проектов;\n\nработа с девелоперами, генподрядчиками, техническими заказчиками и проектными организациями;\n\nвыявление объектов на стадии проектирования и строительства;\n\nпроведение встреч, презентаций и переговоров;\n\nподготовка коммерческих предложений совместно с инженерами;\n\nпродвижение оборудования Aqua Kip в проекты;\n\nсопровождение сделки от первого контакта до заключения договора;\n\nразвитие существующей клиентской базы;\n\nведение воронки продаж и работа в CRM;\n\nвыполнение плана по продажам и валовой прибыли.\n\n\nТребования\n\nопыт B2B-продаж от 3–5 лет;\n\nопыт работы с инженерным, строительным или промышленным оборудованием;\n\nзнание рынка строительства Южного Казахстана;\n\nопыт работы с девелоперами, генподрядчиками или проектировщиками;\n\nумение вести крупные и длительные сделки;\n\nнавыки переговоров с руководителями и техническими специалистами;\n\nготовность к регулярным встречам и командировкам;\n\nответственность за конечный результат.\n\n\nПреимуществом будет\n\nопыт продаж насосного оборудования;\n\nзнание систем отопления, водоснабжения и автоматизации;\n\nсобственная клиентская база;\n\nопыт работы с проектными институтами;\n\nтехническое образование.\n\n\nМы предлагаем\n\nофициальное трудоустройство;\n\nоклад 600 000–800 000 ₸;\n\nбонусы от продаж и прибыльности проектов;\n\nсовокупный доход сильного менеджера от 1 200 000 ₸;\n\nинженерную и техническую поддержку;\n\nготовую продуктовую линейку;\n\nучастие в крупных проектах;\n\nвозможность карьерного роста до руководителя направления.\n\n",
+    "createdAt": "2026-08-07T10:17:29.067Z",
+    "stats": {
+      "views": 105,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ведущий менеджер по проектным продажам",
+    "description": "Основные задачи\n\nпоиск и развитие новых проектов;\n\nработа с девелоперами, генподрядчиками, техническими заказчиками и проектными организациями;\n\nвыявление объектов на стадии проектирования и строительства;\n\nпроведение встреч, презентаций и переговоров;\n\nподготовка коммерческих предложений совместно с инженерами;\n\nпродвижение оборудования Aqua Kip в проекты;\n\nсопровождение сделки от первого контакта до заключения договора;\n\nразвитие существующей клиентской базы;\n\nведение воронки продаж и работа в CRM;\n\nвыполнение плана по продажам и валовой прибыли.\n\n\nТребования\n\nопыт B2B-продаж от 3–5 лет;\n\nопыт работы с инженерным, строительным или промышленным оборудованием;\n\nзнание рынка строительства Южного Казахстана;\n\nопыт работы с девелоперами, генподрядчиками или проектировщиками;\n\nумение вести крупные и длительные сделки;\n\nнавыки переговоров с руководителями и техническими специалистами;\n\nготовность к регулярным встречам и командировкам;\n\nответственность за конечный результат.\n\n\nПреимуществом будет\n\nопыт продаж насосного оборудования;\n\nзнание систем отопления, водоснабжения и автоматизации;\n\nсобственная клиентская база;\n\nопыт работы с проектными институтами;\n\nтехническое образование.\n\n\nМы предлагаем\n\nофициальное трудоустройство;\n\nоклад 600 000–800 000 ₸;\n\nбонусы от продаж и прибыльности проектов;\n\nсовокупный доход сильного менеджера от 1 200 000 ₸;\n\nинженерную и техническую поддержку;\n\nготовую продуктовую линейку;\n\nучастие в крупных проектах;\n\nвозможность карьерного роста до руководителя направления.\n\n",
+    "datePosted": "2026-08-07",
+    "validThrough": "2026-09-07T10:17:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "«AQUAKIP engineering Shymkent»,",
+      "sameAs": "https://rabota.kz/company/6a75b00d714c300039016769"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

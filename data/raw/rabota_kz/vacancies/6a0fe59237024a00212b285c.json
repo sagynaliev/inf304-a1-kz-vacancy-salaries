@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a0fe59237024a00212b285c",
+  "fetched_at": "2026-11-21T11:59:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhMGZlNTkyMzcwMjRhMDAyMTJiMjg1Yw==",
+    "cabinetId": "6a0abc2d8c5d35002db135fe",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-22T05:11:46.362Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 450000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0fe4610711350021d44b20",
+      "displayedName": "ТОО «Mix Delta»",
+      "name": "Mix Delta",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-22T12:54:25.954Z",
+      "cabinetId": "6a0abc2d8c5d35002db135fe",
+      "id": "Q29tcGFueTo2YTBmZTQ2MTA3MTEzNTAwMjFkNDRiMjA=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Бухгалтерская отчетность",
+      "Работа с большим объемом информации",
+      "1С: Предприятие: Бухгалтерский Учет"
+    ],
+    "_id": "6a0fe59237024a00212b285c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9lrv1\",\"text\":\" Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9oh8\",\"text\":\"Ведение бухгалтерского и налогового учета в соответствии с законодательством\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c34gf\",\"text\":\"Подготовка и сдача отчетности в контролирующие органы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"pjb9\",\"text\":\"Контроль за правильностью оформления первичных документов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dai22\",\"text\":\"Взаимодействие с налоговыми и аудиторскими организациями\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44cr4\",\"text\":\"Организация работы бухгалтерской службы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e1e5\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f32t\",\"text\":\"Опыт работы главным бухгалтером от 3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"el86u\",\"text\":\"Знание бухгалтерского и налогового законодательства\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqemt\",\"text\":\"Умение работать с бухгалтерскими программами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dd42\",\"text\":\"Ответственность и внимательность к деталям\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5m9gd\",\"text\":\"Высшее профильное образование будет преимуществом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"edri7\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1pmmd\",\"text\":\"График работы 5/2\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"533v4\",\"text\":\"Зарплата обсуждается при собеседовании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"coq49\",\"text\":\"Работа в стабильной компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGZlNTkyMzcwMjRhMDAyMTJiMjg1Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0fe59237024a00212b285c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0fe59237024a00212b285c",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhMGZlNTkyMzcwMjRhMDAyMTJiMjg1Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0fe4610711350021d44b20",
+    "description": " Обязанности\nВедение бухгалтерского и налогового учета в соответствии с законодательством\nПодготовка и сдача отчетности в контролирующие органы\nКонтроль за правильностью оформления первичных документов\nВзаимодействие с налоговыми и аудиторскими организациями\nОрганизация работы бухгалтерской службы\nТребования\nОпыт работы главным бухгалтером от 3 лет\nЗнание бухгалтерского и налогового законодательства\nУмение работать с бухгалтерскими программами\nОтветственность и внимательность к деталям\nВысшее профильное образование будет преимуществом\nУсловия\nГрафик работы 5/2\nЗарплата обсуждается при собеседовании\nРабота в стабильной компании",
+    "createdAt": "2026-05-22T05:11:46.359Z",
+    "stats": {
+      "views": 113,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": " Обязанности\nВедение бухгалтерского и налогового учета в соответствии с законодательством\nПодготовка и сдача отчетности в контролирующие органы\nКонтроль за правильностью оформления первичных документов\nВзаимодействие с налоговыми и аудиторскими организациями\nОрганизация работы бухгалтерской службы\nТребования\nОпыт работы главным бухгалтером от 3 лет\nЗнание бухгалтерского и налогового законодательства\nУмение работать с бухгалтерскими программами\nОтветственность и внимательность к деталям\nВысшее профильное образование будет преимуществом\nУсловия\nГрафик работы 5/2\nЗарплата обсуждается при собеседовании\nРабота в стабильной компании",
+    "datePosted": "2026-05-22",
+    "validThrough": "2026-06-22T05:11:46+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «Mix Delta»",
+      "sameAs": "https://rabota.kz/company/6a0fe4610711350021d44b20"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

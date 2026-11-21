@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/697367605be95200454373bd",
+  "fetched_at": "2026-11-21T12:10:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjY5NzM2NzYwNWJlOTUyMDA0NTQzNzNiZA==",
+    "cabinetId": "697363dabe1e0f002d44f120",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-23T12:19:44.491Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 1200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "697364d6f6fe4900218ff6cf",
+      "displayedName": "DCXV INTERNATIONAL LTD",
+      "name": "DCXV INTERNATIONAL LTD",
+      "orgType": 27,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "697363dabe1e0f002d44f120",
+      "id": "Q29tcGFueTo2OTczNjRkNmY2ZmU0OTAwMjE4ZmY2Y2Y=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Холодные звонки",
+      "Проведение презентаций",
+      "Закрытие сделок"
+    ],
+    "_id": "697367605be95200454373bd",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2hjke\",\"text\":\"Менеджер по продажам облачных решений, выделенных серверов и AI решений\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":71,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9667\",\"text\":\"Компания: DCXV\\nЗанятость: Удаленная работа, полный день\\nДоход: от 1200000 тенге\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"},{\"offset\":15,\"length\":10,\"style\":\"BOLD\"},{\"offset\":56,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"69b70\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"81m5u\",\"text\":\"Активный поиск клиентов (холодные звонки, встречи)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"905dh\",\"text\":\"Презентация облачных и серверных решений\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5bikn\",\"text\":\"Ведение переговоров и закрытие сделок\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsig2\",\"text\":\"Работа с B2B клиентами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qbg3\",\"text\":\"Участие в выставках и конференциях\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5u5s6\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"k69p\",\"text\":\"Опыт B2B продаж от 6 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rec4\",\"text\":\"Английский язык — свободный\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1t9fu\",\"text\":\"Опыт продажи IT-услуг, хостингов приветствуется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jevj\",\"text\":\"Самозанятость (НПД/ИП)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4s2q6\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f930f\",\"text\":\"Базовая ставка EUR 2,000 + комиссия \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"19ack\",\"text\":\"Удаленная работа\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"34nce\",\"text\":\"Обучение и поддержка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aoqth\",\"text\":\"CRM и sales-инструменты\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzM2NzYwNWJlOTUyMDA0NTQzNzNiZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "697367605be95200454373bd",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "697367605be95200454373bd",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5NzM2NzYwNWJlOTUyMDA0NTQzNzNiZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "697364d6f6fe4900218ff6cf",
+    "description": "Менеджер по продажам облачных решений, выделенных серверов и AI решений\nКомпания: DCXV\nЗанятость: Удаленная работа, полный день\nДоход: от 1200000 тенге\nОбязанности:\nАктивный поиск клиентов (холодные звонки, встречи)\nПрезентация облачных и серверных решений\nВедение переговоров и закрытие сделок\nРабота с B2B клиентами\nУчастие в выставках и конференциях\nТребования:\nОпыт B2B продаж от 6 лет\nАнглийский язык — свободный\nОпыт продажи IT-услуг, хостингов приветствуется\nСамозанятость (НПД/ИП)\nУсловия:\nБазовая ставка EUR 2,000 + комиссия \nУдаленная работа\nОбучение и поддержка\nCRM и sales-инструменты",
+    "createdAt": "2026-01-23T12:19:44.486Z",
+    "stats": {
+      "views": 186,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Менеджер по продажам облачных решений, выделенных серверов и AI решений\nКомпания: DCXV\nЗанятость: Удаленная работа, полный день\nДоход: от 1200000 тенге\nОбязанности:\nАктивный поиск клиентов (холодные звонки, встречи)\nПрезентация облачных и серверных решений\nВедение переговоров и закрытие сделок\nРабота с B2B клиентами\nУчастие в выставках и конференциях\nТребования:\nОпыт B2B продаж от 6 лет\nАнглийский язык — свободный\nОпыт продажи IT-услуг, хостингов приветствуется\nСамозанятость (НПД/ИП)\nУсловия:\nБазовая ставка EUR 2,000 + комиссия \nУдаленная работа\nОбучение и поддержка\nCRM и sales-инструменты",
+    "datePosted": "2026-01-23",
+    "validThrough": "2026-02-23T12:19:44+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "DCXV INTERNATIONAL LTD",
+      "sameAs": "https://rabota.kz/company/697364d6f6fe4900218ff6cf"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

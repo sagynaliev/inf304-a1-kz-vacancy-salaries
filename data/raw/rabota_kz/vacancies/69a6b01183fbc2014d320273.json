@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/69a6b01183fbc2014d320273",
+  "fetched_at": "2026-11-21T12:06:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5YTZiMDExODNmYmMyMDE0ZDMyMDI3Mw==",
+    "cabinetId": "67ff4ccdbedaba002d4b19e1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-03T09:55:29.415Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a6af762603f600751f6fac",
+      "displayedName": null,
+      "name": "SAL LOGISTICS",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "67ff4ccdbedaba002d4b19e1",
+      "id": "Q29tcGFueTo2OWE2YWY3NjI2MDNmNjAwNzUxZjZmYWM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Аккуратность",
+      "Чистоплотность",
+      "Внимательность"
+    ],
+    "_id": "69a6b01183fbc2014d320273",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6aj1e\",\"text\":\"Поддержание чистоты в офисных помещениях\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sdk1\",\"text\":\"Влажная и сухая уборка кабинетов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9p27b\",\"text\":\"Мытьё полов, протирка поверхностей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8n5gs\",\"text\":\"Вынос мусора\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"25dm6\",\"text\":\"Контроль чистоты в течение рабочего времени (при необходимости)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTZiMDExODNmYmMyMDE0ZDMyMDI3Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a6b01183fbc2014d320273",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a6b01183fbc2014d320273",
+          "position": "Уборщица",
+          "id": "Sm9iOjY5YTZiMDExODNmYmMyMDE0ZDMyMDI3Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a6af762603f600751f6fac",
+    "description": "Поддержание чистоты в офисных помещениях\nВлажная и сухая уборка кабинетов\nМытьё полов, протирка поверхностей\nВынос мусора\nКонтроль чистоты в течение рабочего времени (при необходимости)",
+    "createdAt": "2026-03-03T09:55:29.413Z",
+    "stats": {
+      "views": 217,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "Поддержание чистоты в офисных помещениях\nВлажная и сухая уборка кабинетов\nМытьё полов, протирка поверхностей\nВынос мусора\nКонтроль чистоты в течение рабочего времени (при необходимости)",
+    "datePosted": "2026-03-03",
+    "validThrough": "2026-04-03T09:55:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SAL LOGISTICS",
+      "sameAs": "https://rabota.kz/company/69a6af762603f600751f6fac"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

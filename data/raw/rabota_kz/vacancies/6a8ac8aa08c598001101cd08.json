@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%93%D0%BE%D1%80%D0%BD%D0%B8%D1%87%D0%BD%D0%B0%D1%8F/6a8ac8aa08c598001101cd08",
+  "fetched_at": "2026-11-21T11:49:23+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOGFjOGFhMDhjNTk4MDAxMTAxY2QwOA==",
+    "cabinetId": "606ad50082fa95000feea8b0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-23T10:17:14.965Z",
+    "position": "Горничная",
+    "status": "approved",
+    "salary": {
+      "from": 340000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "60a6158cbcf9e1000f8fa766",
+      "displayedName": "Сана Сервис",
+      "name": "Сана Сервис",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "606ad50082fa95000feea8b0",
+      "id": "Q29tcGFueTo2MGE2MTU4Y2JjZjllMTAwMGY4ZmE3NjY=",
+      "location": {
+        "name": "Кульсары"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Ответственность",
+      "Дисциплинированность",
+      "Мобильность"
+    ],
+    "_id": "6a8ac8aa08c598001101cd08",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2p5ug\",\"text\":\"Осуществление уборки жилых номеров общежитий, служебных помещений административных зданий, коридоров, лестниц, санузлов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4phfq\",\"text\":\"Удаление пыли, подметает и моет вручную или с помощью машин и приспособлений стены, полы, потолки, оконные рамы и стекла, дверные блоки, мебель и ковровые изделия.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aoehu\",\"text\":\"Чистка и дезинфекция унитазов, ванн, раковин и другого санитарно-технического оборудования.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dvtns\",\"text\":\"Смена постельного белья и полотенец, согласно установленного графика\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cblpk\",\"text\":\"Очистка урн от бумаги и промывку их дезинфицирующими растворами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpe01\",\"text\":\"Сбор мусора и отнесение его в установленное место.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0dpl\",\"text\":\"Соблюдение правил санитарии и гигиены в убираемых помещениях.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGFjOGFhMDhjNTk4MDAxMTAxY2QwOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8ac8aa08c598001101cd08",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8ac8aa08c598001101cd08",
+          "position": "Горничная",
+          "id": "Sm9iOjZhOGFjOGFhMDhjNTk4MDAxMTAxY2QwOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "60a6158cbcf9e1000f8fa766",
+    "description": "Осуществление уборки жилых номеров общежитий, служебных помещений административных зданий, коридоров, лестниц, санузлов.\nУдаление пыли, подметает и моет вручную или с помощью машин и приспособлений стены, полы, потолки, оконные рамы и стекла, дверные блоки, мебель и ковровые изделия.\nЧистка и дезинфекция унитазов, ванн, раковин и другого санитарно-технического оборудования.\nСмена постельного белья и полотенец, согласно установленного графика\nОчистка урн от бумаги и промывку их дезинфицирующими растворами.\nСбор мусора и отнесение его в установленное место.\nСоблюдение правил санитарии и гигиены в убираемых помещениях.",
+    "createdAt": "2026-08-23T10:17:14.963Z",
+    "stats": {
+      "views": 124,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Горничная",
+    "description": "Осуществление уборки жилых номеров общежитий, служебных помещений административных зданий, коридоров, лестниц, санузлов.\nУдаление пыли, подметает и моет вручную или с помощью машин и приспособлений стены, полы, потолки, оконные рамы и стекла, дверные блоки, мебель и ковровые изделия.\nЧистка и дезинфекция унитазов, ванн, раковин и другого санитарно-технического оборудования.\nСмена постельного белья и полотенец, согласно установленного графика\nОчистка урн от бумаги и промывку их дезинфицирующими растворами.\nСбор мусора и отнесение его в установленное место.\nСоблюдение правил санитарии и гигиены в убираемых помещениях.",
+    "datePosted": "2026-08-23",
+    "validThrough": "2026-09-23T10:17:14+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Сана Сервис",
+      "sameAs": "https://rabota.kz/company/60a6158cbcf9e1000f8fa766"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

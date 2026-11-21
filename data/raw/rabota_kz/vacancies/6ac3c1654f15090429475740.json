@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D1%81%D0%BF%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D1%8C/6ac3c1654f15090429475740",
+  "fetched_at": "2026-11-21T11:44:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYzNjMTY1NGYxNTA5MDQyOTQ3NTc0MA==",
+    "cabinetId": "6a3511aee5ec030099f0b949",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-05T15:25:25.325Z",
+    "position": "Воспитатель",
+    "status": "approved",
+    "salary": {
+      "from": 240000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ac3c00fd07e0e07e9dafc8a",
+      "displayedName": "Детский сад \"Mary Poppins\"",
+      "name": "Mary Poppins",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-06T11:28:32.607Z",
+      "cabinetId": "6a3511aee5ec030099f0b949",
+      "id": "Q29tcGFueTo2YWMzYzAwZmQwN2UwZTA3ZTlkYWZjOGE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Дошкольное педагогическое образование",
+      "Ответственность, доброжелательность",
+      "Любовь к детям, умение работать в команде"
+    ],
+    "_id": "6ac3c1654f15090429475740",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"c9b9b\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3jh36\",\"text\":\"В наш дружный коллектив ищем заботливого и ответственного воспитателя, который любит работать с детьми. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2h6u\",\"text\":\"Детский сад работает с 2012 года. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37j8a\",\"text\":\"Мы ценим тёплую атмосферу, взаимную поддержку и доброжелательное общение с родителями.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9fpho\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"36g3\",\"text\":\"Присмотр и уход за детьми, обеспечение их безопасности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47b8s\",\"text\":\"Проведение развивающих занятий, игр и творческих мероприятий с учётом возраста детей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5cpot\",\"text\":\"Организация режима дня: прогулок, питания, отдыха и занятий.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gh5j\",\"text\":\"Помощь детям в развитии самостоятельности и навыков общения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fidrb\",\"text\":\"Взаимодействие с родителями по вопросам самочувствия и развития ребёнка.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"besn\",\"text\":\"Соблюдение санитарно-гигиенических правил и порядка в группе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24uma\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bv27t\",\"text\":\"Педагогическое дошкольное образование(желательно).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2b52l\",\"text\":\"Опыт работы с дошкольниками приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32ma3\",\"text\":\"Любовь к детям, терпение и внимательность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chfi6\",\"text\":\"Ответственность, грамотная речь и умение работать в команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fmmnt\",\"text\":\"Уважительное отношение к детям, родителям и коллегам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fma03\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2de7c\",\"text\":\"Работа в частном детском саду.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bokth\",\"text\":\"Дружный коллектив и поддержка коллег.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86hhs\",\"text\":\"Заработная плата и график обсуждаются на собеседовании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31uuc\",\"text\":\"Будем рады познакомиться с Вами!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzNjMTY1NGYxNTA5MDQyOTQ3NTc0MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac3c1654f15090429475740",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac3c1654f15090429475740",
+          "position": "Воспитатель",
+          "id": "Sm9iOjZhYzNjMTY1NGYxNTA5MDQyOTQ3NTc0MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ac3c00fd07e0e07e9dafc8a",
+    "description": " \nВ наш дружный коллектив ищем заботливого и ответственного воспитателя, который любит работать с детьми. \nДетский сад работает с 2012 года. \nМы ценим тёплую атмосферу, взаимную поддержку и доброжелательное общение с родителями.\nОбязанности:\nПрисмотр и уход за детьми, обеспечение их безопасности.\nПроведение развивающих занятий, игр и творческих мероприятий с учётом возраста детей.\nОрганизация режима дня: прогулок, питания, отдыха и занятий.\nПомощь детям в развитии самостоятельности и навыков общения.\nВзаимодействие с родителями по вопросам самочувствия и развития ребёнка.\nСоблюдение санитарно-гигиенических правил и порядка в группе.\nТребования:\nПедагогическое дошкольное образование(желательно).\nОпыт работы с дошкольниками приветствуется.\nЛюбовь к детям, терпение и внимательность.\nОтветственность, грамотная речь и умение работать в команде.\nУважительное отношение к детям, родителям и коллегам.\nУсловия:\nРабота в частном детском саду.\nДружный коллектив и поддержка коллег.\nЗаработная плата и график обсуждаются на собеседовании.\nБудем рады познакомиться с Вами!",
+    "createdAt": "2026-10-05T15:25:25.321Z",
+    "stats": {
+      "views": 67,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Воспитатель",
+    "description": " \nВ наш дружный коллектив ищем заботливого и ответственного воспитателя, который любит работать с детьми. \nДетский сад работает с 2012 года. \nМы ценим тёплую атмосферу, взаимную поддержку и доброжелательное общение с родителями.\nОбязанности:\nПрисмотр и уход за детьми, обеспечение их безопасности.\nПроведение развивающих занятий, игр и творческих мероприятий с учётом возраста детей.\nОрганизация режима дня: прогулок, питания, отдыха и занятий.\nПомощь детям в развитии самостоятельности и навыков общения.\nВзаимодействие с родителями по вопросам самочувствия и развития ребёнка.\nСоблюдение санитарно-гигиенических правил и порядка в группе.\nТребования:\nПедагогическое дошкольное образование(желательно).\nОпыт работы с дошкольниками приветствуется.\nЛюбовь к детям, терпение и внимательность.\nОтветственность, грамотная речь и умение работать в команде.\nУважительное отношение к детям, родителям и коллегам.\nУсловия:\nРабота в частном детском саду.\nДружный коллектив и поддержка коллег.\nЗаработная плата и график обсуждаются на собеседовании.\nБудем рады познакомиться с Вами!",
+    "datePosted": "2026-10-05",
+    "validThrough": "2026-11-05T15:25:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Детский сад \"Mary Poppins\"",
+      "sameAs": "https://rabota.kz/company/6ac3c00fd07e0e07e9dafc8a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 240000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

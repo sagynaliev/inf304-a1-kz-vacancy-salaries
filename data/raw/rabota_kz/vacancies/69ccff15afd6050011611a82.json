@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%B2%D0%B0%D1%80/69ccff15afd6050011611a82",
+  "fetched_at": "2026-11-21T12:04:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5Y2NmZjE1YWZkNjA1MDAxMTYxMWE4Mg==",
+    "cabinetId": "66013c788e91c74fd1b5849f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-01T11:19:20.867Z",
+    "position": "Повар",
+    "status": "approved",
+    "salary": {
+      "from": 15000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66013f812ffc7f24a501d86d",
+      "displayedName": "Trilith Plastic",
+      "name": "Трилис-Пластик",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-03-26T07:51:09.978Z",
+      "cabinetId": "66013c788e91c74fd1b5849f",
+      "id": "Q29tcGFueTo2NjAxM2Y4MTJmZmM3ZjI0YTUwMWQ4NmQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт работы",
+      "Знание казахской кухни",
+      "Чистоплотность"
+    ],
+    "_id": "69ccff15afd6050011611a82",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ebr2b\",\"text\":\"Малочисленная семья ищет повара чистоплотную с умением вкусно и качество готовить казахскую кухню (в основном). Работа с 10.00 до 15.00, пять или шесть раз в неделю (обговаривается при встрече). Требование содержать кухню (место готовки) в чистоте. Желательно (но не критично) чтоб кандидат проживал в приближенных районах к Коттеджному городку \\\"Тау-Самал\\\" (Ашимова - Шаляпина). Возраст от 27 до 60 лет. Зарплата от 15 000 тенге / день.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Y2NmZjE1YWZkNjA1MDAxMTYxMWE4Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ccff15afd6050011611a82",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ccff15afd6050011611a82",
+          "position": "Повар",
+          "id": "Sm9iOjY5Y2NmZjE1YWZkNjA1MDAxMTYxMWE4Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66013f812ffc7f24a501d86d",
+    "description": "Малочисленная семья ищет повара чистоплотную с умением вкусно и качество готовить казахскую кухню (в основном). Работа с 10.00 до 15.00, пять или шесть раз в неделю (обговаривается при встрече). Требование содержать кухню (место готовки) в чистоте. Желательно (но не критично) чтоб кандидат проживал в приближенных районах к Коттеджному городку \"Тау-Самал\" (Ашимова - Шаляпина). Возраст от 27 до 60 лет. Зарплата от 15 000 тенге / день.",
+    "createdAt": "2026-04-01T11:18:45.412Z",
+    "stats": {
+      "views": 89,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Повар",
+    "description": "Малочисленная семья ищет повара чистоплотную с умением вкусно и качество готовить казахскую кухню (в основном). Работа с 10.00 до 15.00, пять или шесть раз в неделю (обговаривается при встрече). Требование содержать кухню (место готовки) в чистоте. Желательно (но не критично) чтоб кандидат проживал в приближенных районах к Коттеджному городку \"Тау-Самал\" (Ашимова - Шаляпина). Возраст от 27 до 60 лет. Зарплата от 15 000 тенге / день.",
+    "datePosted": "2026-04-01",
+    "validThrough": "2026-05-01T11:18:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Trilith Plastic",
+      "sameAs": "https://rabota.kz/company/66013f812ffc7f24a501d86d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 15000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

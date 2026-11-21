@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D0%B5%D1%80/6a2126a5eb956200759b5ef6",
+  "fetched_at": "2026-11-21T11:58:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMjEyNmE1ZWI5NTYyMDA3NTliNWVmNg==",
+    "cabinetId": "69a80d8afe43cb001157cd96",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-04T07:17:58.005Z",
+    "position": "Дизайнер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a8125bb78b8800110dfa05",
+      "displayedName": "Рекламика",
+      "name": "«Almaty merch»",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-03-04T12:41:35.208Z",
+      "cabinetId": "69a80d8afe43cb001157cd96",
+      "id": "Q29tcGFueTo2OWE4MTI1YmI3OGI4ODAwMTEwZGZhMDU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Пользователь ПК, Adobe Photoshop,CorelDRAW",
+      "Работа с оргтехникой, Полиграфия,",
+      "Внимательность к мелочам, Internet"
+    ],
+    "_id": "6a2126a5eb956200759b5ef6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"aahrr\",\"text\":\"В связи с расширением компании, ищем в наш креативный коллектив дизайнера \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":74,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"66qq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6slrj\",\"text\":\"Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbi6c\",\"text\":\"Создание дизайнов визиток, экосумок, лифлет итд\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhub7\",\"text\":\"распечатка на принтерах ксерокс\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4rsv1\",\"text\":\"контроль наличия бумаги и чернил\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62h11\",\"text\":\"поддержание чистоты на рабочем месте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rs0q\",\"text\":\"Своевременная сдача макетов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"at0rr\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9n6dn\",\"text\":\"аккуратность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rulg\",\"text\":\"ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3972\",\"text\":\"экономное расходование материалов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9uong\",\"text\":\"пунктуальность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"25hnh\",\"text\":\"умение работать в коллективе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2pbu7\",\"text\":\"креативность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cds08\",\"text\":\"инициативность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"em19p\",\"text\":\" Условия работы:\\n- Место работы: ул. Дауылбаева, 17В (район Саина - Жандосова)\\n- График работы: 5/2 с 9:00 до 18:00\\n- Зарплата: от 200.000тг\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c7pqi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41uob\",\"text\":\" Контакты:\\nЗвоните или пишите в WhatsApp +7 777 423 7234 (Светлана)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjEyNmE1ZWI5NTYyMDA3NTliNWVmNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2126a5eb956200759b5ef6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2126a5eb956200759b5ef6",
+          "position": "Дизайнер",
+          "id": "Sm9iOjZhMjEyNmE1ZWI5NTYyMDA3NTliNWVmNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a8125bb78b8800110dfa05",
+    "description": "В связи с расширением компании, ищем в наш креативный коллектив дизайнера \n\nОбязанности: \nСоздание дизайнов визиток, экосумок, лифлет итд\nраспечатка на принтерах ксерокс\nконтроль наличия бумаги и чернил\nподдержание чистоты на рабочем месте\nСвоевременная сдача макетов\nТребования:\nаккуратность\nответственность\nэкономное расходование материалов\nпунктуальность\nумение работать в коллективе\nкреативность\nинициативность\n Условия работы:\n- Место работы: ул. Дауылбаева, 17В (район Саина - Жандосова)\n- График работы: 5/2 с 9:00 до 18:00\n- Зарплата: от 200.000тг\n\n Контакты:\nЗвоните или пишите в WhatsApp +7 777 423 7234 (Светлана)",
+    "createdAt": "2026-06-04T07:17:57.998Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Дизайнер",
+    "description": "В связи с расширением компании, ищем в наш креативный коллектив дизайнера \n\nОбязанности: \nСоздание дизайнов визиток, экосумок, лифлет итд\nраспечатка на принтерах ксерокс\nконтроль наличия бумаги и чернил\nподдержание чистоты на рабочем месте\nСвоевременная сдача макетов\nТребования:\nаккуратность\nответственность\nэкономное расходование материалов\nпунктуальность\nумение работать в коллективе\nкреативность\nинициативность\n Условия работы:\n- Место работы: ул. Дауылбаева, 17В (район Саина - Жандосова)\n- График работы: 5/2 с 9:00 до 18:00\n- Зарплата: от 200.000тг\n\n Контакты:\nЗвоните или пишите в WhatsApp +7 777 423 7234 (Светлана)",
+    "datePosted": "2026-06-04",
+    "validThrough": "2026-07-04T07:17:57+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Рекламика",
+      "sameAs": "https://rabota.kz/company/69a8125bb78b8800110dfa05"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

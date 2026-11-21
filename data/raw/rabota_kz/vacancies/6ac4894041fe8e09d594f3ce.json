@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D1%81%D0%B0%D0%BC%D0%BE%D1%81%D0%B2%D0%B0%D0%BB%D0%B0%20%D0%9C%D0%A2-86/6ac4894041fe8e09d594f3ce",
+  "fetched_at": "2026-11-21T11:44:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYzQ4OTQwNDFmZThlMDlkNTk0ZjNjZQ==",
+    "cabinetId": "6abf3e9eb29280002d4fd70e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-06T05:38:31.881Z",
+    "position": "Водитель самосвала МТ-86",
+    "status": "approved",
+    "salary": {
+      "from": 320000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abf3f66eca9ab03d5c66bcd",
+      "displayedName": "Alfa Plast",
+      "name": "Alfa plast",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-06T11:29:33.980Z",
+      "cabinetId": "6abf3e9eb29280002d4fd70e",
+      "id": "Q29tcGFueTo2YWJmM2Y2NmVjYTlhYjAzZDVjNjZiY2Q=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Разряд 6 по управлению грузовой техникой"
+    ],
+    "_id": "6ac4894041fe8e09d594f3ce",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6qrus\",\"text\":\" Водитель самосвала МТ-86!\\n• Требуемый опыт работы: 1-3 года\\n• Полная занятость, полный день, вахта 15/15\\nОбязанности:\\n• Транспортировка горной массы;\\n• Обслуживание машины\\nТребования:\\n• Опыт работы в карьере;\\n• Наличие сертификата \\\"водитель карьерного самосвала\\\" или \\\"водитель грузового автомобиля 6 разряда\\\"..\\nУсловия:\\n• Питание, проживание - бесплатно;\\n• Оформление согласно ТК РК;\\n• Зарплата вовремя. на руки на карту банка \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzQ4OTQwNDFmZThlMDlkNTk0ZjNjZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac4894041fe8e09d594f3ce",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac4894041fe8e09d594f3ce",
+          "position": "Водитель самосвала МТ-86",
+          "id": "Sm9iOjZhYzQ4OTQwNDFmZThlMDlkNTk0ZjNjZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abf3f66eca9ab03d5c66bcd",
+    "description": " Водитель самосвала МТ-86!\n• Требуемый опыт работы: 1-3 года\n• Полная занятость, полный день, вахта 15/15\nОбязанности:\n• Транспортировка горной массы;\n• Обслуживание машины\nТребования:\n• Опыт работы в карьере;\n• Наличие сертификата \"водитель карьерного самосвала\" или \"водитель грузового автомобиля 6 разряда\"..\nУсловия:\n• Питание, проживание - бесплатно;\n• Оформление согласно ТК РК;\n• Зарплата вовремя. на руки на карту банка ",
+    "createdAt": "2026-10-06T05:38:08.733Z",
+    "stats": {
+      "views": 77,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель самосвала МТ-86",
+    "description": " Водитель самосвала МТ-86!\n• Требуемый опыт работы: 1-3 года\n• Полная занятость, полный день, вахта 15/15\nОбязанности:\n• Транспортировка горной массы;\n• Обслуживание машины\nТребования:\n• Опыт работы в карьере;\n• Наличие сертификата \"водитель карьерного самосвала\" или \"водитель грузового автомобиля 6 разряда\"..\nУсловия:\n• Питание, проживание - бесплатно;\n• Оформление согласно ТК РК;\n• Зарплата вовремя. на руки на карту банка ",
+    "datePosted": "2026-10-06",
+    "validThrough": "2026-11-06T05:38:08+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Alfa Plast",
+      "sameAs": "https://rabota.kz/company/6abf3f66eca9ab03d5c66bcd"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

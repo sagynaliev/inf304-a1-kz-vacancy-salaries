@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a44d92c143fd60011f1410e",
+  "fetched_at": "2026-11-21T11:55:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNDRkOTJjMTQzZmQ2MDAxMWYxNDEwZQ==",
+    "cabinetId": "69954135686cf8002d061cee",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-01T09:14:51.422Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a44d889143fd60011f140b0",
+      "displayedName": "MSK GROUP KZ",
+      "name": "MSK GROUP KZ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-01T11:56:03.806Z",
+      "cabinetId": "69954135686cf8002d061cee",
+      "id": "Q29tcGFueTo2YTQ0ZDg4OTE0M2ZkNjAwMTFmMTQwYjA=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Учет на производстве"
+    ],
+    "_id": "6a44d92c143fd60011f1410e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"17el\",\"text\":\"Производственной компании требуется бухгалтер по производству, опыт работы от 3-х лет. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1d0lm\",\"text\":\"Мы ждём от вас:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cnue4\",\"text\":\"опыт работы в сфере производства от 3 лет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":33,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"arrf4\",\"text\":\"знание процедур и требований на бухгалтерском участке;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kipv\",\"text\":\"внимательность к деталям и аналитический склад ума;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fjf23\",\"text\":\"умение работать с документами и сроками.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"92r09\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"77ulj\",\"text\":\"официальное трудоустройство по ТК РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dj5pg\",\"text\":\"5‑дневную рабочую неделю (пн– пт);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhf3f\",\"text\":\"удобный график: с 8:00 до 17:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nu19\",\"text\":\"место работы: Усть-Каменогорск, ул. Малдыбаева, 173/1;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5aif0\",\"text\":\"комфортные условия: на территории есть столовая;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a794h\",\"text\":\" размер зарплаты обсудим на собеседовании (индивидуально, с учётом вашего опыта и компетенций).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hnoa\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDRkOTJjMTQzZmQ2MDAxMWYxNDEwZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a44d92c143fd60011f1410e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a44d92c143fd60011f1410e",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhNDRkOTJjMTQzZmQ2MDAxMWYxNDEwZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a44d889143fd60011f140b0",
+    "description": "Производственной компании требуется бухгалтер по производству, опыт работы от 3-х лет. \nМы ждём от вас:\nопыт работы в сфере производства от 3 лет;\nзнание процедур и требований на бухгалтерском участке;\nвнимательность к деталям и аналитический склад ума;\nумение работать с документами и сроками.\nЧто мы предлагаем:\nофициальное трудоустройство по ТК РК;\n5‑дневную рабочую неделю (пн– пт);\nудобный график: с 8:00 до 17:00;\nместо работы: Усть-Каменогорск, ул. Малдыбаева, 173/1;\nкомфортные условия: на территории есть столовая;\n размер зарплаты обсудим на собеседовании (индивидуально, с учётом вашего опыта и компетенций).\n",
+    "createdAt": "2026-07-01T09:09:00.406Z",
+    "stats": {
+      "views": 102,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Производственной компании требуется бухгалтер по производству, опыт работы от 3-х лет. \nМы ждём от вас:\nопыт работы в сфере производства от 3 лет;\nзнание процедур и требований на бухгалтерском участке;\nвнимательность к деталям и аналитический склад ума;\nумение работать с документами и сроками.\nЧто мы предлагаем:\nофициальное трудоустройство по ТК РК;\n5‑дневную рабочую неделю (пн– пт);\nудобный график: с 8:00 до 17:00;\nместо работы: Усть-Каменогорск, ул. Малдыбаева, 173/1;\nкомфортные условия: на территории есть столовая;\n размер зарплаты обсудим на собеседовании (индивидуально, с учётом вашего опыта и компетенций).\n",
+    "datePosted": "2026-07-01",
+    "validThrough": "2026-08-01T09:09:00+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "MSK GROUP KZ",
+      "sameAs": "https://rabota.kz/company/6a44d889143fd60011f140b0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

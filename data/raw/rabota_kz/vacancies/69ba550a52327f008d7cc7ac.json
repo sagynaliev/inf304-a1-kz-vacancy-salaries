@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%B4%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B0/69ba550a52327f008d7cc7ac",
+  "fetched_at": "2026-11-21T12:05:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YmE1NTBhNTIzMjdmMDA4ZDdjYzdhYw==",
+    "cabinetId": "69ba3b71ba0035009931b597",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-18T07:32:26.096Z",
+    "position": "Медсестра",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ba5433e11c0601053fc5f1",
+      "displayedName": null,
+      "name": "\"Zaman Medical\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69ba3b71ba0035009931b597",
+      "id": "Q29tcGFueTo2OWJhNTQzM2UxMWMwNjAxMDUzZmM1ZjE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Проводить физио процедуры",
+      "Стерилизация и обработка инструментов",
+      "Подготовка кабинетов врачей"
+    ],
+    "_id": "69ba550a52327f008d7cc7ac",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"amhtu\",\"text\":\"Многопрофильная клиника, на левом берегу ищет специалиста с четкой дисциплиной, целеустремленностью, умением быстро обучаться и с сильными коммуникационными навыками. который умеет работать с пациентами. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"576uc\",\"text\":\"Локация: Астана\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bidfm\",\"text\":\"График: 6/1\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5seig\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jjjd\",\"text\":\"* проводить физио процедуры \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3hfbv\",\"text\":\"* ставить укол и систему\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jj29\",\"text\":\"•стерилизация и обработка инструментов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42mc1\",\"text\":\"* введение журналов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejmvv\",\"text\":\"* Подготовка кабинетов врачей\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2atv\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0sm3\",\"text\":\"* Среднее медицинское образование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqvft\",\"text\":\"* Специализация: физиотерапия/ процедурный кабинет \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fosn\",\"text\":\"* Хорошие коммуникационные\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"781jo\",\"text\":\"* Желание работать на результат \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"tuk6\",\"text\":\"* Пунктуальность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fbntm\",\"text\":\"* Обучаемость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3odi\",\"text\":\"* Исполнительность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dk64a\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0f3m\",\"text\":\"Заработная плата:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4g5n8\",\"text\":\"300 000 - 400 000 тенге\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9sokv\",\"text\":\"* Работа в современной клинике\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5nsd2\",\"text\":\"* Возможность профессионального роста\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YmE1NTBhNTIzMjdmMDA4ZDdjYzdhYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ba550a52327f008d7cc7ac",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ba550a52327f008d7cc7ac",
+          "position": "Медсестра",
+          "id": "Sm9iOjY5YmE1NTBhNTIzMjdmMDA4ZDdjYzdhYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ba5433e11c0601053fc5f1",
+    "description": "Многопрофильная клиника, на левом берегу ищет специалиста с четкой дисциплиной, целеустремленностью, умением быстро обучаться и с сильными коммуникационными навыками. который умеет работать с пациентами. \nЛокация: Астана\nГрафик: 6/1\nОбязанности\n* проводить физио процедуры \n* ставить укол и систему\n•стерилизация и обработка инструментов \n* введение журналов \n* Подготовка кабинетов врачей\nТребования\n* Среднее медицинское образование\n* Специализация: физиотерапия/ процедурный кабинет \n* Хорошие коммуникационные\n* Желание работать на результат \n* Пунктуальность\n* Обучаемость\n* Исполнительность\nУсловия\nЗаработная плата:\n300 000 - 400 000 тенге\n* Работа в современной клинике\n* Возможность профессионального роста",
+    "createdAt": "2026-03-18T07:32:26.083Z",
+    "stats": {
+      "views": 183,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Медсестра",
+    "description": "Многопрофильная клиника, на левом берегу ищет специалиста с четкой дисциплиной, целеустремленностью, умением быстро обучаться и с сильными коммуникационными навыками. который умеет работать с пациентами. \nЛокация: Астана\nГрафик: 6/1\nОбязанности\n* проводить физио процедуры \n* ставить укол и систему\n•стерилизация и обработка инструментов \n* введение журналов \n* Подготовка кабинетов врачей\nТребования\n* Среднее медицинское образование\n* Специализация: физиотерапия/ процедурный кабинет \n* Хорошие коммуникационные\n* Желание работать на результат \n* Пунктуальность\n* Обучаемость\n* Исполнительность\nУсловия\nЗаработная плата:\n300 000 - 400 000 тенге\n* Работа в современной клинике\n* Возможность профессионального роста",
+    "datePosted": "2026-03-18",
+    "validThrough": "2026-04-18T07:32:26+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "\"Zaman Medical\"",
+      "sameAs": "https://rabota.kz/company/69ba5433e11c0601053fc5f1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

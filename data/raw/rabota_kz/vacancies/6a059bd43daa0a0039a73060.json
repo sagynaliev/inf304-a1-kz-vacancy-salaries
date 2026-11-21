@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B5/6a059bd43daa0a0039a73060",
+  "fetched_at": "2026-11-21T12:00:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDU5YmQ0M2RhYTBhMDAzOWE3MzA2MA==",
+    "cabinetId": "6a0598464566f600111679f6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-14T09:54:28.746Z",
+    "position": "Разнорабочие",
+    "status": "approved",
+    "salary": {
+      "from": 280000,
+      "to": 320000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a059ac33daa0a0039a72fe4",
+      "displayedName": "ТОО Jaryq Aq Jol",
+      "name": "\"Jaryq Aq-Jol\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-14T12:40:47.368Z",
+      "cabinetId": "6a0598464566f600111679f6",
+      "id": "Q29tcGFueTo2YTA1OWFjMzNkYWEwYTAwMzlhNzJmZTQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Работа по уборке территории с 7 утра до 17 "
+    ],
+    "_id": "6a059bd43daa0a0039a73060",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a7o2i\",\"text\":\"Требуется разнорабочие по уборке территории района Алматы. Начало с 7:00 до 11:00, обед с 11:00 до 13:00, работа с 13:00 до 16:30.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDU5YmQ0M2RhYTBhMDAzOWE3MzA2MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a059bd43daa0a0039a73060",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a059bd43daa0a0039a73060",
+          "position": "Разнорабочие",
+          "id": "Sm9iOjZhMDU5YmQ0M2RhYTBhMDAzOWE3MzA2MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a059ac33daa0a0039a72fe4",
+    "description": "Требуется разнорабочие по уборке территории района Алматы. Начало с 7:00 до 11:00, обед с 11:00 до 13:00, работа с 13:00 до 16:30.",
+    "createdAt": "2026-05-14T09:54:28.745Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочие",
+    "description": "Требуется разнорабочие по уборке территории района Алматы. Начало с 7:00 до 11:00, обед с 11:00 до 13:00, работа с 13:00 до 16:30.",
+    "datePosted": "2026-05-14",
+    "validThrough": "2026-06-14T09:54:28+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Jaryq Aq Jol",
+      "sameAs": "https://rabota.kz/company/6a059ac33daa0a0039a72fe4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 320000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

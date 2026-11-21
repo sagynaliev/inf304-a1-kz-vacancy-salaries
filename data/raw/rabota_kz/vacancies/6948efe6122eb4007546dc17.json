@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA/6948efe6122eb4007546dc17",
+  "fetched_at": "2026-11-21T11:57:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NDhlZmU2MTIyZWI0MDA3NTQ2ZGMxNw==",
+    "cabinetId": "6943ce192f934700996c71c4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-11T07:30:40.739Z",
+    "position": "Уборщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6943cf548bee2100117eadb4",
+      "displayedName": "The Menu",
+      "name": "\"Атчибаев Нуржан\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-12-19T07:11:19.700Z",
+      "cabinetId": "6943ce192f934700996c71c4",
+      "id": "Q29tcGFueTo2OTQzY2Y1NDhiZWUyMTAwMTE3ZWFkYjQ=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "shift",
+      "intern"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Чистоплотность",
+      "Аккуратность"
+    ],
+    "_id": "6948efe6122eb4007546dc17",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"blf8f\",\"text\":\"требуется тех персонал (уборщики женщины, молодые, чистоплотные, аккуратные 4 ед.)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bhcg\",\"text\":\"обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"85bic\",\"text\":\"уборка зала и служебного помещения;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7d0p2\",\"text\":\"поддержание чистоты и соблюдение санитарных норм;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ju2c\",\"text\":\"условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"26qfp\",\"text\":\"график работы: 6/1 с 07:00 до 19:00 день\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fulhi\",\"text\":\" 6/1 с 17:00 до 05:00 ночь\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5sl6k\",\"text\":\"работа в городе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"209bv\",\"text\":\"имеется развозка, питание\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aqc3l\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d5ac7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NDhlZmU2MTIyZWI0MDA3NTQ2ZGMxNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6948efe6122eb4007546dc17",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6948efe6122eb4007546dc17",
+          "position": "Уборщик",
+          "id": "Sm9iOjY5NDhlZmU2MTIyZWI0MDA3NTQ2ZGMxNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6943cf548bee2100117eadb4",
+    "description": "Требуется тех персонал (уборщики женщины, молодые, чистоплотные, аккуратные 4 ед.)\nобязанности:\nуборка зала и служебного помещения;\nподдержание чистоты и соблюдение санитарных норм;\nусловия:\nграфик работы: 6/1 с 07:00 до 19:00 день\n 6/1 с 17:00 до 05:00 ночь\nработа в городе\nимеется развозка, питание\n\n",
+    "createdAt": "2025-12-22T07:14:46.821Z",
+    "stats": {
+      "views": 189,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщик",
+    "description": "Требуется тех персонал (уборщики женщины, молодые, чистоплотные, аккуратные 4 ед.)\nобязанности:\nуборка зала и служебного помещения;\nподдержание чистоты и соблюдение санитарных норм;\nусловия:\nграфик работы: 6/1 с 07:00 до 19:00 день\n 6/1 с 17:00 до 05:00 ночь\nработа в городе\nимеется развозка, питание\n\n",
+    "datePosted": "2025-12-22",
+    "validThrough": "2026-01-22T07:14:46+00:00",
+    "employmentType": [
+      "shift",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "The Menu",
+      "sameAs": "https://rabota.kz/company/6943cf548bee2100117eadb4"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

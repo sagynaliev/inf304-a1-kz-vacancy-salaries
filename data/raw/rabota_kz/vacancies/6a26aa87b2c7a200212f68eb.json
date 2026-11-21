@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80/6a26aa87b2c7a200212f68eb",
+  "fetched_at": "2026-11-21T11:58:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMjZhYTg3YjJjN2EyMDAyMTJmNjhlYg==",
+    "cabinetId": "6a2694fdec47270011516f5d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-08T13:58:10.376Z",
+    "position": "Кассир",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a26a7ec0bb65500116ca412",
+      "displayedName": "KARDELENLER LİMİTED",
+      "name": "KARDELENLER DIŞ TİCARET LİMİTED ŞİRKETİ",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a2694fdec47270011516f5d",
+      "id": "Q29tcGFueTo2YTI2YTdlYzBiYjY1NTAwMTE2Y2E0MTI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a26aa87b2c7a200212f68eb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4m7f\",\"text\":\"Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6g1bn\",\"text\":\"Прием денежных средств от клиентов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8sgu1\",\"text\":\"Ведение учета и регистрация финансовых операций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eer5q\",\"text\":\"Формирование ежедневной отчетности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tuj4\",\"text\":\"Своевременное перечисление денежных средств в соответствии с внутренними регламентами компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4knhf\",\"text\":\"Контроль правильности оформления платежных документов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ubte\",\"text\":\"Соблюдение финансовой дисциплины и внутренних процедур компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmeum\",\"text\":\"Взаимодействие с руководством по вопросам отчетности и денежных операций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ldml\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4f0fn\",\"text\":\"Возраст от 19 года.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nte7\",\"text\":\"Наличие документа, удостоверяющего личность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"euhdi\",\"text\":\"Ответственность, внимательность и аккуратность в работе с денежными средствами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffj8p\",\"text\":\"Отсутствие непогашенных судимостей за экономические и имущественные преступления будет преимуществом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ac50\",\"text\":\"Мы предлагаем:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"blnca\",\"text\":\"Стабильное сотрудничество.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fmh6m\",\"text\":\"Своевременную выплату вознаграждения.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnghu\",\"text\":\"Прозрачные условия работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fs71\",\"text\":\"Обучение внутренним процедурам компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fojq\",\"text\":\"Возможность долгосрочного сотрудничества и профессионального развития.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bkpp6\",\"text\":\"Дополнительная информация:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9v1iv\",\"text\":\"Работа связана с приемом и учетом денежных средств, поэтому для данной должности предусмотрены процедуры расширенной идентификации сотрудника, подписание договора о полной материальной ответственности, соглашения о конфиденциальности (NDA)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjZhYTg3YjJjN2EyMDAyMTJmNjhlYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a26aa87b2c7a200212f68eb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a26aa87b2c7a200212f68eb",
+          "position": "Кассир",
+          "id": "Sm9iOjZhMjZhYTg3YjJjN2EyMDAyMTJmNjhlYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a26a7ec0bb65500116ca412",
+    "description": "Обязанности:\nПрием денежных средств от клиентов.\nВедение учета и регистрация финансовых операций.\nФормирование ежедневной отчетности.\nСвоевременное перечисление денежных средств в соответствии с внутренними регламентами компании.\nКонтроль правильности оформления платежных документов.\nСоблюдение финансовой дисциплины и внутренних процедур компании.\nВзаимодействие с руководством по вопросам отчетности и денежных операций.\nТребования:\nВозраст от 19 года.\nНаличие документа, удостоверяющего личность.\nОтветственность, внимательность и аккуратность в работе с денежными средствами.\nОтсутствие непогашенных судимостей за экономические и имущественные преступления будет преимуществом.\nМы предлагаем:\nСтабильное сотрудничество.\nСвоевременную выплату вознаграждения.\nПрозрачные условия работы.\nОбучение внутренним процедурам компании.\nВозможность долгосрочного сотрудничества и профессионального развития.\nДополнительная информация:\nРабота связана с приемом и учетом денежных средств, поэтому для данной должности предусмотрены процедуры расширенной идентификации сотрудника, подписание договора о полной материальной ответственности, соглашения о конфиденциальности (NDA)",
+    "createdAt": "2026-06-08T11:41:59.513Z",
+    "stats": {
+      "views": 261,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир",
+    "description": "Обязанности:\nПрием денежных средств от клиентов.\nВедение учета и регистрация финансовых операций.\nФормирование ежедневной отчетности.\nСвоевременное перечисление денежных средств в соответствии с внутренними регламентами компании.\nКонтроль правильности оформления платежных документов.\nСоблюдение финансовой дисциплины и внутренних процедур компании.\nВзаимодействие с руководством по вопросам отчетности и денежных операций.\nТребования:\nВозраст от 19 года.\nНаличие документа, удостоверяющего личность.\nОтветственность, внимательность и аккуратность в работе с денежными средствами.\nОтсутствие непогашенных судимостей за экономические и имущественные преступления будет преимуществом.\nМы предлагаем:\nСтабильное сотрудничество.\nСвоевременную выплату вознаграждения.\nПрозрачные условия работы.\nОбучение внутренним процедурам компании.\nВозможность долгосрочного сотрудничества и профессионального развития.\nДополнительная информация:\nРабота связана с приемом и учетом денежных средств, поэтому для данной должности предусмотрены процедуры расширенной идентификации сотрудника, подписание договора о полной материальной ответственности, соглашения о конфиденциальности (NDA)",
+    "datePosted": "2026-06-08",
+    "validThrough": "2026-07-08T11:41:59+00:00",
+    "employmentType": [
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "KARDELENLER LİMİTED",
+      "sameAs": "https://rabota.kz/company/6a26a7ec0bb65500116ca412"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

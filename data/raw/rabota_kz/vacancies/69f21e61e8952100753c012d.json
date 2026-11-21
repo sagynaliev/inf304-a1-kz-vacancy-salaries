@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%B1%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/69f21e61e8952100753c012d",
+  "fetched_at": "2026-11-21T12:02:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZjIxZTYxZTg5NTIxMDA3NTNjMDEyZA==",
+    "cabinetId": "69f20a80983abc00f92e0b46",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-29T15:06:09.272Z",
+    "position": "Главный бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 170000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f218bc24bd9c0105fb4ae5",
+      "displayedName": "ООО Фин Пэй",
+      "name": " Фин Пэй",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69f20a80983abc00f92e0b46",
+      "id": "Q29tcGFueTo2OWYyMThiYzI0YmQ5YzAxMDVmYjRhZTU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "partial",
+      "piecework"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "1C",
+      "Exel",
+      "Знание ПК"
+    ],
+    "_id": "69f21e61e8952100753c012d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"e5bsn\",\"text\":\"Вакансия: Главный бухгалтер (удалённо, частичная занятость)\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"au226\",\"text\":\"Компания новая, деятельность начальная.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"del76\",\"text\":\"Что делать:\\n· Поставить учёт с нуля\\n· Сдавать отчётность в налоговую РК\\n· Работать в 1С, Excel\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4hf0f\",\"text\":\"Требования:\\n· Знание 1С, Excel, ПК\\n· Опыт от 2 лет (можно просто уверенное владение)\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cf3j\",\"text\":\"Условия:\\n· Полная удалёнка\\n· По совместительству / частичная занятость\\n· Зарплата: от 170 000\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjIxZTYxZTg5NTIxMDA3NTNjMDEyZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f21e61e8952100753c012d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f21e61e8952100753c012d",
+          "position": "Главный бухгалтер",
+          "id": "Sm9iOjY5ZjIxZTYxZTg5NTIxMDA3NTNjMDEyZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f218bc24bd9c0105fb4ae5",
+    "description": "Вакансия: Главный бухгалтер (удалённо, частичная занятость)\n\nКомпания новая, деятельность начальная.\n\nЧто делать:\n· Поставить учёт с нуля\n· Сдавать отчётность в налоговую РК\n· Работать в 1С, Excel\n\nТребования:\n· Знание 1С, Excel, ПК\n· Опыт от 2 лет (можно просто уверенное владение)\n\nУсловия:\n· Полная удалёнка\n· По совместительству / частичная занятость\n· Зарплата: от 170 000",
+    "createdAt": "2026-04-29T15:06:09.271Z",
+    "stats": {
+      "views": 386,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Главный бухгалтер",
+    "description": "Вакансия: Главный бухгалтер (удалённо, частичная занятость)\n\nКомпания новая, деятельность начальная.\n\nЧто делать:\n· Поставить учёт с нуля\n· Сдавать отчётность в налоговую РК\n· Работать в 1С, Excel\n\nТребования:\n· Знание 1С, Excel, ПК\n· Опыт от 2 лет (можно просто уверенное владение)\n\nУсловия:\n· Полная удалёнка\n· По совместительству / частичная занятость\n· Зарплата: от 170 000",
+    "datePosted": "2026-04-29",
+    "validThrough": "2026-05-29T15:06:09+00:00",
+    "employmentType": [
+      "remote",
+      "partial",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ООО Фин Пэй",
+      "sameAs": "https://rabota.kz/company/69f218bc24bd9c0105fb4ae5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 170000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

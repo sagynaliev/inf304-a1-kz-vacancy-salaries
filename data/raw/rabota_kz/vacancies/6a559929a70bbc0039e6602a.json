@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA/6a559929a70bbc0039e6602a",
+  "fetched_at": "2026-11-21T11:54:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNTU5OTI5YTcwYmJjMDAzOWU2NjAyYQ==",
+    "cabinetId": "6a5595d08bad75008d38a2be",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-14T02:04:25.749Z",
+    "position": "Монтажник",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a559876c332de001183fe74",
+      "displayedName": "КазПромЭлектроГрупп",
+      "name": "КазПромЭлектроГрупп",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-15T13:26:45.764Z",
+      "cabinetId": "6a5595d08bad75008d38a2be",
+      "id": "Q29tcGFueTo2YTU1OTg3NmMzMzJkZTAwMTE4M2ZlNzQ=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Умение работать в коллективе."
+    ],
+    "_id": "6a559929a70bbc0039e6602a",
+    "jobVisibility": "published",
+    "descriptionRaw": "В подрядную организацию для устройства инженерных систем требуются монтажники. ",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTU5OTI5YTcwYmJjMDAzOWU2NjAyYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a559929a70bbc0039e6602a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a559929a70bbc0039e6602a",
+          "position": "Монтажник",
+          "id": "Sm9iOjZhNTU5OTI5YTcwYmJjMDAzOWU2NjAyYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a559876c332de001183fe74",
+    "description": "В подрядную организацию для устройства инженерных систем требуются монтажники. ",
+    "createdAt": "2026-07-14T02:04:25.748Z",
+    "stats": {
+      "views": 72,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Монтажник",
+    "description": "В подрядную организацию для устройства инженерных систем требуются монтажники. ",
+    "datePosted": "2026-07-14",
+    "validThrough": "2026-08-14T02:04:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "КазПромЭлектроГрупп",
+      "sameAs": "https://rabota.kz/company/6a559876c332de001183fe74"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

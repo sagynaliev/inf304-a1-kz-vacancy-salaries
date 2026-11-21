@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Junior%20HR%20Manager%20%D1%83%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE/6a27ef095c8c1600210e716e",
+  "fetched_at": "2026-11-21T11:58:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMjdlZjA5NWM4YzE2MDAyMTBlNzE2ZQ==",
+    "cabinetId": "6a27e7999f360200110afa49",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-09T10:46:33.054Z",
+    "position": "Junior HR Manager (удалённо)",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a27ec687bc17c001118687d",
+      "displayedName": "ТОО \"KASPI МАГАЗИН\"",
+      "name": "Арефьев Олег",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-09T12:21:55.153Z",
+      "cabinetId": "6a27e7999f360200110afa49",
+      "id": "Q29tcGFueTo2YTI3ZWM2ODdiYzE3YzAwMTExODY4N2Q=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответственность",
+      "Наличие ПК",
+      "Желание учиться"
+    ],
+    "_id": "6a27ef095c8c1600210e716e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bj95d\",\"text\":\"«Kaspi Магазин» — мы компания в сфере обработки данных и цифровых сервисов. Для поддержки процессов подбора персонала открыта позиция Junior HR Manager.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31t4o\",\"text\":\"Как проходит работа:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jqot\",\"text\":\"общение с кандидатами по актуальным вакансиям и условиям сотрудничества;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31im6\",\"text\":\"проведение первичных онлайн-собеседований по внутренним стандартам компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"k6id\",\"text\":\"координация записей на собеседования и согласование времени встреч;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8luri\",\"text\":\"взаимодействие с коллегами по открытым вакансиям и текущим потребностям в подборе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahfj\",\"text\":\"Для эффективной работы предусмотрено поэтапное ознакомление со всеми процессами и необходимыми инструментами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":109,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5244i\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gkrg\",\"text\":\"Что предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"64h0f\",\"text\":\"заработная плата от $1 000 + бонусная часть;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":20,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9itvn\",\"text\":\"дистанционный формат работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bceu1\",\"text\":\"оплачиваемое обучение для тех, кто начинает с нуля;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2r93c\",\"text\":\"возможность получить реальный опыт работы в сфере HR и рекрутинга;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hec2\",\"text\":\"доступ к внутренним материалам и инструментам для работы с кандидатами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fijq\",\"text\":\"Отправляйте отклик — с удовольствием рассмотрим вашу кандидатуру.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":65,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjdlZjA5NWM4YzE2MDAyMTBlNzE2ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a27ef095c8c1600210e716e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a27ef095c8c1600210e716e",
+          "position": "Junior HR Manager (удалённо)",
+          "id": "Sm9iOjZhMjdlZjA5NWM4YzE2MDAyMTBlNzE2ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a27ec687bc17c001118687d",
+    "description": "«Kaspi Магазин» — мы компания в сфере обработки данных и цифровых сервисов. Для поддержки процессов подбора персонала открыта позиция Junior HR Manager.\nКак проходит работа:\nобщение с кандидатами по актуальным вакансиям и условиям сотрудничества;\nпроведение первичных онлайн-собеседований по внутренним стандартам компании;\nкоординация записей на собеседования и согласование времени встреч;\nвзаимодействие с коллегами по открытым вакансиям и текущим потребностям в подборе.\nДля эффективной работы предусмотрено поэтапное ознакомление со всеми процессами и необходимыми инструментами.\n\nЧто предлагаем:\nзаработная плата от $1 000 + бонусная часть;\nдистанционный формат работы;\nоплачиваемое обучение для тех, кто начинает с нуля;\nвозможность получить реальный опыт работы в сфере HR и рекрутинга;\nдоступ к внутренним материалам и инструментам для работы с кандидатами.\nОтправляйте отклик — с удовольствием рассмотрим вашу кандидатуру.",
+    "createdAt": "2026-06-09T10:46:33.045Z",
+    "stats": {
+      "views": 555,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Junior HR Manager (удалённо)",
+    "description": "«Kaspi Магазин» — мы компания в сфере обработки данных и цифровых сервисов. Для поддержки процессов подбора персонала открыта позиция Junior HR Manager.\nКак проходит работа:\nобщение с кандидатами по актуальным вакансиям и условиям сотрудничества;\nпроведение первичных онлайн-собеседований по внутренним стандартам компании;\nкоординация записей на собеседования и согласование времени встреч;\nвзаимодействие с коллегами по открытым вакансиям и текущим потребностям в подборе.\nДля эффективной работы предусмотрено поэтапное ознакомление со всеми процессами и необходимыми инструментами.\n\nЧто предлагаем:\nзаработная плата от $1 000 + бонусная часть;\nдистанционный формат работы;\nоплачиваемое обучение для тех, кто начинает с нуля;\nвозможность получить реальный опыт работы в сфере HR и рекрутинга;\nдоступ к внутренним материалам и инструментам для работы с кандидатами.\nОтправляйте отклик — с удовольствием рассмотрим вашу кандидатуру.",
+    "datePosted": "2026-06-09",
+    "validThrough": "2026-07-09T10:46:33+00:00",
+    "employmentType": [
+      "full",
+      "remote",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"KASPI МАГАЗИН\"",
+      "sameAs": "https://rabota.kz/company/6a27ec687bc17c001118687d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

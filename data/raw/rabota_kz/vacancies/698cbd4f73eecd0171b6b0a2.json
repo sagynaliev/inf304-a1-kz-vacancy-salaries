@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/698cbd4f73eecd0171b6b0a2",
+  "fetched_at": "2026-11-21T12:08:32+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5OGNiZDRmNzNlZWNkMDE3MWI2YjBhMg==",
+    "cabinetId": "698cbbc90ec27e011dbe54bb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-11T17:33:03.029Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "698cbcb54e003a00819d76a3",
+      "displayedName": "ТОО DiPlastKZ",
+      "name": "DiPlastKZ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-12T11:35:53.741Z",
+      "cabinetId": "698cbbc90ec27e011dbe54bb",
+      "id": "Q29tcGFueTo2OThjYmNiNTRlMDAzYTAwODE5ZDc2YTM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "698cbd4f73eecd0171b6b0a2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cqqcg\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6tlde\",\"text\":\"- B2B продажи\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9imr3\",\"text\":\"- Поиск и привлечение новых клиентов, развитие клиентской базы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rppt\",\"text\":\"- Ведение полного цикла сделки: от первого контракта до оплаты и отгрузки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbrpu\",\"text\":\"- Планирование объемов продаж на будущие периоды.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a67g\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"avie4\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hdml\",\"text\":\"- Официальное трудоустройство согласно ТК РК\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a475s\",\"text\":\"- Стабильную и своевременную выплату заработной платы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3bvib\",\"text\":\"- Конкурентный уровень дохода (оклад + бонусы/премии)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"96e2i\",\"text\":\"-График работы: 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"69av0\",\"text\":\"- Поддерживаем инициативу сотрудников в расширении ассортимента и освоении новых рынков.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4c1j8\",\"text\":\"- Дружный коллектив и комфортные условия труда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pjj1\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"181i6\",\"text\":\" Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d6cfr\",\"text\":\"Навыки активных продаж и поиска клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehlh7\",\"text\":\"Умение вести переговоры\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6urgi\",\"text\":\"Готовность к командировкам;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9a7lg\",\"text\":\"Системное мышление, инициативность, самостоятельность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OGNiZDRmNzNlZWNkMDE3MWI2YjBhMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698cbd4f73eecd0171b6b0a2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698cbd4f73eecd0171b6b0a2",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5OGNiZDRmNzNlZWNkMDE3MWI2YjBhMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "698cbcb54e003a00819d76a3",
+    "description": "Обязанности:\n- B2B продажи\n- Поиск и привлечение новых клиентов, развитие клиентской базы\n- Ведение полного цикла сделки: от первого контракта до оплаты и отгрузки\n- Планирование объемов продаж на будущие периоды.\n \nМы предлагаем:\n- Официальное трудоустройство согласно ТК РК\n- Стабильную и своевременную выплату заработной платы\n- Конкурентный уровень дохода (оклад + бонусы/премии)\n-График работы: 5/2\n- Поддерживаем инициативу сотрудников в расширении ассортимента и освоении новых рынков.\n- Дружный коллектив и комфортные условия труда\n\n Требования:\nНавыки активных продаж и поиска клиентов\nУмение вести переговоры\nГотовность к командировкам;\nСистемное мышление, инициативность, самостоятельность.",
+    "createdAt": "2026-02-11T17:33:03.023Z",
+    "stats": {
+      "views": 162,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Обязанности:\n- B2B продажи\n- Поиск и привлечение новых клиентов, развитие клиентской базы\n- Ведение полного цикла сделки: от первого контракта до оплаты и отгрузки\n- Планирование объемов продаж на будущие периоды.\n \nМы предлагаем:\n- Официальное трудоустройство согласно ТК РК\n- Стабильную и своевременную выплату заработной платы\n- Конкурентный уровень дохода (оклад + бонусы/премии)\n-График работы: 5/2\n- Поддерживаем инициативу сотрудников в расширении ассортимента и освоении новых рынков.\n- Дружный коллектив и комфортные условия труда\n\n Требования:\nНавыки активных продаж и поиска клиентов\nУмение вести переговоры\nГотовность к командировкам;\nСистемное мышление, инициативность, самостоятельность.",
+    "datePosted": "2026-02-11",
+    "validThrough": "2026-03-11T17:33:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО DiPlastKZ",
+      "sameAs": "https://rabota.kz/company/698cbcb54e003a00819d76a3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

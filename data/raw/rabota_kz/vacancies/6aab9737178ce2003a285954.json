@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%B1%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6aab9737178ce2003a285954",
+  "fetched_at": "2026-11-21T11:46:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYWI5NzM3MTc4Y2UyMDAzYTI4NTk1NA==",
+    "cabinetId": "6aab9545a094ee0021821f10",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-17T07:31:03.401Z",
+    "position": "Главный бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 600000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aab95cb740a6c0051b25e81",
+      "displayedName": "ТОО Асхат Агро",
+      "name": "Асхат Агро",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aab9545a094ee0021821f10",
+      "id": "Q29tcGFueTo2YWFiOTVjYjc0MGE2YzAwNTFiMjVlODE=",
+      "location": {
+        "name": "Петропавловск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Петропавловск"
+    },
+    "skills": [
+      "Налоговый и бух учет",
+      "Налоговые, стат отчеты, отчеты в нац банк"
+    ],
+    "_id": "6aab9737178ce2003a285954",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7iapj\",\"text\":\"в ТОО сх требуется главный бухгалтер, с опытом ведения бухгалтерского и налогового учета, сдавать отчеты в статистику, налоговую, нац банк, финансовая отчетность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYWI5NzM3MTc4Y2UyMDAzYTI4NTk1NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aab9737178ce2003a285954",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aab9737178ce2003a285954",
+          "position": "Главный бухгалтер",
+          "id": "Sm9iOjZhYWI5NzM3MTc4Y2UyMDAzYTI4NTk1NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aab95cb740a6c0051b25e81",
+    "description": "В ТОО сх требуется главный бухгалтер, с опытом ведения бухгалтерского и налогового учета, сдавать отчеты в статистику, налоговую, нац банк, финансовая отчетность",
+    "createdAt": "2026-09-17T07:31:03.399Z",
+    "stats": {
+      "views": 81,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Главный бухгалтер",
+    "description": "В ТОО сх требуется главный бухгалтер, с опытом ведения бухгалтерского и налогового учета, сдавать отчеты в статистику, налоговую, нац банк, финансовая отчетность",
+    "datePosted": "2026-09-17",
+    "validThrough": "2026-10-17T07:31:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Асхат Агро",
+      "sameAs": "https://rabota.kz/company/6aab95cb740a6c0051b25e81"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Петропавловск"
+      }
+    }
+  }
+}

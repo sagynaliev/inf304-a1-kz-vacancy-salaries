@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%A4%D1%80%D0%B5%D0%B7%D0%B5%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/5c711133f8d058002a90aba7",
+  "fetched_at": "2026-11-21T12:14:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjVjNzExMTMzZjhkMDU4MDAyYTkwYWJhNw==",
+    "cabinetId": "5b7ba9409d58e8000e6424ef",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-23T05:16:56.254Z",
+    "position": "Фрезеровщик",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 270000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5b7d232b9d58e8000e65e2b1",
+      "displayedName": "",
+      "name": "Адал-Тау",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2018-08-22T08:48:38.305Z",
+      "cabinetId": "5b7ba9409d58e8000e6424ef",
+      "id": "Q29tcGFueTo1YjdkMjMyYjlkNThlODAwMGU2NWUyYjE=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "Горизонтальные, вертикальные фрез. станки"
+    ],
+    "_id": "5c711133f8d058002a90aba7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dvpvs\",\"text\":\"Пятидневка, оформление по трудовому договору, полный социальный пакет, пенсионный стаж. Отсутствие вредных привычек, исполнительных листов по алиментам и прочим задолженностям.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjVjNzExMTMzZjhkMDU4MDAyYTkwYWJhNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "5c711133f8d058002a90aba7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "5c711133f8d058002a90aba7",
+          "position": "Фрезеровщик",
+          "id": "Sm9iOjVjNzExMTMzZjhkMDU4MDAyYTkwYWJhNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5b7d232b9d58e8000e65e2b1",
+    "description": "Пятидневка, оформление по трудовому договору, полный социальный пакет, пенсионный стаж. Отсутствие вредных привычек, исполнительных листов по алиментам и прочим задолженностям.",
+    "createdAt": "2019-02-23T09:24:03.743Z",
+    "stats": {
+      "views": 72,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Фрезеровщик",
+    "description": "Пятидневка, оформление по трудовому договору, полный социальный пакет, пенсионный стаж. Отсутствие вредных привычек, исполнительных листов по алиментам и прочим задолженностям.",
+    "datePosted": "2019-02-23",
+    "validThrough": "2019-03-23T09:24:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Адал-Тау",
+      "sameAs": "https://rabota.kz/company/5b7d232b9d58e8000e65e2b1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 270000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

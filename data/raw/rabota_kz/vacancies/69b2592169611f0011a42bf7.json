@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A1%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/69b2592169611f0011a42bf7",
+  "fetched_at": "2026-11-21T12:06:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5YjI1OTIxNjk2MTFmMDAxMWE0MmJmNw==",
+    "cabinetId": "69b00b8229663c008d49e415",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-12T06:11:45.865Z",
+    "position": "Сварщик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b14f81907ef200111d0008",
+      "displayedName": "ТОО \"СпецШахМонтаж\"",
+      "name": "СпецШахМонтаж",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-11T12:58:58.294Z",
+      "cabinetId": "69b00b8229663c008d49e415",
+      "id": "Q29tcGFueTo2OWIxNGY4MTkwN2VmMjAwMTExZDAwMDg=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Ручная дуговая сварка",
+      "Полуавтомат",
+      "Аргон, плазморез"
+    ],
+    "_id": "69b2592169611f0011a42bf7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9ebll\",\"text\":\"Сварка строительных и технологических металлоконструкций, сварка узлов трубопроводов под просвет, обслуживание сварочных аппаратов, газорезка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YjI1OTIxNjk2MTFmMDAxMWE0MmJmNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69b2592169611f0011a42bf7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69b2592169611f0011a42bf7",
+          "position": "Сварщик",
+          "id": "Sm9iOjY5YjI1OTIxNjk2MTFmMDAxMWE0MmJmNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b14f81907ef200111d0008",
+    "description": "Сварка строительных и технологических металлоконструкций, сварка узлов трубопроводов под просвет, обслуживание сварочных аппаратов, газорезка",
+    "createdAt": "2026-03-12T06:11:45.864Z",
+    "stats": {
+      "views": 92,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сварщик",
+    "description": "Сварка строительных и технологических металлоконструкций, сварка узлов трубопроводов под просвет, обслуживание сварочных аппаратов, газорезка",
+    "datePosted": "2026-03-12",
+    "validThrough": "2026-04-12T06:11:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"СпецШахМонтаж\"",
+      "sameAs": "https://rabota.kz/company/69b14f81907ef200111d0008"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

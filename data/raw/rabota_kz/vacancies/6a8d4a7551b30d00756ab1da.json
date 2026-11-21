@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a8d4a7551b30d00756ab1da",
+  "fetched_at": "2026-11-21T11:49:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOGQ0YTc1NTFiMzBkMDA3NTZhYjFkYQ==",
+    "cabinetId": "6a8d48b89b11ed008d79d5fc",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-25T07:55:50.792Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8d4962d0624601413d1e43",
+      "displayedName": null,
+      "name": "Best Roof Asia",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-25T12:54:45.087Z",
+      "cabinetId": "6a8d48b89b11ed008d79d5fc",
+      "id": "Q29tcGFueTo2YThkNDk2MmQwNjI0NjAxNDEzZDFlNDM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грамотная речь",
+      "Коммуникабельность",
+      "Навыки презентации"
+    ],
+    "_id": "6a8d4a7551b30d00756ab1da",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fn0mf\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hqnq\",\"text\":\"Ищем активного менеджера по продажам, ориентированного на высокий доход и результат.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":5,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ak3jo\",\"text\":\"Что предстоит делать\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e78vj\",\"text\":\"Искать и привлекать новых клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgsrp\",\"text\":\"Проводить переговоры, презентации и личные встречи;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmt0p\",\"text\":\"Консультировать клиентов по продукции;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epggi\",\"text\":\"Вести клиента от первого контакта до завершения сделки;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epufd\",\"text\":\"Работать с клиентской базой и развивать собственные контакты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqi07\",\"text\":\"Выезжать на встречи и объекты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4io6u\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"774a8\",\"text\":\"Оклад 200 000 ₸ + % от продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dop7r\",\"text\":\"Без потолка по доходу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"duc70\",\"text\":\"Официальное оформление;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbb7v\",\"text\":\"Обучение и адаптация;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8sesn\",\"text\":\"Компенсация бензина при рабочих выездах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ltf3\",\"text\":\"Гибкий график в зависимости от встреч и задач;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"etn5k\",\"text\":\"Карьерный рост до директора направления.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":18,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fq4il\",\"text\":\"Что важно\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cfi0t\",\"text\":\"Опыт в продажах - преимущество;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65bdc\",\"text\":\"Грамотная речь, коммуникабельность и умение договариваться;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"qpnl\",\"text\":\"Самостоятельность и ориентация на результат;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aif9b\",\"text\":\"Готовность к активным продажам и личным встречам;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f3j1g\",\"text\":\"Наличие собственного автомобиля - обязательно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGQ0YTc1NTFiMzBkMDA3NTZhYjFkYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8d4a7551b30d00756ab1da",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8d4a7551b30d00756ab1da",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhOGQ0YTc1NTFiMzBkMDA3NTZhYjFkYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8d4962d0624601413d1e43",
+    "description": " \nИщем активного менеджера по продажам, ориентированного на высокий доход и результат.\nЧто предстоит делать\nИскать и привлекать новых клиентов;\nПроводить переговоры, презентации и личные встречи;\nКонсультировать клиентов по продукции;\nВести клиента от первого контакта до завершения сделки;\nРаботать с клиентской базой и развивать собственные контакты;\nВыезжать на встречи и объекты.\nУсловия\nОклад 200 000 ₸ + % от продаж;\nБез потолка по доходу;\nОфициальное оформление;\nОбучение и адаптация;\nКомпенсация бензина при рабочих выездах;\nГибкий график в зависимости от встреч и задач;\nКарьерный рост до директора направления.\nЧто важно\nОпыт в продажах - преимущество;\nГрамотная речь, коммуникабельность и умение договариваться;\nСамостоятельность и ориентация на результат;\nГотовность к активным продажам и личным встречам;\nНаличие собственного автомобиля - обязательно.",
+    "createdAt": "2026-08-25T07:55:33.035Z",
+    "stats": {
+      "views": 127,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": " \nИщем активного менеджера по продажам, ориентированного на высокий доход и результат.\nЧто предстоит делать\nИскать и привлекать новых клиентов;\nПроводить переговоры, презентации и личные встречи;\nКонсультировать клиентов по продукции;\nВести клиента от первого контакта до завершения сделки;\nРаботать с клиентской базой и развивать собственные контакты;\nВыезжать на встречи и объекты.\nУсловия\nОклад 200 000 ₸ + % от продаж;\nБез потолка по доходу;\nОфициальное оформление;\nОбучение и адаптация;\nКомпенсация бензина при рабочих выездах;\nГибкий график в зависимости от встреч и задач;\nКарьерный рост до директора направления.\nЧто важно\nОпыт в продажах - преимущество;\nГрамотная речь, коммуникабельность и умение договариваться;\nСамостоятельность и ориентация на результат;\nГотовность к активным продажам и личным встречам;\nНаличие собственного автомобиля - обязательно.",
+    "datePosted": "2026-08-25",
+    "validThrough": "2026-09-25T07:55:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Best Roof Asia",
+      "sameAs": "https://rabota.kz/company/6a8d4962d0624601413d1e43"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

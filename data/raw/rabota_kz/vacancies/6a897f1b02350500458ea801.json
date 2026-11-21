@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C%20%D0%BF%D0%BE%20%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83/6a897f1b02350500458ea801",
+  "fetched_at": "2026-11-21T11:49:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODk3ZjFiMDIzNTA1MDA0NThlYTgwMQ==",
+    "cabinetId": "6602a0eafb4e0501a0f8c01c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-22T10:51:07.959Z",
+    "position": "Слесарь по металлу",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6602a5513bc8412505c1d3fb",
+      "displayedName": "Print Vision",
+      "name": "Print Vision",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6602a0eafb4e0501a0f8c01c",
+      "id": "Q29tcGFueTo2NjAyYTU1MTNiYzg0MTI1MDVjMWQzZmI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт работы",
+      "Желание учится",
+      "Коммуникабельность"
+    ],
+    "_id": "6a897f1b02350500458ea801",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"802g7\",\"text\":\"Собственное производство в селе Жармухамбет. Ельтайский сельский округ. Работа с металлом, никаких сложных процессов, самое главное желание работать и стабильно получать зарплату. Нужен определенный базовый опыт работы на подобных производствах, всему остальному научим.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODk3ZjFiMDIzNTA1MDA0NThlYTgwMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a897f1b02350500458ea801",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a897f1b02350500458ea801",
+          "position": "Слесарь по металлу",
+          "id": "Sm9iOjZhODk3ZjFiMDIzNTA1MDA0NThlYTgwMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6602a5513bc8412505c1d3fb",
+    "description": "Собственное производство в селе Жармухамбет. Ельтайский сельский округ. Работа с металлом, никаких сложных процессов, самое главное желание работать и стабильно получать зарплату. Нужен определенный базовый опыт работы на подобных производствах, всему остальному научим.",
+    "createdAt": "2026-08-22T10:51:07.958Z",
+    "stats": {
+      "views": 81,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь по металлу",
+    "description": "Собственное производство в селе Жармухамбет. Ельтайский сельский округ. Работа с металлом, никаких сложных процессов, самое главное желание работать и стабильно получать зарплату. Нужен определенный базовый опыт работы на подобных производствах, всему остальному научим.",
+    "datePosted": "2026-08-22",
+    "validThrough": "2026-09-22T10:51:07+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Print Vision",
+      "sameAs": "https://rabota.kz/company/6602a5513bc8412505c1d3fb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

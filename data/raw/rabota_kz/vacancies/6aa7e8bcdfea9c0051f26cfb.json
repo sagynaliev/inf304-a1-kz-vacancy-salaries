@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D1%8E%D1%89%D0%B8%D0%B9/6aa7e8bcdfea9c0051f26cfb",
+  "fetched_at": "2026-11-21T11:46:29+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYTdlOGJjZGZlYTljMDA1MWYyNmNmYg==",
+    "cabinetId": "6943ce192f934700996c71c4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-14T12:29:48.443Z",
+    "position": "Управляющий",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6943cf548bee2100117eadb4",
+      "displayedName": "The Menu",
+      "name": "\"Атчибаев Нуржан\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-12-19T07:11:19.700Z",
+      "cabinetId": "6943ce192f934700996c71c4",
+      "id": "Q29tcGFueTo2OTQzY2Y1NDhiZWUyMTAwMTE3ZWFkYjQ=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Ответственность",
+      "Стрессоустойчивость",
+      "Коммуникабельность"
+    ],
+    "_id": "6aa7e8bcdfea9c0051f26cfb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"flo46\",\"text\":\"В РЕСТОРАННОЕ ЗАВЕДЕНИЕ ТРЕБУЕТСЯ УПРАВЛЯЮЩИЙ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a23gu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qbi7\",\"text\":\"Ищем опытного и ответственного УПРАВЛЯЮЩЕГО рестораном, который сможет эффективно организовать работу заведения и команды.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5gnrk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aikgg\",\"text\":\"требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fluhu\",\"text\":\"* Опыт раб. не менее 3 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"83kp\",\"text\":\"* Опыт управления персоналом и организации работы смен\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e7tja\",\"text\":\"* Знание стандартов ресторанного сервиса\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7b143\",\"text\":\"* Умение работать с персоналом; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3n3nn\",\"text\":\"* Опыт открытия и запуска ресторанных заведений; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8g322\",\"text\":\"* Ответственность, лидерские качества, организованность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gcsg\",\"text\":\"* Умение быстро принимать решения и работать в режиме многозадачности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"68hdh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8tkg2\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3unhp\",\"text\":\"* Полное оперативное управление рестораном\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3r822\",\"text\":\"* Контроль работы персонала и качества обслуживания гостей\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tp5q\",\"text\":\"* Организация и контроль работы всех смен\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6umld\",\"text\":\"* Контроль кассы, выручки, расходов и соблюдения финансовой дисциплины\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5dceu\",\"text\":\"* Решение текущих вопросов и работа с конфликтными ситуациями\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"enln5\",\"text\":\"* Обеспечение соблюдения стандартов сервиса, санитарных норм и внутренних правил\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6v78\",\"text\":\"* Участие в подборе и обучении персонала\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23u32\",\"text\":\"* Ведение необходимой отчетности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8hbig\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"artim\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fh87g\",\"text\":\"📍 Место работы: Актау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e965u\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lpkq\",\"text\":\"Тел 8 775 172 3060\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTdlOGJjZGZlYTljMDA1MWYyNmNmYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa7e8bcdfea9c0051f26cfb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa7e8bcdfea9c0051f26cfb",
+          "position": "Управляющий",
+          "id": "Sm9iOjZhYTdlOGJjZGZlYTljMDA1MWYyNmNmYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6943cf548bee2100117eadb4",
+    "description": "В РЕСТОРАННОЕ ЗАВЕДЕНИЕ ТРЕБУЕТСЯ УПРАВЛЯЮЩИЙ\n\nИщем опытного и ответственного УПРАВЛЯЮЩЕГО рестораном, который сможет эффективно организовать работу заведения и команды.\n\nтребования:\n* Опыт раб. не менее 3 лет\n* Опыт управления персоналом и организации работы смен\n* Знание стандартов ресторанного сервиса\n* Умение работать с персоналом; \n* Опыт открытия и запуска ресторанных заведений; \n* Ответственность, лидерские качества, организованность;\n* Умение быстро принимать решения и работать в режиме многозадачности\n\nОбязанности:\n* Полное оперативное управление рестораном\n* Контроль работы персонала и качества обслуживания гостей\n* Организация и контроль работы всех смен\n* Контроль кассы, выручки, расходов и соблюдения финансовой дисциплины\n* Решение текущих вопросов и работа с конфликтными ситуациями\n* Обеспечение соблюдения стандартов сервиса, санитарных норм и внутренних правил\n* Участие в подборе и обучении персонала\n* Ведение необходимой отчетности\n\n\n📍 Место работы: Актау\n\nТел 8 775 172 3060",
+    "createdAt": "2026-09-14T12:29:48.436Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Управляющий",
+    "description": "В РЕСТОРАННОЕ ЗАВЕДЕНИЕ ТРЕБУЕТСЯ УПРАВЛЯЮЩИЙ\n\nИщем опытного и ответственного УПРАВЛЯЮЩЕГО рестораном, который сможет эффективно организовать работу заведения и команды.\n\nтребования:\n* Опыт раб. не менее 3 лет\n* Опыт управления персоналом и организации работы смен\n* Знание стандартов ресторанного сервиса\n* Умение работать с персоналом; \n* Опыт открытия и запуска ресторанных заведений; \n* Ответственность, лидерские качества, организованность;\n* Умение быстро принимать решения и работать в режиме многозадачности\n\nОбязанности:\n* Полное оперативное управление рестораном\n* Контроль работы персонала и качества обслуживания гостей\n* Организация и контроль работы всех смен\n* Контроль кассы, выручки, расходов и соблюдения финансовой дисциплины\n* Решение текущих вопросов и работа с конфликтными ситуациями\n* Обеспечение соблюдения стандартов сервиса, санитарных норм и внутренних правил\n* Участие в подборе и обучении персонала\n* Ведение необходимой отчетности\n\n\n📍 Место работы: Актау\n\nТел 8 775 172 3060",
+    "datePosted": "2026-09-14",
+    "validThrough": "2026-10-14T12:29:48+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "The Menu",
+      "sameAs": "https://rabota.kz/company/6943cf548bee2100117eadb4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

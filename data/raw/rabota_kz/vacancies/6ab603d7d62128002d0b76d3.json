@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%BD%D0%B0%20%D1%80%D0%B5%D1%81%D0%B5%D0%BF%D1%88%D0%B5%D0%BD/6ab603d7d62128002d0b76d3",
+  "fetched_at": "2026-11-21T11:45:01+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYjYwM2Q3ZDYyMTI4MDAyZDBiNzZkMw==",
+    "cabinetId": "6ab370296162020011ebee7c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-25T05:19:31.630Z",
+    "position": "Администратор на ресепшен",
+    "status": "approved",
+    "salary": {
+      "from": 207696,
+      "to": 207696,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab5f6e1737ee90011e65d83",
+      "displayedName": "Invictus Fitness Semey",
+      "name": "«EastFitnessGroup»",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-25T12:27:38.145Z",
+      "cabinetId": "6ab370296162020011ebee7c",
+      "id": "Q29tcGFueTo2YWI1ZjZlMTczN2VlOTAwMTFlNjVkODM=",
+      "location": {
+        "name": "Семей"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Семей"
+    },
+    "skills": [
+      "Аккуратный внешний вид",
+      "Доброжелательное отношение к клиентам",
+      "Вежливость"
+    ],
+    "_id": "6ab603d7d62128002d0b76d3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2d1u1\",\"text\":\"Обязанности: встревать клиентов, гостей.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ft6b\",\"text\":\"Ведение клиентской базы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ni4e\",\"text\":\"Соблюдать этику делового общения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29b4\",\"text\":\"Осуществлять работу по эффективному и культурному обслуживанию посетителей, созданию для них комфортных условий.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akasb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjYwM2Q3ZDYyMTI4MDAyZDBiNzZkMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab603d7d62128002d0b76d3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab603d7d62128002d0b76d3",
+          "position": "Администратор на ресепшен",
+          "id": "Sm9iOjZhYjYwM2Q3ZDYyMTI4MDAyZDBiNzZkMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab5f6e1737ee90011e65d83",
+    "description": "Обязанности: встревать клиентов, гостей.\nВедение клиентской базы.\nСоблюдать этику делового общения.\nОсуществлять работу по эффективному и культурному обслуживанию посетителей, созданию для них комфортных условий.\n",
+    "createdAt": "2026-09-25T05:17:11.170Z",
+    "stats": {
+      "views": 141,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор на ресепшен",
+    "description": "Обязанности: встревать клиентов, гостей.\nВедение клиентской базы.\nСоблюдать этику делового общения.\nОсуществлять работу по эффективному и культурному обслуживанию посетителей, созданию для них комфортных условий.\n",
+    "datePosted": "2026-09-25",
+    "validThrough": "2026-10-25T05:17:11+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Invictus Fitness Semey",
+      "sameAs": "https://rabota.kz/company/6ab5f6e1737ee90011e65d83"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 207696
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Семей"
+      }
+    }
+  }
+}

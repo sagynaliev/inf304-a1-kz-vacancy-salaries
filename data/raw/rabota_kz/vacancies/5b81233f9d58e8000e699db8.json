@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D1%8C/5b81233f9d58e8000e699db8",
+  "fetched_at": "2026-11-21T12:14:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjViODEyMzNmOWQ1OGU4MDAwZTY5OWRiOA==",
+    "cabinetId": "5b7ba9409d58e8000e6424ef",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-23T05:14:18.277Z",
+    "position": "Токарь",
+    "status": "approved",
+    "salary": {
+      "from": 190000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5b7d232b9d58e8000e65e2b1",
+      "displayedName": "",
+      "name": "Адал-Тау",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2018-08-22T08:48:38.305Z",
+      "cabinetId": "5b7ba9409d58e8000e6424ef",
+      "id": "Q29tcGFueTo1YjdkMjMyYjlkNThlODAwMGU2NWUyYjE=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "4-6 разряд",
+      "Дисциплинированность",
+      "Отсутствие вредных привычек"
+    ],
+    "_id": "5b81233f9d58e8000e699db8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4moek\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hed4\",\"text\":\"оформление по трудовому договору,\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dta0t\",\"text\":\"полный социальный пакет, пенсионный стаж.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ag70\",\"text\":\"Отсутствие вредных привычек,\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98b7o\",\"text\":\"исполнительных листов по алиментам и прочим задолженностям. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cugv\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"es394\",\"text\":\"Пятидневка.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjViODEyMzNmOWQ1OGU4MDAwZTY5OWRiOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "5b81233f9d58e8000e699db8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "5b81233f9d58e8000e699db8",
+          "position": "Токарь",
+          "id": "Sm9iOjViODEyMzNmOWQ1OGU4MDAwZTY5OWRiOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5b7d232b9d58e8000e65e2b1",
+    "description": "Обязанности:\nоформление по трудовому договору,\nполный социальный пакет, пенсионный стаж.\nОтсутствие вредных привычек,\nисполнительных листов по алиментам и прочим задолженностям. \nУсловия:\nПятидневка.",
+    "createdAt": "2018-08-25T09:37:03.705Z",
+    "stats": {
+      "views": 131,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Токарь",
+    "description": "Обязанности:\nоформление по трудовому договору,\nполный социальный пакет, пенсионный стаж.\nОтсутствие вредных привычек,\nисполнительных листов по алиментам и прочим задолженностям. \nУсловия:\nПятидневка.",
+    "datePosted": "2018-08-25",
+    "validThrough": "2018-09-25T09:37:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Адал-Тау",
+      "sameAs": "https://rabota.kz/company/5b7d232b9d58e8000e65e2b1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a13f003a1460700114a6dba",
+  "fetched_at": "2026-11-21T11:59:29+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMTNmMDAzYTE0NjA3MDAxMTRhNmRiYQ==",
+    "cabinetId": "63ac223aa33a7009cb3e4f96",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-25T06:45:23.006Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "63ac2324e0bef309bd933e02",
+      "displayedName": "ProfБағыт",
+      "name": "ProfБағыт",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "63ac223aa33a7009cb3e4f96",
+      "id": "Q29tcGFueTo2M2FjMjMyNGUwYmVmMzA5YmQ5MzNlMDI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Поставщики, выписка АВР, ЭСФ клиенту",
+      "Интерент-банкинг платежи, разноска банка",
+      "Стат отчеты"
+    ],
+    "_id": "6a13f003a1460700114a6dba",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3m9f0\",\"text\":\"Требуется бухгалтера в консалтинговую компанию, как с опытом работы так и без -зарплата соответственно разная. Сопровождение клиентов компании по бухгалтерии.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qekb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp3tr\",\"text\":\"Новичку зарплата от 150 000 тг + обучение, с дальнейшим повышением когда навыки освоены. Шанс для новичка за 2 года освоить то, что в обычной компании будешь изучать 5 лет. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"66d9g\",\"text\":\"Действующему бухгалтеру с опытом работы 300-350 тыс тенге.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTNmMDAzYTE0NjA3MDAxMTRhNmRiYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a13f003a1460700114a6dba",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a13f003a1460700114a6dba",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhMTNmMDAzYTE0NjA3MDAxMTRhNmRiYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "63ac2324e0bef309bd933e02",
+    "description": "Требуется бухгалтера в консалтинговую компанию, как с опытом работы так и без -зарплата соответственно разная. Сопровождение клиентов компании по бухгалтерии.\n\nНовичку зарплата от 150 000 тг + обучение, с дальнейшим повышением когда навыки освоены. Шанс для новичка за 2 года освоить то, что в обычной компании будешь изучать 5 лет. \nДействующему бухгалтеру с опытом работы 300-350 тыс тенге.",
+    "createdAt": "2026-05-25T06:45:23.005Z",
+    "stats": {
+      "views": 89,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Требуется бухгалтера в консалтинговую компанию, как с опытом работы так и без -зарплата соответственно разная. Сопровождение клиентов компании по бухгалтерии.\n\nНовичку зарплата от 150 000 тг + обучение, с дальнейшим повышением когда навыки освоены. Шанс для новичка за 2 года освоить то, что в обычной компании будешь изучать 5 лет. \nДействующему бухгалтеру с опытом работы 300-350 тыс тенге.",
+    "datePosted": "2026-05-25",
+    "validThrough": "2026-06-25T06:45:23+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ProfБағыт",
+      "sameAs": "https://rabota.kz/company/63ac2324e0bef309bd933e02"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

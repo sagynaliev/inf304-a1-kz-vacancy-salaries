@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80/6843ce3667544d00111963c2",
+  "fetched_at": "2026-11-21T12:08:36+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY4NDNjZTM2Njc1NDRkMDAxMTE5NjNjMg==",
+    "cabinetId": "65d9d82f37f5501eed290824",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-10T15:47:44.390Z",
+    "position": "Оператор",
+    "status": "approved",
+    "salary": {
+      "from": 120000,
+      "to": 240000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "65d9d91537f5501eed2908be",
+      "displayedName": null,
+      "name": "Меруерт",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "65d9d82f37f5501eed290824",
+      "id": "Q29tcGFueTo2NWQ5ZDkxNTM3ZjU1MDFlZWQyOTA4YmU=",
+      "location": {
+        "name": "Кокшетау"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Умение вести диалог",
+      "Вежливость",
+      "Знание казахского и русского языка"
+    ],
+    "_id": "6843ce3667544d00111963c2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a070n\",\"text\":\"В новый коммерческий отдел ищем сотрудника с опытом работы оператора на 4 часа в день\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f5oh5\",\"text\":\"Обязанности: принимать заявки по товару по телефону консультировать по товару вести клиентскую базу вести документацию\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hs9l\",\"text\":\"Требования: грамотная речь с навыками для работы с клиентами возраст от 18 до 60\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1epa\",\"text\":\"Условия: с 9:00 до 14:00 или с 14:00 до 18:00 (на выбор), 5/2 можно студентам высших курсов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dnu5g\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4NDNjZTM2Njc1NDRkMDAxMTE5NjNjMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6843ce3667544d00111963c2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6843ce3667544d00111963c2",
+          "position": "Оператор",
+          "id": "Sm9iOjY4NDNjZTM2Njc1NDRkMDAxMTE5NjNjMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "65d9d91537f5501eed2908be",
+    "description": "В новый коммерческий отдел ищем сотрудника с опытом работы оператора на 4 часа в день\nОбязанности: принимать заявки по товару по телефону консультировать по товару вести клиентскую базу вести документацию\nТребования: грамотная речь с навыками для работы с клиентами возраст от 18 до 60\nУсловия: с 9:00 до 14:00 или с 14:00 до 18:00 (на выбор), 5/2 можно студентам высших курсов\n",
+    "createdAt": "2025-06-07T05:29:26.673Z",
+    "stats": {
+      "views": 242,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор",
+    "description": "В новый коммерческий отдел ищем сотрудника с опытом работы оператора на 4 часа в день\nОбязанности: принимать заявки по товару по телефону консультировать по товару вести клиентскую базу вести документацию\nТребования: грамотная речь с навыками для работы с клиентами возраст от 18 до 60\nУсловия: с 9:00 до 14:00 или с 14:00 до 18:00 (на выбор), 5/2 можно студентам высших курсов\n",
+    "datePosted": "2025-06-07",
+    "validThrough": "2025-07-07T05:29:26+00:00",
+    "employmentType": [
+      "partial",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Меруерт",
+      "sameAs": "https://rabota.kz/company/65d9d91537f5501eed2908be"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 240000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Hr-%C2%A0%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6a44e91f14ae4a014dd211e2",
+  "fetched_at": "2026-11-21T11:55:06+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNDRlOTFmMTRhZTRhMDE0ZGQyMTFlMg==",
+    "cabinetId": "6a44e6995914e6002138588f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-01T10:17:03.277Z",
+    "position": "Hr- менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a44e7f1d39c780111ffc7eb",
+      "displayedName": "Office 8",
+      "name": "Office 8",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-07-01T11:55:33.979Z",
+      "cabinetId": "6a44e6995914e6002138588f",
+      "id": "Q29tcGFueTo2YTQ0ZTdmMWQzOWM3ODAxMTFmZmM3ZWI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Подбор Персонала, Проведение Собеседований",
+      "Кадровое планирование, Система мотиваций",
+      "Введение отчетности"
+    ],
+    "_id": "6a44e91f14ae4a014dd211e2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6qvj7\",\"text\":\" Ищем в команду HR - Рекрутера\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hmkv\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8lg94\",\"text\":\"Полный цикл подбора персонала: от размещения вакансий до выхода кандидата на работу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bje1q\",\"text\":\"Поиск и привлечение кандидатов через различные каналы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3n7sh\",\"text\":\"Проведение телефонных и онлайн-интервью.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"jt5c\",\"text\":\"Организация и сопровождение собеседований с руководителями.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9k15o\",\"text\":\"Ведение базы кандидатов и отчетности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2lt88\",\"text\":\"Адаптация новых сотрудников.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6271d\",\"text\":\"Участие в HR-проектах компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dobel\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"67n5l\",\"text\":\"Опыт работы в подборе персонала от 1 года.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e159q\",\"text\":\"Грамотная устная и письменная речь.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6sugn\",\"text\":\"Навыки проведения интервью и оценки кандидатов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5nmdb\",\"text\":\"Уверенный пользователь ПК, MS Office, Google Workspace.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpl8d\",\"text\":\"Коммуникабельность, ответственность, ориентация на результат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"m42m\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n9he\",\"text\":\"Фиксированный оклад — 300 000 ₸ на руки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":22,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bouvo\",\"text\":\"Бонус за каждую успешно закрытую вакансию — от 15 000 ₸.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":44,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"36eek\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2pfof\",\"text\":\"График работы 5/2.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6i34s\",\"text\":\"Возможность профессионального роста и развития.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l83l\",\"text\":\"Дружный коллектив и поддержка команды.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDRlOTFmMTRhZTRhMDE0ZGQyMTFlMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a44e91f14ae4a014dd211e2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a44e91f14ae4a014dd211e2",
+          "position": "Hr- менеджер",
+          "id": "Sm9iOjZhNDRlOTFmMTRhZTRhMDE0ZGQyMTFlMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a44e7f1d39c780111ffc7eb",
+    "description": " Ищем в команду HR - Рекрутера\n\nОбязанности:\nПолный цикл подбора персонала: от размещения вакансий до выхода кандидата на работу\nПоиск и привлечение кандидатов через различные каналы.\nПроведение телефонных и онлайн-интервью.\nОрганизация и сопровождение собеседований с руководителями.\nВедение базы кандидатов и отчетности.\nАдаптация новых сотрудников.\nУчастие в HR-проектах компании\nТребования:\nОпыт работы в подборе персонала от 1 года.\nГрамотная устная и письменная речь.\nНавыки проведения интервью и оценки кандидатов.\nУверенный пользователь ПК, MS Office, Google Workspace.\nКоммуникабельность, ответственность, ориентация на результат.\nУсловия:\nФиксированный оклад — 300 000 ₸ на руки.\nБонус за каждую успешно закрытую вакансию — от 15 000 ₸.\nОфициальное трудоустройство.\nГрафик работы 5/2.\nВозможность профессионального роста и развития.\nДружный коллектив и поддержка команды.",
+    "createdAt": "2026-07-01T10:17:03.267Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Hr- менеджер",
+    "description": " Ищем в команду HR - Рекрутера\n\nОбязанности:\nПолный цикл подбора персонала: от размещения вакансий до выхода кандидата на работу\nПоиск и привлечение кандидатов через различные каналы.\nПроведение телефонных и онлайн-интервью.\nОрганизация и сопровождение собеседований с руководителями.\nВедение базы кандидатов и отчетности.\nАдаптация новых сотрудников.\nУчастие в HR-проектах компании\nТребования:\nОпыт работы в подборе персонала от 1 года.\nГрамотная устная и письменная речь.\nНавыки проведения интервью и оценки кандидатов.\nУверенный пользователь ПК, MS Office, Google Workspace.\nКоммуникабельность, ответственность, ориентация на результат.\nУсловия:\nФиксированный оклад — 300 000 ₸ на руки.\nБонус за каждую успешно закрытую вакансию — от 15 000 ₸.\nОфициальное трудоустройство.\nГрафик работы 5/2.\nВозможность профессионального роста и развития.\nДружный коллектив и поддержка команды.",
+    "datePosted": "2026-07-01",
+    "validThrough": "2026-08-01T10:17:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Office 8",
+      "sameAs": "https://rabota.kz/company/6a44e7f1d39c780111ffc7eb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B5%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/69d498eb29a8f2020d0a32af",
+  "fetched_at": "2026-11-21T12:04:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5ZDQ5OGViMjlhOGYyMDIwZDBhMzJhZg==",
+    "cabinetId": "69d4950f044373020189a4cf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-07T05:41:45.832Z",
+    "position": "Менеджер по продаже недвижимости",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 2000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69d497286acb310011c63252",
+      "displayedName": "Этажи",
+      "name": "Мир квартир",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69d4950f044373020189a4cf",
+      "id": "Q29tcGFueTo2OWQ0OTcyODZhY2IzMTAwMTFjNjMyNTI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Активные продажи",
+      "Навыки переговоров",
+      "Поиск и привлечение клиентов"
+    ],
+    "_id": "69d498eb29a8f2020d0a32af",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"307qq\",\"text\":\" Международная компания «Этажи» — лидер рынка недвижимости уже 25 лет!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":69,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a800e\",\"text\":\"Мы активно развиваемся в Казахстане и приглашаем в команду амбициозных и целеустремлённых специалистов в Алматы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ao3fu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35rev\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5d6v9\",\"text\":\"Консультирование клиентов по вопросам купли, продажи и аренды недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctm0t\",\"text\":\"Организация и проведение показов объектов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8luhd\",\"text\":\"Совершение звонков и расширение клиентской базы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8n8ti\",\"text\":\"Анализ рынка недвижимости Алматы, владение актуальной информацией о ценах и предложениях;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dkmuk\",\"text\":\"Полное сопровождение сделок — от первого контакта до передачи ключей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3hqe7\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8f8d7\",\"text\":\"Желание зарабатывать и строить карьеру в сфере недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tpjc\",\"text\":\"Опыт в продажах — желателен, но не обязателен;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ttm5\",\"text\":\"Грамотная речь, умение общаться с клиентами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31b9o\",\"text\":\"Презентабельный внешний вид;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tmg7\",\"text\":\"Активность, обучаемость, ответственность и стрессоустойчивость.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32r8r\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"42u0f\",\"text\":\"Бесплатное обучение с опытными наставниками — старт работы уже во время обучения;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fp8p\",\"text\":\"Карьерный рост до наставника или руководителя отдела продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hkgv\",\"text\":\"Поддержку команды профессионалов: риелторов, юристов, ипотечных и страховых экспертов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rshk\",\"text\":\"Высокий процент вознаграждения от каждой сделки — без ограничений по доходу!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"39a1l\",\"text\":\"Почему «Этажи»:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1b3fb\",\"text\":\"25 лет успешной работы в недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"844q\",\"text\":\"Международная сеть — более 290 офисов в 15 странах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71gis\",\"text\":\"Современный офис в центре Алматы и дружная команда;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ad3ri\",\"text\":\"Корпоративная культура, обучение и развитие внутри компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"976k7\",\"text\":\"📞 Если вы хотите зарабатывать, общаться с людьми и строить карьеру в стабильной международной компании — присоединяйтесь к команде «Этажи»!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":105,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZDQ5OGViMjlhOGYyMDIwZDBhMzJhZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69d498eb29a8f2020d0a32af",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69d498eb29a8f2020d0a32af",
+          "position": "Менеджер по продаже недвижимости",
+          "id": "Sm9iOjY5ZDQ5OGViMjlhOGYyMDIwZDBhMzJhZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69d497286acb310011c63252",
+    "description": " Международная компания «Этажи» — лидер рынка недвижимости уже 25 лет!\nМы активно развиваемся в Казахстане и приглашаем в команду амбициозных и целеустремлённых специалистов в Алматы.\n\nОбязанности:\nКонсультирование клиентов по вопросам купли, продажи и аренды недвижимости;\nОрганизация и проведение показов объектов;\nСовершение звонков и расширение клиентской базы;\nАнализ рынка недвижимости Алматы, владение актуальной информацией о ценах и предложениях;\nПолное сопровождение сделок — от первого контакта до передачи ключей.\nТребования:\nЖелание зарабатывать и строить карьеру в сфере недвижимости;\nОпыт в продажах — желателен, но не обязателен;\nГрамотная речь, умение общаться с клиентами;\nПрезентабельный внешний вид;\nАктивность, обучаемость, ответственность и стрессоустойчивость.\nМы предлагаем:\nБесплатное обучение с опытными наставниками — старт работы уже во время обучения;\nКарьерный рост до наставника или руководителя отдела продаж;\nПоддержку команды профессионалов: риелторов, юристов, ипотечных и страховых экспертов;\nВысокий процент вознаграждения от каждой сделки — без ограничений по доходу!\nПочему «Этажи»:\n25 лет успешной работы в недвижимости;\nМеждународная сеть — более 290 офисов в 15 странах;\nСовременный офис в центре Алматы и дружная команда;\nКорпоративная культура, обучение и развитие внутри компании.\n📞 Если вы хотите зарабатывать, общаться с людьми и строить карьеру в стабильной международной компании — присоединяйтесь к команде «Этажи»!",
+    "createdAt": "2026-04-07T05:40:59.447Z",
+    "stats": {
+      "views": 228,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продаже недвижимости",
+    "description": " Международная компания «Этажи» — лидер рынка недвижимости уже 25 лет!\nМы активно развиваемся в Казахстане и приглашаем в команду амбициозных и целеустремлённых специалистов в Алматы.\n\nОбязанности:\nКонсультирование клиентов по вопросам купли, продажи и аренды недвижимости;\nОрганизация и проведение показов объектов;\nСовершение звонков и расширение клиентской базы;\nАнализ рынка недвижимости Алматы, владение актуальной информацией о ценах и предложениях;\nПолное сопровождение сделок — от первого контакта до передачи ключей.\nТребования:\nЖелание зарабатывать и строить карьеру в сфере недвижимости;\nОпыт в продажах — желателен, но не обязателен;\nГрамотная речь, умение общаться с клиентами;\nПрезентабельный внешний вид;\nАктивность, обучаемость, ответственность и стрессоустойчивость.\nМы предлагаем:\nБесплатное обучение с опытными наставниками — старт работы уже во время обучения;\nКарьерный рост до наставника или руководителя отдела продаж;\nПоддержку команды профессионалов: риелторов, юристов, ипотечных и страховых экспертов;\nВысокий процент вознаграждения от каждой сделки — без ограничений по доходу!\nПочему «Этажи»:\n25 лет успешной работы в недвижимости;\nМеждународная сеть — более 290 офисов в 15 странах;\nСовременный офис в центре Алматы и дружная команда;\nКорпоративная культура, обучение и развитие внутри компании.\n📞 Если вы хотите зарабатывать, общаться с людьми и строить карьеру в стабильной международной компании — присоединяйтесь к команде «Этажи»!",
+    "datePosted": "2026-04-07",
+    "validThrough": "2026-05-07T05:40:59+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Этажи",
+      "sameAs": "https://rabota.kz/company/69d497286acb310011c63252"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 2000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20collection%20agency/6a0b21d2f68051006968a95d",
+  "fetched_at": "2026-11-21T12:00:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMGIyMWQyZjY4MDUxMDA2OTY4YTk1ZA==",
+    "cabinetId": "6a0aef7462bd1c0011f2c9ee",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-18T14:42:29.405Z",
+    "position": "Руководитель collection agency",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0b02079361840011d48544",
+      "displayedName": " TOO IT Collekt KZ",
+      "name": "Юпитер",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0aef7462bd1c0011f2c9ee",
+      "id": "Q29tcGFueTo2YTBiMDIwNzkzNjE4NDAwMTFkNDg1NDQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a0b21d2f68051006968a95d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5fme6\",\"text\":\"Мы создаём профессиональную коллекторскую организацию (ПКО) и ищем энергичного и опытного руководителя, который с нуля построит эффективную систему взыскания задолженности. Вы станете ключевой фигурой в запуске и развитии бизнеса. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctsml\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfatm\",\"text\":\"Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hme2\",\"text\":\"организовать работу агентства с нуля;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rk2o\",\"text\":\"поможет выстроить основные бизнес‑процессы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fi9gu\",\"text\":\" контроль финансовой дисциплины, управление расходами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc98d\",\"text\":\"внедрение стандартов работы, регламентов, инструкций. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lu38\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3o5ba\",\"text\":\"Основные требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"},{\"offset\":9,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ptm6\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79h3k\",\"text\":\"высшее образование (юридическое, экономическое или управленческое);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eem0o\",\"text\":\" знание законодательства в сфере коллекторской деятельности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"df0qq\",\"text\":\"опыт руководящей работы в сфере взыскания задолженности, банковской или финансовой отрасли от 3 лет (будет вашем преимуществом) \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jstr\",\"text\":\"Условия:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"evsbc\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9pgqq\",\"text\":\"Формат работы удаленный;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2msrj\",\"text\":\"Заработная плата обсуждается индивидуально на собеседовании. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGIyMWQyZjY4MDUxMDA2OTY4YTk1ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0b21d2f68051006968a95d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0b21d2f68051006968a95d",
+          "position": "Руководитель collection agency",
+          "id": "Sm9iOjZhMGIyMWQyZjY4MDUxMDA2OTY4YTk1ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0b02079361840011d48544",
+    "description": "Мы создаём профессиональную коллекторскую организацию (ПКО) и ищем энергичного и опытного руководителя, который с нуля построит эффективную систему взыскания задолженности. Вы станете ключевой фигурой в запуске и развитии бизнеса. \n \nОбязанности:\nорганизовать работу агентства с нуля;\nпоможет выстроить основные бизнес‑процессы;\n контроль финансовой дисциплины, управление расходами;\nвнедрение стандартов работы, регламентов, инструкций. \n \nОсновные требования:\n \nвысшее образование (юридическое, экономическое или управленческое);\n знание законодательства в сфере коллекторской деятельности;\nопыт руководящей работы в сфере взыскания задолженности, банковской или финансовой отрасли от 3 лет (будет вашем преимуществом) \nУсловия:\n \nФормат работы удаленный;\nЗаработная плата обсуждается индивидуально на собеседовании. ",
+    "createdAt": "2026-05-18T14:27:30.269Z",
+    "stats": {
+      "views": 122,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Руководитель collection agency",
+    "description": "Мы создаём профессиональную коллекторскую организацию (ПКО) и ищем энергичного и опытного руководителя, который с нуля построит эффективную систему взыскания задолженности. Вы станете ключевой фигурой в запуске и развитии бизнеса. \n \nОбязанности:\nорганизовать работу агентства с нуля;\nпоможет выстроить основные бизнес‑процессы;\n контроль финансовой дисциплины, управление расходами;\nвнедрение стандартов работы, регламентов, инструкций. \n \nОсновные требования:\n \nвысшее образование (юридическое, экономическое или управленческое);\n знание законодательства в сфере коллекторской деятельности;\nопыт руководящей работы в сфере взыскания задолженности, банковской или финансовой отрасли от 3 лет (будет вашем преимуществом) \nУсловия:\n \nФормат работы удаленный;\nЗаработная плата обсуждается индивидуально на собеседовании. ",
+    "datePosted": "2026-05-18",
+    "validThrough": "2026-06-18T14:27:30+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": " TOO IT Collekt KZ",
+      "sameAs": "https://rabota.kz/company/6a0b02079361840011d48544"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80/6a9026494e6fc400750090ac",
+  "fetched_at": "2026-11-21T11:48:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTAyNjQ5NGU2ZmM0MDA3NTAwOTBhYw==",
+    "cabinetId": "6a901dcf06104e0021eb35c5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-31T05:18:19.424Z",
+    "position": "Водитель-экспедитор",
+    "status": "approved",
+    "salary": {
+      "from": 700000,
+      "to": 1400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9025f35c7576001190b0b0",
+      "displayedName": "«Leader Trans Team» ",
+      "name": "«Leader Trans Team»",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-28T11:51:28.480Z",
+      "cabinetId": "6a901dcf06104e0021eb35c5",
+      "id": "Q29tcGFueTo2YTkwMjVmMzVjNzU3NjAwMTE5MGIwYjA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a9026494e6fc400750090ac",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fk55b\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ph43\",\"text\":\"Ищем опытного водителя-международника на большегруз для работы на постоянной основе по международным маршрутам Россия — Казахстан — Китай.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":14,\"length\":37,\"style\":\"BOLD\"},{\"offset\":111,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8o0vq\",\"text\":\"Если вы уверенно чувствуете себя за рулём фуры, знаете особенности прохождения границ и таможни и цените стабильную работу — будем рады видеть вас в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"gh55\",\"text\":\"Что предстоит делать\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6eola\",\"text\":\"🚚 Осуществлять перевозку грузов по маршрутам Россия — Казахстан — Китай и обратно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":45,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ftp9\",\"text\":\"📦 Отвечать за сохранность и своевременную доставку груза.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ar40k\",\"text\":\"🔧 Перед рейсом проверять техническое состояние автомобиля и полуприцепа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tneq\",\"text\":\"🛠️ Контролировать исправность автомобиля в пути и при необходимости устранять мелкие неисправности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"98sdk\",\"text\":\"📋 Правильно подавать автомобиль под погрузку и разгрузку.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3r1re\",\"text\":\"🔒 Контролировать правильность размещения и крепления груза.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ge3a\",\"text\":\"🛃 Работать с международными транспортными и сопроводительными документами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4em0t\",\"text\":\"🌏 Проходить пограничный и таможенный контроль на маршрутах СНГ и Китая.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"arr4k\",\"text\":\"🚛 Бережно относиться к технике, поддерживать автомобиль в чистоте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3cf66\",\"text\":\"🔧 Своевременно информировать о необходимости технического обслуживания и ремонта.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8dhni\",\"text\":\"8 702 305 31 00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTAyNjQ5NGU2ZmM0MDA3NTAwOTBhYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9026494e6fc400750090ac",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9026494e6fc400750090ac",
+          "position": "Водитель-экспедитор",
+          "id": "Sm9iOjZhOTAyNjQ5NGU2ZmM0MDA3NTAwOTBhYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9025f35c7576001190b0b0",
+    "description": " \nИщем опытного водителя-международника на большегруз для работы на постоянной основе по международным маршрутам Россия — Казахстан — Китай.\nЕсли вы уверенно чувствуете себя за рулём фуры, знаете особенности прохождения границ и таможни и цените стабильную работу — будем рады видеть вас в нашей команде!\nЧто предстоит делать\n🚚 Осуществлять перевозку грузов по маршрутам Россия — Казахстан — Китай и обратно.\n📦 Отвечать за сохранность и своевременную доставку груза.\n🔧 Перед рейсом проверять техническое состояние автомобиля и полуприцепа.\n🛠️ Контролировать исправность автомобиля в пути и при необходимости устранять мелкие неисправности.\n📋 Правильно подавать автомобиль под погрузку и разгрузку.\n🔒 Контролировать правильность размещения и крепления груза.\n🛃 Работать с международными транспортными и сопроводительными документами.\n🌏 Проходить пограничный и таможенный контроль на маршрутах СНГ и Китая.\n🚛 Бережно относиться к технике, поддерживать автомобиль в чистоте.\n🔧 Своевременно информировать о необходимости технического обслуживания и ремонта.\n8 702 305 31 00",
+    "createdAt": "2026-08-27T11:58:01.265Z",
+    "stats": {
+      "views": 303,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-экспедитор",
+    "description": " \nИщем опытного водителя-международника на большегруз для работы на постоянной основе по международным маршрутам Россия — Казахстан — Китай.\nЕсли вы уверенно чувствуете себя за рулём фуры, знаете особенности прохождения границ и таможни и цените стабильную работу — будем рады видеть вас в нашей команде!\nЧто предстоит делать\n🚚 Осуществлять перевозку грузов по маршрутам Россия — Казахстан — Китай и обратно.\n📦 Отвечать за сохранность и своевременную доставку груза.\n🔧 Перед рейсом проверять техническое состояние автомобиля и полуприцепа.\n🛠️ Контролировать исправность автомобиля в пути и при необходимости устранять мелкие неисправности.\n📋 Правильно подавать автомобиль под погрузку и разгрузку.\n🔒 Контролировать правильность размещения и крепления груза.\n🛃 Работать с международными транспортными и сопроводительными документами.\n🌏 Проходить пограничный и таможенный контроль на маршрутах СНГ и Китая.\n🚛 Бережно относиться к технике, поддерживать автомобиль в чистоте.\n🔧 Своевременно информировать о необходимости технического обслуживания и ремонта.\n8 702 305 31 00",
+    "datePosted": "2026-08-27",
+    "validThrough": "2026-09-27T11:58:01+00:00",
+    "employmentType": [
+      "full",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "«Leader Trans Team» ",
+      "sameAs": "https://rabota.kz/company/6a9025f35c7576001190b0b0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

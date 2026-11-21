@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%B0%D1%82%D1%83%20%D0%BC%D0%B0%D0%BC%D0%B0%D0%BD%D1%8B/6a0b09e43b691900219a3f6e",
+  "fetched_at": "2026-11-21T12:00:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMGIwOWU0M2I2OTE5MDAyMTlhM2Y2ZQ==",
+    "cabinetId": "6a0ae1bdccb69d00111d12c2",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-18T12:45:24.688Z",
+    "position": "Сату маманы",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 3000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0ae2988efb440011610669",
+      "displayedName": "Senim real estate agency",
+      "name": "Senim real estate agency",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0ae1bdccb69d00111d12c2",
+      "id": "Q29tcGFueTo2YTBhZTI5ODhlZmI0NDAwMTE2MTA2Njk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельный",
+      "Ответственный",
+      "Знание казахского языка"
+    ],
+    "_id": "6a0b09e43b691900219a3f6e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ei710\",\"text\":\"Риэлтор / Сату маманы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhhjf\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"562qf\",\"text\":\"SENIM GROUP командасына менеджерлер іздейді. Тәжірибе міндетті емес — өзіміз үйретеміз және қолдау көрсетеміз 🚀\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ld27\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7r8ko\",\"text\":\"Міндеттер:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o9rb\",\"text\":\"• Клиенттермен жұмыс жасау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpvf2\",\"text\":\"• Жылжымайтын мүлік объектілерін таңдау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3d2q7\",\"text\":\"• Көрсетілім ұйымдастыру\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cv5dl\",\"text\":\"• Клиенттерді мәміле барысында сүйемелдеу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p4e0\",\"text\":\"• Объектілер базасымен жұмыс\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5t8iu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4t80n\",\"text\":\"Біз ұсынамыз:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nj4q\",\"text\":\"• Тәжірибесіз бастау мүмкіндігі\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5onuc\",\"text\":\"• 5/2 график, 10:00–18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vusm\",\"text\":\"• Ыңғайлы офис, Алматы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ue1i\",\"text\":\"• Команда және қолдау\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8p2o5\",\"text\":\"• Жоғары табыс табу мүмкіндігі\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"53k9p\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jn2f\",\"text\":\"Бізге кім керек:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"al191\",\"text\":\"• Адамдармен тез тіл табыса алатын\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5des0\",\"text\":\"• Қоңырау мен сөйлесуден қорықпайтын\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff0ts\",\"text\":\"• Жауапты және белсенді\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1oaho\",\"text\":\"• Дамуға дайын адамдар\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8j0ku\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGIwOWU0M2I2OTE5MDAyMTlhM2Y2ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0b09e43b691900219a3f6e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0b09e43b691900219a3f6e",
+          "position": "Сату маманы",
+          "id": "Sm9iOjZhMGIwOWU0M2I2OTE5MDAyMTlhM2Y2ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0ae2988efb440011610669",
+    "description": "Риэлтор / Сату маманы\n\nSENIM GROUP командасына менеджерлер іздейді. Тәжірибе міндетті емес — өзіміз үйретеміз және қолдау көрсетеміз 🚀\n\nМіндеттер:\n• Клиенттермен жұмыс жасау\n• Жылжымайтын мүлік объектілерін таңдау\n• Көрсетілім ұйымдастыру\n• Клиенттерді мәміле барысында сүйемелдеу\n• Объектілер базасымен жұмыс\n\nБіз ұсынамыз:\n• Тәжірибесіз бастау мүмкіндігі\n• 5/2 график, 10:00–18:00\n• Ыңғайлы офис, Алматы\n• Команда және қолдау\n• Жоғары табыс табу мүмкіндігі\n\nБізге кім керек:\n• Адамдармен тез тіл табыса алатын\n• Қоңырау мен сөйлесуден қорықпайтын\n• Жауапты және белсенді\n• Дамуға дайын адамдар\n",
+    "createdAt": "2026-05-18T12:45:24.681Z",
+    "stats": {
+      "views": 99,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сату маманы",
+    "description": "Риэлтор / Сату маманы\n\nSENIM GROUP командасына менеджерлер іздейді. Тәжірибе міндетті емес — өзіміз үйретеміз және қолдау көрсетеміз 🚀\n\nМіндеттер:\n• Клиенттермен жұмыс жасау\n• Жылжымайтын мүлік объектілерін таңдау\n• Көрсетілім ұйымдастыру\n• Клиенттерді мәміле барысында сүйемелдеу\n• Объектілер базасымен жұмыс\n\nБіз ұсынамыз:\n• Тәжірибесіз бастау мүмкіндігі\n• 5/2 график, 10:00–18:00\n• Ыңғайлы офис, Алматы\n• Команда және қолдау\n• Жоғары табыс табу мүмкіндігі\n\nБізге кім керек:\n• Адамдармен тез тіл табыса алатын\n• Қоңырау мен сөйлесуден қорықпайтын\n• Жауапты және белсенді\n• Дамуға дайын адамдар\n",
+    "datePosted": "2026-05-18",
+    "validThrough": "2026-06-18T12:45:24+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Senim real estate agency",
+      "sameAs": "https://rabota.kz/company/6a0ae2988efb440011610669"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 3000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

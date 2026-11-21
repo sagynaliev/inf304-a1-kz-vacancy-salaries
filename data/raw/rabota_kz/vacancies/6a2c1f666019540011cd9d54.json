@@ -1,0 +1,111 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%B4%D0%B8%D0%B0-%D0%B1%D0%B0%D0%B5%D1%80%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82/6a2c1f666019540011cd9d54",
+  "fetched_at": "2026-11-21T11:57:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMmMxZjY2NjAxOTU0MDAxMWNkOWQ1NA==",
+    "cabinetId": "6a22de150e3943005d0c741f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-12T15:01:58.202Z",
+    "position": "Медиа-баер (удаленный формат)",
+    "status": "approved",
+    "salary": {
+      "from": 900,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a22dff909066e01c50602a7",
+      "displayedName": "ТОО \"ПЕРНО РИКАР КАЗАХСТАН\"",
+      "name": "Аракелян Игнатий",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-08T12:25:56.602Z",
+      "cabinetId": "6a22de150e3943005d0c741f",
+      "id": "Q29tcGFueTo2YTIyZGZmOTA5MDY2ZTAxYzUwNjAyYTc=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Адаптивность",
+      "Наличие ПК/ноутбука"
+    ],
+    "_id": "6a2c1f666019540011cd9d54",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"57kf\",\"text\":\" Современная digital-реклама в сфере FMCG и продвижения брендов держится на точных цифрах и системном подходе. В «ПЕРНО РИКАР КАЗАХСТАН» открыта позиция медиа-баера.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"78lqi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ocuv\",\"text\":\"Вот как устроены рабочие процессы и что предлагается на этой позиции:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":69,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahes\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"am0gg\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"28qdb\",\"text\":\"— полноценная поддержка во время адаптации; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86jon\",\"text\":\"— заработная плата от 900$ + система бонусов за результат; — нормальный рабочий темп, где есть время на аналитику и проверку; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":22,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fcttl\",\"text\":\"— четкая система обучения, где будет теоретическая и практическая часть вместе с вашим наставником, который всегда рядом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7cb29\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5q7f\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"360k4\",\"text\":\"— запускать рекламные кампании для продвижения международных брендов напитков в соответствии с текущими планами; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ciamf\",\"text\":\"— контролировать ход активных рекламных процессов; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1neil\",\"text\":\"— анализировать полученные результаты и показатели эффективности объявлений; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vml1\",\"text\":\"— работать с рекламными кабинетами и инструментами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tspk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9esin\",\"text\":\"Что ожидается от вас:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lpeg\",\"text\":\"— базовое понимание того, как устроена digital-реклама; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7mha\",\"text\":\"— готовность учиться и усваивать новую информацию; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"78n24\",\"text\":\"— ответственный подход к рабочим процессам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fa8sm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a778\",\"text\":\"Для связи оставьте резюме или отклик.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":37,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmMxZjY2NjAxOTU0MDAxMWNkOWQ1NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2c1f666019540011cd9d54",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2c1f666019540011cd9d54",
+          "position": "Медиа-баер (удаленный формат)",
+          "id": "Sm9iOjZhMmMxZjY2NjAxOTU0MDAxMWNkOWQ1NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a22dff909066e01c50602a7",
+    "description": " Современная digital-реклама в сфере FMCG и продвижения брендов держится на точных цифрах и системном подходе. В «ПЕРНО РИКАР КАЗАХСТАН» открыта позиция медиа-баера.\n\nВот как устроены рабочие процессы и что предлагается на этой позиции:\n\nУсловия работы:\n— полноценная поддержка во время адаптации; \n— заработная плата от 900$ + система бонусов за результат; — нормальный рабочий темп, где есть время на аналитику и проверку; \n— четкая система обучения, где будет теоретическая и практическая часть вместе с вашим наставником, который всегда рядом.\n\nЧто нужно делать:\n— запускать рекламные кампании для продвижения международных брендов напитков в соответствии с текущими планами; \n— контролировать ход активных рекламных процессов; \n— анализировать полученные результаты и показатели эффективности объявлений; \n— работать с рекламными кабинетами и инструментами.\n\nЧто ожидается от вас:\n— базовое понимание того, как устроена digital-реклама; \n— готовность учиться и усваивать новую информацию; \n— ответственный подход к рабочим процессам.\n\nДля связи оставьте резюме или отклик.",
+    "createdAt": "2026-06-12T15:01:58.197Z",
+    "stats": {
+      "views": 548,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Медиа-баер (удаленный формат)",
+    "description": " Современная digital-реклама в сфере FMCG и продвижения брендов держится на точных цифрах и системном подходе. В «ПЕРНО РИКАР КАЗАХСТАН» открыта позиция медиа-баера.\n\nВот как устроены рабочие процессы и что предлагается на этой позиции:\n\nУсловия работы:\n— полноценная поддержка во время адаптации; \n— заработная плата от 900$ + система бонусов за результат; — нормальный рабочий темп, где есть время на аналитику и проверку; \n— четкая система обучения, где будет теоретическая и практическая часть вместе с вашим наставником, который всегда рядом.\n\nЧто нужно делать:\n— запускать рекламные кампании для продвижения международных брендов напитков в соответствии с текущими планами; \n— контролировать ход активных рекламных процессов; \n— анализировать полученные результаты и показатели эффективности объявлений; \n— работать с рекламными кабинетами и инструментами.\n\nЧто ожидается от вас:\n— базовое понимание того, как устроена digital-реклама; \n— готовность учиться и усваивать новую информацию; \n— ответственный подход к рабочим процессам.\n\nДля связи оставьте резюме или отклик.",
+    "datePosted": "2026-06-12",
+    "validThrough": "2026-07-12T15:01:58+00:00",
+    "employmentType": [
+      "full",
+      "intern",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ПЕРНО РИКАР КАЗАХСТАН\"",
+      "sameAs": "https://rabota.kz/company/6a22dff909066e01c50602a7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 900
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

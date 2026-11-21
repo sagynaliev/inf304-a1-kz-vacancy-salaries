@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82%20Storexx%20%D0%A2%D0%A0%D0%A6%20Dostyk%20Plaza/6a8c4e8efc48c20075e68c9b",
+  "fetched_at": "2026-11-21T11:49:16+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOGM0ZThlZmM0OGMyMDA3NWU2OGM5Yg==",
+    "cabinetId": "6a8c4da4beabd3002d69dc05",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-24T14:00:46.716Z",
+    "position": "Продавец-консультант Storexx ТРЦ Dostyk Plaza",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8c4e14b49669011c66e88b",
+      "displayedName": "Union Space",
+      "name": "Brand Hub Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a8c4da4beabd3002d69dc05",
+      "id": "Q29tcGFueTo2YThjNGUxNGI0OTY2OTAxMWM2NmU4OGI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Розничные продажи",
+      "Консультирование",
+      "Работа в команде"
+    ],
+    "_id": "6a8c4e8efc48c20075e68c9b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7j9er\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsrt5\",\"text\":\"Storexx (MEXX) — это не просто магазин одежды. Это пространство, где встречаются стиль, комфорт и индивидуальность. Уютный интерьер, светлый просторный зал, вдохновляющие коллекции международных брендов — мы создаём атмосферу, в которую хочется возвращаться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8s88e\",\"text\":\"Наша команда ищет того, кто мастерски продаёт и создаёт лучший сервис для наших клиентов!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":89,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dc19\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"g8q3\",\"text\":\"Консультация и помощь клиентам в выборе товара;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hbpt\",\"text\":\"Предпродажная подготовка товара;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fd8l2\",\"text\":\"Участие в оформлении витрин и зала магазина;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rh57\",\"text\":\"Поддержание порядка и чистоты в торговом зале;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9fl0l\",\"text\":\"Участие в инвентаризациях;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"333g1\",\"text\":\"Соблюдение стандартов работы магазина и внутренней дисциплины;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6nn10\",\"text\":\"Обеспечение высокого уровня сервиса и грамотного общения с клиентами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jtjb\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"196p3\",\"text\":\"Опыт работы на аналогичной позиции от 3х месяцев;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5e8op\",\"text\":\"Грамотная речь и уверенное общение в любой ситуации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bemoj\",\"text\":\"Ответственное отношение к выполняемым задачам;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a6op\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bv4eu\",\"text\":\"График работы 5/2, двухсменный (выходные в будние дни);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"27gd4\",\"text\":\"Достойная оплата: стабильный оклад + ежемесячная премия за результаты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8bnb6\",\"text\":\"Официальное оформление по ТК РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frgo\",\"text\":\"Бесплатное обучение и развитие профессиональных навыков;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e7ik5\",\"text\":\"Возможность карьерного роста внутри компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86mtd\",\"text\":\"Скидки на нашу продукцию для сотрудников.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGM0ZThlZmM0OGMyMDA3NWU2OGM5Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8c4e8efc48c20075e68c9b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8c4e8efc48c20075e68c9b",
+          "position": "Продавец-консультант Storexx ТРЦ Dostyk Plaza",
+          "id": "Sm9iOjZhOGM0ZThlZmM0OGMyMDA3NWU2OGM5Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8c4e14b49669011c66e88b",
+    "description": " \nStorexx (MEXX) — это не просто магазин одежды. Это пространство, где встречаются стиль, комфорт и индивидуальность. Уютный интерьер, светлый просторный зал, вдохновляющие коллекции международных брендов — мы создаём атмосферу, в которую хочется возвращаться.\nНаша команда ищет того, кто мастерски продаёт и создаёт лучший сервис для наших клиентов!\nОбязанности:\nКонсультация и помощь клиентам в выборе товара;\nПредпродажная подготовка товара;\nУчастие в оформлении витрин и зала магазина;\nПоддержание порядка и чистоты в торговом зале;\nУчастие в инвентаризациях;\nСоблюдение стандартов работы магазина и внутренней дисциплины;\nОбеспечение высокого уровня сервиса и грамотного общения с клиентами.\nТребования:\nОпыт работы на аналогичной позиции от 3х месяцев;\nГрамотная речь и уверенное общение в любой ситуации;\nОтветственное отношение к выполняемым задачам;\nУсловия:\nГрафик работы 5/2, двухсменный (выходные в будние дни);\nДостойная оплата: стабильный оклад + ежемесячная премия за результаты;\nОфициальное оформление по ТК РК;\nБесплатное обучение и развитие профессиональных навыков;\nВозможность карьерного роста внутри компании;\nСкидки на нашу продукцию для сотрудников.",
+    "createdAt": "2026-08-24T14:00:46.699Z",
+    "stats": {
+      "views": 158,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-консультант Storexx ТРЦ Dostyk Plaza",
+    "description": " \nStorexx (MEXX) — это не просто магазин одежды. Это пространство, где встречаются стиль, комфорт и индивидуальность. Уютный интерьер, светлый просторный зал, вдохновляющие коллекции международных брендов — мы создаём атмосферу, в которую хочется возвращаться.\nНаша команда ищет того, кто мастерски продаёт и создаёт лучший сервис для наших клиентов!\nОбязанности:\nКонсультация и помощь клиентам в выборе товара;\nПредпродажная подготовка товара;\nУчастие в оформлении витрин и зала магазина;\nПоддержание порядка и чистоты в торговом зале;\nУчастие в инвентаризациях;\nСоблюдение стандартов работы магазина и внутренней дисциплины;\nОбеспечение высокого уровня сервиса и грамотного общения с клиентами.\nТребования:\nОпыт работы на аналогичной позиции от 3х месяцев;\nГрамотная речь и уверенное общение в любой ситуации;\nОтветственное отношение к выполняемым задачам;\nУсловия:\nГрафик работы 5/2, двухсменный (выходные в будние дни);\nДостойная оплата: стабильный оклад + ежемесячная премия за результаты;\nОфициальное оформление по ТК РК;\nБесплатное обучение и развитие профессиональных навыков;\nВозможность карьерного роста внутри компании;\nСкидки на нашу продукцию для сотрудников.",
+    "datePosted": "2026-08-24",
+    "validThrough": "2026-09-24T14:00:46+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Union Space",
+      "sameAs": "https://rabota.kz/company/6a8c4e14b49669011c66e88b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

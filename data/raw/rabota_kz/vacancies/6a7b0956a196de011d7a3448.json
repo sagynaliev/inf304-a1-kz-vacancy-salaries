@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%20%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D0%B0/6a7b0956a196de011d7a3448",
+  "fetched_at": "2026-11-21T11:49:43+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhN2IwOTU2YTE5NmRlMDExZDdhMzQ0OA==",
+    "cabinetId": "6a71d520b2089c00211f767f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-20T12:47:11.418Z",
+    "position": "Менеджер Каспи магазина",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7b04b30c14fa0112029a7c",
+      "displayedName": "Home Ecology Center (Хоум Иколэджи Сэнтэ)",
+      "name": "\"Home Ecology Center (Хоум Иколэджи Сэнтэ)\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a71d520b2089c00211f767f",
+      "id": "Q29tcGFueTo2YTdiMDRiMzBjMTRmYTAxMTIwMjlhN2M=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "freelance"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Управление маркетплейсом",
+      "Аналитика продаж и продуктов",
+      "Аналитика и оптимизация рекламы"
+    ],
+    "_id": "6a7b0956a196de011d7a3448",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"amh9m\",\"text\":\" Цели Позиции:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sgg1\",\"text\":\"Увеличить в 10 раз продажи текущего ИМ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4p0du\",\"text\":\"Повысить эффективность расходов на рекламу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8tk0r\",\"text\":\"Обеспечить управление продажами на Каспи. кз\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4gld\",\"text\":\"Автоматизация отчетности и процессов \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8dktr\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c06g\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ep97r\",\"text\":\"Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mmjv\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1pvdq\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fqo1\",\"text\":\"Управление магазином:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"52sj4\",\"text\":\"Оценка и согласование целей по продажам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"alvf9\",\"text\":\"Формирование плана мероприятий для развития продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctc1p\",\"text\":\"Организация регулярной отчетности \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bviv\",\"text\":\"Автоматизация процессов, связанных с продажами на Каспи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72akr\",\"text\":\"Ведение магазина на Kaspi.kz, в том числе: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":43,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cdj44\",\"text\":\"Создание и оптимизация карточек товаров (SEO-описания, характеристики, фото, видео), контроль остатков и цен.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"393bv\",\"text\":\"Обработка заказов, управление статусами, координация с логистической службой для своевременной доставки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctado\",\"text\":\"Работа с рейтингом и отзывами: мониторинг, реагирование, инициация мер для удержания высокого рейтинга.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jlup\",\"text\":\"Формирование заказов товаров на склад под прогнозируемые продажи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3soa3\",\"text\":\"Мониторинг цен и ассортимента конкурентов на Kaspi, формирование рекомендаций по ценообразованию.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jqcl\",\"text\":\"Организация регулярного бенчмаркинга\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7d8jv\",\"text\":\"Управление рекламой:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"34hbl\",\"text\":\"Обоснование и формирование плана рекламы, включая создание регламентов по управлению ставками\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecspk\",\"text\":\"Оперативное управление ставками и другими рекламными инструментами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8aims\",\"text\":\"Настройка и управление рекламными кампаниями в Kaspi Реклама (на товары, брендовые запросы, категории).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9m5tj\",\"text\":\"Анализ результатов акций и промо-мероприятий, подготовка post-mortem отчетов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ikor\",\"text\":\"Управление контентом и коммуникациями:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"59quf\",\"text\":\"Разработка контент-плана для карточек товаров: создание продающих текстов, работа с визуалом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74ama\",\"text\":\"Взаимодействие с отделами маркетинга партнеров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2fqtb\",\"text\":\"Управление подрядчиками (фотографы, копирайтеры) при необходимости.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"17ta0\",\"text\":\"Взаимодействие с клиентами в чате Kaspi, консультации по продукту, обработка сложных запросов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5sm6i\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rfv4\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dltul\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"34ni6\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"46cpr\",\"text\":\"Образование и квалификация:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"csmiu\",\"text\":\"Уверенное владение математикой и статистикой на уровне, достаточном для анализа данных.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3f4tb\",\"text\":\"Опыт:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fb5hd\",\"text\":\"Опыт работы менеджером Kaspi-магазина / маркетплейсов от 2-х лет.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":57,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4pju\",\"text\":\"Реальный опыт настройки и оптимизации рекламных кампаний на Kaspi Реклама.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2itv0\",\"text\":\"Опыт работы с Excel / Google Таблицы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"292uq\",\"text\":\"Опыт формирования регулярной отчетности для руководства с выводами и рекомендациями.\\n\\n\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4jqs7\",\"text\":\"Будет преимуществом:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dp94f\",\"text\":\"Опыт автоматизации процессов работы с маркетплейсами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7hca\",\"text\":\"Опыт кластеризации аудитории и сегментации по поведению.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30lpm\",\"text\":\"Опыт работы с BI-инструментами (Power BI, Tableau, Data Studio).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7cqr2\",\"text\":\"Личные качества:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"24vap\",\"text\":\"Аналитический склад ума, внимание к цифрам и деталям.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5h6e\",\"text\":\"Проактивность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e54m7\",\"text\":\"Ответственность и умение работать с большим объемом данных.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6n05d\",\"text\":\"Условия работы: \",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8tp\",\"text\":\"График 5/2, полный день.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"63s1j\",\"text\":\"Офис в Алматы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3c9oq\",\"text\":\"Дружная команда, амбициозные задачи и реальная возможность влиять на бизнес.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b36b3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2knfm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2IwOTU2YTE5NmRlMDExZDdhMzQ0OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7b0956a196de011d7a3448",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7b0956a196de011d7a3448",
+          "position": "Менеджер Каспи магазина",
+          "id": "Sm9iOjZhN2IwOTU2YTE5NmRlMDExZDdhMzQ0OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7b04b30c14fa0112029a7c",
+    "description": " Цели Позиции:\nУвеличить в 10 раз продажи текущего ИМ\nПовысить эффективность расходов на рекламу\nОбеспечить управление продажами на Каспи. кз\nАвтоматизация отчетности и процессов \n\n \nОбязанности:\n \n \nУправление магазином:\nОценка и согласование целей по продажам\nФормирование плана мероприятий для развития продаж\nОрганизация регулярной отчетности \nАвтоматизация процессов, связанных с продажами на Каспи.\nВедение магазина на Kaspi.kz, в том числе: \nСоздание и оптимизация карточек товаров (SEO-описания, характеристики, фото, видео), контроль остатков и цен.\nОбработка заказов, управление статусами, координация с логистической службой для своевременной доставки.\nРабота с рейтингом и отзывами: мониторинг, реагирование, инициация мер для удержания высокого рейтинга.\nФормирование заказов товаров на склад под прогнозируемые продажи.\nМониторинг цен и ассортимента конкурентов на Kaspi, формирование рекомендаций по ценообразованию.\nОрганизация регулярного бенчмаркинга\nУправление рекламой:\nОбоснование и формирование плана рекламы, включая создание регламентов по управлению ставками\nОперативное управление ставками и другими рекламными инструментами.\nНастройка и управление рекламными кампаниями в Kaspi Реклама (на товары, брендовые запросы, категории).\nАнализ результатов акций и промо-мероприятий, подготовка post-mortem отчетов.\nУправление контентом и коммуникациями:\nРазработка контент-плана для карточек товаров: создание продающих текстов, работа с визуалом.\nВзаимодействие с отделами маркетинга партнеров.\nУправление подрядчиками (фотографы, копирайтеры) при необходимости.\nВзаимодействие с клиентами в чате Kaspi, консультации по продукту, обработка сложных запросов.\n \nТребования:\n \n \nОбразование и квалификация:\nУверенное владение математикой и статистикой на уровне, достаточном для анализа данных.\nОпыт:\nОпыт работы менеджером Kaspi-магазина / маркетплейсов от 2-х лет.\nРеальный опыт настройки и оптимизации рекламных кампаний на Kaspi Реклама.\nОпыт работы с Excel / Google Таблицы.\nОпыт формирования регулярной отчетности для руководства с выводами и рекомендациями.\n\n\nБудет преимуществом:\nОпыт автоматизации процессов работы с маркетплейсами.\nОпыт кластеризации аудитории и сегментации по поведению.\nОпыт работы с BI-инструментами (Power BI, Tableau, Data Studio).\nЛичные качества:\nАналитический склад ума, внимание к цифрам и деталям.\nПроактивность\nОтветственность и умение работать с большим объемом данных.\nУсловия работы: \nГрафик 5/2, полный день.\nОфис в Алматы.\nДружная команда, амбициозные задачи и реальная возможность влиять на бизнес.\n\n",
+    "createdAt": "2026-08-11T11:36:54.552Z",
+    "stats": {
+      "views": 424,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер Каспи магазина",
+    "description": " Цели Позиции:\nУвеличить в 10 раз продажи текущего ИМ\nПовысить эффективность расходов на рекламу\nОбеспечить управление продажами на Каспи. кз\nАвтоматизация отчетности и процессов \n\n \nОбязанности:\n \n \nУправление магазином:\nОценка и согласование целей по продажам\nФормирование плана мероприятий для развития продаж\nОрганизация регулярной отчетности \nАвтоматизация процессов, связанных с продажами на Каспи.\nВедение магазина на Kaspi.kz, в том числе: \nСоздание и оптимизация карточек товаров (SEO-описания, характеристики, фото, видео), контроль остатков и цен.\nОбработка заказов, управление статусами, координация с логистической службой для своевременной доставки.\nРабота с рейтингом и отзывами: мониторинг, реагирование, инициация мер для удержания высокого рейтинга.\nФормирование заказов товаров на склад под прогнозируемые продажи.\nМониторинг цен и ассортимента конкурентов на Kaspi, формирование рекомендаций по ценообразованию.\nОрганизация регулярного бенчмаркинга\nУправление рекламой:\nОбоснование и формирование плана рекламы, включая создание регламентов по управлению ставками\nОперативное управление ставками и другими рекламными инструментами.\nНастройка и управление рекламными кампаниями в Kaspi Реклама (на товары, брендовые запросы, категории).\nАнализ результатов акций и промо-мероприятий, подготовка post-mortem отчетов.\nУправление контентом и коммуникациями:\nРазработка контент-плана для карточек товаров: создание продающих текстов, работа с визуалом.\nВзаимодействие с отделами маркетинга партнеров.\nУправление подрядчиками (фотографы, копирайтеры) при необходимости.\nВзаимодействие с клиентами в чате Kaspi, консультации по продукту, обработка сложных запросов.\n \nТребования:\n \n \nОбразование и квалификация:\nУверенное владение математикой и статистикой на уровне, достаточном для анализа данных.\nОпыт:\nОпыт работы менеджером Kaspi-магазина / маркетплейсов от 2-х лет.\nРеальный опыт настройки и оптимизации рекламных кампаний на Kaspi Реклама.\nОпыт работы с Excel / Google Таблицы.\nОпыт формирования регулярной отчетности для руководства с выводами и рекомендациями.\n\n\nБудет преимуществом:\nОпыт автоматизации процессов работы с маркетплейсами.\nОпыт кластеризации аудитории и сегментации по поведению.\nОпыт работы с BI-инструментами (Power BI, Tableau, Data Studio).\nЛичные качества:\nАналитический склад ума, внимание к цифрам и деталям.\nПроактивность\nОтветственность и умение работать с большим объемом данных.\nУсловия работы: \nГрафик 5/2, полный день.\nОфис в Алматы.\nДружная команда, амбициозные задачи и реальная возможность влиять на бизнес.\n\n",
+    "datePosted": "2026-08-11",
+    "validThrough": "2026-09-11T11:36:54+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "freelance"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Home Ecology Center (Хоум Иколэджи Сэнтэ)",
+      "sameAs": "https://rabota.kz/company/6a7b04b30c14fa0112029a7c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

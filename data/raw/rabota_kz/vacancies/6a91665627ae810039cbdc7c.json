@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80/6a91665627ae810039cbdc7c",
+  "fetched_at": "2026-11-21T11:48:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhOTE2NjU2MjdhZTgxMDAzOWNiZGM3Yw==",
+    "cabinetId": "5db7fabb83489e000f7c8eb5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-28T10:43:34.997Z",
+    "position": "Инженер-конструктор",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5db7fabc8278c1000f66f07c",
+      "displayedName": null,
+      "name": "Табыс МС",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5db7fabb83489e000f7c8eb5",
+      "id": "Q29tcGFueTo1ZGI3ZmFiYzgyNzhjMTAwMGY2NmYwN2M=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Конструктор на алюминиевый цех",
+      "Знать программу AutoCad, ",
+      "Разработка проектной документации алюминия"
+    ],
+    "_id": "6a91665627ae810039cbdc7c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cggdm\",\"text\":\"🔥г. Астана\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cq52o\",\"text\":\"☑️на производство Табыс МС: требуется инженер Конструктор ПВХ окон и алюминий\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"250g3\",\"text\":\"с опытом работы -обязательно. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgg8u\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"28o4\",\"text\":\"Разработка проектной документации на алюминиевые витражные конструкции (окна, двери, фасады, перегородки);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8aod\",\"text\":\"Расчёты и подбор профилей, комплектующих (в зависимости от системы: Ruit, Inicial, Alutech, Schüco, Reynaers и др.);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1uvs\",\"text\":\"формирование заявок на стеклопакеты;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dv50s\",\"text\":\" Создание чертежей (рабочих, сборочных, узловых) в CAD-программах (AutoCAD);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62f18\",\"text\":\" Согласование проектов с заказчиком, архитектором, ОКС или техотделом;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7da50\",\"text\":\" Подготовка спецификаций, заказных ведомостей, карт раскроя;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqskj\",\"text\":\" Оптимизация расхода материалов, расчёт себестоимости изделия;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ai9nb\",\"text\":\" Сопровождение производства — пояснение чертежей, внесение корректировок;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc8hq\",\"text\":\" Ведение архива чертежей и проектной документации;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"falld\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1pvg\",\"text\":\"ЗП- 400 000 на руки,\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hb72\",\"text\":\"График - 6/1, с 09 до 18-00, Суббота короткий день до 14-00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ftus\",\"text\":\"Целеустремленный, ответственный кандидат, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cmomm\",\"text\":\"📞\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a264u\",\"text\":\"Резюме направлять по указанному номеру на:8 700 7776373\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTE2NjU2MjdhZTgxMDAzOWNiZGM3Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a91665627ae810039cbdc7c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a91665627ae810039cbdc7c",
+          "position": "Инженер-конструктор",
+          "id": "Sm9iOjZhOTE2NjU2MjdhZTgxMDAzOWNiZGM3Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5db7fabc8278c1000f66f07c",
+    "description": "🔥г. Астана\n☑️на производство Табыс МС: требуется инженер Конструктор ПВХ окон и алюминий\nс опытом работы -обязательно. \nТребования:\nРазработка проектной документации на алюминиевые витражные конструкции (окна, двери, фасады, перегородки);\nРасчёты и подбор профилей, комплектующих (в зависимости от системы: Ruit, Inicial, Alutech, Schüco, Reynaers и др.);\nформирование заявок на стеклопакеты;\n Создание чертежей (рабочих, сборочных, узловых) в CAD-программах (AutoCAD);\n Согласование проектов с заказчиком, архитектором, ОКС или техотделом;\n Подготовка спецификаций, заказных ведомостей, карт раскроя;\n Оптимизация расхода материалов, расчёт себестоимости изделия;\n Сопровождение производства — пояснение чертежей, внесение корректировок;\n Ведение архива чертежей и проектной документации;\nУсловия:\nЗП- 400 000 на руки,\nГрафик - 6/1, с 09 до 18-00, Суббота короткий день до 14-00\nЦелеустремленный, ответственный кандидат, \n📞\nРезюме направлять по указанному номеру на:8 700 7776373",
+    "createdAt": "2026-08-28T10:43:34.984Z",
+    "stats": {
+      "views": 127,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер-конструктор",
+    "description": "🔥г. Астана\n☑️на производство Табыс МС: требуется инженер Конструктор ПВХ окон и алюминий\nс опытом работы -обязательно. \nТребования:\nРазработка проектной документации на алюминиевые витражные конструкции (окна, двери, фасады, перегородки);\nРасчёты и подбор профилей, комплектующих (в зависимости от системы: Ruit, Inicial, Alutech, Schüco, Reynaers и др.);\nформирование заявок на стеклопакеты;\n Создание чертежей (рабочих, сборочных, узловых) в CAD-программах (AutoCAD);\n Согласование проектов с заказчиком, архитектором, ОКС или техотделом;\n Подготовка спецификаций, заказных ведомостей, карт раскроя;\n Оптимизация расхода материалов, расчёт себестоимости изделия;\n Сопровождение производства — пояснение чертежей, внесение корректировок;\n Ведение архива чертежей и проектной документации;\nУсловия:\nЗП- 400 000 на руки,\nГрафик - 6/1, с 09 до 18-00, Суббота короткий день до 14-00\nЦелеустремленный, ответственный кандидат, \n📞\nРезюме направлять по указанному номеру на:8 700 7776373",
+    "datePosted": "2026-08-28",
+    "validThrough": "2026-09-28T10:43:34+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Табыс МС",
+      "sameAs": "https://rabota.kz/company/5db7fabc8278c1000f66f07c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

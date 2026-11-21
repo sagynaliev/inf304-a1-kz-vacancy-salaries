@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D1%82%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%B0%D0%BC/69736f7cfc6f48009953c9eb",
+  "fetched_at": "2026-11-21T12:10:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NzM2ZjdjZmM2ZjQ4MDA5OTUzYzllYg==",
+    "cabinetId": "69731d89f74ccd0021e2e71f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-23T12:54:20.626Z",
+    "position": "Специалист по тендерам",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69732308f9332a00450efb15",
+      "displayedName": "ТОО \"KAZHADA PROJECTS\"",
+      "name": "KAZHADA PROJECTS",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-23T12:33:29.944Z",
+      "cabinetId": "69731d89f74ccd0021e2e71f",
+      "id": "Q29tcGFueTo2OTczMjMwOGY5MzMyYTAwNDUwZWZiMTU=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Мониторинг тендеров",
+      "Разработка и проверка тендерных заявок",
+      "Юридическое образование"
+    ],
+    "_id": "69736f7cfc6f48009953c9eb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"44c8j\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"asduu\",\"text\":\"Требуется специалист по тендерам с юридическим образованием!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a9cmu\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8fvcb\",\"text\":\"Поиск и анализ тендеров:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bo2a8\",\"text\":\"Мониторинг тендеров, анализ требований заказчиков.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cn\",\"text\":\"Подготовка тендерной документации:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"elh2c\",\"text\":\"Разработка и проверка тендерных заявок, договоров.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4fts\",\"text\":\"Взаимодействие с клиентами и контрагентами:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":43,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6odbc\",\"text\":\"Коммуникация с заказчиками, подрядчиками.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"148tg\",\"text\":\"Участие в электронных торгах:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5e7rc\",\"text\":\"Обеспечение участия компании в электронных торгах.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dc650\",\"text\":\"Анализ результатов тендеров:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eu92e\",\"text\":\"Оценка эффективности участия в тендерах, подготовка отчетов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8roql\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rq0r\",\"text\":\"Высшее юридическое образование:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2cn9k\",\"text\":\"Необходим диплом юриста, подтверждающий наличие знаний в области права.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"covj5\",\"text\":\"Опыт работы в сфере тендеров:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"46tj3\",\"text\":\"Опыт участия в тендерных процедурах, анализ документации, работа с электронными торговыми площадками (ЭТП).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29elp\",\"text\":\"Знание законодательства:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gta\",\"text\":\"Умение ориентироваться в нормативно-правовых актах, регулирующих государственные и коммерческие закупки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eh75v\",\"text\":\"Аналитические навыки:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7159\",\"text\":\"Способность анализировать большие объемы информации, выявлять риски и возможности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"30t25\",\"text\":\"Навыки работы с документацией:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6e21q\",\"text\":\"Умение составлять, проверять и оптимизировать тендерную документацию.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fh231\",\"text\":\"Навыки ведения переговоров:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4eo6u\",\"text\":\"Умение взаимодействовать с заказчиками и организаторами тендеров.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"59iht\",\"text\":\"Уверенное владение компьютером:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1166j\",\"text\":\"Знание офисных программ, умение работать с электронными торговыми площадками.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7q2h\",\"text\":\"Ответственность и внимательность к деталям:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":43,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f8smh\",\"text\":\"Способность работать с большими объемами информации и соблюдать сроки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"32u8d\",\"text\":\"Адрес\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"achjn\",\"text\":\"г. Кызылорда, улица Кунаева, 4\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzM2ZjdjZmM2ZjQ4MDA5OTUzYzllYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69736f7cfc6f48009953c9eb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69736f7cfc6f48009953c9eb",
+          "position": "Специалист по тендерам",
+          "id": "Sm9iOjY5NzM2ZjdjZmM2ZjQ4MDA5OTUzYzllYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69732308f9332a00450efb15",
+    "description": " \nТребуется специалист по тендерам с юридическим образованием!\nОбязанности:\nПоиск и анализ тендеров:\nМониторинг тендеров, анализ требований заказчиков.\nПодготовка тендерной документации:\nРазработка и проверка тендерных заявок, договоров.\nВзаимодействие с клиентами и контрагентами:\nКоммуникация с заказчиками, подрядчиками.\nУчастие в электронных торгах:\nОбеспечение участия компании в электронных торгах.\nАнализ результатов тендеров:\nОценка эффективности участия в тендерах, подготовка отчетов.\nТребования:\nВысшее юридическое образование:\nНеобходим диплом юриста, подтверждающий наличие знаний в области права.\nОпыт работы в сфере тендеров:\nОпыт участия в тендерных процедурах, анализ документации, работа с электронными торговыми площадками (ЭТП).\nЗнание законодательства:\nУмение ориентироваться в нормативно-правовых актах, регулирующих государственные и коммерческие закупки.\nАналитические навыки:\nСпособность анализировать большие объемы информации, выявлять риски и возможности.\nНавыки работы с документацией:\nУмение составлять, проверять и оптимизировать тендерную документацию.\nНавыки ведения переговоров:\nУмение взаимодействовать с заказчиками и организаторами тендеров.\nУверенное владение компьютером:\nЗнание офисных программ, умение работать с электронными торговыми площадками.\nОтветственность и внимательность к деталям:\nСпособность работать с большими объемами информации и соблюдать сроки.\nАдрес\nг. Кызылорда, улица Кунаева, 4",
+    "createdAt": "2026-01-23T12:54:20.595Z",
+    "stats": {
+      "views": 98,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по тендерам",
+    "description": " \nТребуется специалист по тендерам с юридическим образованием!\nОбязанности:\nПоиск и анализ тендеров:\nМониторинг тендеров, анализ требований заказчиков.\nПодготовка тендерной документации:\nРазработка и проверка тендерных заявок, договоров.\nВзаимодействие с клиентами и контрагентами:\nКоммуникация с заказчиками, подрядчиками.\nУчастие в электронных торгах:\nОбеспечение участия компании в электронных торгах.\nАнализ результатов тендеров:\nОценка эффективности участия в тендерах, подготовка отчетов.\nТребования:\nВысшее юридическое образование:\nНеобходим диплом юриста, подтверждающий наличие знаний в области права.\nОпыт работы в сфере тендеров:\nОпыт участия в тендерных процедурах, анализ документации, работа с электронными торговыми площадками (ЭТП).\nЗнание законодательства:\nУмение ориентироваться в нормативно-правовых актах, регулирующих государственные и коммерческие закупки.\nАналитические навыки:\nСпособность анализировать большие объемы информации, выявлять риски и возможности.\nНавыки работы с документацией:\nУмение составлять, проверять и оптимизировать тендерную документацию.\nНавыки ведения переговоров:\nУмение взаимодействовать с заказчиками и организаторами тендеров.\nУверенное владение компьютером:\nЗнание офисных программ, умение работать с электронными торговыми площадками.\nОтветственность и внимательность к деталям:\nСпособность работать с большими объемами информации и соблюдать сроки.\nАдрес\nг. Кызылорда, улица Кунаева, 4",
+    "datePosted": "2026-01-23",
+    "validThrough": "2026-02-23T12:54:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"KAZHADA PROJECTS\"",
+      "sameAs": "https://rabota.kz/company/69732308f9332a00450efb15"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

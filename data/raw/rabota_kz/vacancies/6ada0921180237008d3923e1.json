@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%BB%D0%B0%D0%B4%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6ada0921180237008d3923e1",
+  "fetched_at": "2026-11-21T11:41:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZGEwOTIxMTgwMjM3MDA4ZDM5MjNlMQ==",
+    "cabinetId": "69df23317a8d9c00751e89ca",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-23T06:05:26.322Z",
+    "position": "Кладовщик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69df72bd68635f00119d475b",
+      "displayedName": "ТОО \"ANKA Global Group (АНКА Глобал Групп)\"",
+      "name": "Анка Глобал Групп",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69df23317a8d9c00751e89ca",
+      "id": "Q29tcGFueTo2OWRmNzJiZDY4NjM1ZjAwMTE5ZDQ3NWI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Прием, учет, бережное хранение и выдача тмц",
+      "Внимательность, честность",
+      "Знание ПК, водительское удостоверение"
+    ],
+    "_id": "6ada0921180237008d3923e1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bjv70\",\"text\":\" Что мы ценим (Требования):\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6mlna\",\"text\":\"Опыт работы кладовщиком/учетчиком от 1 года.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6nbp8\",\"text\":\"Знание ПК, базовые навыки в 1С (желательно) или готовность быстро обучиться.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8sha5\",\"text\":\"Внимательность, честность, отсутствие проблем с дисциплиной.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed9ou\",\"text\":\"наличие водительского удостоверения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"46hrn\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"chqa8\",\"text\":\"Прием, учет, бережное хранение и выдача товара.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6r7r5\",\"text\":\"Комплектация и сборка заказов по накладным.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sb70\",\"text\":\"Участие в плановых инвентаризациях (сверках).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4uidc\",\"text\":\"Поддержание порядка на складе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZGEwOTIxMTgwMjM3MDA4ZDM5MjNlMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ada0921180237008d3923e1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ada0921180237008d3923e1",
+          "position": "Кладовщик",
+          "id": "Sm9iOjZhZGEwOTIxMTgwMjM3MDA4ZDM5MjNlMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69df72bd68635f00119d475b",
+    "description": " Что мы ценим (Требования):\nОпыт работы кладовщиком/учетчиком от 1 года.\nЗнание ПК, базовые навыки в 1С (желательно) или готовность быстро обучиться.\nВнимательность, честность, отсутствие проблем с дисциплиной.\nналичие водительского удостоверения\nОбязанности:\nПрием, учет, бережное хранение и выдача товара.\nКомплектация и сборка заказов по накладным.\nУчастие в плановых инвентаризациях (сверках).\nПоддержание порядка на складе.",
+    "createdAt": "2026-10-22T13:01:21.844Z",
+    "stats": {
+      "views": 135,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кладовщик",
+    "description": " Что мы ценим (Требования):\nОпыт работы кладовщиком/учетчиком от 1 года.\nЗнание ПК, базовые навыки в 1С (желательно) или готовность быстро обучиться.\nВнимательность, честность, отсутствие проблем с дисциплиной.\nналичие водительского удостоверения\nОбязанности:\nПрием, учет, бережное хранение и выдача товара.\nКомплектация и сборка заказов по накладным.\nУчастие в плановых инвентаризациях (сверках).\nПоддержание порядка на складе.",
+    "datePosted": "2026-10-22",
+    "validThrough": "2026-11-22T13:01:21+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ANKA Global Group (АНКА Глобал Групп)\"",
+      "sameAs": "https://rabota.kz/company/69df72bd68635f00119d475b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

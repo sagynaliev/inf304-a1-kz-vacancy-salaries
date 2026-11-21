@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80/6aad0e2ea5a5000011b0491b",
+  "fetched_at": "2026-11-21T11:45:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYWQwZTJlYTVhNTAwMDAxMWIwNDkxYg==",
+    "cabinetId": "6aad0b2a25c9bd00450e9186",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-23T14:42:51.022Z",
+    "position": "Курьер",
+    "status": "approved",
+    "salary": {
+      "from": 540000,
+      "to": 1050000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aad0c094cad8b0051185645",
+      "displayedName": "Партнер сервиса Яндекс.Еда",
+      "name": "Веньгина Алена Михайловна",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aad0b2a25c9bd00450e9186",
+      "id": "Q29tcGFueTo2YWFkMGMwOTRjYWQ4YjAwNTExODU2NDU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Навигация по городу",
+      "Доставка заказов",
+      "Работа с клиентами"
+    ],
+    "_id": "6aad0e2ea5a5000011b0491b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4nrno\",\"text\":\"Партнёр сервиса Яндекс Еда приглашает курьеров для выполнения заказов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1d0a\",\"text\":\"Что предлагаем:\\n— удобный график и возможность выбирать подходящее время;\\n— заказы поступают круглосуточно;\\n— возможность выполнять доставки пешком, на велосипеде, автомобиле или мотоцикле;\\n— бонусы и акции;\\n— 100% чаевых остаются курьеру.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ej9h\",\"text\":\"Требования:\\n— опыт работы не требуется;\\n— документ, удостоверяющий личность;\\n— возможность зарегистрировать ИП на своё имя;\\n— банковский счёт без ограничений и задолженностей.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vh1a\",\"text\":\"Для нерезидентов Казахстана необходим ВНЖ.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5l0jq\",\"text\":\"ИП является обязательным условием для подключения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYWQwZTJlYTVhNTAwMDAxMWIwNDkxYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aad0e2ea5a5000011b0491b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aad0e2ea5a5000011b0491b",
+          "position": "Курьер",
+          "id": "Sm9iOjZhYWQwZTJlYTVhNTAwMDAxMWIwNDkxYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aad0c094cad8b0051185645",
+    "description": "Партнёр сервиса Яндекс Еда приглашает курьеров для выполнения заказов.\nЧто предлагаем:\n— удобный график и возможность выбирать подходящее время;\n— заказы поступают круглосуточно;\n— возможность выполнять доставки пешком, на велосипеде, автомобиле или мотоцикле;\n— бонусы и акции;\n— 100% чаевых остаются курьеру.\nТребования:\n— опыт работы не требуется;\n— документ, удостоверяющий личность;\n— возможность зарегистрировать ИП на своё имя;\n— банковский счёт без ограничений и задолженностей.\nДля нерезидентов Казахстана необходим ВНЖ.\nИП является обязательным условием для подключения.",
+    "createdAt": "2026-09-18T10:10:54.347Z",
+    "stats": {
+      "views": 149,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер",
+    "description": "Партнёр сервиса Яндекс Еда приглашает курьеров для выполнения заказов.\nЧто предлагаем:\n— удобный график и возможность выбирать подходящее время;\n— заказы поступают круглосуточно;\n— возможность выполнять доставки пешком, на велосипеде, автомобиле или мотоцикле;\n— бонусы и акции;\n— 100% чаевых остаются курьеру.\nТребования:\n— опыт работы не требуется;\n— документ, удостоверяющий личность;\n— возможность зарегистрировать ИП на своё имя;\n— банковский счёт без ограничений и задолженностей.\nДля нерезидентов Казахстана необходим ВНЖ.\nИП является обязательным условием для подключения.",
+    "datePosted": "2026-09-18",
+    "validThrough": "2026-10-18T10:10:54+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Партнер сервиса Яндекс.Еда",
+      "sameAs": "https://rabota.kz/company/6aad0c094cad8b0051185645"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1050000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

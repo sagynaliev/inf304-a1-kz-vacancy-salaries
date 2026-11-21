@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a93c3f4d17aa600a515ae33",
+  "fetched_at": "2026-11-21T11:48:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOTNjM2Y0ZDE3YWE2MDBhNTE1YWUzMw==",
+    "cabinetId": "6a93bea8874bc200216ecbc7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-30T05:47:32.107Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a93c0d6d17aa600a515ac50",
+      "displayedName": "Квадратный метр",
+      "name": "Laminat_KM2",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-08-31T11:48:13.658Z",
+      "cabinetId": "6a93bea8874bc200216ecbc7",
+      "id": "Q29tcGFueTo2YTkzYzBkNmQxN2FhNjAwYTUxNWFjNTA=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Навыки активных и консультативных продаж",
+      "Ответственность, внимательность",
+      "Грамотная презентация ассортимента"
+    ],
+    "_id": "6a93c3f4d17aa600a515ae33",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6otc0\",\"text\":\"- Консультирование клиентов в торговом зале и по телефону по ассортименту напольных покрытий;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9m4jm\",\"text\":\"- Выявление потребностей клиента и подбор подходящего напольного покрытия с учетом его пожеланий, бюджета и особенностей помещения;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6v7r\",\"text\":\"- Расчет необходимого количества материала и стоимости заказа;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"13bsv\",\"text\":\"- Оформление заказов и сопровождение клиента на всех этапах покупки;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3svkf\",\"text\":\"- Работа с возражениями и сомнениями клиентов, ведение переговоров и доведение сделки до продажи.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTNjM2Y0ZDE3YWE2MDBhNTE1YWUzMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a93c3f4d17aa600a515ae33",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a93c3f4d17aa600a515ae33",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhOTNjM2Y0ZDE3YWE2MDBhNTE1YWUzMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a93c0d6d17aa600a515ac50",
+    "description": "- Консультирование клиентов в торговом зале и по телефону по ассортименту напольных покрытий;\n- Выявление потребностей клиента и подбор подходящего напольного покрытия с учетом его пожеланий, бюджета и особенностей помещения;\n- Расчет необходимого количества материала и стоимости заказа;\n- Оформление заказов и сопровождение клиента на всех этапах покупки;\n- Работа с возражениями и сомнениями клиентов, ведение переговоров и доведение сделки до продажи.",
+    "createdAt": "2026-08-30T05:47:32.101Z",
+    "stats": {
+      "views": 100,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "- Консультирование клиентов в торговом зале и по телефону по ассортименту напольных покрытий;\n- Выявление потребностей клиента и подбор подходящего напольного покрытия с учетом его пожеланий, бюджета и особенностей помещения;\n- Расчет необходимого количества материала и стоимости заказа;\n- Оформление заказов и сопровождение клиента на всех этапах покупки;\n- Работа с возражениями и сомнениями клиентов, ведение переговоров и доведение сделки до продажи.",
+    "datePosted": "2026-08-30",
+    "validThrough": "2026-09-30T05:47:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Квадратный метр",
+      "sameAs": "https://rabota.kz/company/6a93c0d6d17aa600a515ac50"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

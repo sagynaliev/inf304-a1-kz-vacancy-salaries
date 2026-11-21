@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80/6ad8bcee644a2a0bd9c55ed2",
+  "fetched_at": "2026-11-21T11:41:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZDhiY2VlNjQ0YTJhMGJkOWM1NWVkMg==",
+    "cabinetId": "66e2db59594ef8002db8b7dc",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-21T13:23:58.408Z",
+    "position": "Оператор",
+    "status": "approved",
+    "salary": {
+      "from": 170000,
+      "to": 240000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66e2dc21594ef8002db8b851",
+      "displayedName": "ТОО Ли АЧ",
+      "name": "Ли",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-09-12T12:59:01.269Z",
+      "cabinetId": "66e2db59594ef8002db8b7dc",
+      "id": "Q29tcGFueTo2NmUyZGMyMTU5NGVmODAwMmRiOGI4NTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Казахский язык",
+      "Грамотная четкая речь",
+      "Знание компьютера"
+    ],
+    "_id": "6ad8bcee644a2a0bd9c55ed2",
+    "jobVisibility": "published",
+    "descriptionRaw": "В компанию по установке счетчиков воды требуется диспетчер. \n\nКазахский язык\nСтрессоустойчивость\nОтветственность\nКоммуникабельность\nАктивность\nПунктуальность\nГрамотная четкая речь\n\nУсловия работы:\n\nПолный рабочий день. 5/2\n\nОбязанности:\n\nПрием входящих вызовов\nВедение документации\nОтслеживание выполненных работ",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDhiY2VlNjQ0YTJhMGJkOWM1NWVkMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad8bcee644a2a0bd9c55ed2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad8bcee644a2a0bd9c55ed2",
+          "position": "Оператор",
+          "id": "Sm9iOjZhZDhiY2VlNjQ0YTJhMGJkOWM1NWVkMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66e2dc21594ef8002db8b851",
+    "description": "В компанию по установке счетчиков воды требуется диспетчер. \n\nКазахский язык\nСтрессоустойчивость\nОтветственность\nКоммуникабельность\nАктивность\nПунктуальность\nГрамотная четкая речь\n\nУсловия работы:\n\nПолный рабочий день. 5/2\n\nОбязанности:\n\nПрием входящих вызовов\nВедение документации\nОтслеживание выполненных работ",
+    "createdAt": "2026-10-21T13:23:58.407Z",
+    "stats": {
+      "views": 71,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор",
+    "description": "В компанию по установке счетчиков воды требуется диспетчер. \n\nКазахский язык\nСтрессоустойчивость\nОтветственность\nКоммуникабельность\nАктивность\nПунктуальность\nГрамотная четкая речь\n\nУсловия работы:\n\nПолный рабочий день. 5/2\n\nОбязанности:\n\nПрием входящих вызовов\nВедение документации\nОтслеживание выполненных работ",
+    "datePosted": "2026-10-21",
+    "validThrough": "2026-11-21T13:23:58+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Ли АЧ",
+      "sameAs": "https://rabota.kz/company/66e2dc21594ef8002db8b851"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 240000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

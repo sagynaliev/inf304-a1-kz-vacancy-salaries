@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%B0%D1%80%D0%B5%D0%BD%D0%B4%D0%B5/69c6685db4e080017d5bfc41",
+  "fetched_at": "2026-11-21T12:05:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YzY2ODVkYjRlMDgwMDE3ZDViZmM0MQ==",
+    "cabinetId": "68d140da8fd605006901b699",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-27T11:22:05.812Z",
+    "position": "Менеджер по аренде",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69c662f7883a7000a50b8b0f",
+      "displayedName": null,
+      "name": "For-Rent",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68d140da8fd605006901b699",
+      "id": "Q29tcGFueTo2OWM2NjJmNzg4M2E3MDAwYTUwYjhiMGY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельность, отвественность",
+      "Управленческие навыки, стрессоустойчивость",
+      "Умение работать с большим объемом информации"
+    ],
+    "_id": "69c6685db4e080017d5bfc41",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"77r4t\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6a38b\",\"text\":\"- Поиск и привлечение новых арендаторов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"crge7\",\"text\":\"- Проведение переговоров, презентаций и показов помещений\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dou4v\",\"text\":\"- Подготовка коммерческих предложений и сопровождение сделок\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ihse\",\"text\":\"- Согласование условий, заключение и продление договоров аренды\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9421\",\"text\":\"- Контроль гарантийных и арендных платежей\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhann\",\"text\":\"- Мониторинг рынка коммерческой недвижимости\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frlrv\",\"text\":\"- Анализ конкурентной среды и ставок аренды\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ssg5\",\"text\":\"- Формирование еженедельной и ежемесячной отчетности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aqt7i\",\"text\":\"- Организация и контроль хозяйственного обслуживания объекта\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lpo7\",\"text\":\"- Координация работы с эксплуатационной службой и подрядчиками\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkkj4\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1teur\",\"text\":\"- ГСМ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"77tkr\",\"text\":\"- официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vnvv\",\"text\":\"- Сотовая связь\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmkjr\",\"text\":\"- Дружная команда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7km2\",\"text\":\"- Премии, бонусы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47ga0\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbekp\",\"text\":\"- опыт работы в коммерческой недвижимости;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jqfd\",\"text\":\"- высшее / среднее профессиональное образование;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"didgt\",\"text\":\"- продвинутый пользователь Excel;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7cb1a\",\"text\":\"- готовность к выездным встречам и переговорам;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fo2eb\",\"text\":\"- ответственность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74ci8\",\"text\":\"- дисциплинированность;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86leu\",\"text\":\"- наличие автотранспорта\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YzY2ODVkYjRlMDgwMDE3ZDViZmM0MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69c6685db4e080017d5bfc41",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69c6685db4e080017d5bfc41",
+          "position": "Менеджер по аренде",
+          "id": "Sm9iOjY5YzY2ODVkYjRlMDgwMDE3ZDViZmM0MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69c662f7883a7000a50b8b0f",
+    "description": "Обязанности:\n- Поиск и привлечение новых арендаторов\n- Проведение переговоров, презентаций и показов помещений\n- Подготовка коммерческих предложений и сопровождение сделок\n- Согласование условий, заключение и продление договоров аренды\n- Контроль гарантийных и арендных платежей\n- Мониторинг рынка коммерческой недвижимости\n- Анализ конкурентной среды и ставок аренды\n- Формирование еженедельной и ежемесячной отчетности\n- Организация и контроль хозяйственного обслуживания объекта\n- Координация работы с эксплуатационной службой и подрядчиками\nУсловия:\n- ГСМ\n- официальное трудоустройство\n- Сотовая связь\n- Дружная команда\n- Премии, бонусы\nТребования:\n- опыт работы в коммерческой недвижимости;\n- высшее / среднее профессиональное образование;\n- продвинутый пользователь Excel;\n- готовность к выездным встречам и переговорам;\n- ответственность;\n- дисциплинированность;\n- наличие автотранспорта",
+    "createdAt": "2026-03-27T11:22:05.794Z",
+    "stats": {
+      "views": 95,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по аренде",
+    "description": "Обязанности:\n- Поиск и привлечение новых арендаторов\n- Проведение переговоров, презентаций и показов помещений\n- Подготовка коммерческих предложений и сопровождение сделок\n- Согласование условий, заключение и продление договоров аренды\n- Контроль гарантийных и арендных платежей\n- Мониторинг рынка коммерческой недвижимости\n- Анализ конкурентной среды и ставок аренды\n- Формирование еженедельной и ежемесячной отчетности\n- Организация и контроль хозяйственного обслуживания объекта\n- Координация работы с эксплуатационной службой и подрядчиками\nУсловия:\n- ГСМ\n- официальное трудоустройство\n- Сотовая связь\n- Дружная команда\n- Премии, бонусы\nТребования:\n- опыт работы в коммерческой недвижимости;\n- высшее / среднее профессиональное образование;\n- продвинутый пользователь Excel;\n- готовность к выездным встречам и переговорам;\n- ответственность;\n- дисциплинированность;\n- наличие автотранспорта",
+    "datePosted": "2026-03-27",
+    "validThrough": "2026-04-27T11:22:05+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "For-Rent",
+      "sameAs": "https://rabota.kz/company/69c662f7883a7000a50b8b0f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

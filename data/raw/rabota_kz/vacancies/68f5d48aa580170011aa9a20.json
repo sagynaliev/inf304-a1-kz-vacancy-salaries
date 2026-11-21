@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%AD%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82-%D0%BE%D1%86%D0%B5%D0%BD%D1%89%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%20%D0%91%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B4%D1%8B%D0%BA%D1%81%D0%BA%D0%B8%D0%B9%2C%20%D0%90%D1%83%D1%8D%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9/68f5d48aa580170011aa9a20",
+  "fetched_at": "2026-11-21T12:13:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY4ZjVkNDhhYTU4MDE3MDAxMWFhOWEyMA==",
+    "cabinetId": "68f5d171959b03005dda6e3c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-09T09:57:42.506Z",
+    "position": "Эксперт-оценщик (район Бостандыкский, Ауэзовский)",
+    "status": "approved",
+    "salary": {
+      "from": 264500,
+      "to": 286500,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68f5d2f676ec040021e008b7",
+      "displayedName": "М-Ломбард ",
+      "name": "М-Ломбард",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-10-20T12:30:24.927Z",
+      "cabinetId": "68f5d171959b03005dda6e3c",
+      "id": "Q29tcGFueTo2OGY1ZDJmNjc2ZWMwNDAwMjFlMDA4Yjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "68f5d48aa580170011aa9a20",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3ope4\",\"text\":\"В М-Ломбард требуется:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sk4s\",\"text\":\"Специалист по работе с клиентами (эксперт-оценщик ювелирных изделий)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ev52j\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9bhvs\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5p4o0\",\"text\":\"– Консультация клиентов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7cl7f\",\"text\":\"– Оценка золотых изделий \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9i18h\",\"text\":\"– Работа с кассой \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9vki\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"59mdi\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fblsa\",\"text\":\"– Обучение новой профессии за 7 дней (период обучения — за счет компании); \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7g7s\",\"text\":\"Зарплата: 264.500 тг. на руки + бонусы (в среднем 286 500) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"407k8\",\"text\":\"График работы: 3/3 с 08:00 до 20:00 (зимой до 19:30) — 15 рабочих и 15 выходных дней; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"am2f0\",\"text\":\" Официальное трудоустройство со всеми соц. пакетами (пенсионные отчисления, больничные, отпускные); \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2rcm\",\"text\":\"– Карьерный рост; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2sbhc\",\"text\":\"– Скидочная система на покупку золота до 90%; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2v3rh\",\"text\":\"– Возможность получать ежеквартальные премии.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4ZjVkNDhhYTU4MDE3MDAxMWFhOWEyMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "68f5d48aa580170011aa9a20",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "68f5d48aa580170011aa9a20",
+          "position": "Эксперт-оценщик (район Бостандыкский, Ауэзовский)",
+          "id": "Sm9iOjY4ZjVkNDhhYTU4MDE3MDAxMWFhOWEyMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68f5d2f676ec040021e008b7",
+    "description": "В М-Ломбард требуется:\nСпециалист по работе с клиентами (эксперт-оценщик ювелирных изделий)\n\nОбязанности:\n– Консультация клиентов \n– Оценка золотых изделий \n– Работа с кассой \n\nУсловия:\n– Обучение новой профессии за 7 дней (период обучения — за счет компании); \nЗарплата: 264.500 тг. на руки + бонусы (в среднем 286 500) \nГрафик работы: 3/3 с 08:00 до 20:00 (зимой до 19:30) — 15 рабочих и 15 выходных дней; \n Официальное трудоустройство со всеми соц. пакетами (пенсионные отчисления, больничные, отпускные); \n– Карьерный рост; \n– Скидочная система на покупку золота до 90%; \n– Возможность получать ежеквартальные премии.",
+    "createdAt": "2025-10-20T06:19:54.809Z",
+    "stats": {
+      "views": 143,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Эксперт-оценщик (район Бостандыкский, Ауэзовский)",
+    "description": "В М-Ломбард требуется:\nСпециалист по работе с клиентами (эксперт-оценщик ювелирных изделий)\n\nОбязанности:\n– Консультация клиентов \n– Оценка золотых изделий \n– Работа с кассой \n\nУсловия:\n– Обучение новой профессии за 7 дней (период обучения — за счет компании); \nЗарплата: 264.500 тг. на руки + бонусы (в среднем 286 500) \nГрафик работы: 3/3 с 08:00 до 20:00 (зимой до 19:30) — 15 рабочих и 15 выходных дней; \n Официальное трудоустройство со всеми соц. пакетами (пенсионные отчисления, больничные, отпускные); \n– Карьерный рост; \n– Скидочная система на покупку золота до 90%; \n– Возможность получать ежеквартальные премии.",
+    "datePosted": "2025-10-20",
+    "validThrough": "2025-11-20T06:19:54+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "М-Ломбард ",
+      "sameAs": "https://rabota.kz/company/68f5d2f676ec040021e008b7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 286500
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

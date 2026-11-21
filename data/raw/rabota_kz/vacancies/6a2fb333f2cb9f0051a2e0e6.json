@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a2fb333f2cb9f0051a2e0e6",
+  "fetched_at": "2026-11-21T11:57:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMmZiMzMzZjJjYjlmMDA1MWEyZTBlNg==",
+    "cabinetId": "6a2fb0550a570c011d088e55",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-15T08:09:23.138Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 325000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2fb18e90f24701596975f3",
+      "displayedName": "A2Z Talent",
+      "name": "Скляренко",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-15T09:25:16.811Z",
+      "cabinetId": "6a2fb0550a570c011d088e55",
+      "id": "Q29tcGFueTo2YTJmYjE4ZTkwZjI0NzAxNTk2OTc1ZjM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Полевые продажи",
+      "B2B продажи",
+      "Граммотная речь "
+    ],
+    "_id": "6a2fb333f2cb9f0051a2e0e6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fuqm1\",\"text\":\"В международную финскую компанию требуется Специалист по полевым продажам / Fast Track (Field Sales) Representative. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2tqtm\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ul34\",\"text\":\"Компания специализируется на комплексных устойчивых решениях по аренде и обслуживанию текстиля, включая рабочую одежду, коврики, текстиль для гостиниц, ресторанов, медицинских и чистых помещений.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehiqh\",\"text\":\"Позиция открывает интересные возможности, опыт в международной команде, постоянное развитие и обучение как на локальном уровне так и за рубежом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43v1o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9e7e4\",\"text\":\" Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftv24\",\"text\":\"Поиск, посещение и установление контакта с потенциальными и действующими клиентами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pjlv\",\"text\":\"Анализ потребностей клиентов и планирование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3g6gi\",\"text\":\"Ведение переговоров по ценам и срокам поставки, заключение договоров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2r1fb\",\"text\":\"Ведение и обновление информации о продажах в CRM-системе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8rlmr\",\"text\":\"Поддержание актуальных знаний о продуктах, услугах и техниках продаж через обучение\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ib1o\",\"text\":\"Взаимодействие с командой продаж для повышения эффективности и обмена опытом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1s3b\",\"text\":\"Управление собственной воронкой продаж и контроль активности для достижения целей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"420pr\",\"text\":\" Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rpa3\",\"text\":\"Высшее образование в области бизнес-администрирования, маркетинга или смежных специальностей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9j294\",\"text\":\"Опыт работы в полевых продажах B2B от 1 года, но рассмотрим и мотивированных новичков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15icc\",\"text\":\"Готовность к активной разъездной работе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4dade\",\"text\":\"Знание казахского, русского и английского языков.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0rp0\",\"text\":\"Наличие водительского удостоверения личности. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f5kle\",\"text\":\" Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"74pam\",\"text\":\"Конкурентная фиксированную зарплата + бонусы от продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9etis\",\"text\":\"Работа в международной команде с возможностями развития и обучения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2sue6\",\"text\":\"Полное обучение и наставничество на старте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7alk5\",\"text\":\"Служебный автомобиль\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vpso\",\"text\":\"Возможности карьерного и профессионального роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmZiMzMzZjJjYjlmMDA1MWEyZTBlNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2fb333f2cb9f0051a2e0e6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2fb333f2cb9f0051a2e0e6",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMmZiMzMzZjJjYjlmMDA1MWEyZTBlNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2fb18e90f24701596975f3",
+    "description": "В международную финскую компанию требуется Специалист по полевым продажам / Fast Track (Field Sales) Representative. \n \nКомпания специализируется на комплексных устойчивых решениях по аренде и обслуживанию текстиля, включая рабочую одежду, коврики, текстиль для гостиниц, ресторанов, медицинских и чистых помещений.\nПозиция открывает интересные возможности, опыт в международной команде, постоянное развитие и обучение как на локальном уровне так и за рубежом.\n\n Обязанности\nПоиск, посещение и установление контакта с потенциальными и действующими клиентами\nАнализ потребностей клиентов и планирование\nВедение переговоров по ценам и срокам поставки, заключение договоров\nВедение и обновление информации о продажах в CRM-системе\nПоддержание актуальных знаний о продуктах, услугах и техниках продаж через обучение\nВзаимодействие с командой продаж для повышения эффективности и обмена опытом\nУправление собственной воронкой продаж и контроль активности для достижения целей\n Требования\nВысшее образование в области бизнес-администрирования, маркетинга или смежных специальностей.\nОпыт работы в полевых продажах B2B от 1 года, но рассмотрим и мотивированных новичков\nГотовность к активной разъездной работе\nЗнание казахского, русского и английского языков.\nНаличие водительского удостоверения личности. \n Условия\nКонкурентная фиксированную зарплата + бонусы от продаж\nРабота в международной команде с возможностями развития и обучения\nПолное обучение и наставничество на старте\nСлужебный автомобиль\nВозможности карьерного и профессионального роста",
+    "createdAt": "2026-06-15T08:09:23.115Z",
+    "stats": {
+      "views": 135,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "В международную финскую компанию требуется Специалист по полевым продажам / Fast Track (Field Sales) Representative. \n \nКомпания специализируется на комплексных устойчивых решениях по аренде и обслуживанию текстиля, включая рабочую одежду, коврики, текстиль для гостиниц, ресторанов, медицинских и чистых помещений.\nПозиция открывает интересные возможности, опыт в международной команде, постоянное развитие и обучение как на локальном уровне так и за рубежом.\n\n Обязанности\nПоиск, посещение и установление контакта с потенциальными и действующими клиентами\nАнализ потребностей клиентов и планирование\nВедение переговоров по ценам и срокам поставки, заключение договоров\nВедение и обновление информации о продажах в CRM-системе\nПоддержание актуальных знаний о продуктах, услугах и техниках продаж через обучение\nВзаимодействие с командой продаж для повышения эффективности и обмена опытом\nУправление собственной воронкой продаж и контроль активности для достижения целей\n Требования\nВысшее образование в области бизнес-администрирования, маркетинга или смежных специальностей.\nОпыт работы в полевых продажах B2B от 1 года, но рассмотрим и мотивированных новичков\nГотовность к активной разъездной работе\nЗнание казахского, русского и английского языков.\nНаличие водительского удостоверения личности. \n Условия\nКонкурентная фиксированную зарплата + бонусы от продаж\nРабота в международной команде с возможностями развития и обучения\nПолное обучение и наставничество на старте\nСлужебный автомобиль\nВозможности карьерного и профессионального роста",
+    "datePosted": "2026-06-15",
+    "validThrough": "2026-07-15T08:09:23+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "A2Z Talent",
+      "sameAs": "https://rabota.kz/company/6a2fb18e90f24701596975f3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

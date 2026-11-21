@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D1%80%D0%B0%D0%B7/%D0%A1%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/6ad09bd37d923f119d482d82",
+  "fetched_at": "2026-11-21T11:43:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZDA5YmQzN2Q5MjNmMTE5ZDQ4MmQ4Mg==",
+    "cabinetId": "67d57d57a971680dd1aab3f3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-15T09:27:12.534Z",
+    "position": "Сварщик",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67d57df2eafe231f114d2975",
+      "displayedName": "ТОО \"ТАРАЗЭНЕРГОСПЕЦСТРОЙ\"",
+      "name": "ТАРАЗЭНЕРГОСПЕЦСТРОЙ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-03-17T12:07:55.062Z",
+      "cabinetId": "67d57d57a971680dd1aab3f3",
+      "id": "Q29tcGFueTo2N2Q1N2RmMmVhZmUyMzFmMTE0ZDI5NzU=",
+      "location": {
+        "name": "Тараз"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Тараз"
+    },
+    "skills": [
+      "Монтаж металлоконструкций"
+    ],
+    "_id": "6ad09bd37d923f119d482d82",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"btq50\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4eq7\",\"text\":\"ТРЕБУЕТСЯ СВАРЩИК НА САХАРНЫЙ ЗАВОД ТЗС\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1o1b1\",\"text\":\"г. Тараз\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3la7h\",\"text\":\"Для выполнения строительно-монтажных работ на территории сахарного завода ТЗС требуется сварщик с опытом работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":88,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3552o\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"39ean\",\"text\":\"Заработная плата: 400 000–450 000 ₸ на руки в месяц.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":52,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"arcvr\",\"text\":\"Стабильная и своевременная выплата заработной платы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8f8uc\",\"text\":\"График работы: 6/1, с 08:00 до 18:00.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":15,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"143mg\",\"text\":\"Имеются сверхурочные работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"60qpl\",\"text\":\"Место работы: г. Тараз, сахарный завод ТЗС.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fuu87\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgslk\",\"text\":\"Выполнение сварочных работ на промышленном объекте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3m6nc\",\"text\":\"Сварка металлических конструкций и элементов согласно производственным заданиям.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cm5ri\",\"text\":\"Соблюдение технологии сварки и требований техники безопасности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfg08\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3l38g\",\"text\":\"Опыт выполнения сварочных работ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c83jc\",\"text\":\"Ответственность, дисциплинированность и соблюдение трудовой дисциплины.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31v3j\",\"text\":\"Наличие удостоверения сварщика приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nmhn\",\"text\":\"По вопросам трудоустройства обращаться по телефону / WhatsApp: +7 777 422 22 13.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":62,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDA5YmQzN2Q5MjNmMTE5ZDQ4MmQ4Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad09bd37d923f119d482d82",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad09bd37d923f119d482d82",
+          "position": "Сварщик",
+          "id": "Sm9iOjZhZDA5YmQzN2Q5MjNmMTE5ZDQ4MmQ4Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67d57df2eafe231f114d2975",
+    "description": " \nТРЕБУЕТСЯ СВАРЩИК НА САХАРНЫЙ ЗАВОД ТЗС\nг. Тараз\nДля выполнения строительно-монтажных работ на территории сахарного завода ТЗС требуется сварщик с опытом работы.\nУсловия работы:\nЗаработная плата: 400 000–450 000 ₸ на руки в месяц.\nСтабильная и своевременная выплата заработной платы.\nГрафик работы: 6/1, с 08:00 до 18:00.\nИмеются сверхурочные работы.\nМесто работы: г. Тараз, сахарный завод ТЗС.\nОбязанности:\nВыполнение сварочных работ на промышленном объекте.\nСварка металлических конструкций и элементов согласно производственным заданиям.\nСоблюдение технологии сварки и требований техники безопасности.\nТребования:\nОпыт выполнения сварочных работ.\nОтветственность, дисциплинированность и соблюдение трудовой дисциплины.\nНаличие удостоверения сварщика приветствуется.\nПо вопросам трудоустройства обращаться по телефону / WhatsApp: +7 777 422 22 13.",
+    "createdAt": "2026-10-15T09:24:35.748Z",
+    "stats": {
+      "views": 51,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сварщик",
+    "description": " \nТРЕБУЕТСЯ СВАРЩИК НА САХАРНЫЙ ЗАВОД ТЗС\nг. Тараз\nДля выполнения строительно-монтажных работ на территории сахарного завода ТЗС требуется сварщик с опытом работы.\nУсловия работы:\nЗаработная плата: 400 000–450 000 ₸ на руки в месяц.\nСтабильная и своевременная выплата заработной платы.\nГрафик работы: 6/1, с 08:00 до 18:00.\nИмеются сверхурочные работы.\nМесто работы: г. Тараз, сахарный завод ТЗС.\nОбязанности:\nВыполнение сварочных работ на промышленном объекте.\nСварка металлических конструкций и элементов согласно производственным заданиям.\nСоблюдение технологии сварки и требований техники безопасности.\nТребования:\nОпыт выполнения сварочных работ.\nОтветственность, дисциплинированность и соблюдение трудовой дисциплины.\nНаличие удостоверения сварщика приветствуется.\nПо вопросам трудоустройства обращаться по телефону / WhatsApp: +7 777 422 22 13.",
+    "datePosted": "2026-10-15",
+    "validThrough": "2026-11-15T09:24:35+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ТАРАЗЭНЕРГОСПЕЦСТРОЙ\"",
+      "sameAs": "https://rabota.kz/company/67d57df2eafe231f114d2975"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Тараз"
+      }
+    }
+  }
+}

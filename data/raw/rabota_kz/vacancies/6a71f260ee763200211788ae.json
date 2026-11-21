@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20call-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0/6a71f260ee763200211788ae",
+  "fetched_at": "2026-11-21T11:51:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNzFmMjYwZWU3NjMyMDAyMTE3ODhhZQ==",
+    "cabinetId": "6a71f1251663b000115bc8d1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-04T14:09:22.747Z",
+    "position": "Оператор call-центра",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a71f1eb1663b000115bc936",
+      "displayedName": "Микро Логистика",
+      "name": "Микро Логистика",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-05T10:25:47.784Z",
+      "cabinetId": "6a71f1251663b000115bc8d1",
+      "id": "Q29tcGFueTo2YTcxZjFlYjE2NjNiMDAwMTE1YmM5MzY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Свободное владение казахским и русским",
+      "Уверенное владение ПК и офисными программами",
+      "Клиентоориентированность и общение"
+    ],
+    "_id": "6a71f260ee763200211788ae",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2rqdf\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ulth\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"10qjp\",\"text\":\"Общаться с клиентами через звонки (входящие\\\\исходящие)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"50rbd\",\"text\":\"Совершать исходящие звонки клиентам (по базе / заявкам)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dtqo1\",\"text\":\"обработка обращений через WhatsApp и Telegram\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k9cd\",\"text\":\"Отвечать на сообщения и помогать клиентам разобраться с вопросами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctq7k\",\"text\":\"Работать в удобной CRM-системе Битрикс24 (всё покажем и обучим)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mrcc\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"am0lp\",\"text\":\"Свободный КАЗАХСКИЙ и РУССКИЙ язык (со знанием 2х языков) (грамотная устная и письменная речь)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvjtc\",\"text\":\"СВОБОДНОЕ владение ПК (быстрый набор текста, знание офисных программ Word, Exel)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dp3ff\",\"text\":\"Внимательность, доброжелательность и желание помогать\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bhqg\",\"text\":\"Быструю реакцию и умение находить общий язык\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8td2c\",\"text\":\"Желание учиться и развиваться вместе с нами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"argk\",\"text\":\"Опыт не важен — главное, чтобы было желание работать и развиваться!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1m8d2\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"73bq6\",\"text\":\"— Стабильный доход: от 75 000 ₸ в неделю (оклад + бонусы)\\n— Дружный коллектив, поддержка на каждом этапе\\n— Работа в офисе в центре города, комфортная атмосфера\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":17,\"style\":\"BOLD\"},{\"offset\":60,\"length\":17,\"style\":\"BOLD\"},{\"offset\":116,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"foddv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzFmMjYwZWU3NjMyMDAyMTE3ODhhZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a71f260ee763200211788ae",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a71f260ee763200211788ae",
+          "position": "Оператор call-центра",
+          "id": "Sm9iOjZhNzFmMjYwZWU3NjMyMDAyMTE3ODhhZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a71f1eb1663b000115bc936",
+    "description": " \nОбязанности:\nОбщаться с клиентами через звонки (входящие\\исходящие)\nСовершать исходящие звонки клиентам (по базе / заявкам)\nобработка обращений через WhatsApp и Telegram\nОтвечать на сообщения и помогать клиентам разобраться с вопросами\nРаботать в удобной CRM-системе Битрикс24 (всё покажем и обучим)\nТребования:\nСвободный КАЗАХСКИЙ и РУССКИЙ язык (со знанием 2х языков) (грамотная устная и письменная речь)\nСВОБОДНОЕ владение ПК (быстрый набор текста, знание офисных программ Word, Exel)\nВнимательность, доброжелательность и желание помогать\nБыструю реакцию и умение находить общий язык\nЖелание учиться и развиваться вместе с нами\nОпыт не важен — главное, чтобы было желание работать и развиваться!\nУсловия:\n— Стабильный доход: от 75 000 ₸ в неделю (оклад + бонусы)\n— Дружный коллектив, поддержка на каждом этапе\n— Работа в офисе в центре города, комфортная атмосфера\n",
+    "createdAt": "2026-08-04T14:08:32.326Z",
+    "stats": {
+      "views": 150,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор call-центра",
+    "description": " \nОбязанности:\nОбщаться с клиентами через звонки (входящие\\исходящие)\nСовершать исходящие звонки клиентам (по базе / заявкам)\nобработка обращений через WhatsApp и Telegram\nОтвечать на сообщения и помогать клиентам разобраться с вопросами\nРаботать в удобной CRM-системе Битрикс24 (всё покажем и обучим)\nТребования:\nСвободный КАЗАХСКИЙ и РУССКИЙ язык (со знанием 2х языков) (грамотная устная и письменная речь)\nСВОБОДНОЕ владение ПК (быстрый набор текста, знание офисных программ Word, Exel)\nВнимательность, доброжелательность и желание помогать\nБыструю реакцию и умение находить общий язык\nЖелание учиться и развиваться вместе с нами\nОпыт не важен — главное, чтобы было желание работать и развиваться!\nУсловия:\n— Стабильный доход: от 75 000 ₸ в неделю (оклад + бонусы)\n— Дружный коллектив, поддержка на каждом этапе\n— Работа в офисе в центре города, комфортная атмосфера\n",
+    "datePosted": "2026-08-04",
+    "validThrough": "2026-09-04T14:08:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Микро Логистика",
+      "sameAs": "https://rabota.kz/company/6a71f1eb1663b000115bc936"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

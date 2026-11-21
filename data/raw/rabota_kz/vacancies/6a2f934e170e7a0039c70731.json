@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/6a2f934e170e7a0039c70731",
+  "fetched_at": "2026-11-21T11:57:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMmY5MzRlMTcwZTdhMDAzOWM3MDczMQ==",
+    "cabinetId": "6a2f8fde0f4d570105e5622a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-15T05:53:18.811Z",
+    "position": "Помощник",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2f91bd0c9cf8002124c5c3",
+      "displayedName": "Nomad Union",
+      "name": "Nomad Union Company",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-15T09:26:02.487Z",
+      "cabinetId": "6a2f8fde0f4d570105e5622a",
+      "id": "Q29tcGFueTo2YTJmOTFiZDBjOWNmODAwMjEyNGM1YzM=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Свободное владение Excel и Word, ",
+      "Готовность к командировкам",
+      "Знание русского, английского и других языков"
+    ],
+    "_id": "6a2f934e170e7a0039c70731",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"237c9\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fuct\",\"text\":\"Организация и координация рабочего процесса.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qs4v\",\"text\":\"Ведение деловой переписки и телефонных переговоров.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"catbp\",\"text\":\"Подготовка документов, отчетов и презентаций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1u8ut\",\"text\":\"Работа с клиентами и партнерами компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tklc\",\"text\":\"Контроль выполнения поручений руководителя.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dvifb\",\"text\":\"Организация встреч, переговоров и командировок.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8f7n1\",\"text\":\"Ведение базы данных и документооборота.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1f2dm\",\"text\":\"Решение административных и организационных вопросов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64t5d\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvl6j\",\"text\":\"Уверенное владение Microsoft Excel и Word.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"77cju\",\"text\":\"Грамотная устная и письменная речь.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"lk8v\",\"text\":\"Ответственность, организованность и коммуникабельность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bihff\",\"text\":\"Умение работать в режиме многозадачности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3o9eu\",\"text\":\"Владение русским языком; знание английского языка приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dn6ro\",\"text\":\"Готовность к командировкам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"27int\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"421id\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3acal\",\"text\":\"Стабильная заработная плата.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"k9i3\",\"text\":\"Возможность профессионального и карьерного роста.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ll3r\",\"text\":\"Дружный коллектив и комфортные условия труда.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmY5MzRlMTcwZTdhMDAzOWM3MDczMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2f934e170e7a0039c70731",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2f934e170e7a0039c70731",
+          "position": "Помощник",
+          "id": "Sm9iOjZhMmY5MzRlMTcwZTdhMDAzOWM3MDczMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2f91bd0c9cf8002124c5c3",
+    "description": "Обязанности:\nОрганизация и координация рабочего процесса.\nВедение деловой переписки и телефонных переговоров.\nПодготовка документов, отчетов и презентаций.\nРабота с клиентами и партнерами компании.\nКонтроль выполнения поручений руководителя.\nОрганизация встреч, переговоров и командировок.\nВедение базы данных и документооборота.\nРешение административных и организационных вопросов.\nТребования:\nУверенное владение Microsoft Excel и Word.\nГрамотная устная и письменная речь.\nОтветственность, организованность и коммуникабельность.\nУмение работать в режиме многозадачности.\nВладение русским языком; знание английского языка приветствуется.\nГотовность к командировкам.\nУсловия:\nОфициальное трудоустройство.\nСтабильная заработная плата.\nВозможность профессионального и карьерного роста.\nДружный коллектив и комфортные условия труда.",
+    "createdAt": "2026-06-15T05:53:18.795Z",
+    "stats": {
+      "views": 91,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник",
+    "description": "Обязанности:\nОрганизация и координация рабочего процесса.\nВедение деловой переписки и телефонных переговоров.\nПодготовка документов, отчетов и презентаций.\nРабота с клиентами и партнерами компании.\nКонтроль выполнения поручений руководителя.\nОрганизация встреч, переговоров и командировок.\nВедение базы данных и документооборота.\nРешение административных и организационных вопросов.\nТребования:\nУверенное владение Microsoft Excel и Word.\nГрамотная устная и письменная речь.\nОтветственность, организованность и коммуникабельность.\nУмение работать в режиме многозадачности.\nВладение русским языком; знание английского языка приветствуется.\nГотовность к командировкам.\nУсловия:\nОфициальное трудоустройство.\nСтабильная заработная плата.\nВозможность профессионального и карьерного роста.\nДружный коллектив и комфортные условия труда.",
+    "datePosted": "2026-06-15",
+    "validThrough": "2026-07-15T05:53:18+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Nomad Union",
+      "sameAs": "https://rabota.kz/company/6a2f91bd0c9cf8002124c5c3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

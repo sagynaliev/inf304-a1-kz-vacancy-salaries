@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/699d390d4f6b550021d9cb42",
+  "fetched_at": "2026-11-21T12:07:32+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OWQzOTBkNGY2YjU1MDAyMWQ5Y2I0Mg==",
+    "cabinetId": "699d359e1a2e1c00119750ad",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-24T05:38:23.795Z",
+    "position": "Категорийный менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699d387093efb7008d46321a",
+      "displayedName": null,
+      "name": "AllWin Distribution",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-24T12:58:32.342Z",
+      "cabinetId": "699d359e1a2e1c00119750ad",
+      "id": "Q29tcGFueTo2OTlkMzg3MDkzZWZiNzAwOGQ0NjMyMWE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Закупки",
+      "Развитие продаж",
+      "Ценообразование"
+    ],
+    "_id": "699d390d4f6b550021d9cb42",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"e6e23\",\"text\":\"О компании ТОО AllWin Distribution\\nAllWin Distribution – ведущий дистрибьютор и оптовый поставщик оборудования, специализирующийся на мультимедийных системах для конференц-залов, учебных аудиторий, центров мониторинга и многофункциональных комплексов. Мы также предлагаем широкий ассортимент мелкой бытовой техники и IT-оборудования.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"},{\"offset\":35,\"length\":298,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ah2q\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmun8\",\"text\":\"В нашей компании мы ценим профессионализм, инициативность, талант и стремление к инновациям. Наша команда готова воплощать идеи в успешные проекты и предлагать нашим клиентам высококачественные решения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":202,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8f6uq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cm46l\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7c9f7\",\"text\":\"Формирование и развитие ассортиментной матрицы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c7dto\",\"text\":\"Закупки и взаимодействие с поставщиками (Европа, Китай, США и др.)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dqg42\",\"text\":\"Переговоры, управление ценообразованием и анализ эффективности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bk14\",\"text\":\"Участие в маркетинговых активностях и продвижении\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dunjm\",\"text\":\"Контроль продаж и участие в реализации продукта\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2cq93\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6lq4q\",\"text\":\"Опыт работы в дистрибуции и/или рознице от 1 года\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5vjg\",\"text\":\"Практика закупок у зарубежных поставщиков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dliqu\",\"text\":\"Понимание рынка электроники и/или профессионального AV-оборудования\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3n8ml\",\"text\":\"Навыки ведения переговоров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bofre\",\"text\":\"Уверенная работа в Excel\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8b9tk\",\"text\":\"Английский язык — будет преимуществом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cr5ie\",\"text\":\"Личные качества\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"blc79\",\"text\":\"Ответственность и внимательность к деталям\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9927c\",\"text\":\"Гибкость, самостоятельность и умение быстро адаптироваться\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"330l0\",\"text\":\"Целеустремлённость и желание развиваться\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ln2p\",\"text\":\"Мы предлагаем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nv3h\",\"text\":\"Конкурентную заработную плату + KPI-бонусы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"lgv\",\"text\":\"Работу с международными брендами в быстрорастущем сегменте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ctarl\",\"text\":\"Оформление по ТК РК и социальные гарантии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"624h8\",\"text\":\"Возможность профессионального и карьерного роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44mvc\",\"text\":\"Прозрачные процессы и живой коллектив\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73ujf\",\"text\":\"Опыт, который делает специалиста по-настоящему универсальным: от закупок до понимания продуктовых линий и проектной работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4r1ej\",\"text\":\"Более подробно расскажем на собеседовании о наших проектах, задачах и подходах к работе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a94t\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4s1ip\",\"text\":\"С уважением,\\nAllWin Distribution\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"ITALIC\"},{\"offset\":13,\"length\":19,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OWQzOTBkNGY2YjU1MDAyMWQ5Y2I0Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699d390d4f6b550021d9cb42",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699d390d4f6b550021d9cb42",
+          "position": "Категорийный менеджер",
+          "id": "Sm9iOjY5OWQzOTBkNGY2YjU1MDAyMWQ5Y2I0Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699d387093efb7008d46321a",
+    "description": "О компании ТОО AllWin Distribution\nAllWin Distribution – ведущий дистрибьютор и оптовый поставщик оборудования, специализирующийся на мультимедийных системах для конференц-залов, учебных аудиторий, центров мониторинга и многофункциональных комплексов. Мы также предлагаем широкий ассортимент мелкой бытовой техники и IT-оборудования.\n\nВ нашей компании мы ценим профессионализм, инициативность, талант и стремление к инновациям. Наша команда готова воплощать идеи в успешные проекты и предлагать нашим клиентам высококачественные решения.\n\nОбязанности\nФормирование и развитие ассортиментной матрицы\nЗакупки и взаимодействие с поставщиками (Европа, Китай, США и др.)\nПереговоры, управление ценообразованием и анализ эффективности\nУчастие в маркетинговых активностях и продвижении\nКонтроль продаж и участие в реализации продукта\nТребования\nОпыт работы в дистрибуции и/или рознице от 1 года\nПрактика закупок у зарубежных поставщиков\nПонимание рынка электроники и/или профессионального AV-оборудования\nНавыки ведения переговоров\nУверенная работа в Excel\nАнглийский язык — будет преимуществом\nЛичные качества\nОтветственность и внимательность к деталям\nГибкость, самостоятельность и умение быстро адаптироваться\nЦелеустремлённость и желание развиваться\nМы предлагаем\nКонкурентную заработную плату + KPI-бонусы\nРаботу с международными брендами в быстрорастущем сегменте\nОформление по ТК РК и социальные гарантии\nВозможность профессионального и карьерного роста\nПрозрачные процессы и живой коллектив\nОпыт, который делает специалиста по-настоящему универсальным: от закупок до понимания продуктовых линий и проектной работы\nБолее подробно расскажем на собеседовании о наших проектах, задачах и подходах к работе.\n\nС уважением,\nAllWin Distribution",
+    "createdAt": "2026-02-24T05:37:17.755Z",
+    "stats": {
+      "views": 227,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Категорийный менеджер",
+    "description": "О компании ТОО AllWin Distribution\nAllWin Distribution – ведущий дистрибьютор и оптовый поставщик оборудования, специализирующийся на мультимедийных системах для конференц-залов, учебных аудиторий, центров мониторинга и многофункциональных комплексов. Мы также предлагаем широкий ассортимент мелкой бытовой техники и IT-оборудования.\n\nВ нашей компании мы ценим профессионализм, инициативность, талант и стремление к инновациям. Наша команда готова воплощать идеи в успешные проекты и предлагать нашим клиентам высококачественные решения.\n\nОбязанности\nФормирование и развитие ассортиментной матрицы\nЗакупки и взаимодействие с поставщиками (Европа, Китай, США и др.)\nПереговоры, управление ценообразованием и анализ эффективности\nУчастие в маркетинговых активностях и продвижении\nКонтроль продаж и участие в реализации продукта\nТребования\nОпыт работы в дистрибуции и/или рознице от 1 года\nПрактика закупок у зарубежных поставщиков\nПонимание рынка электроники и/или профессионального AV-оборудования\nНавыки ведения переговоров\nУверенная работа в Excel\nАнглийский язык — будет преимуществом\nЛичные качества\nОтветственность и внимательность к деталям\nГибкость, самостоятельность и умение быстро адаптироваться\nЦелеустремлённость и желание развиваться\nМы предлагаем\nКонкурентную заработную плату + KPI-бонусы\nРаботу с международными брендами в быстрорастущем сегменте\nОформление по ТК РК и социальные гарантии\nВозможность профессионального и карьерного роста\nПрозрачные процессы и живой коллектив\nОпыт, который делает специалиста по-настоящему универсальным: от закупок до понимания продуктовых линий и проектной работы\nБолее подробно расскажем на собеседовании о наших проектах, задачах и подходах к работе.\n\nС уважением,\nAllWin Distribution",
+    "datePosted": "2026-02-24",
+    "validThrough": "2026-03-24T05:37:17+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "AllWin Distribution",
+      "sameAs": "https://rabota.kz/company/699d387093efb7008d46321a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

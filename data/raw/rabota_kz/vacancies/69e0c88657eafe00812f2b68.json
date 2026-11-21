@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82/69e0c88657eafe00812f2b68",
+  "fetched_at": "2026-11-21T12:03:22+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZTBjODg2NTdlYWZlMDA4MTJmMmI2OA==",
+    "cabinetId": "66c839ff09d41e00f9da1d77",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-16T11:31:18.671Z",
+    "position": "Продавец-консультант",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66c83cbdd46baf00e1c26750",
+      "displayedName": "SBS Group",
+      "name": "Саржанова Анель",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2024-08-23T12:23:29.101Z",
+      "cabinetId": "66c839ff09d41e00f9da1d77",
+      "id": "Q29tcGFueTo2NmM4M2NiZGQ0NmJhZjAwZTFjMjY3NTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Выполнение плана продаж",
+      "Обучаемость",
+      "Обеспечение сервисом клиента"
+    ],
+    "_id": "69e0c88657eafe00812f2b68",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"t1ud\",\"text\":\"Требуется на постоянную работу продавец-консультант \",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4m1rv\",\"text\":\"250000-350000 тг\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4env0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c08h3\",\"text\":\"Требования: не студенты, опыт работы от 1 года в рознице (не продуктовые магазины)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8e6el\",\"text\":\"Навыки онлайн продаж приветствуется\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lt2o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fk0lg\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1r519\",\"text\":\"Консультирование клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ea1o7\",\"text\":\"Выкладка товара\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vht\",\"text\":\"Участие в инвентаризации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bpet\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"91cq9\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"53e5a\",\"text\":\"1. официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1cbt\",\"text\":\"2. Не удаленная работа \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4v8vd\",\"text\":\"3. ТРЦ CITY CENTER, бутик SERGINNETTI \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aq1pb\",\"text\":\"4. График 5 рабочих дней, 2 выходных по будням. Выход на работу по сменам, в один день с 09:00 до 18:00 и в другой день с 13:00 до 22:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73t4l\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTBjODg2NTdlYWZlMDA4MTJmMmI2OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e0c88657eafe00812f2b68",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e0c88657eafe00812f2b68",
+          "position": "Продавец-консультант",
+          "id": "Sm9iOjY5ZTBjODg2NTdlYWZlMDA4MTJmMmI2OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66c83cbdd46baf00e1c26750",
+    "description": "Требуется на постоянную работу продавец-консультант \n250000-350000 тг\n\nТребования: не студенты, опыт работы от 1 года в рознице (не продуктовые магазины)\nНавыки онлайн продаж приветствуется\n\nОбязанности:\nКонсультирование клиентов\nВыкладка товара\nУчастие в инвентаризации\n\nУсловия:\n1. официальное трудоустройство\n2. Не удаленная работа \n3. ТРЦ CITY CENTER, бутик SERGINNETTI \n4. График 5 рабочих дней, 2 выходных по будням. Выход на работу по сменам, в один день с 09:00 до 18:00 и в другой день с 13:00 до 22:00\n",
+    "createdAt": "2026-04-16T11:31:18.665Z",
+    "stats": {
+      "views": 168,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-консультант",
+    "description": "Требуется на постоянную работу продавец-консультант \n250000-350000 тг\n\nТребования: не студенты, опыт работы от 1 года в рознице (не продуктовые магазины)\nНавыки онлайн продаж приветствуется\n\nОбязанности:\nКонсультирование клиентов\nВыкладка товара\nУчастие в инвентаризации\n\nУсловия:\n1. официальное трудоустройство\n2. Не удаленная работа \n3. ТРЦ CITY CENTER, бутик SERGINNETTI \n4. График 5 рабочих дней, 2 выходных по будням. Выход на работу по сменам, в один день с 09:00 до 18:00 и в другой день с 13:00 до 22:00\n",
+    "datePosted": "2026-04-16",
+    "validThrough": "2026-05-16T11:31:18+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SBS Group",
+      "sameAs": "https://rabota.kz/company/66c83cbdd46baf00e1c26750"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

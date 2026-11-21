@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A0%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%2F%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D0%BB%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%20%D0%B2%20%D1%86%D0%B5%D1%85%20%D0%BF%D0%BE%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%20%D0%BD%D0%B0%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BC%D0%BD%D1%8F/69ddbeb054b7f303f9ff9b52",
+  "fetched_at": "2026-11-21T12:03:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZGRiZWIwNTRiN2YzMDNmOWZmOWI1Mg==",
+    "cabinetId": "5ef22b039f1812000ffd0b36",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-14T04:12:32.091Z",
+    "position": "Рабочий/распиловщик в цех по обработке натурального камня",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5ef22d039f1812000ffd0ec6",
+      "displayedName": "",
+      "name": "Изумрудный Город",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5ef22b039f1812000ffd0b36",
+      "id": "Q29tcGFueTo1ZWYyMmQwMzlmMTgxMjAwMGZmZDBlYzY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Выносливость",
+      "Пунктуальность",
+      "Ответственность"
+    ],
+    "_id": "69ddbeb054b7f303f9ff9b52",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2okd5\",\"text\":\"Срочно требуются рабочие/распиловщики гранита. Мужчины, выносливые, ответственные. Обязанности: распил гранита на станке. Полный рабочий день, 5-ти дневка. З/п договорная, хорошая.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"edfnt\",\"text\":\"Все вопросы по тел. Пожалуйста звоните, отклики не читаем.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amr9a\",\"text\":\"Рабочий адрес: с. Коксай, ул. Арай, 119/1\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGRiZWIwNTRiN2YzMDNmOWZmOWI1Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ddbeb054b7f303f9ff9b52",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ddbeb054b7f303f9ff9b52",
+          "position": "Рабочий/распиловщик в цех по обработке натурального камня",
+          "id": "Sm9iOjY5ZGRiZWIwNTRiN2YzMDNmOWZmOWI1Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5ef22d039f1812000ffd0ec6",
+    "description": "Срочно требуются рабочие/распиловщики гранита. Мужчины, выносливые, ответственные. Обязанности: распил гранита на станке. Полный рабочий день, 5-ти дневка. З/п договорная, хорошая.\nВсе вопросы по тел. Пожалуйста звоните, отклики не читаем.\nРабочий адрес: с. Коксай, ул. Арай, 119/1",
+    "createdAt": "2026-04-14T04:12:32.088Z",
+    "stats": {
+      "views": 62,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Рабочий/распиловщик в цех по обработке натурального камня",
+    "description": "Срочно требуются рабочие/распиловщики гранита. Мужчины, выносливые, ответственные. Обязанности: распил гранита на станке. Полный рабочий день, 5-ти дневка. З/п договорная, хорошая.\nВсе вопросы по тел. Пожалуйста звоните, отклики не читаем.\nРабочий адрес: с. Коксай, ул. Арай, 119/1",
+    "datePosted": "2026-04-14",
+    "validThrough": "2026-05-14T04:12:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Изумрудный Город",
+      "sameAs": "https://rabota.kz/company/5ef22d039f1812000ffd0ec6"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

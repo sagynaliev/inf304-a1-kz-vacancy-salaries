@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6996d8f7463dd2002db07583",
+  "fetched_at": "2026-11-21T12:07:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OTZkOGY3NDYzZGQyMDAyZGIwNzU4Mw==",
+    "cabinetId": "6952272b9f4e110039cae899",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-19T09:34:07.573Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6995b00287132d0039c94b8e",
+      "displayedName": "ТОО \"RuMa Farm\"",
+      "name": "\"RuMa Farm\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-18T12:32:30.887Z",
+      "cabinetId": "6952272b9f4e110039cae899",
+      "id": "Q29tcGFueTo2OTk1YjAwMjg3MTMyZDAwMzljOTRiOGU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание 1 С бухгалтерия",
+      "Опытный пользователь ПК",
+      "Трудолюбие"
+    ],
+    "_id": "6996d8f7463dd2002db07583",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"58qpr\",\"text\":\"Работа по ведению бухгалтерского учета имущества, обязательств и хозяйственных операций (учет основных средств, товарно-материальных ценностей, затрат на производство, реализации продукции, результатов хозяйственно-финансовой деятельности, расчеты с поставщиками и заказчиками, а также за предоставленные услуги и т. п. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTZkOGY3NDYzZGQyMDAyZGIwNzU4Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6996d8f7463dd2002db07583",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6996d8f7463dd2002db07583",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5OTZkOGY3NDYzZGQyMDAyZGIwNzU4Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6995b00287132d0039c94b8e",
+    "description": "Работа по ведению бухгалтерского учета имущества, обязательств и хозяйственных операций (учет основных средств, товарно-материальных ценностей, затрат на производство, реализации продукции, результатов хозяйственно-финансовой деятельности, расчеты с поставщиками и заказчиками, а также за предоставленные услуги и т. п. ",
+    "createdAt": "2026-02-19T09:33:43.015Z",
+    "stats": {
+      "views": 140,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Работа по ведению бухгалтерского учета имущества, обязательств и хозяйственных операций (учет основных средств, товарно-материальных ценностей, затрат на производство, реализации продукции, результатов хозяйственно-финансовой деятельности, расчеты с поставщиками и заказчиками, а также за предоставленные услуги и т. п. ",
+    "datePosted": "2026-02-19",
+    "validThrough": "2026-03-19T09:33:43+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"RuMa Farm\"",
+      "sameAs": "https://rabota.kz/company/6995b00287132d0039c94b8e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

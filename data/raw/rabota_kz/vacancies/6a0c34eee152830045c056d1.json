@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%9C%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B0%2F%20%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%80%D0%B0%D1%82/6a0c34eee152830045c056d1",
+  "fetched_at": "2026-11-21T12:00:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMGMzNGVlZTE1MjgzMDA0NWMwNTZkMQ==",
+    "cabinetId": "6a0c32d1e914ec00119ad614",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-19T10:01:18.518Z",
+    "position": "Медицинская сестра/ медицинский брат",
+    "status": "approved",
+    "salary": {
+      "from": 319999,
+      "to": 320000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0c33b5b7903500a57e2a03",
+      "displayedName": "Предсменные и послесменные осмотры",
+      "name": "Дюсенова",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0c32d1e914ec00119ad614",
+      "id": "Q29tcGFueTo2YTBjMzNiNWI3OTAzNTAwYTU3ZTJhMDM=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Ответственность",
+      "Проведение предрейсовых осмотров",
+      "Определение алко и психотропное опьянен"
+    ],
+    "_id": "6a0c34eee152830045c056d1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1fvmj\",\"text\":\"Требуется медработник фельдшер для проведения предсменного и послесменного медосмотра персонала и оказания первой неотложной медицинской помощи. Работа вахтовым методом 30/30, проживание и питание в вахтовым поселке, карьер 105 км от Балхаша. Заработная плата 320 000 тенге на руки. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbkcg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hodc\",\"text\":\"Требуется сертификат мед освид - вание для установления факта употребления психо вещества и состояния опьянения. Требуется удостоверение по безопасности и охране труда и по вопросам пром без\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c0le6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42q81\",\"text\":\"Высылайте пожалуйста свое резюме на номер телефона: 8 775 8839496\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGMzNGVlZTE1MjgzMDA0NWMwNTZkMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0c34eee152830045c056d1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0c34eee152830045c056d1",
+          "position": "Медицинская сестра/ медицинский брат",
+          "id": "Sm9iOjZhMGMzNGVlZTE1MjgzMDA0NWMwNTZkMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0c33b5b7903500a57e2a03",
+    "description": "Требуется медработник фельдшер для проведения предсменного и послесменного медосмотра персонала и оказания первой неотложной медицинской помощи. Работа вахтовым методом 30/30, проживание и питание в вахтовым поселке, карьер 105 км от Балхаша. Заработная плата 320 000 тенге на руки. \n\nТребуется сертификат мед освид - вание для установления факта употребления психо вещества и состояния опьянения. Требуется удостоверение по безопасности и охране труда и по вопросам пром без\n\nВысылайте пожалуйста свое резюме на номер телефона: 8 775 8839496",
+    "createdAt": "2026-05-19T10:01:18.512Z",
+    "stats": {
+      "views": 142,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Медицинская сестра/ медицинский брат",
+    "description": "Требуется медработник фельдшер для проведения предсменного и послесменного медосмотра персонала и оказания первой неотложной медицинской помощи. Работа вахтовым методом 30/30, проживание и питание в вахтовым поселке, карьер 105 км от Балхаша. Заработная плата 320 000 тенге на руки. \n\nТребуется сертификат мед освид - вание для установления факта употребления психо вещества и состояния опьянения. Требуется удостоверение по безопасности и охране труда и по вопросам пром без\n\nВысылайте пожалуйста свое резюме на номер телефона: 8 775 8839496",
+    "datePosted": "2026-05-19",
+    "validThrough": "2026-06-19T10:01:18+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Предсменные и послесменные осмотры",
+      "sameAs": "https://rabota.kz/company/6a0c33b5b7903500a57e2a03"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 320000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

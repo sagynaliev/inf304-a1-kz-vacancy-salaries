@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a55c763de307f00bd425fe9",
+  "fetched_at": "2026-11-21T11:53:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNTVjNzYzZGUzMDdmMDBiZDQyNWZlOQ==",
+    "cabinetId": "6a55c69df2e1580081dc126d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-16T08:52:05.663Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 330000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a55c70a52545c0011422ec3",
+      "displayedName": "НикшомаС",
+      "name": "НикшомаС",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-15T13:25:40.138Z",
+      "cabinetId": "6a55c69df2e1580081dc126d",
+      "id": "Q29tcGFueTo2YTU1YzcwYTUyNTQ1YzAwMTE0MjJlYzM=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [],
+    "_id": "6a55c763de307f00bd425fe9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3uqqi\",\"text\":\"О компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"975r8\",\"text\":\"Мы - группа компаний, занимающаяся производством материалов, товаров и услуг для безопасности автомобильных дорог.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"em3bq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa39e\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"89kff\",\"text\":\"Ведение бухгалтерского учета компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2eh2l\",\"text\":\"Учет и контроль первичной документации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bcii\",\"text\":\"Работа с банковскими операциями и платежами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4aav5\",\"text\":\"Учет расчетов с поставщиками и подрядчиками, проведение сверок.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0vio\",\"text\":\"Учет ТМЦ, материалов и основных средств.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44pog\",\"text\":\"Работа с ЭСФ и оформление СНТ (в том числе импорт из РФ).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6shd3\",\"text\":\"Контроль дебиторской и кредиторской задолженности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qvnb\",\"text\":\"Взаимодействие с контрагентами по вопросам документов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bfoun\",\"text\":\"Поддержание порядка в бухгалтерской документации и архивации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"br999\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qqi9\",\"text\":\"Опыт работы бухгалтером не менее 3х лет.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ipis\",\"text\":\"Знание бухгалтерского учета и законодательства РК.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1v5up\",\"text\":\"Уверенное владение 1С:Бухгалтерия 8.3 и Excel.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dng6c\",\"text\":\"Опыт работы с первичной документацией, ЭСФ и СНТ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"div0b\",\"text\":\"Ответственность, внимательность и умение работать с большим объемом информации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"au7oo\",\"text\":\"Готовность выстраивать учёт и наводить порядок в документах.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"diuhd\",\"text\":\"Умение работать со складами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dc46m\",\"text\":\"Умение читать оборотно-сальдовую ведомость.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"25np6\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"93pvg\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"319tc\",\"text\":\"Стабильная работа в производственной компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mnp4\",\"text\":\"Офис с кондиционером в центре города.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81t5v\",\"text\":\"З/П 330 000 - 350 000 тг в месяц на руки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atg3e\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTVjNzYzZGUzMDdmMDBiZDQyNWZlOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a55c763de307f00bd425fe9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a55c763de307f00bd425fe9",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhNTVjNzYzZGUzMDdmMDBiZDQyNWZlOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a55c70a52545c0011422ec3",
+    "description": "О компании\nМы - группа компаний, занимающаяся производством материалов, товаров и услуг для безопасности автомобильных дорог.\n\nОбязанности\nВедение бухгалтерского учета компании.\nУчет и контроль первичной документации.\nРабота с банковскими операциями и платежами.\nУчет расчетов с поставщиками и подрядчиками, проведение сверок.\nУчет ТМЦ, материалов и основных средств.\nРабота с ЭСФ и оформление СНТ (в том числе импорт из РФ).\nКонтроль дебиторской и кредиторской задолженности.\nВзаимодействие с контрагентами по вопросам документов.\nПоддержание порядка в бухгалтерской документации и архивации.\nТребования\nОпыт работы бухгалтером не менее 3х лет.\nЗнание бухгалтерского учета и законодательства РК.\nУверенное владение 1С:Бухгалтерия 8.3 и Excel.\nОпыт работы с первичной документацией, ЭСФ и СНТ.\nОтветственность, внимательность и умение работать с большим объемом информации.\nГотовность выстраивать учёт и наводить порядок в документах.\nУмение работать со складами.\nУмение читать оборотно-сальдовую ведомость.\nУсловия\nОфициальное трудоустройство.\nСтабильная работа в производственной компании.\nОфис с кондиционером в центре города.\nЗ/П 330 000 - 350 000 тг в месяц на руки\n",
+    "createdAt": "2026-07-14T05:21:39.649Z",
+    "stats": {
+      "views": 71,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "О компании\nМы - группа компаний, занимающаяся производством материалов, товаров и услуг для безопасности автомобильных дорог.\n\nОбязанности\nВедение бухгалтерского учета компании.\nУчет и контроль первичной документации.\nРабота с банковскими операциями и платежами.\nУчет расчетов с поставщиками и подрядчиками, проведение сверок.\nУчет ТМЦ, материалов и основных средств.\nРабота с ЭСФ и оформление СНТ (в том числе импорт из РФ).\nКонтроль дебиторской и кредиторской задолженности.\nВзаимодействие с контрагентами по вопросам документов.\nПоддержание порядка в бухгалтерской документации и архивации.\nТребования\nОпыт работы бухгалтером не менее 3х лет.\nЗнание бухгалтерского учета и законодательства РК.\nУверенное владение 1С:Бухгалтерия 8.3 и Excel.\nОпыт работы с первичной документацией, ЭСФ и СНТ.\nОтветственность, внимательность и умение работать с большим объемом информации.\nГотовность выстраивать учёт и наводить порядок в документах.\nУмение работать со складами.\nУмение читать оборотно-сальдовую ведомость.\nУсловия\nОфициальное трудоустройство.\nСтабильная работа в производственной компании.\nОфис с кондиционером в центре города.\nЗ/П 330 000 - 350 000 тг в месяц на руки\n",
+    "datePosted": "2026-07-14",
+    "validThrough": "2026-08-14T05:21:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "НикшомаС",
+      "sameAs": "https://rabota.kz/company/6a55c70a52545c0011422ec3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

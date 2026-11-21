@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6a3e46e005b53b006967f5a5",
+  "fetched_at": "2026-11-21T11:55:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhM2U0NmUwMDViNTNiMDA2OTY3ZjVhNQ==",
+    "cabinetId": "6a3e45446da86b005d050a3a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-26T09:32:25.711Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 10000,
+      "to": 12000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3e461b6da86b005d050ab1",
+      "displayedName": "Магазин бытовой техники ",
+      "name": "Аутстафф",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a3e45446da86b005d050a3a",
+      "id": "Q29tcGFueTo2YTNlNDYxYjZkYTg2YjAwNWQwNTBhYjE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность ",
+      "Пунктуальность "
+    ],
+    "_id": "6a3e46e005b53b006967f5a5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bfbq6\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ka6i\",\"text\":\"погрузка и разгрузка бытовой техники; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"88ts4\",\"text\":\"выкладка товара; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9cd0h\",\"text\":\"сборка стеллажей; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bi28s\",\"text\":\"уборка помещения. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bthbm\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nh4h\",\"text\":\"рабочее время: с 10:00 до 19:00; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":15,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ictb\",\"text\":\"гибкий график — можно выходить на работу в удобные для вас дни; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmgv8\",\"text\":\"подходит для подработки. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2U0NmUwMDViNTNiMDA2OTY3ZjVhNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3e46e005b53b006967f5a5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3e46e005b53b006967f5a5",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhM2U0NmUwMDViNTNiMDA2OTY3ZjVhNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3e461b6da86b005d050ab1",
+    "description": "Обязанности:\nпогрузка и разгрузка бытовой техники; \nвыкладка товара; \nсборка стеллажей; \nуборка помещения. \nУсловия:\nрабочее время: с 10:00 до 19:00; \nгибкий график — можно выходить на работу в удобные для вас дни; \nподходит для подработки. ",
+    "createdAt": "2026-06-26T09:31:12.273Z",
+    "stats": {
+      "views": 240,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "Обязанности:\nпогрузка и разгрузка бытовой техники; \nвыкладка товара; \nсборка стеллажей; \nуборка помещения. \nУсловия:\nрабочее время: с 10:00 до 19:00; \nгибкий график — можно выходить на работу в удобные для вас дни; \nподходит для подработки. ",
+    "datePosted": "2026-06-26",
+    "validThrough": "2026-07-26T09:31:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Магазин бытовой техники ",
+      "sameAs": "https://rabota.kz/company/6a3e461b6da86b005d050ab1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 12000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

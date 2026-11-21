@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80%20-%20%D0%B0%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82/6ac5fa9b893b1f0b3ef2c37a",
+  "fetched_at": "2026-11-21T11:44:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYzVmYTliODkzYjFmMGIzZWYyYzM3YQ==",
+    "cabinetId": "6ac5f79c6e6dbf0b3d95b302",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-07T07:54:03.328Z",
+    "position": "Администратор - ассистент",
+    "status": "approved",
+    "salary": {
+      "from": 120000,
+      "to": 150000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ac5f9af55ac0900bdfba99f",
+      "displayedName": "BarysVet Ветеринарлық орталығы",
+      "name": "BarysVet",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-10-07T10:07:09.320Z",
+      "cabinetId": "6ac5f79c6e6dbf0b3d95b302",
+      "id": "Q29tcGFueTo2YWM1ZjlhZjU1YWMwOTAwYmRmYmE5OWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6ac5fa9b893b1f0b3ef2c37a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6lh4k\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsuko\",\"text\":\"BARYS VET ВЕТЕРИНАРЛЫҚ КЛИНИКАСЫНА ӘКІМШІ-АССИСТЕНТ ІЗДЕЙМІЗ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bldbf\",\"text\":\"Бізге жай ғана ресепшнде отыратын қызметкер емес, басшының оң қолы бола алатын, ұйымдастырушылық қабілеті жоғары, белсенді маман керек.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c89uv\",\"text\":\"Егер сіз:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uu6h\",\"text\":\"✨ адамдармен тез тіл табыссаңыз;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uose\",\"text\":\"✨ бірнеше тапсырманы қатар алып жүре алсаңыз;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"h8jq\",\"text\":\"✨ жұмыста тәртіп пен жүйе болғанын ұнатсаңыз;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5htqu\",\"text\":\"✨ «айтқанды ғана істеймін» емес, өзіңіз бастама көтеретін болсаңыз;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33mbm\",\"text\":\"✨ компьютермен, WhatsApp, Instagram-мен еркін жұмыс істесеңіз — біз сізді күтеміз!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"499r7\",\"text\":\"📌 СІЗДІҢ МІНДЕТТЕРІҢІЗ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"os38\",\"text\":\"— Клиника ресепшнін ұйымдастыру;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41nr1\",\"text\":\"— Клиенттерді қарсы алу және қабылдауларды ұйымдастыру;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed69t\",\"text\":\"— Телефон қоңыраулары мен WhatsApp-қа жауап беру;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7gbt\",\"text\":\"— Басшының күнделікті тапсырмаларын орындау;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tvol\",\"text\":\"— Құжаттармен және кестелермен жұмыс;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2nde4\",\"text\":\"— Қызметкерлерден қажетті ақпаратты жинау;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54tes\",\"text\":\"— Тапсырмалардың орындалуын бақылауға көмектесу;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m9tc\",\"text\":\"— Клиникадағы әкімшілік тәртіпті қадағалау;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31aqh\",\"text\":\"— Қажетті тауарлар мен материалдарды бақылауға көмектесу;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tojq\",\"text\":\"❤️ БІЗГЕ ҚАНДАЙ АДАМ КЕРЕК:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6k1r3\",\"text\":\"Жауапты + ширақ + жинақы + сауатты + бастамашыл + үйренуге қабілетті.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ck4\",\"text\":\"Ең бастысы — басшы әр жұмысты жеке-жеке айтып отыруын күтпей, мәселені өзі байқап, шешуге тырысатын адам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eoch8\",\"text\":\"Ветеринарлық салада тәжірибе болуы міндетті емес — жұмыстың ветеринарлық бөлігін үйретеміз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"copie\",\"text\":\"⭐ СІЗГЕ БІЗДЕН:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsecn\",\"text\":\"— Тұрақты жұмыс;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"22nhd\",\"text\":\"— Тату әрі кәсіби команда;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ca5o\",\"text\":\"— Өсуге мүмкіндік;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fcmai\",\"text\":\"— Жұмыс барысында қажетті дағдыларды үйрету;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eq1k6\",\"text\":\"— Қызықты әрі әр күні әртүрлі жұмыс.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"14c5e\",\"text\":\"📍 Жұмыс орны: Алматы қаласы, Райымбек даңғылы, 223Б.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bil6u\",\"text\":\"🕘 Жұмыс уақыты: 09:00 - 19:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0fb\",\"text\":\"💰 Жалақы: 150 000тг.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzVmYTliODkzYjFmMGIzZWYyYzM3YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac5fa9b893b1f0b3ef2c37a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac5fa9b893b1f0b3ef2c37a",
+          "position": "Администратор - ассистент",
+          "id": "Sm9iOjZhYzVmYTliODkzYjFmMGIzZWYyYzM3YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ac5f9af55ac0900bdfba99f",
+    "description": " \nBARYS VET ВЕТЕРИНАРЛЫҚ КЛИНИКАСЫНА ӘКІМШІ-АССИСТЕНТ ІЗДЕЙМІЗ\nБізге жай ғана ресепшнде отыратын қызметкер емес, басшының оң қолы бола алатын, ұйымдастырушылық қабілеті жоғары, белсенді маман керек.\nЕгер сіз:\n✨ адамдармен тез тіл табыссаңыз;\n✨ бірнеше тапсырманы қатар алып жүре алсаңыз;\n✨ жұмыста тәртіп пен жүйе болғанын ұнатсаңыз;\n✨ «айтқанды ғана істеймін» емес, өзіңіз бастама көтеретін болсаңыз;\n✨ компьютермен, WhatsApp, Instagram-мен еркін жұмыс істесеңіз — біз сізді күтеміз!\n📌 СІЗДІҢ МІНДЕТТЕРІҢІЗ:\n— Клиника ресепшнін ұйымдастыру;\n— Клиенттерді қарсы алу және қабылдауларды ұйымдастыру;\n— Телефон қоңыраулары мен WhatsApp-қа жауап беру;\n— Басшының күнделікті тапсырмаларын орындау;\n— Құжаттармен және кестелермен жұмыс;\n— Қызметкерлерден қажетті ақпаратты жинау;\n— Тапсырмалардың орындалуын бақылауға көмектесу;\n— Клиникадағы әкімшілік тәртіпті қадағалау;\n— Қажетті тауарлар мен материалдарды бақылауға көмектесу;\n❤️ БІЗГЕ ҚАНДАЙ АДАМ КЕРЕК:\nЖауапты + ширақ + жинақы + сауатты + бастамашыл + үйренуге қабілетті.\nЕң бастысы — басшы әр жұмысты жеке-жеке айтып отыруын күтпей, мәселені өзі байқап, шешуге тырысатын адам.\nВетеринарлық салада тәжірибе болуы міндетті емес — жұмыстың ветеринарлық бөлігін үйретеміз.\n⭐ СІЗГЕ БІЗДЕН:\n— Тұрақты жұмыс;\n— Тату әрі кәсіби команда;\n— Өсуге мүмкіндік;\n— Жұмыс барысында қажетті дағдыларды үйрету;\n— Қызықты әрі әр күні әртүрлі жұмыс.\n📍 Жұмыс орны: Алматы қаласы, Райымбек даңғылы, 223Б.\n🕘 Жұмыс уақыты: 09:00 - 19:00\n💰 Жалақы: 150 000тг.",
+    "createdAt": "2026-10-07T07:54:03.320Z",
+    "stats": {
+      "views": 89,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор - ассистент",
+    "description": " \nBARYS VET ВЕТЕРИНАРЛЫҚ КЛИНИКАСЫНА ӘКІМШІ-АССИСТЕНТ ІЗДЕЙМІЗ\nБізге жай ғана ресепшнде отыратын қызметкер емес, басшының оң қолы бола алатын, ұйымдастырушылық қабілеті жоғары, белсенді маман керек.\nЕгер сіз:\n✨ адамдармен тез тіл табыссаңыз;\n✨ бірнеше тапсырманы қатар алып жүре алсаңыз;\n✨ жұмыста тәртіп пен жүйе болғанын ұнатсаңыз;\n✨ «айтқанды ғана істеймін» емес, өзіңіз бастама көтеретін болсаңыз;\n✨ компьютермен, WhatsApp, Instagram-мен еркін жұмыс істесеңіз — біз сізді күтеміз!\n📌 СІЗДІҢ МІНДЕТТЕРІҢІЗ:\n— Клиника ресепшнін ұйымдастыру;\n— Клиенттерді қарсы алу және қабылдауларды ұйымдастыру;\n— Телефон қоңыраулары мен WhatsApp-қа жауап беру;\n— Басшының күнделікті тапсырмаларын орындау;\n— Құжаттармен және кестелермен жұмыс;\n— Қызметкерлерден қажетті ақпаратты жинау;\n— Тапсырмалардың орындалуын бақылауға көмектесу;\n— Клиникадағы әкімшілік тәртіпті қадағалау;\n— Қажетті тауарлар мен материалдарды бақылауға көмектесу;\n❤️ БІЗГЕ ҚАНДАЙ АДАМ КЕРЕК:\nЖауапты + ширақ + жинақы + сауатты + бастамашыл + үйренуге қабілетті.\nЕң бастысы — басшы әр жұмысты жеке-жеке айтып отыруын күтпей, мәселені өзі байқап, шешуге тырысатын адам.\nВетеринарлық салада тәжірибе болуы міндетті емес — жұмыстың ветеринарлық бөлігін үйретеміз.\n⭐ СІЗГЕ БІЗДЕН:\n— Тұрақты жұмыс;\n— Тату әрі кәсіби команда;\n— Өсуге мүмкіндік;\n— Жұмыс барысында қажетті дағдыларды үйрету;\n— Қызықты әрі әр күні әртүрлі жұмыс.\n📍 Жұмыс орны: Алматы қаласы, Райымбек даңғылы, 223Б.\n🕘 Жұмыс уақыты: 09:00 - 19:00\n💰 Жалақы: 150 000тг.",
+    "datePosted": "2026-10-07",
+    "validThrough": "2026-11-07T07:54:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "BarysVet Ветеринарлық орталығы",
+      "sameAs": "https://rabota.kz/company/6ac5f9af55ac0900bdfba99f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

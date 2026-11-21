@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a93b7d3b5858d0039f47a51",
+  "fetched_at": "2026-11-21T11:48:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTNiN2QzYjU4NThkMDAzOWY0N2E1MQ==",
+    "cabinetId": "6a93b6c4ef0fc0001111228c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-30T04:55:48.298Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 800,
+      "to": 2000,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a93b73ee8092900219b33b6",
+      "displayedName": "Something Digital",
+      "name": "Something Digital",
+      "orgType": 30,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a93b6c4ef0fc0001111228c",
+      "id": "Q29tcGFueTo2YTkzYjczZWU4MDkyOTAwMjE5YjMzYjY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote",
+      "partial",
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Холодные звонки ",
+      "B2B продажи ",
+      "Английский язык"
+    ],
+    "_id": "6a93b7d3b5858d0039f47a51",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5o000\",\"text\":\"Remote Sales Representative / Менеджер по продажам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":50,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"be59u\",\"text\":\"Ищем опытного менеджера по продажам для работы с клиентами из США.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":5,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"48hv0\",\"text\":\"Основные обязанности\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eon16\",\"text\":\"осуществлять холодные звонки по компаниям в США;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29qc8\",\"text\":\"общаться с владельцами бизнеса и лицами, принимающими решения;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0u51\",\"text\":\"презентовать продукт и услуги;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42t9k\",\"text\":\"выявлять потребности потенциального клиента;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2pj0l\",\"text\":\"работать с возражениями;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2loip\",\"text\":\"назначать встречи с заинтересованными клиентами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dr84\",\"text\":\"самостоятельно закрывать клиентов на продажу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ilgq\",\"text\":\"вести учет результатов звонков и продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj3im\",\"text\":\"осуществлять до 150 холодных звонков в день.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":13,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"kh0v\",\"text\":\"Требования\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3add1\",\"text\":\"опыт работы в продажах — обязательно;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":36,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"580ir\",\"text\":\"опыт холодных звонков — обязательно;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2ksa\",\"text\":\"свободный разговорный английский — обязательно;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":46,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1lb1\",\"text\":\"уверенная и грамотная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dnl3k\",\"text\":\"умение вести переговоры и убеждать клиента;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4vd9\",\"text\":\"умение работать с возражениями;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d97oj\",\"text\":\"ориентация на результат;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bdg22\",\"text\":\"готовность работать с большим количеством звонков и отказов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7pluk\",\"text\":\"ответственность и самостоятельность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9610h\",\"text\":\"Кандидатов без практического опыта в продажах и cold calling не рассматриваем.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":78,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0o9c\",\"text\":\"График\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ssm3\",\"text\":\"Работа с клиентами из США, поэтому необходимо быть готовым работать в рабочее время американских компаний.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":68,\"length\":37,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9nu4b\",\"text\":\"График согласовывается индивидуально.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qngt\",\"text\":\"Оплата\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"28vc0\",\"text\":\"Почасовая ставка + комиссия за каждого закрытого клиента.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":57,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7d02k\",\"text\":\"Размер почасовой ставки и комиссии — договорной и зависит от опыта кандидата и результатов работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":37,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6eslg\",\"text\":\"Чем больше клиентов вы самостоятельно привлекаете и закрываете — тем выше ваш доход.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frfpu\",\"text\":\"Мы предлагаем\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"70opq\",\"text\":\"полностью удаленную работу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kbm5\",\"text\":\"работу с американским рынком;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9getl\",\"text\":\"почасовую оплату;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8u4ir\",\"text\":\"дополнительную комиссию за каждого закрытого клиента;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"795m9\",\"text\":\"возможность увеличивать свой доход за счет собственных результатов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1fjao\",\"text\":\"необходимые материалы и инструменты для работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kpjd\",\"text\":\"долгосрочное сотрудничество.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"foevs\",\"text\":\"Будет плюсом\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bv1je\",\"text\":\"опыт работы с клиентами из США;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aepej\",\"text\":\"опыт B2B-продаж;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"imm8\",\"text\":\"опыт работы Sales Representative / Sales Manager / SDR / BDR / Cold Caller;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7suad\",\"text\":\"опыт продажи digital-услуг;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gi9k\",\"text\":\"понимание американской бизнес-культуры.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cv1kf\",\"text\":\"Как откликнуться\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"skq7\",\"text\":\"В отклике напишите:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9vub\",\"text\":\"ваш возраст;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84h1q\",\"text\":\"город;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2d22l\",\"text\":\"уровень английского;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ngri\",\"text\":\"опыт в продажах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e178q\",\"text\":\"опыт холодных звонков;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bullp\",\"text\":\"работали ли вы ранее с клиентами из США;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2b32i\",\"text\":\"ваши финансовые ожидания\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTNiN2QzYjU4NThkMDAzOWY0N2E1MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a93b7d3b5858d0039f47a51",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a93b7d3b5858d0039f47a51",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhOTNiN2QzYjU4NThkMDAzOWY0N2E1MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a93b73ee8092900219b33b6",
+    "description": "Remote Sales Representative / Менеджер по продажам\nИщем опытного менеджера по продажам для работы с клиентами из США.\nОсновные обязанности\nосуществлять холодные звонки по компаниям в США;\nобщаться с владельцами бизнеса и лицами, принимающими решения;\nпрезентовать продукт и услуги;\nвыявлять потребности потенциального клиента;\nработать с возражениями;\nназначать встречи с заинтересованными клиентами;\nсамостоятельно закрывать клиентов на продажу;\nвести учет результатов звонков и продаж;\nосуществлять до 150 холодных звонков в день.\nТребования\nопыт работы в продажах — обязательно;\nопыт холодных звонков — обязательно;\nсвободный разговорный английский — обязательно;\nуверенная и грамотная речь;\nумение вести переговоры и убеждать клиента;\nумение работать с возражениями;\nориентация на результат;\nготовность работать с большим количеством звонков и отказов;\nответственность и самостоятельность.\nКандидатов без практического опыта в продажах и cold calling не рассматриваем.\nГрафик\nРабота с клиентами из США, поэтому необходимо быть готовым работать в рабочее время американских компаний.\nГрафик согласовывается индивидуально.\nОплата\nПочасовая ставка + комиссия за каждого закрытого клиента.\nРазмер почасовой ставки и комиссии — договорной и зависит от опыта кандидата и результатов работы.\nЧем больше клиентов вы самостоятельно привлекаете и закрываете — тем выше ваш доход.\nМы предлагаем\nполностью удаленную работу;\nработу с американским рынком;\nпочасовую оплату;\nдополнительную комиссию за каждого закрытого клиента;\nвозможность увеличивать свой доход за счет собственных результатов;\nнеобходимые материалы и инструменты для работы;\nдолгосрочное сотрудничество.\nБудет плюсом\nопыт работы с клиентами из США;\nопыт B2B-продаж;\nопыт работы Sales Representative / Sales Manager / SDR / BDR / Cold Caller;\nопыт продажи digital-услуг;\nпонимание американской бизнес-культуры.\nКак откликнуться\nВ отклике напишите:\nваш возраст;\nгород;\nуровень английского;\nопыт в продажах;\nопыт холодных звонков;\nработали ли вы ранее с клиентами из США;\nваши финансовые ожидания",
+    "createdAt": "2026-08-30T04:55:47.884Z",
+    "stats": {
+      "views": 162,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Remote Sales Representative / Менеджер по продажам\nИщем опытного менеджера по продажам для работы с клиентами из США.\nОсновные обязанности\nосуществлять холодные звонки по компаниям в США;\nобщаться с владельцами бизнеса и лицами, принимающими решения;\nпрезентовать продукт и услуги;\nвыявлять потребности потенциального клиента;\nработать с возражениями;\nназначать встречи с заинтересованными клиентами;\nсамостоятельно закрывать клиентов на продажу;\nвести учет результатов звонков и продаж;\nосуществлять до 150 холодных звонков в день.\nТребования\nопыт работы в продажах — обязательно;\nопыт холодных звонков — обязательно;\nсвободный разговорный английский — обязательно;\nуверенная и грамотная речь;\nумение вести переговоры и убеждать клиента;\nумение работать с возражениями;\nориентация на результат;\nготовность работать с большим количеством звонков и отказов;\nответственность и самостоятельность.\nКандидатов без практического опыта в продажах и cold calling не рассматриваем.\nГрафик\nРабота с клиентами из США, поэтому необходимо быть готовым работать в рабочее время американских компаний.\nГрафик согласовывается индивидуально.\nОплата\nПочасовая ставка + комиссия за каждого закрытого клиента.\nРазмер почасовой ставки и комиссии — договорной и зависит от опыта кандидата и результатов работы.\nЧем больше клиентов вы самостоятельно привлекаете и закрываете — тем выше ваш доход.\nМы предлагаем\nполностью удаленную работу;\nработу с американским рынком;\nпочасовую оплату;\nдополнительную комиссию за каждого закрытого клиента;\nвозможность увеличивать свой доход за счет собственных результатов;\nнеобходимые материалы и инструменты для работы;\nдолгосрочное сотрудничество.\nБудет плюсом\nопыт работы с клиентами из США;\nопыт B2B-продаж;\nопыт работы Sales Representative / Sales Manager / SDR / BDR / Cold Caller;\nопыт продажи digital-услуг;\nпонимание американской бизнес-культуры.\nКак откликнуться\nВ отклике напишите:\nваш возраст;\nгород;\nуровень английского;\nопыт в продажах;\nопыт холодных звонков;\nработали ли вы ранее с клиентами из США;\nваши финансовые ожидания",
+    "datePosted": "2026-08-30",
+    "validThrough": "2026-09-30T04:55:47+00:00",
+    "employmentType": [
+      "remote",
+      "partial",
+      "full"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Something Digital",
+      "sameAs": "https://rabota.kz/company/6a93b73ee8092900219b33b6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 2000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

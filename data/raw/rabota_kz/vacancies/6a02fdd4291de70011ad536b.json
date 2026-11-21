@@ -1,0 +1,116 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%BC%D0%B1%D0%B0%D1%81%D1%81%D0%B0%D0%B4%D0%BE%D1%80%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0/6a02fdd4291de70011ad536b",
+  "fetched_at": "2026-11-21T12:01:14+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDJmZGQ0MjkxZGU3MDAxMWFkNTM2Yg==",
+    "cabinetId": "6853f7f2627915002d916899",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-12T10:15:48.284Z",
+    "position": "Амбассадор проекта",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6853f8da627915002d91692b",
+      "displayedName": "Meridian",
+      "name": "Meridian",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6853f7f2627915002d916899",
+      "id": "Q29tcGFueTo2ODUzZjhkYTYyNzkxNTAwMmQ5MTY5MmI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "freelance",
+      "partial",
+      "remote",
+      "piecework",
+      "project"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Продажи",
+      "Переговоры",
+      "Партнерские отношения"
+    ],
+    "_id": "6a02fdd4291de70011ad536b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cao4f\",\"text\":\"Амбассадор проекта\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6n3al\",\"text\":\"Если ты уже в продажах или рядом с ними — это не «еще одна работа». Это способ зарабатывать больше на тех же контактах.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3jn22\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55bhn\",\"text\":\"Сейчас расширяем сеть амбассадоров — людей, которые могут рекомендовать наши услуги бизнесу и зарабатывать на этом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ah2op\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8j13d\",\"text\":\"Кому подойдет:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6cum\",\"text\":\"Руководителям отделов продаж (РОП)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"mnrp\",\"text\":\"Аккаунт-менеджерам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ao1i\",\"text\":\"Помощникам директоров / операционным менеджерам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kfrr\",\"text\":\"Тем, кто уже общается с бизнесом и влияет на решения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5diml\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bkmp3\",\"text\":\"Суть:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7s551\",\"text\":\"Ты просто соединяешь бизнес с нами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8l4n4\",\"text\":\"Мы закрываем сделку и ведем клиента.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1v7fb\",\"text\":\"Ты получаешь 20% от каждого договора.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aukos\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qbce\",\"text\":\"Без операционки. Без ведения. Только рекомендация + передача контакта.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2cjn9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5vlj\",\"text\":\"Почему это выгодно именно тебе:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"13qbq\",\"text\":\"Если ты РОП — это усиливает твои основные продажи\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdb18\",\"text\":\"(доп. продукт → выше средний чек → выше твои бонусы)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87ird\",\"text\":\"Если ты помощник или аккаунт — ты начинаешь зарабатывать как продавец, не меняя роль\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fg9q1\",\"text\":\"Ты монетизируешь свои текущие контакты, а не ищешь новых\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5q0pk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qvko\",\"text\":\"Что продаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"93ktu\",\"text\":\"1. Юридические услуги\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"34ihi\",\"text\":\"2. Рекламу у блогеров\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6oo1\",\"text\":\"3. Бухгалтерские услуги\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgnse\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c18lj\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0fon\",\"text\":\"от 10% с каждого оплаченного договора\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pus\",\"text\":\"Выплаты без задержек\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4o0d9\",\"text\":\"Прозрачная система учета клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akd3k\",\"text\":\"Быстрая обратная связь по лидам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8tagh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4b7mt\",\"text\":\"Важно:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aajih\",\"text\":\"Это не холодные продажи «в лоб».\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"88bgi\",\"text\":\"Это про доступ к бизнесу и умение вовремя предложить решение.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7u921\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3pggh\",\"text\":\"Если у тебя уже есть:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"95ik2\",\"text\":\"база клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4931m\",\"text\":\"или постоянное общение с предпринимателями\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9rtkj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2r400\",\"text\":\"— ты уже сидишь на деньгах, которые пока не забираешь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sm6i\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ag88\",\"text\":\"Формат:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"32uuu\",\"text\":\"Удаленно, без графика\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9p3fg\",\"text\":\"Можно совмещать с основной работой\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDJmZGQ0MjkxZGU3MDAxMWFkNTM2Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a02fdd4291de70011ad536b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a02fdd4291de70011ad536b",
+          "position": "Амбассадор проекта",
+          "id": "Sm9iOjZhMDJmZGQ0MjkxZGU3MDAxMWFkNTM2Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6853f8da627915002d91692b",
+    "description": "Амбассадор проекта\nЕсли ты уже в продажах или рядом с ними — это не «еще одна работа». Это способ зарабатывать больше на тех же контактах.\n\nСейчас расширяем сеть амбассадоров — людей, которые могут рекомендовать наши услуги бизнесу и зарабатывать на этом.\n\nКому подойдет:\nРуководителям отделов продаж (РОП)\nАккаунт-менеджерам\nПомощникам директоров / операционным менеджерам\nТем, кто уже общается с бизнесом и влияет на решения\n\nСуть:\nТы просто соединяешь бизнес с нами.\nМы закрываем сделку и ведем клиента.\nТы получаешь 20% от каждого договора.\n\nБез операционки. Без ведения. Только рекомендация + передача контакта.\n\nПочему это выгодно именно тебе:\nЕсли ты РОП — это усиливает твои основные продажи\n(доп. продукт → выше средний чек → выше твои бонусы)\nЕсли ты помощник или аккаунт — ты начинаешь зарабатывать как продавец, не меняя роль\nТы монетизируешь свои текущие контакты, а не ищешь новых\n\nЧто продаем:\n1. Юридические услуги\n2. Рекламу у блогеров\n3. Бухгалтерские услуги\n\nУсловия:\nот 10% с каждого оплаченного договора\nВыплаты без задержек\nПрозрачная система учета клиентов\nБыстрая обратная связь по лидам\n\nВажно:\nЭто не холодные продажи «в лоб».\nЭто про доступ к бизнесу и умение вовремя предложить решение.\n\nЕсли у тебя уже есть:\nбаза клиентов\nили постоянное общение с предпринимателями\n\n— ты уже сидишь на деньгах, которые пока не забираешь.\n\nФормат:\nУдаленно, без графика\nМожно совмещать с основной работой",
+    "createdAt": "2026-05-12T10:15:48.278Z",
+    "stats": {
+      "views": 246,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Амбассадор проекта",
+    "description": "Амбассадор проекта\nЕсли ты уже в продажах или рядом с ними — это не «еще одна работа». Это способ зарабатывать больше на тех же контактах.\n\nСейчас расширяем сеть амбассадоров — людей, которые могут рекомендовать наши услуги бизнесу и зарабатывать на этом.\n\nКому подойдет:\nРуководителям отделов продаж (РОП)\nАккаунт-менеджерам\nПомощникам директоров / операционным менеджерам\nТем, кто уже общается с бизнесом и влияет на решения\n\nСуть:\nТы просто соединяешь бизнес с нами.\nМы закрываем сделку и ведем клиента.\nТы получаешь 20% от каждого договора.\n\nБез операционки. Без ведения. Только рекомендация + передача контакта.\n\nПочему это выгодно именно тебе:\nЕсли ты РОП — это усиливает твои основные продажи\n(доп. продукт → выше средний чек → выше твои бонусы)\nЕсли ты помощник или аккаунт — ты начинаешь зарабатывать как продавец, не меняя роль\nТы монетизируешь свои текущие контакты, а не ищешь новых\n\nЧто продаем:\n1. Юридические услуги\n2. Рекламу у блогеров\n3. Бухгалтерские услуги\n\nУсловия:\nот 10% с каждого оплаченного договора\nВыплаты без задержек\nПрозрачная система учета клиентов\nБыстрая обратная связь по лидам\n\nВажно:\nЭто не холодные продажи «в лоб».\nЭто про доступ к бизнесу и умение вовремя предложить решение.\n\nЕсли у тебя уже есть:\nбаза клиентов\nили постоянное общение с предпринимателями\n\n— ты уже сидишь на деньгах, которые пока не забираешь.\n\nФормат:\nУдаленно, без графика\nМожно совмещать с основной работой",
+    "datePosted": "2026-05-12",
+    "validThrough": "2026-06-12T10:15:48+00:00",
+    "employmentType": [
+      "freelance",
+      "partial",
+      "remote",
+      "piecework",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Meridian",
+      "sameAs": "https://rabota.kz/company/6853f8da627915002d91692b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

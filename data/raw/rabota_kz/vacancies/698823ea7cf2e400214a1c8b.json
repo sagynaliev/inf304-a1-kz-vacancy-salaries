@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D0%BB%D0%B3%D0%B0%D1%80/%D0%9A%D1%80%D0%BE%D0%B2%D0%B5%D0%BB%D1%8C%D1%89%D0%B8%D0%BA/698823ea7cf2e400214a1c8b",
+  "fetched_at": "2026-11-21T12:08:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5ODgyM2VhN2NmMmU0MDAyMTRhMWM4Yg==",
+    "cabinetId": "69882284abee7d00215b576c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-08T05:49:30.588Z",
+    "position": "Кровельщик",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6988237227e3040075e184eb",
+      "displayedName": "Falcgroup",
+      "name": "Falcgroup",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69882284abee7d00215b576c",
+      "id": "Q29tcGFueTo2OTg4MjM3MjI3ZTMwNDAwNzVlMTg0ZWI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Талгар"
+    },
+    "skills": [
+      "Аккуратность, высота не пугает.",
+      "Ответственность и дисциплина.",
+      "Без вредных привычек."
+    ],
+    "_id": "698823ea7cf2e400214a1c8b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3rfmc\",\"text\":\"Ищем учеников и мастеров по кровле. Без опыта — обучим. Платим честно, работаем круглый год, инструмент и спецодежда — выдаём.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dn99\",\"text\":\"Что получишь:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ncbb\",\"text\":\"Обучение у практиков + наставник.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1r44e\",\"text\":\"Поездки в кровельные школы (РФ/Германия).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qf1p\",\"text\":\"Рост: ученик → монтажник → бригадир.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"afh9p\",\"text\":\"Современные станки, нормальные условия.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4jk1\",\"text\":\"Объекты: весь Казахстан, командировки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1mhju\",\"text\":\"Иногородним предоставим комнату.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ekm3\",\"text\":\"От тебя:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8lnr2\",\"text\":\"Аккуратность, высота не пугает.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dccch\",\"text\":\"Руки дружат с инструментом (или готов прокачаться).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3jtmc\",\"text\":\"Ответственность и дисциплина.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6kvcr\",\"text\":\"Желание стать мастером.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ci325\",\"text\":\"Без вредных привычек.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72q63\",\"text\":\"Карта на руках.\\n\\nОформление официальное по договору\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODgyM2VhN2NmMmU0MDAyMTRhMWM4Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698823ea7cf2e400214a1c8b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698823ea7cf2e400214a1c8b",
+          "position": "Кровельщик",
+          "id": "Sm9iOjY5ODgyM2VhN2NmMmU0MDAyMTRhMWM4Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6988237227e3040075e184eb",
+    "description": "Ищем учеников и мастеров по кровле. Без опыта — обучим. Платим честно, работаем круглый год, инструмент и спецодежда — выдаём.\nЧто получишь:\nОбучение у практиков + наставник.\nПоездки в кровельные школы (РФ/Германия).\nРост: ученик → монтажник → бригадир.\nСовременные станки, нормальные условия.\nОбъекты: весь Казахстан, командировки.\nИногородним предоставим комнату.\nОт тебя:\nАккуратность, высота не пугает.\nРуки дружат с инструментом (или готов прокачаться).\nОтветственность и дисциплина.\nЖелание стать мастером.\nБез вредных привычек.\nКарта на руках.\n\nОформление официальное по договору",
+    "createdAt": "2026-02-08T05:49:30.584Z",
+    "stats": {
+      "views": 97,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кровельщик",
+    "description": "Ищем учеников и мастеров по кровле. Без опыта — обучим. Платим честно, работаем круглый год, инструмент и спецодежда — выдаём.\nЧто получишь:\nОбучение у практиков + наставник.\nПоездки в кровельные школы (РФ/Германия).\nРост: ученик → монтажник → бригадир.\nСовременные станки, нормальные условия.\nОбъекты: весь Казахстан, командировки.\nИногородним предоставим комнату.\nОт тебя:\nАккуратность, высота не пугает.\nРуки дружат с инструментом (или готов прокачаться).\nОтветственность и дисциплина.\nЖелание стать мастером.\nБез вредных привычек.\nКарта на руках.\n\nОформление официальное по договору",
+    "datePosted": "2026-02-08",
+    "validThrough": "2026-03-08T05:49:30+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Falcgroup",
+      "sameAs": "https://rabota.kz/company/6988237227e3040075e184eb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Талгар"
+      }
+    }
+  }
+}

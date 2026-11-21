@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%B5%D0%BA%D0%B0%D1%80%D1%8C/6aba69757b56110111cee21a",
+  "fetched_at": "2026-11-21T11:44:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYmE2OTc1N2I1NjExMDExMWNlZTIxYQ==",
+    "cabinetId": "6ab3d1a8f1c22100116065c1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-28T13:20:02.910Z",
+    "position": "Пекарь",
+    "status": "approved",
+    "salary": {
+      "from": 255000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab3d2ffef82b701d12f1486",
+      "displayedName": "Сеть ресторанов \"Алазани\"",
+      "name": "Алазани",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-09-24T11:44:17.824Z",
+      "cabinetId": "6ab3d1a8f1c22100116065c1",
+      "id": "Q29tcGFueTo2YWIzZDJmZmVmODJiNzAxZDEyZjE0ODY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Приготовление разных видов теста",
+      "Приготовление мясных и овощных начинок",
+      "Приготовление блюд из теста по меню"
+    ],
+    "_id": "6aba69757b56110111cee21a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"c4vbj\",\"text\":\"ВАКАНСИЯ: ПОВАР- ТЕСТОВИК\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4c19t\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"85m9k\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"euqvo\",\"text\":\"Требования: • Опыт работы от 3 лет. • Знание разных видов теста. • Манты косичкой, самса косичкой, чучупели, чебуреки, баурсаки, лепёшки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7g6kk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3i92p\",\"text\":\"Условия: • График 2/2, 10:00–00:00 • Оплата 17 000 ₸ за смену • Выплата 2 раза в месяц без задержек\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cf9m\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"195bi\",\"text\":\"+7 701 017 70 03\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmE2OTc1N2I1NjExMDExMWNlZTIxYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aba69757b56110111cee21a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aba69757b56110111cee21a",
+          "position": "Пекарь",
+          "id": "Sm9iOjZhYmE2OTc1N2I1NjExMDExMWNlZTIxYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab3d2ffef82b701d12f1486",
+    "description": "ВАКАНСИЯ: ПОВАР- ТЕСТОВИК\n\n\nТребования: • Опыт работы от 3 лет. • Знание разных видов теста. • Манты косичкой, самса косичкой, чучупели, чебуреки, баурсаки, лепёшки.\n\nУсловия: • График 2/2, 10:00–00:00 • Оплата 17 000 ₸ за смену • Выплата 2 раза в месяц без задержек\n\n+7 701 017 70 03",
+    "createdAt": "2026-09-28T13:19:49.986Z",
+    "stats": {
+      "views": 69,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Пекарь",
+    "description": "ВАКАНСИЯ: ПОВАР- ТЕСТОВИК\n\n\nТребования: • Опыт работы от 3 лет. • Знание разных видов теста. • Манты косичкой, самса косичкой, чучупели, чебуреки, баурсаки, лепёшки.\n\nУсловия: • График 2/2, 10:00–00:00 • Оплата 17 000 ₸ за смену • Выплата 2 раза в месяц без задержек\n\n+7 701 017 70 03",
+    "datePosted": "2026-09-28",
+    "validThrough": "2026-10-28T13:19:49+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Сеть ресторанов \"Алазани\"",
+      "sameAs": "https://rabota.kz/company/6ab3d2ffef82b701d12f1486"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 255000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

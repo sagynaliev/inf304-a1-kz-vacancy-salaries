@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D0%B4%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B1%D0%BE%D0%B9%D1%89%D0%B8%D0%BA/6965f7d5e01e120039be9821",
+  "fetched_at": "2026-11-21T12:11:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NjVmN2Q1ZTAxZTEyMDAzOWJlOTgyMQ==",
+    "cabinetId": "656860acdd6f9c1701614bfc",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-13T07:44:21.556Z",
+    "position": "Водитель-дальнобойщик",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6965f605e01e120039be9648",
+      "displayedName": "LOCADEX",
+      "name": "LOCADEX",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-13T12:30:43.998Z",
+      "cabinetId": "656860acdd6f9c1701614bfc",
+      "id": "Q29tcGFueTo2OTY1ZjYwNWUwMWUxMjAwMzliZTk2NDg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Водительские права категории C, D,  BE, СЕ",
+      "Эксплуатация грузового автомобиля ",
+      "Правила дорожного движения "
+    ],
+    "_id": "6965f7d5e01e120039be9821",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dpqe0\",\"text\":\"К нам в команду нужен \\\"Водитель-дальнобойщик\\\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1kejq\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"mnfg\",\"text\":\"доставка груза в/из стран из/в Россию, СНГ, Китай и по Казахстану\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2pnm2\",\"text\":\"обеспечение необходимого режима хранения и сохранности груза при транспортировке;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7h38m\",\"text\":\"мониторинг и отслеживание за техническим состоянием автомобиля\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7e75\",\"text\":\"Предоставление отчета и контроль за полнотой пакета документов по окончании кругорейса (путевые листы, коммандировочное удостоверение со всеми печатями, бензин и тп.)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6iumn\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3pt93\",\"text\":\"Водительское удостоверение категории \\\"С\\\", \\\"Е\\\"\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9528n\",\"text\":\"Опыт международных перевозок в страны СНГ, Европа, Китай.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ri72\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmq3t\",\"text\":\"Постоянные рейсы с рефрижераторным полуприцепом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e18qh\",\"text\":\"Официальное трудоустройство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjVmN2Q1ZTAxZTEyMDAzOWJlOTgyMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6965f7d5e01e120039be9821",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6965f7d5e01e120039be9821",
+          "position": "Водитель-дальнобойщик",
+          "id": "Sm9iOjY5NjVmN2Q1ZTAxZTEyMDAzOWJlOTgyMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6965f605e01e120039be9648",
+    "description": "К нам в команду нужен \"Водитель-дальнобойщик\"\nОбязанности:\nдоставка груза в/из стран из/в Россию, СНГ, Китай и по Казахстану\nобеспечение необходимого режима хранения и сохранности груза при транспортировке;\nмониторинг и отслеживание за техническим состоянием автомобиля\nПредоставление отчета и контроль за полнотой пакета документов по окончании кругорейса (путевые листы, коммандировочное удостоверение со всеми печатями, бензин и тп.)\nТребования:\nВодительское удостоверение категории \"С\", \"Е\"\nОпыт международных перевозок в страны СНГ, Европа, Китай.\nУсловия:\nПостоянные рейсы с рефрижераторным полуприцепом\nОфициальное трудоустройство",
+    "createdAt": "2026-01-13T07:44:21.553Z",
+    "stats": {
+      "views": 154,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-дальнобойщик",
+    "description": "К нам в команду нужен \"Водитель-дальнобойщик\"\nОбязанности:\nдоставка груза в/из стран из/в Россию, СНГ, Китай и по Казахстану\nобеспечение необходимого режима хранения и сохранности груза при транспортировке;\nмониторинг и отслеживание за техническим состоянием автомобиля\nПредоставление отчета и контроль за полнотой пакета документов по окончании кругорейса (путевые листы, коммандировочное удостоверение со всеми печатями, бензин и тп.)\nТребования:\nВодительское удостоверение категории \"С\", \"Е\"\nОпыт международных перевозок в страны СНГ, Европа, Китай.\nУсловия:\nПостоянные рейсы с рефрижераторным полуприцепом\nОфициальное трудоустройство",
+    "datePosted": "2026-01-13",
+    "validThrough": "2026-02-13T07:44:21+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "LOCADEX",
+      "sameAs": "https://rabota.kz/company/6965f605e01e120039be9648"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

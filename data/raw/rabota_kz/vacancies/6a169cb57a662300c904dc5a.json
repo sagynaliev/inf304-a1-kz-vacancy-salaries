@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%82%D0%BE%D1%80/6a169cb57a662300c904dc5a",
+  "fetched_at": "2026-11-21T11:59:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjZhMTY5Y2I1N2E2NjIzMDBjOTA0ZGM1YQ==",
+    "cabinetId": "6a157e125353b7005122f966",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-27T07:26:45.349Z",
+    "position": "Водитель-экспедитор",
+    "status": "approved",
+    "salary": {
+      "from": 275000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a169b94d2785d001166e2bb",
+      "displayedName": "Технология А",
+      "name": "Технология А",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a157e125353b7005122f966",
+      "id": "Q29tcGFueTo2YTE2OWI5NGQyNzg1ZDAwMTE2NmUyYmI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Безаварийное вождение",
+      "Механика, МКПП",
+      "Работа с навигационными системами"
+    ],
+    "_id": "6a169cb57a662300c904dc5a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"30upb\",\"text\":\"Требуются водители-экспедиторы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"36t8p\",\"text\":\"Заработная плата: 275 000 ₸ на руки + обед + бонусы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jvph\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1gksi\",\"text\":\"— обед за счёт компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3b8r1\",\"text\":\"— стабильная работа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5bmgm\",\"text\":\"— своевременная оплата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cjkd\",\"text\":\"— Промбаза находится в посёлке Жапек Батыр\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9brrt\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgaki\",\"text\":\"— ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"659ro\",\"text\":\"— пунктуальность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ku\",\"text\":\"— желание работать\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTY5Y2I1N2E2NjIzMDBjOTA0ZGM1YQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a169cb57a662300c904dc5a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a169cb57a662300c904dc5a",
+          "position": "Водитель-экспедитор",
+          "id": "Sm9iOjZhMTY5Y2I1N2E2NjIzMDBjOTA0ZGM1YQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a169b94d2785d001166e2bb",
+    "description": "Требуются водители-экспедиторы\nЗаработная плата: 275 000 ₸ на руки + обед + бонусы\nУсловия:\n— обед за счёт компании\n— стабильная работа\n— своевременная оплата\n— Промбаза находится в посёлке Жапек Батыр\nТребования:\n— ответственность\n— пунктуальность\n— желание работать",
+    "createdAt": "2026-05-27T07:26:45.347Z",
+    "stats": {
+      "views": 125,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель-экспедитор",
+    "description": "Требуются водители-экспедиторы\nЗаработная плата: 275 000 ₸ на руки + обед + бонусы\nУсловия:\n— обед за счёт компании\n— стабильная работа\n— своевременная оплата\n— Промбаза находится в посёлке Жапек Батыр\nТребования:\n— ответственность\n— пунктуальность\n— желание работать",
+    "datePosted": "2026-05-27",
+    "validThrough": "2026-06-27T07:26:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Технология А",
+      "sameAs": "https://rabota.kz/company/6a169b94d2785d001166e2bb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 275000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

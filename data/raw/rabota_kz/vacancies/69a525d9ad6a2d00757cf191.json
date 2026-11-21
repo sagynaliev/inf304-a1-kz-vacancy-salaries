@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%B0%D1%80%D1%8C%20%D0%BD%D0%B0%20%D1%80%D0%B5%D1%81%D0%B5%D0%BF%D1%88%D0%BD/69a525d9ad6a2d00757cf191",
+  "fetched_at": "2026-11-21T12:07:07+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YTUyNWQ5YWQ2YTJkMDA3NTdjZjE5MQ==",
+    "cabinetId": "69a522a5dbf9b90011334a4c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-02T05:53:29.104Z",
+    "position": "Секретарь на ресепшн",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69a523f03826b20075c312b2",
+      "displayedName": "Capsunlock",
+      "name": "Capsunlock",
+      "orgType": 9,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69a522a5dbf9b90011334a4c",
+      "id": "Q29tcGFueTo2OWE1MjNmMDM4MjZiMjAwNzVjMzEyYjI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание каз, рус, англ. языков обязательно.",
+      "Опыт в делопроизводстве, администрировании",
+      "Организованность и ответственность."
+    ],
+    "_id": "69a525d9ad6a2d00757cf191",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6gd04\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dtjfk\",\"text\":\"Ведение делопроизводства: регистрация входящей и исходящей документации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6fgg\",\"text\":\"Координация работы офиса: организация бесперебойной деятельности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"92pdr\",\"text\":\"Встреча гостей и работа с входящими звонками и документами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23pqb\",\"text\":\"Закуп хозяйственных и канцелярских товаров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ka9d\",\"text\":\"Взаимодействие с поставщиками и подрядчиками\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8akmk\",\"text\":\"Поддержание порядка и комфорта в офисе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"93pfh\",\"text\":\"Навыки ведения делового общения и переписки по вопросам организации командировок и размещения гостей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a43p1\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vkpm\",\"text\":\"Знание казахского, русского и английского языков.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":7,\"length\":21,\"style\":\"BOLD\"},{\"offset\":30,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gi0r\",\"text\":\"Опыт работы в делопроизводстве и административной сфере.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6p5v0\",\"text\":\"Умение работать с офисной техникой и базовыми программами (Word, Excel и др.)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7oop\",\"text\":\"Коммуникабельность, организованность, ответственность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52jiu\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vmkp\",\"text\":\"Дружный коллектив\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hccq\",\"text\":\"Комфортный офис в центре города\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9uccd\",\"text\":\"Стабильную заработную плату\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2u2is\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8iu70\",\"text\":\"Ключевые навыки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"80vs8\",\"text\":\"Деловое общение\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5kuih\",\"text\":\"Организаторские навыки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rg6f\",\"text\":\"Деловая переписка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cd2um\",\"text\":\"Деловая коммуникация\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"coagr\",\"text\":\"Прием посетителей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"brijm\",\"text\":\"Входящая корреспонденция\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gj1f\",\"text\":\"Английский — B2 — Средне-продвинутый\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"evru1\",\"text\":\"Казахский — C1 — Продвинутый\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8d5q6\",\"text\":\"Русский — C1 — Продвинутый\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YTUyNWQ5YWQ2YTJkMDA3NTdjZjE5MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69a525d9ad6a2d00757cf191",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69a525d9ad6a2d00757cf191",
+          "position": "Секретарь на ресепшн",
+          "id": "Sm9iOjY5YTUyNWQ5YWQ2YTJkMDA3NTdjZjE5MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69a523f03826b20075c312b2",
+    "description": "Обязанности:\nВедение делопроизводства: регистрация входящей и исходящей документации\nКоординация работы офиса: организация бесперебойной деятельности\nВстреча гостей и работа с входящими звонками и документами\nЗакуп хозяйственных и канцелярских товаров\nВзаимодействие с поставщиками и подрядчиками\nПоддержание порядка и комфорта в офисе\nНавыки ведения делового общения и переписки по вопросам организации командировок и размещения гостей\nТребования:\nЗнание казахского, русского и английского языков.\nОпыт работы в делопроизводстве и административной сфере.\nУмение работать с офисной техникой и базовыми программами (Word, Excel и др.)\nКоммуникабельность, организованность, ответственность.\nМы предлагаем:\nДружный коллектив\nКомфортный офис в центре города\nСтабильную заработную плату\n \nКлючевые навыки\nДеловое общение\nОрганизаторские навыки\nДеловая переписка\nДеловая коммуникация\nПрием посетителей\nВходящая корреспонденция\nАнглийский — B2 — Средне-продвинутый\nКазахский — C1 — Продвинутый\nРусский — C1 — Продвинутый",
+    "createdAt": "2026-03-02T05:53:29.078Z",
+    "stats": {
+      "views": 156,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Секретарь на ресепшн",
+    "description": "Обязанности:\nВедение делопроизводства: регистрация входящей и исходящей документации\nКоординация работы офиса: организация бесперебойной деятельности\nВстреча гостей и работа с входящими звонками и документами\nЗакуп хозяйственных и канцелярских товаров\nВзаимодействие с поставщиками и подрядчиками\nПоддержание порядка и комфорта в офисе\nНавыки ведения делового общения и переписки по вопросам организации командировок и размещения гостей\nТребования:\nЗнание казахского, русского и английского языков.\nОпыт работы в делопроизводстве и административной сфере.\nУмение работать с офисной техникой и базовыми программами (Word, Excel и др.)\nКоммуникабельность, организованность, ответственность.\nМы предлагаем:\nДружный коллектив\nКомфортный офис в центре города\nСтабильную заработную плату\n \nКлючевые навыки\nДеловое общение\nОрганизаторские навыки\nДеловая переписка\nДеловая коммуникация\nПрием посетителей\nВходящая корреспонденция\nАнглийский — B2 — Средне-продвинутый\nКазахский — C1 — Продвинутый\nРусский — C1 — Продвинутый",
+    "datePosted": "2026-03-02",
+    "validThrough": "2026-04-02T05:53:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Capsunlock",
+      "sameAs": "https://rabota.kz/company/69a523f03826b20075c312b2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

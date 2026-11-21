@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D0%BA%D1%88%D0%B5%D1%82%D0%B0%D1%83/%D0%A4%D0%B0%D1%80%D0%BC%D0%B0%D1%86%D0%B5%D0%B2%D1%82/6a3ab4a3027f6b0011c5996f",
+  "fetched_at": "2026-11-21T11:56:07+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhM2FiNGEzMDI3ZjZiMDAxMWM1OTk2Zg==",
+    "cabinetId": "5d637190d30ae2000fdc82a9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-23T16:36:22.199Z",
+    "position": "Фармацевт",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d9ad36a7e1a87000fe8cd32",
+      "displayedName": "ТОО Alip Pharm",
+      "name": "Alip Pharm",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2019-10-07T10:12:23.256Z",
+      "cabinetId": "5d637190d30ae2000fdc82a9",
+      "id": "Q29tcGFueTo1ZDlhZDM2YTdlMWE4NzAwMGZlOGNkMzI=",
+      "location": {
+        "name": "Кокшетау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кокшетау"
+    },
+    "skills": [
+      "Знание лекарственных препаратов, их аналоги.",
+      "Работа с кассой и аптечными программами",
+      "Умение консультировать покупателей"
+    ],
+    "_id": "6a3ab4a3027f6b0011c5996f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5biho\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"90ihb\",\"text\":\"Отпуск лекарственных средств и товаров аптечного ассортимента\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"785gp\",\"text\":\"Прием и разбор товара\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kh03\",\"text\":\"Контроль ассортимента и сроков годности\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6url\",\"text\":\"Консультирование клиентов по лекарственным препаратам\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed5be\",\"text\":\"Поддержание порядка и чистоты на рабочем месте. \",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84ua0\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o81c\",\"text\":\"Среднее специальное или высшее фармацевтическое образование (обязательно)\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6gouq\",\"text\":\"Наличие действующего сертификата специалиста \",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c133h\",\"text\":\"Можно без опыта — предусмотрено обучение\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2lemd\",\"text\":\"Грамотная устная речь\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6mlo\",\"text\":\"Ответственность, внимательность, клиентоориентированность.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ojgr\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"438t1\",\"text\":\"Официальное трудоустройство согласно ТК РК\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4h6c8\",\"text\":\"Сменный график работы 2/2\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"hepn\",\"text\":\"Возможность выбора удобной локации по городу\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9asq4\",\"text\":\"Своевременная выплата заработной платы\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24edo\",\"text\":\"Уровень дохода зависит от опыта, подробнее при собеседовании.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2FiNGEzMDI3ZjZiMDAxMWM1OTk2Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3ab4a3027f6b0011c5996f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3ab4a3027f6b0011c5996f",
+          "position": "Фармацевт",
+          "id": "Sm9iOjZhM2FiNGEzMDI3ZjZiMDAxMWM1OTk2Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d9ad36a7e1a87000fe8cd32",
+    "description": "Обязанности:\nОтпуск лекарственных средств и товаров аптечного ассортимента\nПрием и разбор товара\nКонтроль ассортимента и сроков годности\nКонсультирование клиентов по лекарственным препаратам\nПоддержание порядка и чистоты на рабочем месте. \nТребования:\nСреднее специальное или высшее фармацевтическое образование (обязательно)\nНаличие действующего сертификата специалиста \nМожно без опыта — предусмотрено обучение\nГрамотная устная речь\nОтветственность, внимательность, клиентоориентированность.\nУсловия:\nОфициальное трудоустройство согласно ТК РК\nСменный график работы 2/2\nВозможность выбора удобной локации по городу\nСвоевременная выплата заработной платы\nУровень дохода зависит от опыта, подробнее при собеседовании.",
+    "createdAt": "2026-06-23T16:30:27.492Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Фармацевт",
+    "description": "Обязанности:\nОтпуск лекарственных средств и товаров аптечного ассортимента\nПрием и разбор товара\nКонтроль ассортимента и сроков годности\nКонсультирование клиентов по лекарственным препаратам\nПоддержание порядка и чистоты на рабочем месте. \nТребования:\nСреднее специальное или высшее фармацевтическое образование (обязательно)\nНаличие действующего сертификата специалиста \nМожно без опыта — предусмотрено обучение\nГрамотная устная речь\nОтветственность, внимательность, клиентоориентированность.\nУсловия:\nОфициальное трудоустройство согласно ТК РК\nСменный график работы 2/2\nВозможность выбора удобной локации по городу\nСвоевременная выплата заработной платы\nУровень дохода зависит от опыта, подробнее при собеседовании.",
+    "datePosted": "2026-06-23",
+    "validThrough": "2026-07-23T16:30:27+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Alip Pharm",
+      "sameAs": "https://rabota.kz/company/5d9ad36a7e1a87000fe8cd32"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кокшетау"
+      }
+    }
+  }
+}

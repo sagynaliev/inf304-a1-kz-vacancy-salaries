@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5%20%D1%81%20%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8/6a61e01ea9bd0c00b155b3cc",
+  "fetched_at": "2026-11-21T11:53:16+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjFlMDFlYTliZDBjMDBiMTU1YjNjYw==",
+    "cabinetId": "68f5d171959b03005dda6e3c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-23T09:34:22.041Z",
+    "position": "Специалист по работе с клиентами",
+    "status": "approved",
+    "salary": {
+      "from": 222750,
+      "to": 241000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68f5d2f676ec040021e008b7",
+      "displayedName": "М-Ломбард ",
+      "name": "М-Ломбард",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-10-20T12:30:24.927Z",
+      "cabinetId": "68f5d171959b03005dda6e3c",
+      "id": "Q29tcGFueTo2OGY1ZDJmNjc2ZWMwNDAwMjFlMDA4Yjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Клиентоориентированность ",
+      "Ответственность ",
+      "Стрессоустойчивость "
+    ],
+    "_id": "6a61e01ea9bd0c00b155b3cc",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"begq8\",\"text\":\"В М-Ломбард требуется Специалист по работе с клиентами!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qnrv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0fjm\",\"text\":\"Мы обучим с нуля новой профессии - всего за 7 дней и с оплатой.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vaf5\",\"text\":\"График 3/3, с 8:00 до 20:00 (зимой до 19:30)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j2sb\",\"text\":\"222 750 ₸ на руки + премии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8fuk\",\"text\":\"Официальное оформление, соцпакет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"61d5u\",\"text\":\"Возможности роста и поддержка наставника в работе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1s14h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ckn20\",\"text\":\"Бонусы для сотрудников:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f6bb\",\"text\":\"– участие в «Ярмарке золота» (скидки на изделия до 90%)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"djg5i\",\"text\":\"– золотая брошь с бриллиантами для сотрудников со стажем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"qonm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7uarj\",\"text\":\"Что нужно делать: работа с клиентами, оценка ювелирных изделий, оформление займов и кассовые операции.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjFlMDFlYTliZDBjMDBiMTU1YjNjYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a61e01ea9bd0c00b155b3cc",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a61e01ea9bd0c00b155b3cc",
+          "position": "Специалист по работе с клиентами",
+          "id": "Sm9iOjZhNjFlMDFlYTliZDBjMDBiMTU1YjNjYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68f5d2f676ec040021e008b7",
+    "description": "В М-Ломбард требуется Специалист по работе с клиентами!\n\nМы обучим с нуля новой профессии - всего за 7 дней и с оплатой.\nГрафик 3/3, с 8:00 до 20:00 (зимой до 19:30)\n222 750 ₸ на руки + премии\nОфициальное оформление, соцпакет\nВозможности роста и поддержка наставника в работе\n\nБонусы для сотрудников:\n– участие в «Ярмарке золота» (скидки на изделия до 90%)\n– золотая брошь с бриллиантами для сотрудников со стажем\n\nЧто нужно делать: работа с клиентами, оценка ювелирных изделий, оформление займов и кассовые операции.",
+    "createdAt": "2026-07-23T09:34:22.037Z",
+    "stats": {
+      "views": 108,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по работе с клиентами",
+    "description": "В М-Ломбард требуется Специалист по работе с клиентами!\n\nМы обучим с нуля новой профессии - всего за 7 дней и с оплатой.\nГрафик 3/3, с 8:00 до 20:00 (зимой до 19:30)\n222 750 ₸ на руки + премии\nОфициальное оформление, соцпакет\nВозможности роста и поддержка наставника в работе\n\nБонусы для сотрудников:\n– участие в «Ярмарке золота» (скидки на изделия до 90%)\n– золотая брошь с бриллиантами для сотрудников со стажем\n\nЧто нужно делать: работа с клиентами, оценка ювелирных изделий, оформление займов и кассовые операции.",
+    "datePosted": "2026-07-23",
+    "validThrough": "2026-08-23T09:34:22+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "М-Ломбард ",
+      "sameAs": "https://rabota.kz/company/68f5d2f676ec040021e008b7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 241000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

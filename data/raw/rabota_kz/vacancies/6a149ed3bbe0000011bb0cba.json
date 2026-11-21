@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A8%D1%82%D1%83%D0%BA%D0%B0%D1%82%D1%83%D1%80-%D0%BC%D0%B0%D0%BB%D1%8F%D1%80%20%2F%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%BE%D1%87%D0%BD%D0%B8%D0%BA/6a149ed3bbe0000011bb0cba",
+  "fetched_at": "2026-11-21T11:59:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMTQ5ZWQzYmJlMDAwMDAxMWJiMGNiYQ==",
+    "cabinetId": "68ee0e3b9b24b000c91bbf6f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-25T19:13:50.017Z",
+    "position": "Штукатур-маляр / отделочник",
+    "status": "approved",
+    "salary": {
+      "from": 299000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a149085aec968001110b022",
+      "displayedName": "DP Service ",
+      "name": "DP Service",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68ee0e3b9b24b000c91bbf6f",
+      "id": "Q29tcGFueTo2YTE0OTA4NWFlYzk2ODAwMTExMGIwMjI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Покраска. ",
+      "Шкурение, левкас",
+      "Работа с ГКЛ"
+    ],
+    "_id": "6a149ed3bbe0000011bb0cba",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8nivf\",\"text\":\"Требуется штукатур-маляр в бригаду на постоянную работу. На зарплату/оклад. Объёмов НЕТУ! \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fn7f3\",\"text\":\"Работаем по объектам (бизнес-центры, нежилые помещения) по Алматы. Работа стабильная круглый год, без простоев.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eq8k2\",\"text\":\"Обязанности: работа с ГКЛ, левкас, шкурка, покраска, и другие работы.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9osuq\",\"text\":\"Коллектив адекватный, работаем бригадой.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dqq74\",\"text\":\"Оплата своевременно, без задержек (есть авансы). График работы 6/1\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9a1m\",\"text\":\"Тел. 8 777 511 00 45\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTQ5ZWQzYmJlMDAwMDAxMWJiMGNiYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a149ed3bbe0000011bb0cba",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a149ed3bbe0000011bb0cba",
+          "position": "Штукатур-маляр / отделочник",
+          "id": "Sm9iOjZhMTQ5ZWQzYmJlMDAwMDAxMWJiMGNiYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a149085aec968001110b022",
+    "description": "Требуется штукатур-маляр в бригаду на постоянную работу. На зарплату/оклад. Объёмов НЕТУ! \n\nРаботаем по объектам (бизнес-центры, нежилые помещения) по Алматы. Работа стабильная круглый год, без простоев.\n\nОбязанности: работа с ГКЛ, левкас, шкурка, покраска, и другие работы.\n\nКоллектив адекватный, работаем бригадой.\n\nОплата своевременно, без задержек (есть авансы). График работы 6/1\n\nТел. 8 777 511 00 45",
+    "createdAt": "2026-05-25T19:11:15.780Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Штукатур-маляр / отделочник",
+    "description": "Требуется штукатур-маляр в бригаду на постоянную работу. На зарплату/оклад. Объёмов НЕТУ! \n\nРаботаем по объектам (бизнес-центры, нежилые помещения) по Алматы. Работа стабильная круглый год, без простоев.\n\nОбязанности: работа с ГКЛ, левкас, шкурка, покраска, и другие работы.\n\nКоллектив адекватный, работаем бригадой.\n\nОплата своевременно, без задержек (есть авансы). График работы 6/1\n\nТел. 8 777 511 00 45",
+    "datePosted": "2026-05-25",
+    "validThrough": "2026-06-25T19:11:15+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "DP Service ",
+      "sameAs": "https://rabota.kz/company/6a149085aec968001110b022"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Customer%20Support%20%E2%80%94%20Full%20Remote/6a14090e9182d8017d86dacb",
+  "fetched_at": "2026-11-21T11:59:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMTQwOTBlOTE4MmQ4MDE3ZDg2ZGFjYg==",
+    "cabinetId": "6a13f0b388c34e0052ac53be",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-25T08:32:14.506Z",
+    "position": "Customer Support — Full Remote",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": null,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a1406b59182d8017d86d9a4",
+      "displayedName": "БАЙ КОР",
+      "name": "БАЙ КОР",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-25T08:56:45.549Z",
+      "cabinetId": "6a13f0b388c34e0052ac53be",
+      "id": "Q29tcGFueTo2YTE0MDZiNTkxODJkODAxN2Q4NmQ5YTQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a14090e9182d8017d86dacb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9s4bb\",\"text\":\"ТОО «БАЙ КОР» приглашает Customer Support для удалённой работы в формате chat support. Ищем внимательного и коммуникабельного специалиста для помощи пользователям и поддержки высокого уровня сервиса. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":5,\"length\":7,\"style\":\"BOLD\"},{\"offset\":25,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cm9u7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a0ss\",\"text\":\" Что будет входить в задачи: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tq3i\",\"text\":\"Общение с клиентами исключительно в чате \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4e4gi\",\"text\":\"Консультация пользователей по вопросам сервиса \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"45l0g\",\"text\":\"Помощь в решении базовых технических и организационных запросов \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvog6\",\"text\":\" Мы ожидаем: грамотную письменную речь, наличие собственного ПК или ноутбука со стабильным интернет-соединением, внимательность к деталям и быструю реакцию. Опыт в поддержке будет плюсом, но не обязателен. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":157,\"length\":49,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bdva\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9rej\",\"text\":\" Мы предлагаем: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eh9dk\",\"text\":\"Полностью удалённый формат работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2bl0k\",\"text\":\"Заработную плату от 1000$ \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10mgn\",\"text\":\"Бонусы и дополнительные премии по результатам работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fuodl\",\"text\":\"Обучение и поддержку на старте \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"blqhb\",\"text\":\"Возможность профессионального роста в IT-сфере \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dphtu\",\"text\":\"Комфортную рабочую атмосферу \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2di0\",\"text\":\" Если Вам близок формат онлайн-коммуникации и Вы хотите развиваться в сфере клиентского сервиса — будем рады Вашему отклику! \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":125,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTQwOTBlOTE4MmQ4MDE3ZDg2ZGFjYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a14090e9182d8017d86dacb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a14090e9182d8017d86dacb",
+          "position": "Customer Support — Full Remote",
+          "id": "Sm9iOjZhMTQwOTBlOTE4MmQ4MDE3ZDg2ZGFjYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a1406b59182d8017d86d9a4",
+    "description": "ТОО «БАЙ КОР» приглашает Customer Support для удалённой работы в формате chat support. Ищем внимательного и коммуникабельного специалиста для помощи пользователям и поддержки высокого уровня сервиса. \n\n Что будет входить в задачи: \nОбщение с клиентами исключительно в чате \nКонсультация пользователей по вопросам сервиса \nПомощь в решении базовых технических и организационных запросов \n Мы ожидаем: грамотную письменную речь, наличие собственного ПК или ноутбука со стабильным интернет-соединением, внимательность к деталям и быструю реакцию. Опыт в поддержке будет плюсом, но не обязателен. \n\n Мы предлагаем: \nПолностью удалённый формат работы\nЗаработную плату от 1000$ \nБонусы и дополнительные премии по результатам работы\nОбучение и поддержку на старте \nВозможность профессионального роста в IT-сфере \nКомфортную рабочую атмосферу \n Если Вам близок формат онлайн-коммуникации и Вы хотите развиваться в сфере клиентского сервиса — будем рады Вашему отклику! ",
+    "createdAt": "2026-05-25T08:32:14.497Z",
+    "stats": {
+      "views": 328,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Customer Support — Full Remote",
+    "description": "ТОО «БАЙ КОР» приглашает Customer Support для удалённой работы в формате chat support. Ищем внимательного и коммуникабельного специалиста для помощи пользователям и поддержки высокого уровня сервиса. \n\n Что будет входить в задачи: \nОбщение с клиентами исключительно в чате \nКонсультация пользователей по вопросам сервиса \nПомощь в решении базовых технических и организационных запросов \n Мы ожидаем: грамотную письменную речь, наличие собственного ПК или ноутбука со стабильным интернет-соединением, внимательность к деталям и быструю реакцию. Опыт в поддержке будет плюсом, но не обязателен. \n\n Мы предлагаем: \nПолностью удалённый формат работы\nЗаработную плату от 1000$ \nБонусы и дополнительные премии по результатам работы\nОбучение и поддержку на старте \nВозможность профессионального роста в IT-сфере \nКомфортную рабочую атмосферу \n Если Вам близок формат онлайн-коммуникации и Вы хотите развиваться в сфере клиентского сервиса — будем рады Вашему отклику! ",
+    "datePosted": "2026-05-25",
+    "validThrough": "2026-06-25T08:32:14+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "БАЙ КОР",
+      "sameAs": "https://rabota.kz/company/6a1406b59182d8017d86d9a4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 1000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

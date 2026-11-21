@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BD%D1%82/6a5322ce4c9c9e007584e268",
+  "fetched_at": "2026-11-21T11:54:20+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNTMyMmNlNGM5YzllMDA3NTg0ZTI2OA==",
+    "cabinetId": "6a53212199ecc90039838d57",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-12T05:14:54.341Z",
+    "position": "Музыкант",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a532228a6c0bf0011bade73",
+      "displayedName": "Райымбека 160 а ",
+      "name": "ТОО \"2 HEARTS' DREAM CLUB(САМҒАУ)\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-13T12:22:49.546Z",
+      "cabinetId": "6a53212199ecc90039838d57",
+      "id": "Q29tcGFueTo2YTUzMjIyOGE2YzBiZjAwMTFiYWRlNzM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a5322ce4c9c9e007584e268",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fb9oe\",\"text\":\"Требуется музыкант, диджей, виджей с опытом со своим ноутбукам. Надо уметь петь на всех языках. но больше на казахском \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bg2rp\",\"text\":\"За смену 15-20 тыс тенге, вечерняя смена. 20:00-06:00 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g7o5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTMyMmNlNGM5YzllMDA3NTg0ZTI2OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a5322ce4c9c9e007584e268",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a5322ce4c9c9e007584e268",
+          "position": "Музыкант",
+          "id": "Sm9iOjZhNTMyMmNlNGM5YzllMDA3NTg0ZTI2OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a532228a6c0bf0011bade73",
+    "description": "Требуется музыкант, диджей, виджей с опытом со своим ноутбукам. Надо уметь петь на всех языках. но больше на казахском \nЗа смену 15-20 тыс тенге, вечерняя смена. 20:00-06:00 \n",
+    "createdAt": "2026-07-12T05:14:54.340Z",
+    "stats": {
+      "views": 161,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Музыкант",
+    "description": "Требуется музыкант, диджей, виджей с опытом со своим ноутбукам. Надо уметь петь на всех языках. но больше на казахском \nЗа смену 15-20 тыс тенге, вечерняя смена. 20:00-06:00 \n",
+    "datePosted": "2026-07-12",
+    "validThrough": "2026-08-12T05:14:54+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Райымбека 160 а ",
+      "sameAs": "https://rabota.kz/company/6a532228a6c0bf0011bade73"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

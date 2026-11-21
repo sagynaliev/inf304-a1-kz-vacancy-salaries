@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/6a35104f83ac1e0052b8de31",
+  "fetched_at": "2026-11-21T11:56:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMzUxMDRmODNhYzFlMDA1MmI4ZGUzMQ==",
+    "cabinetId": "633eb0f06dd0c803bd106f4d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-19T09:47:59.217Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 170000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68e36263c920f200113a3be9",
+      "displayedName": "ТОО ВиброМастерКазахстан",
+      "name": "ВиброМастерКазахстан",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "633eb0f06dd0c803bd106f4d",
+      "id": "Q29tcGFueTo2OGUzNjI2M2M5MjBmMjAwMTEzYTNiZTk=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "Выполнение производственных работ",
+      "Работа с инструментом и оборудованием",
+      "Соблюдение техники безопасности"
+    ],
+    "_id": "6a35104f83ac1e0052b8de31",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"deigv\",\"text\":\"РАБОЧИЙ НА ПРОИЗВОДСТВО | БЕЗ ОПЫТА | СТАБИЛЬНАЯ РАБОТА НА ЗАВОДЕ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":65,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"doesm\",\"text\":\"Ищете стабильную работу с понятными условиями и вовремя выплаченной зарплатой? Присоединяйтесь к нашему дружному коллективу на современном заводе! Опыт не требуется — всему обучим на месте!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3e48q\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"15a17\",\"text\":\"Выполнение производственных задач на территории завода\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8qce\",\"text\":\"Поддержание чистоты и порядка на рабочем месте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hp92\",\"text\":\"Наши ожидания:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"drru2\",\"text\":\"Физическая выносливость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"50ut5\",\"text\":\"Ответственный и добросовестный подход к работе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57ggn\",\"text\":\"Готовность к обучению\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6g4uo\",\"text\":\"Исполнительность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8rd9i\",\"text\":\"Обязателен контактный номер от предыдущего работодателя (для отзыва)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":11,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"qv58\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rbse\",\"text\":\"Официальное трудоустройство с первого дня\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpcm3\",\"text\":\"Стабильная и своевременная оплата труда\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":39,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"45v2j\",\"text\":\"График 5/2, рабочий день — 8 часов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qn5b\",\"text\":\"Развозка до места работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lp3g\",\"text\":\"Обед за счёт компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"be9gj\",\"text\":\"Выдаём рабочую форму\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"60au5\",\"text\":\"Поддержка и обучение в процессе работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ie2q\",\"text\":\"Дружный и отзывчивый коллектив\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqgv0\",\"text\":\"Начни свою карьеру на производстве уже сегодня — стабильность начинается с первого шага!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":88,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5od40\",\"text\":\"Звони прямо сейчас или отправляй отклик — мы ждём тебя в команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":65,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzUxMDRmODNhYzFlMDA1MmI4ZGUzMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a35104f83ac1e0052b8de31",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a35104f83ac1e0052b8de31",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjZhMzUxMDRmODNhYzFlMDA1MmI4ZGUzMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68e36263c920f200113a3be9",
+    "description": "РАБОЧИЙ НА ПРОИЗВОДСТВО | БЕЗ ОПЫТА | СТАБИЛЬНАЯ РАБОТА НА ЗАВОДЕ\nИщете стабильную работу с понятными условиями и вовремя выплаченной зарплатой? Присоединяйтесь к нашему дружному коллективу на современном заводе! Опыт не требуется — всему обучим на месте!\nЧто нужно делать:\nВыполнение производственных задач на территории завода\nПоддержание чистоты и порядка на рабочем месте\nНаши ожидания:\nФизическая выносливость\nОтветственный и добросовестный подход к работе\nГотовность к обучению\nИсполнительность\nОбязателен контактный номер от предыдущего работодателя (для отзыва)\nМы предлагаем:\nОфициальное трудоустройство с первого дня\nСтабильная и своевременная оплата труда\nГрафик 5/2, рабочий день — 8 часов\nРазвозка до места работы\nОбед за счёт компании\nВыдаём рабочую форму\nПоддержка и обучение в процессе работы\nДружный и отзывчивый коллектив\nНачни свою карьеру на производстве уже сегодня — стабильность начинается с первого шага!\nЗвони прямо сейчас или отправляй отклик — мы ждём тебя в команде!",
+    "createdAt": "2026-06-19T09:47:59.208Z",
+    "stats": {
+      "views": 286,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "РАБОЧИЙ НА ПРОИЗВОДСТВО | БЕЗ ОПЫТА | СТАБИЛЬНАЯ РАБОТА НА ЗАВОДЕ\nИщете стабильную работу с понятными условиями и вовремя выплаченной зарплатой? Присоединяйтесь к нашему дружному коллективу на современном заводе! Опыт не требуется — всему обучим на месте!\nЧто нужно делать:\nВыполнение производственных задач на территории завода\nПоддержание чистоты и порядка на рабочем месте\nНаши ожидания:\nФизическая выносливость\nОтветственный и добросовестный подход к работе\nГотовность к обучению\nИсполнительность\nОбязателен контактный номер от предыдущего работодателя (для отзыва)\nМы предлагаем:\nОфициальное трудоустройство с первого дня\nСтабильная и своевременная оплата труда\nГрафик 5/2, рабочий день — 8 часов\nРазвозка до места работы\nОбед за счёт компании\nВыдаём рабочую форму\nПоддержка и обучение в процессе работы\nДружный и отзывчивый коллектив\nНачни свою карьеру на производстве уже сегодня — стабильность начинается с первого шага!\nЗвони прямо сейчас или отправляй отклик — мы ждём тебя в команде!",
+    "datePosted": "2026-06-19",
+    "validThrough": "2026-07-19T09:47:59+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО ВиброМастерКазахстан",
+      "sameAs": "https://rabota.kz/company/68e36263c920f200113a3be9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

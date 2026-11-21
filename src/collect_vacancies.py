@@ -493,6 +493,11 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
         help="target number of unique vacancies in the dataset (default: 50)",
     )
     parser.add_argument(
+        "--include-inactive",
+        action="store_true",
+        help="keep still-public archived rabota.kz listings for historical analysis",
+    )
+    parser.add_argument(
         "--queries",
         nargs="+",
         default=None,
@@ -530,6 +535,9 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
     args = parse_args(argv)
+    if args.include_inactive and args.source != "rabota_kz":
+        LOGGER.error("--include-inactive requires --source rabota_kz")
+        return 2
     build_logging(args.log_level)
 
     if args.limit < 0:
@@ -581,6 +589,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 client=client,
                 limit=args.limit,
                 data_dir=args.data_dir,
+                include_inactive=args.include_inactive,
             )
         else:
             access_token = os.environ.get("HH_ACCESS_TOKEN", "").strip() or None

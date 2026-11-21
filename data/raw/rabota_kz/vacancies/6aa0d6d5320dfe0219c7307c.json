@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%B0%D0%BD%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA/6aa0d6d5320dfe0219c7307c",
+  "fetched_at": "2026-11-21T11:47:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYTBkNmQ1MzIwZGZlMDIxOWM3MzA3Yw==",
+    "cabinetId": "6a9ff11127cb2f0069efa19e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-09T03:47:33.685Z",
+    "position": "Сантехник",
+    "status": "approved",
+    "salary": {
+      "from": 370000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9ff380186f6100bd1454c6",
+      "displayedName": "ТОО NomadBus",
+      "name": "NomadBus",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-08T12:11:35.679Z",
+      "cabinetId": "6a9ff11127cb2f0069efa19e",
+      "id": "Q29tcGFueTo2YTlmZjM4MDE4NmY2MTAwYmQxNDU0YzY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6aa0d6d5320dfe0219c7307c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"682t2\",\"text\":\"Поддержание исправного состояния, надежного и безаварийного функционирования систем центрального отопления, водоотведения, канализации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"326rh\",\"text\":\"Обнаружение причин раннего износа, меры по их устранению и предупреждению.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mkem\",\"text\":\"Сборка, наладка и техобслуживание трубопроводов, стоков, сливов и т. д.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"caci3\",\"text\":\"Сборка и разборка, ремонт различных деталей и узлов санитарно-технических систем.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8e21\",\"text\":\"Своевременные испытания и подготовка отремонтированных участков к сдаче в эксплуатацию.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTBkNmQ1MzIwZGZlMDIxOWM3MzA3Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa0d6d5320dfe0219c7307c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa0d6d5320dfe0219c7307c",
+          "position": "Сантехник",
+          "id": "Sm9iOjZhYTBkNmQ1MzIwZGZlMDIxOWM3MzA3Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9ff380186f6100bd1454c6",
+    "description": "Поддержание исправного состояния, надежного и безаварийного функционирования систем центрального отопления, водоотведения, канализации.\nОбнаружение причин раннего износа, меры по их устранению и предупреждению.\nСборка, наладка и техобслуживание трубопроводов, стоков, сливов и т. д.\nСборка и разборка, ремонт различных деталей и узлов санитарно-технических систем.\nСвоевременные испытания и подготовка отремонтированных участков к сдаче в эксплуатацию.",
+    "createdAt": "2026-09-09T03:47:33.682Z",
+    "stats": {
+      "views": 110,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сантехник",
+    "description": "Поддержание исправного состояния, надежного и безаварийного функционирования систем центрального отопления, водоотведения, канализации.\nОбнаружение причин раннего износа, меры по их устранению и предупреждению.\nСборка, наладка и техобслуживание трубопроводов, стоков, сливов и т. д.\nСборка и разборка, ремонт различных деталей и узлов санитарно-технических систем.\nСвоевременные испытания и подготовка отремонтированных участков к сдаче в эксплуатацию.",
+    "datePosted": "2026-09-09",
+    "validThrough": "2026-10-09T03:47:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО NomadBus",
+      "sameAs": "https://rabota.kz/company/6a9ff380186f6100bd1454c6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 370000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

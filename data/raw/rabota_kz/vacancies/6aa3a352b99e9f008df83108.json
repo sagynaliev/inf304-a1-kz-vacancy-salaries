@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6aa3a352b99e9f008df83108",
+  "fetched_at": "2026-11-21T11:46:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYTNhMzUyYjk5ZTlmMDA4ZGY4MzEwOA==",
+    "cabinetId": "6aa3a03b67b51a00395ea9dc",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-11T06:44:34.940Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa3a2ef847d3000b0e833f7",
+      "displayedName": "Бухгалтер в консалтинг ",
+      "name": "Solutions",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-11T11:07:39.916Z",
+      "cabinetId": "6aa3a03b67b51a00395ea9dc",
+      "id": "Q29tcGFueTo2YWEzYTJlZjg0N2QzMDAwYjBlODMzZjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "В консалтинговую компанию "
+    ],
+    "_id": "6aa3a352b99e9f008df83108",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1hhs8\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"383fh\",\"text\":\"Первичка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g6i8\",\"text\":\"Расчет заработной платы, отпускных, больничных\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f674\",\"text\":\"Работа с ЭСФ, ЭЦП и кабинет налогоплательщика\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emqe8\",\"text\":\"Разноска первичной документации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2gpl\",\"text\":\"Работа с банком, валютные переводы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"503sj\",\"text\":\"Импорт Экспорт (если нет опыта обучим)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bqk5\",\"text\":\"Работа с 1С, НК, ИСЭСФ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ekhj\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7r9q3\",\"text\":\"Ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7q49u\",\"text\":\"Стрессоустойчивость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dtghs\",\"text\":\"Умение работать в команде\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"182i5\",\"text\":\"Быстрая обучаемость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6mof4\",\"text\":\"Навыки общения с клиентами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"22hkt\",\"text\":\"Владение ПК (Word, Excelи др.)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42avv\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bou5a\",\"text\":\"Все условия при собеседовании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTNhMzUyYjk5ZTlmMDA4ZGY4MzEwOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa3a352b99e9f008df83108",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa3a352b99e9f008df83108",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhYTNhMzUyYjk5ZTlmMDA4ZGY4MzEwOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa3a2ef847d3000b0e833f7",
+    "description": " Обязанности:\nПервичка\nРасчет заработной платы, отпускных, больничных\nРабота с ЭСФ, ЭЦП и кабинет налогоплательщика\nРазноска первичной документации\nРабота с банком, валютные переводы\nИмпорт Экспорт (если нет опыта обучим)\nРабота с 1С, НК, ИСЭСФ\nТребования:\nОтветственность\nСтрессоустойчивость\nУмение работать в команде\nБыстрая обучаемость\nНавыки общения с клиентами\nВладение ПК (Word, Excelи др.)\nУсловия:\nВсе условия при собеседовании",
+    "createdAt": "2026-09-11T06:44:34.936Z",
+    "stats": {
+      "views": 430,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": " Обязанности:\nПервичка\nРасчет заработной платы, отпускных, больничных\nРабота с ЭСФ, ЭЦП и кабинет налогоплательщика\nРазноска первичной документации\nРабота с банком, валютные переводы\nИмпорт Экспорт (если нет опыта обучим)\nРабота с 1С, НК, ИСЭСФ\nТребования:\nОтветственность\nСтрессоустойчивость\nУмение работать в команде\nБыстрая обучаемость\nНавыки общения с клиентами\nВладение ПК (Word, Excelи др.)\nУсловия:\nВсе условия при собеседовании",
+    "datePosted": "2026-09-11",
+    "validThrough": "2026-10-11T06:44:34+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Бухгалтер в консалтинг ",
+      "sameAs": "https://rabota.kz/company/6aa3a2ef847d3000b0e833f7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

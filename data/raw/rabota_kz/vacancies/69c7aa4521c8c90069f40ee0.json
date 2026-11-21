@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%9F%D0%B5%D1%81%D0%BA%D0%BE%D1%81%D1%82%D1%80%D1%83%D0%B9%D1%89%D0%B8%D0%BA/69c7aa4521c8c90069f40ee0",
+  "fetched_at": "2026-11-21T12:05:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5YzdhYTQ1MjFjOGM5MDA2OWY0MGVlMA==",
+    "cabinetId": "69c0fdb7289fb0005d224763",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-28T10:16:20.758Z",
+    "position": "Пескоструйщик",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69c0febd7f77b40011093e69",
+      "displayedName": "TOO KSS",
+      "name": "Khimzaschita Stroy Service",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-26T12:16:27.826Z",
+      "cabinetId": "69c0fdb7289fb0005d224763",
+      "id": "Q29tcGFueTo2OWMwZmViZDdmNzdiNDAwMTEwOTNlNjk=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Ответственность ",
+      "Дисциплина ",
+      "Квалификации "
+    ],
+    "_id": "69c7aa4521c8c90069f40ee0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"96ekh\",\"text\":\"Пескоструйная очистка металлоконструкций\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YzdhYTQ1MjFjOGM5MDA2OWY0MGVlMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69c7aa4521c8c90069f40ee0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69c7aa4521c8c90069f40ee0",
+          "position": "Пескоструйщик",
+          "id": "Sm9iOjY5YzdhYTQ1MjFjOGM5MDA2OWY0MGVlMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69c0febd7f77b40011093e69",
+    "description": "Пескоструйная очистка металлоконструкций",
+    "createdAt": "2026-03-28T10:15:33.168Z",
+    "stats": {
+      "views": 196,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Пескоструйщик",
+    "description": "Пескоструйная очистка металлоконструкций",
+    "datePosted": "2026-03-28",
+    "validThrough": "2026-04-28T10:15:33+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO KSS",
+      "sameAs": "https://rabota.kz/company/69c0febd7f77b40011093e69"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

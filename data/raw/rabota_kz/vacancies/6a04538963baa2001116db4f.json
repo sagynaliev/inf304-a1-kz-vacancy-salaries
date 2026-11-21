@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a04538963baa2001116db4f",
+  "fetched_at": "2026-11-21T11:57:07+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMDQ1Mzg5NjNiYWEyMDAxMTE2ZGI0Zg==",
+    "cabinetId": "67514ee80be3ae08f19e44da",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-15T09:57:30.841Z",
+    "position": "Торговый представитель",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "675150986cd7b905a91922ef",
+      "displayedName": "ТОО \"ТОП ПРОДУКТ\"",
+      "name": "\"ТОП ПРОДУКТ\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-12-05T11:23:59.815Z",
+      "cabinetId": "67514ee80be3ae08f19e44da",
+      "id": "Q29tcGFueTo2NzUxNTA5ODZjZDdiOTA1YTkxOTIyZWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "piecework"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Уметь продавать "
+    ],
+    "_id": "6a04538963baa2001116db4f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1tiv5\",\"text\":\"Наша дистрибьюторская компания занимается продажей продуктов питания \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f9fuv\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"78fdg\",\"text\":\"активные продажи \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":16,\"length\":1,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4gh3\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2voe\",\"text\":\"· · Желательно знание КПК(мобильная торговля)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hhgs\",\"text\":\"· Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"79pst\",\"text\":\"· 5/2 с 8.00-17.00 или сдельно второй пакет \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kbsq\",\"text\":\"· Оплата оклад + KPI (бонусы)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ck19f\",\"text\":\"· корпоративный телефон (КПК)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9s53f\",\"text\":\"·· Компенсация дорожных.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDQ1Mzg5NjNiYWEyMDAxMTE2ZGI0Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a04538963baa2001116db4f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a04538963baa2001116db4f",
+          "position": "Торговый представитель",
+          "id": "Sm9iOjZhMDQ1Mzg5NjNiYWEyMDAxMTE2ZGI0Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "675150986cd7b905a91922ef",
+    "description": "Наша дистрибьюторская компания занимается продажей продуктов питания \nОбязанности:\nактивные продажи \nТребования:\n· · Желательно знание КПК(мобильная торговля)\n· Условия:\n· 5/2 с 8.00-17.00 или сдельно второй пакет \n· Оплата оклад + KPI (бонусы)\n· корпоративный телефон (КПК)\n·· Компенсация дорожных.",
+    "createdAt": "2026-05-13T10:33:45.339Z",
+    "stats": {
+      "views": 112,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель",
+    "description": "Наша дистрибьюторская компания занимается продажей продуктов питания \nОбязанности:\nактивные продажи \nТребования:\n· · Желательно знание КПК(мобильная торговля)\n· Условия:\n· 5/2 с 8.00-17.00 или сдельно второй пакет \n· Оплата оклад + KPI (бонусы)\n· корпоративный телефон (КПК)\n·· Компенсация дорожных.",
+    "datePosted": "2026-05-13",
+    "validThrough": "2026-06-13T10:33:45+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ТОП ПРОДУКТ\"",
+      "sameAs": "https://rabota.kz/company/675150986cd7b905a91922ef"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

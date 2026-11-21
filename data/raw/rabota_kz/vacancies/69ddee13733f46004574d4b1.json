@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BE%D0%BF%D1%82%D0%BE%D0%B2%D1%8B%D0%BC%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20%D0%B8%20%D0%BF%D1%80%D0%B8%D0%B2%D0%BB%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8E%20%D0%BD%D0%BE%D0%B2%D1%8B%D1%85%20%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2/69ddee13733f46004574d4b1",
+  "fetched_at": "2026-11-21T12:03:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZGRlZTEzNzMzZjQ2MDA0NTc0ZDRiMQ==",
+    "cabinetId": "69ddea1ae49a700011f6bf82",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-14T07:34:43.883Z",
+    "position": "Менеджер по оптовым продажам и привлечению новых клиентов",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ddecef965fa304291f2a37",
+      "displayedName": "LI YANLING",
+      "name": "LI YANLING",
+      "orgType": 27,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69ddea1ae49a700011f6bf82",
+      "id": "Q29tcGFueTo2OWRkZWNlZjk2NWZhMzA0MjkxZjJhMzc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Поиск новых оптовых клиентов на рынке",
+      "Активные продажи",
+      "Консультирование покупателей"
+    ],
+    "_id": "69ddee13733f46004574d4b1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1vtl8\",\"text\":\"- Поиск и привлечение новых оптовых клиентов на рынке\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5i06v\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37glc\",\"text\":\"- Активные продажи, консультирование покупателей, заключение договоров\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fa5fk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55vbm\",\"text\":\"- Ведение переговоров с клиентами, поддержка долгосрочных отношений\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vhdd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"42rc3\",\"text\":\"- Прием, обработка и полное сопровождение заказов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4u0l8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6eso3\",\"text\":\"- Контроль поставок из Китая, сроков и качества товара\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"baukb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dk5n7\",\"text\":\"- Работа с документами, накладными, счетами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3k34i\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3jscp\",\"text\":\"- Контроль оплаты, ведение отчетности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2aji5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f5ds\",\"text\":\"- Взаимодействие с китайскими поставщиками\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7c3b\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"88heu\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fn1mg\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mdec\",\"text\":\"- Опыт активных продаж на оптовом рынке\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64f81\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8du1\",\"text\":\"- Умение искать и развивать новую клиентскую базу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fgrr\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tbrk\",\"text\":\"- Свободный русский язык\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1lltc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4t42m\",\"text\":\"- Коммуникабельность, активность, ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amdb8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4092\",\"text\":\"- Опыт работы с китайскими товарами или внешней торговлей — плюс\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4uou7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cs50i\",\"text\":\"- Знание английского/китайского — преимущество\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49ql7\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dgpv\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"51bda\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lq40\",\"text\":\"- Стабильная заработная плата + процент от продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bokcb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"j88c\",\"text\":\"- Работа на оптовом рынке\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atkcd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6evft\",\"text\":\"- Возможность роста и обучения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cp78\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6furc\",\"text\":\"- Работа с постоянным потоком клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGRlZTEzNzMzZjQ2MDA0NTc0ZDRiMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ddee13733f46004574d4b1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ddee13733f46004574d4b1",
+          "position": "Менеджер по оптовым продажам и привлечению новых клиентов",
+          "id": "Sm9iOjY5ZGRlZTEzNzMzZjQ2MDA0NTc0ZDRiMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ddecef965fa304291f2a37",
+    "description": "- Поиск и привлечение новых оптовых клиентов на рынке\n\n- Активные продажи, консультирование покупателей, заключение договоров\n\n- Ведение переговоров с клиентами, поддержка долгосрочных отношений\n\n- Прием, обработка и полное сопровождение заказов\n\n- Контроль поставок из Китая, сроков и качества товара\n\n- Работа с документами, накладными, счетами\n\n- Контроль оплаты, ведение отчетности\n\n- Взаимодействие с китайскими поставщиками\n \nТребования:\n \n- Опыт активных продаж на оптовом рынке\n\n- Умение искать и развивать новую клиентскую базу\n\n- Свободный русский язык\n\n- Коммуникабельность, активность, ответственность\n\n- Опыт работы с китайскими товарами или внешней торговлей — плюс\n\n- Знание английского/китайского — преимущество\n \nУсловия:\n \n- Стабильная заработная плата + процент от продаж\n\n- Работа на оптовом рынке\n\n- Возможность роста и обучения\n\n- Работа с постоянным потоком клиентов",
+    "createdAt": "2026-04-14T07:34:43.876Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по оптовым продажам и привлечению новых клиентов",
+    "description": "- Поиск и привлечение новых оптовых клиентов на рынке\n\n- Активные продажи, консультирование покупателей, заключение договоров\n\n- Ведение переговоров с клиентами, поддержка долгосрочных отношений\n\n- Прием, обработка и полное сопровождение заказов\n\n- Контроль поставок из Китая, сроков и качества товара\n\n- Работа с документами, накладными, счетами\n\n- Контроль оплаты, ведение отчетности\n\n- Взаимодействие с китайскими поставщиками\n \nТребования:\n \n- Опыт активных продаж на оптовом рынке\n\n- Умение искать и развивать новую клиентскую базу\n\n- Свободный русский язык\n\n- Коммуникабельность, активность, ответственность\n\n- Опыт работы с китайскими товарами или внешней торговлей — плюс\n\n- Знание английского/китайского — преимущество\n \nУсловия:\n \n- Стабильная заработная плата + процент от продаж\n\n- Работа на оптовом рынке\n\n- Возможность роста и обучения\n\n- Работа с постоянным потоком клиентов",
+    "datePosted": "2026-04-14",
+    "validThrough": "2026-05-14T07:34:43+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "LI YANLING",
+      "sameAs": "https://rabota.kz/company/69ddecef965fa304291f2a37"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

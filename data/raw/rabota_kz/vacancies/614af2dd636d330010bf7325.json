@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B5%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/614af2dd636d330010bf7325",
+  "fetched_at": "2026-11-21T11:43:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjYxNGFmMmRkNjM2ZDMzMDAxMGJmNzMyNQ==",
+    "cabinetId": "614af01a636d330010bf6fe1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-14T07:27:36.499Z",
+    "position": "Специалист по продаже недвижимости",
+    "status": "approved",
+    "salary": {
+      "from": 120000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "614af233b20f48000f7196fd",
+      "displayedName": "Агентство недвижимости \"КОНТАКТ\"",
+      "name": "Агентство недвижимости \"КОНТАКТ\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-14T10:58:24.725Z",
+      "cabinetId": "614af01a636d330010bf6fe1",
+      "id": "Q29tcGFueTo2MTRhZjIzM2IyMGY0ODAwMGY3MTk2ZmQ=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Готовность к обучению",
+      "Активность",
+      "Дисциплинированность"
+    ],
+    "_id": "614af2dd636d330010bf7325",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"e1ktc\",\"text\":\"Агентство недвижимости \\\"КОНТАКТ\\\" предлагает вакансию \\\"Специалист по продаже недвижимости\\\".\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":53,\"length\":37,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3v61k\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9c135\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1haec\",\"text\":\"- Бесплатное обучение профессии \\\"с нуля\\\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5dam\",\"text\":\"- Ввод в работу опытным наставником\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40ibv\",\"text\":\"- Комфортный офис с оборудованным рабочим местом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5j4i7\",\"text\":\"- Сдельная заработная плата, которая позволит зарабатывать вам в разы выше средней заработной платы по Уральску\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bun45\",\"text\":\"- Юридическая, рекламная и информационная поддержка от компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"20lej\",\"text\":\"- Непрерывное обучение и повышение квалификации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"61sl3\",\"text\":\"- Отличная корпоративная культура\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aq1fm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7vj4i\",\"text\":\"Вашими обязанностями будут:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nhak\",\"text\":\"- Поиск и консультирование клиентов по продаже недвижимости\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fv6dd\",\"text\":\"- Осуществление показов действующих объектов недвижимости клиентам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egcq6\",\"text\":\"- Работа с договорами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5p7i0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5phdc\",\"text\":\"Мы находимся по адресу: г. Уральск, ул. Маншук Маметовой 111\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2mvs\",\"text\":\"График работы: 5/2, с 9:00 до 18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjYxNGFmMmRkNjM2ZDMzMDAxMGJmNzMyNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "614af2dd636d330010bf7325",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "614af2dd636d330010bf7325",
+          "position": "Специалист по продаже недвижимости",
+          "id": "Sm9iOjYxNGFmMmRkNjM2ZDMzMDAxMGJmNzMyNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "614af233b20f48000f7196fd",
+    "description": "Агентство недвижимости \"КОНТАКТ\" предлагает вакансию \"Специалист по продаже недвижимости\".\n\nМы предлагаем:\n- Бесплатное обучение профессии \"с нуля\"\n- Ввод в работу опытным наставником\n- Комфортный офис с оборудованным рабочим местом\n- Сдельная заработная плата, которая позволит зарабатывать вам в разы выше средней заработной платы по Уральску\n- Юридическая, рекламная и информационная поддержка от компании\n- Непрерывное обучение и повышение квалификации\n- Отличная корпоративная культура\n\nВашими обязанностями будут:\n- Поиск и консультирование клиентов по продаже недвижимости\n- Осуществление показов действующих объектов недвижимости клиентам\n- Работа с договорами\n\nМы находимся по адресу: г. Уральск, ул. Маншук Маметовой 111\nГрафик работы: 5/2, с 9:00 до 18:00",
+    "createdAt": "2021-09-22T09:09:49.204Z",
+    "stats": {
+      "views": 67,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по продаже недвижимости",
+    "description": "Агентство недвижимости \"КОНТАКТ\" предлагает вакансию \"Специалист по продаже недвижимости\".\n\nМы предлагаем:\n- Бесплатное обучение профессии \"с нуля\"\n- Ввод в работу опытным наставником\n- Комфортный офис с оборудованным рабочим местом\n- Сдельная заработная плата, которая позволит зарабатывать вам в разы выше средней заработной платы по Уральску\n- Юридическая, рекламная и информационная поддержка от компании\n- Непрерывное обучение и повышение квалификации\n- Отличная корпоративная культура\n\nВашими обязанностями будут:\n- Поиск и консультирование клиентов по продаже недвижимости\n- Осуществление показов действующих объектов недвижимости клиентам\n- Работа с договорами\n\nМы находимся по адресу: г. Уральск, ул. Маншук Маметовой 111\nГрафик работы: 5/2, с 9:00 до 18:00",
+    "datePosted": "2021-09-22",
+    "validThrough": "2021-10-22T09:09:49+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Агентство недвижимости \"КОНТАКТ\"",
+      "sameAs": "https://rabota.kz/company/614af233b20f48000f7196fd"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 120000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

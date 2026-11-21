@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Project%20Manager%20%2F%20%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20SMM-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BE%D0%B2/69609e0641814f00219b6bee",
+  "fetched_at": "2026-11-21T12:13:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NjA5ZTA2NDE4MTRmMDAyMTliNmJlZQ==",
+    "cabinetId": "696093a04294d50011cc057a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-09T12:24:23.347Z",
+    "position": "Project Manager / Руководитель SMM-проектов",
+    "status": "approved",
+    "salary": {
+      "from": 380000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6960991b014b44002127cadd",
+      "displayedName": "Diskurs агентство интернет-маркетинга",
+      "name": "Дискурс",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-09T12:17:49.000Z",
+      "cabinetId": "696093a04294d50011cc057a",
+      "id": "Q29tcGFueTo2OTYwOTkxYjAxNGI0NDAwMjEyN2NhZGQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Управление проектами и процессами",
+      "Коммуникация с клиентом и командой",
+      "Понимание digital-маркетинга и SMM"
+    ],
+    "_id": "69609e0641814f00219b6bee",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"avato\",\"text\":\"Project Manager / Руководитель SMM-проектов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":44,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dksmi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"otcb\",\"text\":\"Diskurs - performance-ориентированное SMM-агентство. Уже более 6 лет мы помогаем бизнесу расти через социальные сети, работая с фокусом на лиды, аналитику и измеримый результат. В нашем портфеле - 300+ реализованных кейсов и 700+ партнёров по всему Казахстану. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"},{\"offset\":63,\"length\":5,\"style\":\"BOLD\"},{\"offset\":197,\"length\":25,\"style\":\"BOLD\"},{\"offset\":225,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mdre\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6otf\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hq75\",\"text\":\"Сильная команда профессионалов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dio3o\",\"text\":\"Постоянные проекты - до 10 клиентов на одного project manager \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":21,\"length\":40,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ve49\",\"text\":\"Рост внутри команды по результатам деятельности \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sgql\",\"text\":\"Возможность напрямую влиять на свой доход (оклад + бонусы) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drdte\",\"text\":\"Офисный формат работы \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6m03\",\"text\":\"График: 5 дней в неделю - с 9:00 до 18:00 или с 10:00 до 19:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":8,\"length\":15,\"style\":\"BOLD\"},{\"offset\":42,\"length\":3,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5rp2h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pm3l\",\"text\":\"Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aai4o\",\"text\":\"Полное управление SMM-проектами, ориентированными на лидогенерацию \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7mf8a\",\"text\":\"Коммуникация с клиентами и лицами, принимающими решения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"20rvg\",\"text\":\"Контроль выполнения KPI и ключевых показателей проектов \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52lhp\",\"text\":\"Выявление рисков и участие в разработке маркетинговых стратегий \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sp03\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpque\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"hil0\",\"text\":\"Опыт работы от 1 года в digital / SMM-агентствах, схожих по формату и задачам \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3dsci\",\"text\":\"Умение работать в режиме многозадачности \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"75jc9\",\"text\":\"Обязательное знание казахского и русского языка\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjA5ZTA2NDE4MTRmMDAyMTliNmJlZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69609e0641814f00219b6bee",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69609e0641814f00219b6bee",
+          "position": "Project Manager / Руководитель SMM-проектов",
+          "id": "Sm9iOjY5NjA5ZTA2NDE4MTRmMDAyMTliNmJlZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6960991b014b44002127cadd",
+    "description": "Project Manager / Руководитель SMM-проектов \n\nDiskurs - performance-ориентированное SMM-агентство. Уже более 6 лет мы помогаем бизнесу расти через социальные сети, работая с фокусом на лиды, аналитику и измеримый результат. В нашем портфеле - 300+ реализованных кейсов и 700+ партнёров по всему Казахстану. \n\nУсловия работы:\nСильная команда профессионалов \nПостоянные проекты - до 10 клиентов на одного project manager \nРост внутри команды по результатам деятельности \nВозможность напрямую влиять на свой доход (оклад + бонусы) \nОфисный формат работы \nГрафик: 5 дней в неделю - с 9:00 до 18:00 или с 10:00 до 19:00\n\nОбязанности: \nПолное управление SMM-проектами, ориентированными на лидогенерацию \nКоммуникация с клиентами и лицами, принимающими решения\nКонтроль выполнения KPI и ключевых показателей проектов \nВыявление рисков и участие в разработке маркетинговых стратегий \n\nТребования:\nОпыт работы от 1 года в digital / SMM-агентствах, схожих по формату и задачам \nУмение работать в режиме многозадачности \nОбязательное знание казахского и русского языка",
+    "createdAt": "2026-01-09T06:19:51.000Z",
+    "stats": {
+      "views": 65,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Project Manager / Руководитель SMM-проектов",
+    "description": "Project Manager / Руководитель SMM-проектов \n\nDiskurs - performance-ориентированное SMM-агентство. Уже более 6 лет мы помогаем бизнесу расти через социальные сети, работая с фокусом на лиды, аналитику и измеримый результат. В нашем портфеле - 300+ реализованных кейсов и 700+ партнёров по всему Казахстану. \n\nУсловия работы:\nСильная команда профессионалов \nПостоянные проекты - до 10 клиентов на одного project manager \nРост внутри команды по результатам деятельности \nВозможность напрямую влиять на свой доход (оклад + бонусы) \nОфисный формат работы \nГрафик: 5 дней в неделю - с 9:00 до 18:00 или с 10:00 до 19:00\n\nОбязанности: \nПолное управление SMM-проектами, ориентированными на лидогенерацию \nКоммуникация с клиентами и лицами, принимающими решения\nКонтроль выполнения KPI и ключевых показателей проектов \nВыявление рисков и участие в разработке маркетинговых стратегий \n\nТребования:\nОпыт работы от 1 года в digital / SMM-агентствах, схожих по формату и задачам \nУмение работать в режиме многозадачности \nОбязательное знание казахского и русского языка",
+    "datePosted": "2026-01-09",
+    "validThrough": "2026-02-09T06:19:51+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Diskurs агентство интернет-маркетинга",
+      "sameAs": "https://rabota.kz/company/6960991b014b44002127cadd"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

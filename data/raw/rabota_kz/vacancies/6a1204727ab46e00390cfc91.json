@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a1204727ab46e00390cfc91",
+  "fetched_at": "2026-11-21T11:59:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMTIwNDcyN2FiNDZlMDAzOTBjZmM5MQ==",
+    "cabinetId": "6a1203287ab46e00390cfb58",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-23T19:48:41.725Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a1203f1ee5d79002d651d2d",
+      "displayedName": "INDeed",
+      "name": "Indeed",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a1203287ab46e00390cfb58",
+      "id": "Q29tcGFueTo2YTEyMDNmMWVlNWQ3OTAwMmQ2NTFkMmQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Дисциплина",
+      "Ответственность",
+      "Коммуникабельность"
+    ],
+    "_id": "6a1204727ab46e00390cfc91",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ccemq\",\"text\":\"Обязанности:\\n— Обзвон теплых клиентов\\n— Отработка входящих заявок\\n— Ведение клиента до сделки\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8p8f7\",\"text\":\"Требования:\\n— Выполнение плана продаж\\n— Ответственность и коммуникабельность\\n— Умение вести сделку\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7im4\",\"text\":\" Условия:\\n— Доход: % с продаж\\n— Бонусная система\\n— Возможность хорошего заработка и роста \\nИщем менеджеров по продажам в команду!\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0o5f\",\"text\":\"Хочешь работу, где реально можно хорошо зарабатывать и расти? Тогда тебе к нам \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bari\",\"text\":\"Что тебя ждет:\\nкарьерный рост\\nдружный коллектив\\nвыплаты без задержек\\nбонусная система\\nуютный современный офис\\nобучение и поддержка\\nвысокий доход без потолка\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"34u2g\",\"text\":\"Обязанности:\\n— работа с теплыми клиентами\\n— обработка заявок\\n— ведение сделки\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6us\",\"text\":\"Если ты активный, общительный и хочешь развиваться — пиши прямо сейчас \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTIwNDcyN2FiNDZlMDAzOTBjZmM5MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a1204727ab46e00390cfc91",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a1204727ab46e00390cfc91",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMTIwNDcyN2FiNDZlMDAzOTBjZmM5MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a1203f1ee5d79002d651d2d",
+    "description": "Обязанности:\n— Обзвон теплых клиентов\n— Отработка входящих заявок\n— Ведение клиента до сделки\n\nТребования:\n— Выполнение плана продаж\n— Ответственность и коммуникабельность\n— Умение вести сделку\n\n Условия:\n— Доход: % с продаж\n— Бонусная система\n— Возможность хорошего заработка и роста \nИщем менеджеров по продажам в команду!\n\nХочешь работу, где реально можно хорошо зарабатывать и расти? Тогда тебе к нам \n\nЧто тебя ждет:\nкарьерный рост\nдружный коллектив\nвыплаты без задержек\nбонусная система\nуютный современный офис\nобучение и поддержка\nвысокий доход без потолка\n\nОбязанности:\n— работа с теплыми клиентами\n— обработка заявок\n— ведение сделки\n\nЕсли ты активный, общительный и хочешь развиваться — пиши прямо сейчас \n",
+    "createdAt": "2026-05-23T19:48:02.767Z",
+    "stats": {
+      "views": 166,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Обязанности:\n— Обзвон теплых клиентов\n— Отработка входящих заявок\n— Ведение клиента до сделки\n\nТребования:\n— Выполнение плана продаж\n— Ответственность и коммуникабельность\n— Умение вести сделку\n\n Условия:\n— Доход: % с продаж\n— Бонусная система\n— Возможность хорошего заработка и роста \nИщем менеджеров по продажам в команду!\n\nХочешь работу, где реально можно хорошо зарабатывать и расти? Тогда тебе к нам \n\nЧто тебя ждет:\nкарьерный рост\nдружный коллектив\nвыплаты без задержек\nбонусная система\nуютный современный офис\nобучение и поддержка\nвысокий доход без потолка\n\nОбязанности:\n— работа с теплыми клиентами\n— обработка заявок\n— ведение сделки\n\nЕсли ты активный, общительный и хочешь развиваться — пиши прямо сейчас \n",
+    "datePosted": "2026-05-23",
+    "validThrough": "2026-06-23T19:48:02+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "INDeed",
+      "sameAs": "https://rabota.kz/company/6a1203f1ee5d79002d651d2d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

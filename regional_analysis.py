@@ -14,7 +14,7 @@ COLLECTOR_PILOT = DATA_ROOT / "processed" / "vacancies.csv"
 REQUIRED = {"vacancy_id", "area_id", "salary_from", "salary_to"}
 
 
-def integrate(vacancies, areas, wages):
+def integrate(vacancies, areas, wages, *, allow_unqualified_cities=False):
     missing = REQUIRED - set(vacancies.columns)
     if missing:
         raise ValueError(f"Missing pilot columns: {', '.join(sorted(missing))}")
@@ -28,6 +28,12 @@ def integrate(vacancies, areas, wages):
         # RSS omits area IDs. Use names that identify a single region.
         city_regions = areas[["city", "region"]].dropna().copy()
         city_regions["city"] = city_regions.city.str.strip().str.casefold()
+        if allow_unqualified_cities:
+            short_names = city_regions.assign(
+                city=city_regions.city.str.replace(r"\s+\([^()]*\)$", "", regex=True)
+            )
+            short_names = short_names.loc[~short_names.city.isin(city_regions.city)]
+            city_regions = pd.concat([city_regions, short_names], ignore_index=True)
         city_regions = city_regions.drop_duplicates().drop_duplicates("city", keep=False)
         needs_city = merged.area_id.isna()
         city_keys = merged.loc[needs_city, "city"].str.strip().str.casefold()

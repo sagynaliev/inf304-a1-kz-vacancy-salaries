@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/69df6045f70dbb0075d52eca",
+  "fetched_at": "2026-11-21T12:03:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZGY2MDQ1ZjcwZGJiMDA3NWQ1MmVjYQ==",
+    "cabinetId": "69d384b39fde520011c6a6ac",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-15T11:27:54.348Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69df5e4fb985c000112b5e79",
+      "displayedName": null,
+      "name": "Теннисная Академия Максат",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69d384b39fde520011c6a6ac",
+      "id": "Q29tcGFueTo2OWRmNWU0ZmI5ODVjMDAwMTEyYjVlNzk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Аккуратность",
+      "Ответственность",
+      "Профессионализм"
+    ],
+    "_id": "69df6045f70dbb0075d52eca",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6ffdg\",\"text\":\"Требуются 2 уборщицы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5o0k5\",\"text\":\"1) Уборка офисов, санузлов, коридоров, падел-кортов (влажня/сухая). График 2/2, с 08:00 до 20:00. Зарплата 180 000 тенге на руки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84k7h\",\"text\":\"2) Уборка офисов, санузлов, коридоров (влажня/сухая). График 6/1, с 08:00 до 18:00 (понедельник-пятница); с 08:00 до 13:00 (суббота). Зарплата 200 000 тенге на руки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGY2MDQ1ZjcwZGJiMDA3NWQ1MmVjYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69df6045f70dbb0075d52eca",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69df6045f70dbb0075d52eca",
+          "position": "Уборщица",
+          "id": "Sm9iOjY5ZGY2MDQ1ZjcwZGJiMDA3NWQ1MmVjYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69df5e4fb985c000112b5e79",
+    "description": "Требуются 2 уборщицы:\n1) Уборка офисов, санузлов, коридоров, падел-кортов (влажня/сухая). График 2/2, с 08:00 до 20:00. Зарплата 180 000 тенге на руки.\n2) Уборка офисов, санузлов, коридоров (влажня/сухая). График 6/1, с 08:00 до 18:00 (понедельник-пятница); с 08:00 до 13:00 (суббота). Зарплата 200 000 тенге на руки.",
+    "createdAt": "2026-04-15T09:54:13.744Z",
+    "stats": {
+      "views": 166,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "Требуются 2 уборщицы:\n1) Уборка офисов, санузлов, коридоров, падел-кортов (влажня/сухая). График 2/2, с 08:00 до 20:00. Зарплата 180 000 тенге на руки.\n2) Уборка офисов, санузлов, коридоров (влажня/сухая). График 6/1, с 08:00 до 18:00 (понедельник-пятница); с 08:00 до 13:00 (суббота). Зарплата 200 000 тенге на руки.",
+    "datePosted": "2026-04-15",
+    "validThrough": "2026-05-15T09:54:13+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Теннисная Академия Максат",
+      "sameAs": "https://rabota.kz/company/69df5e4fb985c000112b5e79"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

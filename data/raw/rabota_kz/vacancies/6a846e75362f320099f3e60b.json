@@ -1,0 +1,107 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D1%91%D1%80%20%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%B8%D1%85%20%D1%80%D0%BE%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20Reels%20%2F%20TikTok%20%2F%20Shorts/6a846e75362f320099f3e60b",
+  "fetched_at": "2026-11-21T11:49:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhODQ2ZTc1MzYyZjMyMDA5OWYzZTYwYg==",
+    "cabinetId": "6a58e0082922670045383c1e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-18T14:38:45.806Z",
+    "position": "Монтажёр коротких роликов (Reels / TikTok / Shorts)",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a5a22deaf7f620011a60d03",
+      "displayedName": "РРСDB",
+      "name": "\"РРСDB\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-17T12:46:53.683Z",
+      "cabinetId": "6a58e0082922670045383c1e",
+      "id": "Q29tcGFueTo2YTVhMjJkZWFmN2Y2MjAwMTFhNjBkMDM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Опыт монтажа коротких роликов",
+      "CapCut / Premiere Pro / DaVinci Resolve",
+      "Английский В2+"
+    ],
+    "_id": "6a846e75362f320099f3e60b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9albg\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8so7g\",\"text\":\"Ключевая цель: Оперативный и качественный монтаж коротких вертикальных роликов для англоязычного контента бренда. Монтажёр работает в связке с блогером, сценаристами и контент-командой, быстро собирает трендовые и продающие ролики.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mjp0\",\"text\":\"Чем предстоит заниматься:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"frf87\",\"text\":\"Монтировать короткие вертикальные ролики (Reels, TikTok, YouTube Shorts);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ehst\",\"text\":\"Накладывать текст, субтитры, заголовки и акценты на английском языке;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2e5i\",\"text\":\"Работать с трендовой музыкой, звуковыми эффектами и переходами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8skjp\",\"text\":\"Адаптировать ролики под актуальные визуальные тренды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9btbm\",\"text\":\"Осуществлять цветокоррекцию, стабилизацию, чистку материала;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"efcbm\",\"text\":\"Соблюдать единый визуальный стиль;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5h6l2\",\"text\":\"Быстро обрабатывать большое количества роликов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aj60d\",\"text\":\"Вносить правки по комментариям команды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"979at\",\"text\":\"Готовить ролики к публикации (правильные форматы, обложки при необходимости).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7v789\",\"text\":\"Что мы ожидаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ftfp\",\"text\":\"Уверенный опыт монтажа коротких вертикальных роликов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8kk9g\",\"text\":\"Отличное владение CapCut / Premiere Pro / DaVinci Resolve (или аналоги);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bjn2\",\"text\":\"Понимание динамики и ритма короткого контента;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"75pdl\",\"text\":\"Умение работать с текстом на экране (английский);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a88rn\",\"text\":\"Чувство трендов и актуальной визуальной подачи;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5nh3\",\"text\":\"Внимательность к деталям и аккуратность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1lceg\",\"text\":\"Высокая скорость работы и умение укладываться в дедлайны;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f52c8\",\"text\":\"Ответственность и умение работать в команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9i65j\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d9oc7\",\"text\":\"Возможность удаленного/гибридного формата работы, частичной или полной занятости (готовы обсуждать);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nlbc\",\"text\":\"Быстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5marj\",\"text\":\"Работа с современным англоязычным контентом;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52gn4\",\"text\":\"Постоянный поток задач и возможность расти внутри команды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9nol\",\"text\":\"Открытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8r3pa\",\"text\":\"Обсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODQ2ZTc1MzYyZjMyMDA5OWYzZTYwYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a846e75362f320099f3e60b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a846e75362f320099f3e60b",
+          "position": "Монтажёр коротких роликов (Reels / TikTok / Shorts)",
+          "id": "Sm9iOjZhODQ2ZTc1MzYyZjMyMDA5OWYzZTYwYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a5a22deaf7f620011a60d03",
+    "description": " \nКлючевая цель: Оперативный и качественный монтаж коротких вертикальных роликов для англоязычного контента бренда. Монтажёр работает в связке с блогером, сценаристами и контент-командой, быстро собирает трендовые и продающие ролики.\nЧем предстоит заниматься:\nМонтировать короткие вертикальные ролики (Reels, TikTok, YouTube Shorts);\nНакладывать текст, субтитры, заголовки и акценты на английском языке;\nРаботать с трендовой музыкой, звуковыми эффектами и переходами;\nАдаптировать ролики под актуальные визуальные тренды;\nОсуществлять цветокоррекцию, стабилизацию, чистку материала;\nСоблюдать единый визуальный стиль;\nБыстро обрабатывать большое количества роликов;\nВносить правки по комментариям команды;\nГотовить ролики к публикации (правильные форматы, обложки при необходимости).\nЧто мы ожидаем:\nУверенный опыт монтажа коротких вертикальных роликов;\nОтличное владение CapCut / Premiere Pro / DaVinci Resolve (или аналоги);\nПонимание динамики и ритма короткого контента;\nУмение работать с текстом на экране (английский);\nЧувство трендов и актуальной визуальной подачи;\nВнимательность к деталям и аккуратность;\nВысокая скорость работы и умение укладываться в дедлайны;\nОтветственность и умение работать в команде.\nЧто мы предлагаем:\nВозможность удаленного/гибридного формата работы, частичной или полной занятости (готовы обсуждать);\nБыстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\nРабота с современным англоязычным контентом;\nПостоянный поток задач и возможность расти внутри команды;\nОткрытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\nОбсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.",
+    "createdAt": "2026-08-18T14:38:45.779Z",
+    "stats": {
+      "views": 121,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Монтажёр коротких роликов (Reels / TikTok / Shorts)",
+    "description": " \nКлючевая цель: Оперативный и качественный монтаж коротких вертикальных роликов для англоязычного контента бренда. Монтажёр работает в связке с блогером, сценаристами и контент-командой, быстро собирает трендовые и продающие ролики.\nЧем предстоит заниматься:\nМонтировать короткие вертикальные ролики (Reels, TikTok, YouTube Shorts);\nНакладывать текст, субтитры, заголовки и акценты на английском языке;\nРаботать с трендовой музыкой, звуковыми эффектами и переходами;\nАдаптировать ролики под актуальные визуальные тренды;\nОсуществлять цветокоррекцию, стабилизацию, чистку материала;\nСоблюдать единый визуальный стиль;\nБыстро обрабатывать большое количества роликов;\nВносить правки по комментариям команды;\nГотовить ролики к публикации (правильные форматы, обложки при необходимости).\nЧто мы ожидаем:\nУверенный опыт монтажа коротких вертикальных роликов;\nОтличное владение CapCut / Premiere Pro / DaVinci Resolve (или аналоги);\nПонимание динамики и ритма короткого контента;\nУмение работать с текстом на экране (английский);\nЧувство трендов и актуальной визуальной подачи;\nВнимательность к деталям и аккуратность;\nВысокая скорость работы и умение укладываться в дедлайны;\nОтветственность и умение работать в команде.\nЧто мы предлагаем:\nВозможность удаленного/гибридного формата работы, частичной или полной занятости (готовы обсуждать);\nБыстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\nРабота с современным англоязычным контентом;\nПостоянный поток задач и возможность расти внутри команды;\nОткрытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\nОбсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.",
+    "datePosted": "2026-08-18",
+    "validThrough": "2026-09-18T14:38:45+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "РРСDB",
+      "sameAs": "https://rabota.kz/company/6a5a22deaf7f620011a60d03"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

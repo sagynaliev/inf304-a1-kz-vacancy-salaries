@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%BC%D0%B0%D0%BD%D0%B8%D0%BA%D1%8E%D1%80%D0%B0/69771916445b6d00d530424d",
+  "fetched_at": "2026-11-21T12:09:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NzcxOTE2NDQ1YjZkMDBkNTMwNDI0ZA==",
+    "cabinetId": "6977167dc45fe400c9f1d3a3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-26T07:34:46.093Z",
+    "position": "Мастер маникюра",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6977181085e38800bd0ac1af",
+      "displayedName": "Crazy Nails",
+      "name": "Crazy Nails",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6977167dc45fe400c9f1d3a3",
+      "id": "Q29tcGFueTo2OTc3MTgxMDg1ZTM4ODAwYmQwYWMxYWY=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "Требуется ответственные мастера маникюра ",
+      "Ответственные ",
+      "Хорошие дизайны"
+    ],
+    "_id": "69771916445b6d00d530424d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2nq02\",\"text\":\"Требуется ответственные мастера маникюра и педикюра. В салон красоты Crazy Nails по адресу Тауелсиздик, 18 А.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzcxOTE2NDQ1YjZkMDBkNTMwNDI0ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69771916445b6d00d530424d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69771916445b6d00d530424d",
+          "position": "Мастер маникюра",
+          "id": "Sm9iOjY5NzcxOTE2NDQ1YjZkMDBkNTMwNDI0ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6977181085e38800bd0ac1af",
+    "description": "Требуется ответственные мастера маникюра и педикюра. В салон красоты Crazy Nails по адресу Тауелсиздик, 18 А.",
+    "createdAt": "2026-01-26T07:34:46.092Z",
+    "stats": {
+      "views": 56,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Мастер маникюра",
+    "description": "Требуется ответственные мастера маникюра и педикюра. В салон красоты Crazy Nails по адресу Тауелсиздик, 18 А.",
+    "datePosted": "2026-01-26",
+    "validThrough": "2026-02-26T07:34:46+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Crazy Nails",
+      "sameAs": "https://rabota.kz/company/6977181085e38800bd0ac1af"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

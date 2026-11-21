@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A1%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA%2F%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%2F%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6ad732d643f7880a7d870dbf",
+  "fetched_at": "2026-11-21T11:43:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhZDczMmQ2NDNmNzg4MGE3ZDg3MGRiZg==",
+    "cabinetId": "6ad72d84b1a28e086d90bb41",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-20T09:22:30.438Z",
+    "position": "Сборщик/упаковщик/комплектовщик",
+    "status": "approved",
+    "salary": {
+      "from": 590000,
+      "to": 1280000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ad72face2f0e70a71c8c024",
+      "displayedName": "Senim Staff",
+      "name": "\"Senim Staff\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-20T10:50:57.675Z",
+      "cabinetId": "6ad72d84b1a28e086d90bb41",
+      "id": "Q29tcGFueTo2YWQ3MmZhY2UyZjBlNzBhNzFjOGMwMjQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [],
+    "_id": "6ad732d643f7880a7d870dbf",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8qe8c\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"26gak\",\"text\":\"Хорошая возможность заработать, получить готовое место работы и не тратить время на поиск жилья.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":96,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gcrn\",\"text\":\"Опыт работы не обязателен — всему необходимому обучим. Поможем подготовиться к выезду и будем оставаться на связи на протяжении всей вахты.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":139,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmjp\",\"text\":\"Что вас ждет:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2q044\",\"text\":\"официальная заработная плата 2 раза в месяц;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"l9ul\",\"text\":\"еженедельный аванс;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jpai\",\"text\":\"возможность брать дополнительные смены и зарабатывать больше;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7at8\",\"text\":\"договор с 1-го дня работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8utd0\",\"text\":\"бесплатное проживание в пешей доступности от места работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"729ce\",\"text\":\"бесплатное питание;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"318cg\",\"text\":\"бесплатная рабочая форма;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4aoj1\",\"text\":\"обучение перед началом работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"75qp5\",\"text\":\"помощь с необходимыми документами (с вас только удостоверение личности);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ca55\",\"text\":\"менеджер на связи во время вахты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3a8p\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ach62\",\"text\":\"Сканирование и сборка заказов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7niqi\",\"text\":\"Размер дохода зависит только от Вашего желания и Вашей активности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":66,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5au33\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a92b6\",\"text\":\"Работа на складе одной из крупнейших розничных сетей (аналог Magnum).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2lgem\",\"text\":\"Перед поездкой менеджер подробно расскажет об условиях работы, графике, заработке, проживании и необходимых документах. Вы сможете задать все интересующие вопросы и получить помощь на каждом этапе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9iugg\",\"text\":\"Вакансия подойдёт тем, кто хочет:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":33,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"741g9\",\"text\":\"заработать за время вахты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8sjdq\",\"text\":\"начать работу без опыта;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5pu35\",\"text\":\"получить готовое место работы и проживания;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5a2i\",\"text\":\"не заниматься самостоятельным поиском жилья;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"13d9h\",\"text\":\"работать по понятным условиям и иметь поддержку во время вахты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ebrv3\",\"text\":\"Заинтересовала вакансия?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cu1kf\",\"text\":\"Напишите нам — расскажем подробнее об условиях, заработке, проживании и выезде из Казахстана.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ut57\",\"text\":\"У Вас есть другой опыт, но Вы хотите работать на вахте - пишите и звоните - мы подберем работу для Вас.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqv70\",\"text\":\"📩 Оставляйте отклик — будем рады видеть Вас в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDczMmQ2NDNmNzg4MGE3ZDg3MGRiZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad732d643f7880a7d870dbf",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad732d643f7880a7d870dbf",
+          "position": "Сборщик/упаковщик/комплектовщик",
+          "id": "Sm9iOjZhZDczMmQ2NDNmNzg4MGE3ZDg3MGRiZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ad72face2f0e70a71c8c024",
+    "description": " \nХорошая возможность заработать, получить готовое место работы и не тратить время на поиск жилья.\nОпыт работы не обязателен — всему необходимому обучим. Поможем подготовиться к выезду и будем оставаться на связи на протяжении всей вахты.\nЧто вас ждет:\nофициальная заработная плата 2 раза в месяц;\nеженедельный аванс;\nвозможность брать дополнительные смены и зарабатывать больше;\nдоговор с 1-го дня работы;\nбесплатное проживание в пешей доступности от места работы;\nбесплатное питание;\nбесплатная рабочая форма;\nобучение перед началом работы;\nпомощь с необходимыми документами (с вас только удостоверение личности);\nменеджер на связи во время вахты.\nОбязанности:\nСканирование и сборка заказов.\nРазмер дохода зависит только от Вашего желания и Вашей активности.\nУсловия:\nРабота на складе одной из крупнейших розничных сетей (аналог Magnum).\nПеред поездкой менеджер подробно расскажет об условиях работы, графике, заработке, проживании и необходимых документах. Вы сможете задать все интересующие вопросы и получить помощь на каждом этапе.\nВакансия подойдёт тем, кто хочет:\nзаработать за время вахты;\nначать работу без опыта;\nполучить готовое место работы и проживания;\nне заниматься самостоятельным поиском жилья;\nработать по понятным условиям и иметь поддержку во время вахты.\nЗаинтересовала вакансия?\nНапишите нам — расскажем подробнее об условиях, заработке, проживании и выезде из Казахстана.\nУ Вас есть другой опыт, но Вы хотите работать на вахте - пишите и звоните - мы подберем работу для Вас.\n📩 Оставляйте отклик — будем рады видеть Вас в нашей команде!",
+    "createdAt": "2026-10-20T09:22:30.428Z",
+    "stats": {
+      "views": 217,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сборщик/упаковщик/комплектовщик",
+    "description": " \nХорошая возможность заработать, получить готовое место работы и не тратить время на поиск жилья.\nОпыт работы не обязателен — всему необходимому обучим. Поможем подготовиться к выезду и будем оставаться на связи на протяжении всей вахты.\nЧто вас ждет:\nофициальная заработная плата 2 раза в месяц;\nеженедельный аванс;\nвозможность брать дополнительные смены и зарабатывать больше;\nдоговор с 1-го дня работы;\nбесплатное проживание в пешей доступности от места работы;\nбесплатное питание;\nбесплатная рабочая форма;\nобучение перед началом работы;\nпомощь с необходимыми документами (с вас только удостоверение личности);\nменеджер на связи во время вахты.\nОбязанности:\nСканирование и сборка заказов.\nРазмер дохода зависит только от Вашего желания и Вашей активности.\nУсловия:\nРабота на складе одной из крупнейших розничных сетей (аналог Magnum).\nПеред поездкой менеджер подробно расскажет об условиях работы, графике, заработке, проживании и необходимых документах. Вы сможете задать все интересующие вопросы и получить помощь на каждом этапе.\nВакансия подойдёт тем, кто хочет:\nзаработать за время вахты;\nначать работу без опыта;\nполучить готовое место работы и проживания;\nне заниматься самостоятельным поиском жилья;\nработать по понятным условиям и иметь поддержку во время вахты.\nЗаинтересовала вакансия?\nНапишите нам — расскажем подробнее об условиях, заработке, проживании и выезде из Казахстана.\nУ Вас есть другой опыт, но Вы хотите работать на вахте - пишите и звоните - мы подберем работу для Вас.\n📩 Оставляйте отклик — будем рады видеть Вас в нашей команде!",
+    "datePosted": "2026-10-20",
+    "validThrough": "2026-11-20T09:22:30+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Senim Staff",
+      "sameAs": "https://rabota.kz/company/6ad72face2f0e70a71c8c024"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1280000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D1%80%D0%B0%D0%B7/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA/6ad098f1de7c52007558bec2",
+  "fetched_at": "2026-11-21T11:43:20+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZDA5OGYxZGU3YzUyMDA3NTU4YmVjMg==",
+    "cabinetId": "67d57d57a971680dd1aab3f3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-15T09:25:18.060Z",
+    "position": "Электромонтажник",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67d57df2eafe231f114d2975",
+      "displayedName": "ТОО \"ТАРАЗЭНЕРГОСПЕЦСТРОЙ\"",
+      "name": "ТАРАЗЭНЕРГОСПЕЦСТРОЙ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-03-17T12:07:55.062Z",
+      "cabinetId": "67d57d57a971680dd1aab3f3",
+      "id": "Q29tcGFueTo2N2Q1N2RmMmVhZmUyMzFmMTE0ZDI5NzU=",
+      "location": {
+        "name": "Тараз"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Тараз"
+    },
+    "skills": [
+      "Монтаж/расключение кабелей",
+      "Чтение схем"
+    ],
+    "_id": "6ad098f1de7c52007558bec2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2vuhg\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4kj47\",\"text\":\"ТРЕБУЮТСЯ ЭЛЕКТРОМОНТАЖНИКИ НА САХАРНЫЙ ЗАВОД (ТЗС), г. ТАРАЗ\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81at9\",\"text\":\"В связи с выполнением электромонтажных работ на территории сахарного завода ТЗС в г. Тараз приглашаем на работу электромонтажников.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":76,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rco7\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"57mq7\",\"text\":\"Заработная плата: 300 000–350 000 ₸ на руки в месяц.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":52,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"52k70\",\"text\":\"Стабильная и своевременная выплата заработной платы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qrd6\",\"text\":\"График работы: 6/1, с 08:00 до 18:00.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hd2m\",\"text\":\"Имеются сверхурочные работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ovim\",\"text\":\"Работа на промышленном объекте в г. Тараз.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ua14\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eiqor\",\"text\":\"Выполнение электромонтажных работ на объекте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43l58\",\"text\":\"Прокладка кабельных линий и монтаж кабельных конструкций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"676g8\",\"text\":\"Монтаж и подключение электрооборудования.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f32q7\",\"text\":\"Выполнение работ согласно проектной документации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"94gss\",\"text\":\"Соблюдение требований охраны труда и техники безопасности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ngnc\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ps5p\",\"text\":\"Опыт работы электромонтажником приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7s7kq\",\"text\":\"Знание основ электромонтажа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5d75c\",\"text\":\"Ответственность, дисциплинированность и добросовестное отношение к работе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6uqjm\",\"text\":\"Умение работать в команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvgp3\",\"text\":\"Место работы: г. Тараз, сахарный завод ТЗС.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3c0i\",\"text\":\"По вопросам трудоустройства обращаться по телефону/whatsapp: +7 777 422 22 13.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDA5OGYxZGU3YzUyMDA3NTU4YmVjMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad098f1de7c52007558bec2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad098f1de7c52007558bec2",
+          "position": "Электромонтажник",
+          "id": "Sm9iOjZhZDA5OGYxZGU3YzUyMDA3NTU4YmVjMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67d57df2eafe231f114d2975",
+    "description": " \nТРЕБУЮТСЯ ЭЛЕКТРОМОНТАЖНИКИ НА САХАРНЫЙ ЗАВОД (ТЗС), г. ТАРАЗ\nВ связи с выполнением электромонтажных работ на территории сахарного завода ТЗС в г. Тараз приглашаем на работу электромонтажников.\nУсловия работы:\nЗаработная плата: 300 000–350 000 ₸ на руки в месяц.\nСтабильная и своевременная выплата заработной платы.\nГрафик работы: 6/1, с 08:00 до 18:00.\nИмеются сверхурочные работы.\nРабота на промышленном объекте в г. Тараз.\nОбязанности:\nВыполнение электромонтажных работ на объекте.\nПрокладка кабельных линий и монтаж кабельных конструкций.\nМонтаж и подключение электрооборудования.\nВыполнение работ согласно проектной документации.\nСоблюдение требований охраны труда и техники безопасности.\nТребования:\nОпыт работы электромонтажником приветствуется.\nЗнание основ электромонтажа.\nОтветственность, дисциплинированность и добросовестное отношение к работе.\nУмение работать в команде.\nМесто работы: г. Тараз, сахарный завод ТЗС.\nПо вопросам трудоустройства обращаться по телефону/whatsapp: +7 777 422 22 13.",
+    "createdAt": "2026-10-15T09:12:17.156Z",
+    "stats": {
+      "views": 49,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Электромонтажник",
+    "description": " \nТРЕБУЮТСЯ ЭЛЕКТРОМОНТАЖНИКИ НА САХАРНЫЙ ЗАВОД (ТЗС), г. ТАРАЗ\nВ связи с выполнением электромонтажных работ на территории сахарного завода ТЗС в г. Тараз приглашаем на работу электромонтажников.\nУсловия работы:\nЗаработная плата: 300 000–350 000 ₸ на руки в месяц.\nСтабильная и своевременная выплата заработной платы.\nГрафик работы: 6/1, с 08:00 до 18:00.\nИмеются сверхурочные работы.\nРабота на промышленном объекте в г. Тараз.\nОбязанности:\nВыполнение электромонтажных работ на объекте.\nПрокладка кабельных линий и монтаж кабельных конструкций.\nМонтаж и подключение электрооборудования.\nВыполнение работ согласно проектной документации.\nСоблюдение требований охраны труда и техники безопасности.\nТребования:\nОпыт работы электромонтажником приветствуется.\nЗнание основ электромонтажа.\nОтветственность, дисциплинированность и добросовестное отношение к работе.\nУмение работать в команде.\nМесто работы: г. Тараз, сахарный завод ТЗС.\nПо вопросам трудоустройства обращаться по телефону/whatsapp: +7 777 422 22 13.",
+    "datePosted": "2026-10-15",
+    "validThrough": "2026-11-15T09:12:17+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ТАРАЗЭНЕРГОСПЕЦСТРОЙ\"",
+      "sameAs": "https://rabota.kz/company/67d57df2eafe231f114d2975"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Тараз"
+      }
+    }
+  }
+}

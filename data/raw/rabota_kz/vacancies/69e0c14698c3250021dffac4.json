@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82/69e0c14698c3250021dffac4",
+  "fetched_at": "2026-11-21T12:03:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZTBjMTQ2OThjMzI1MDAyMWRmZmFjNA==",
+    "cabinetId": "66c839ff09d41e00f9da1d77",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-16T11:00:47.771Z",
+    "position": "Продавец-консультант",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66c83cbdd46baf00e1c26750",
+      "displayedName": "SBS Group",
+      "name": "Саржанова Анель",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2024-08-23T12:23:29.101Z",
+      "cabinetId": "66c839ff09d41e00f9da1d77",
+      "id": "Q29tcGFueTo2NmM4M2NiZGQ0NmJhZjAwZTFjMjY3NTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Закрытие плана продаж",
+      "Обеспечение сервисом клиента",
+      "Легко обучаемость"
+    ],
+    "_id": "69e0c14698c3250021dffac4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8m9vk\",\"text\":\"Требуется продавец-консультант 250.000-350.000 на руки \",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bog43\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6qnqm\",\"text\":\"Требования: не студенты, опыт работы от 1 года\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"635fg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"27lh9\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3phff\",\"text\":\"Консультирование клиентов, предложение товара\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6f69\",\"text\":\"Выкладка коллекции\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79pci\",\"text\":\"Инвентаризация \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"559ee\",\"text\":\"Участие в съемках коллекции\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ubu8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bfrmg\",\"text\":\"Условия: официальное трудоустройство, обучение сотрудников \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hgg5\",\"text\":\"Адрес: Сарайшык 4, бутик женской одежды SERGINNETTI\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed16d\",\"text\":\"График: 5 рабочих дней, 2 выходных по будням. Выход на работу по сменам, в один день сс 09:00 до 19:00 и с 13:00 до 22:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dspp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTBjMTQ2OThjMzI1MDAyMWRmZmFjNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e0c14698c3250021dffac4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e0c14698c3250021dffac4",
+          "position": "Продавец-консультант",
+          "id": "Sm9iOjY5ZTBjMTQ2OThjMzI1MDAyMWRmZmFjNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66c83cbdd46baf00e1c26750",
+    "description": "Требуется продавец-консультант 250.000-350.000 на руки \n\nТребования: не студенты, опыт работы от 1 года\n\nОбязанности:\nКонсультирование клиентов, предложение товара\nВыкладка коллекции\nИнвентаризация \nУчастие в съемках коллекции\n\nУсловия: официальное трудоустройство, обучение сотрудников \nАдрес: Сарайшык 4, бутик женской одежды SERGINNETTI\nГрафик: 5 рабочих дней, 2 выходных по будням. Выход на работу по сменам, в один день сс 09:00 до 19:00 и с 13:00 до 22:00\n",
+    "createdAt": "2026-04-16T11:00:22.261Z",
+    "stats": {
+      "views": 110,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-консультант",
+    "description": "Требуется продавец-консультант 250.000-350.000 на руки \n\nТребования: не студенты, опыт работы от 1 года\n\nОбязанности:\nКонсультирование клиентов, предложение товара\nВыкладка коллекции\nИнвентаризация \nУчастие в съемках коллекции\n\nУсловия: официальное трудоустройство, обучение сотрудников \nАдрес: Сарайшык 4, бутик женской одежды SERGINNETTI\nГрафик: 5 рабочих дней, 2 выходных по будням. Выход на работу по сменам, в один день сс 09:00 до 19:00 и с 13:00 до 22:00\n",
+    "datePosted": "2026-04-16",
+    "validThrough": "2026-05-16T11:00:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SBS Group",
+      "sameAs": "https://rabota.kz/company/66c83cbdd46baf00e1c26750"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

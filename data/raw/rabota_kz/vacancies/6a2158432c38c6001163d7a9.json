@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%BD%D0%B8%D0%BA%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%BE%D0%BC%D0%BC%D1%83%D0%BD%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B9%2C%20%D1%81%D0%BB%D0%B0%D0%B1%D0%BE%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D1%85%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D0%B8%D0%BB%D0%B8%20%D1%81%D0%B2%D1%8F%D0%B7%D0%B8./6a2158432c38c6001163d7a9",
+  "fetched_at": "2026-11-21T11:58:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMjE1ODQzMmMzOGM2MDAxMTYzZDdhOQ==",
+    "cabinetId": "6a1fda081f4bba00111f0c0a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-04T11:06:46.618Z",
+    "position": "Монтажник систем телекоммуникаций, слаботочных систем или связи.",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a1fe0288e74b2002de50689",
+      "displayedName": "Батыс Байланыс",
+      "name": "Батыс Байланыс",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-03T12:04:44.480Z",
+      "cabinetId": "6a1fda081f4bba00111f0c0a",
+      "id": "Q29tcGFueTo2YTFmZTAyODhlNzRiMjAwMmRlNTA2ODk=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "piecework"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Монтаж и прокладка кабельных линий связи",
+      "Работа с телекоммуникационным оборудованием",
+      "Чтение технических схем и проект документаци"
+    ],
+    "_id": "6a2158432c38c6001163d7a9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fonl5\",\"text\":\" ИП «Батыс Байланыс» в связи с расширением деятельности приглашает на постоянную работу монтажников систем телекоммуникаций. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jvnm\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4ql7\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b80qp\",\"text\":\"Опыт работы монтажником систем телекоммуникаций, слаботочных систем или связи.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fiqrn\",\"text\":\"Наличие действующих удостоверений и допусков:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6slr7\",\"text\":\"Пожарно-технический минимум;\",\"type\":\"unordered-list-item\",\"depth\":1,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7p0l1\",\"text\":\"Работа в электроустановках (допуск по электробезопасности);\",\"type\":\"unordered-list-item\",\"depth\":1,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ai8eh\",\"text\":\"Промышленная безопасность на опасных производственных объектах;\",\"type\":\"unordered-list-item\",\"depth\":1,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eopm8\",\"text\":\"Обучение по правилам, нормам и инструкциям по безопасности и охране труда;\",\"type\":\"unordered-list-item\",\"depth\":1,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5lvga\",\"text\":\"Допуск к выполнению верхолазных работ.\",\"type\":\"unordered-list-item\",\"depth\":1,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bhi21\",\"text\":\"Умение читать техническую документацию и схемы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7egjg\",\"text\":\"Ответственность, дисциплинированность и исполнительность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6v75i\",\"text\":\"Готовность к командировкам и работе на объектах заказчика.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6nf3\",\"text\":\"Условия:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ji43\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ev3vq\",\"text\":\"Высокая и конкурентоспособная заработная плата, напрямую зависящая от объема выполненных работ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fr0rs\",\"text\":\"Большой объем работ и стабильная загрузка в течение всего года.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9h18t\",\"text\":\"Свободный график работы с возможностью самостоятельного планирования рабочего времени.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4c26c\",\"text\":\"Своевременная выплата заработной платы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57mrm\",\"text\":\"Работа на объектах связи и телекоммуникационной инфраструктуры.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7045s\",\"text\":\"Возможность долгосрочного сотрудничества и профессионального роста.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjE1ODQzMmMzOGM2MDAxMTYzZDdhOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2158432c38c6001163d7a9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2158432c38c6001163d7a9",
+          "position": "Монтажник систем телекоммуникаций, слаботочных систем или связи.",
+          "id": "Sm9iOjZhMjE1ODQzMmMzOGM2MDAxMTYzZDdhOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a1fe0288e74b2002de50689",
+    "description": " ИП «Батыс Байланыс» в связи с расширением деятельности приглашает на постоянную работу монтажников систем телекоммуникаций. \n \nТребования:\nОпыт работы монтажником систем телекоммуникаций, слаботочных систем или связи.\nНаличие действующих удостоверений и допусков:\nПожарно-технический минимум;\nРабота в электроустановках (допуск по электробезопасности);\nПромышленная безопасность на опасных производственных объектах;\nОбучение по правилам, нормам и инструкциям по безопасности и охране труда;\nДопуск к выполнению верхолазных работ.\nУмение читать техническую документацию и схемы.\nОтветственность, дисциплинированность и исполнительность.\nГотовность к командировкам и работе на объектах заказчика.\nУсловия:\n \nВысокая и конкурентоспособная заработная плата, напрямую зависящая от объема выполненных работ.\nБольшой объем работ и стабильная загрузка в течение всего года.\nСвободный график работы с возможностью самостоятельного планирования рабочего времени.\nСвоевременная выплата заработной платы.\nРабота на объектах связи и телекоммуникационной инфраструктуры.\nВозможность долгосрочного сотрудничества и профессионального роста.",
+    "createdAt": "2026-06-04T10:49:39.633Z",
+    "stats": {
+      "views": 149,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Монтажник систем телекоммуникаций, слаботочных систем или связи.",
+    "description": " ИП «Батыс Байланыс» в связи с расширением деятельности приглашает на постоянную работу монтажников систем телекоммуникаций. \n \nТребования:\nОпыт работы монтажником систем телекоммуникаций, слаботочных систем или связи.\nНаличие действующих удостоверений и допусков:\nПожарно-технический минимум;\nРабота в электроустановках (допуск по электробезопасности);\nПромышленная безопасность на опасных производственных объектах;\nОбучение по правилам, нормам и инструкциям по безопасности и охране труда;\nДопуск к выполнению верхолазных работ.\nУмение читать техническую документацию и схемы.\nОтветственность, дисциплинированность и исполнительность.\nГотовность к командировкам и работе на объектах заказчика.\nУсловия:\n \nВысокая и конкурентоспособная заработная плата, напрямую зависящая от объема выполненных работ.\nБольшой объем работ и стабильная загрузка в течение всего года.\nСвободный график работы с возможностью самостоятельного планирования рабочего времени.\nСвоевременная выплата заработной платы.\nРабота на объектах связи и телекоммуникационной инфраструктуры.\nВозможность долгосрочного сотрудничества и профессионального роста.",
+    "datePosted": "2026-06-04",
+    "validThrough": "2026-07-04T10:49:39+00:00",
+    "employmentType": [
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Батыс Байланыс",
+      "sameAs": "https://rabota.kz/company/6a1fe0288e74b2002de50689"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

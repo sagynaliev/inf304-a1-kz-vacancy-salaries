@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%B2%D0%B0%D1%80/6a3e53c8d125ad00106ac5ac",
+  "fetched_at": "2026-11-21T11:55:38+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhM2U1M2M4ZDEyNWFkMDAxMDZhYzVhYw==",
+    "cabinetId": "5b46ec63dc2c4e000e44a871",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-26T10:31:59.328Z",
+    "position": "Повар",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5b46ece87a4ed1000ef241b0",
+      "displayedName": "",
+      "name": "Моматих Пласт",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5b46ec63dc2c4e000e44a871",
+      "id": "Q29tcGFueTo1YjQ2ZWNlODdhNGVkMTAwMGVmMjQxYjA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Обед на 12/13 человек , влажная уборка офиса"
+    ],
+    "_id": "6a3e53c8d125ad00106ac5ac",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3iu43\",\"text\":\"Приготовление обеда на 12/13 человек, влажная уборка офиса. Полный рабочий день 6/1. Желательный возраст до 45 лет!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2U1M2M4ZDEyNWFkMDAxMDZhYzVhYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3e53c8d125ad00106ac5ac",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3e53c8d125ad00106ac5ac",
+          "position": "Повар",
+          "id": "Sm9iOjZhM2U1M2M4ZDEyNWFkMDAxMDZhYzVhYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5b46ece87a4ed1000ef241b0",
+    "description": "Приготовление обеда на 12/13 человек, влажная уборка офиса. Полный рабочий день 6/1. Желательный возраст до 45 лет!",
+    "createdAt": "2026-06-26T10:26:16.547Z",
+    "stats": {
+      "views": 83,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Повар",
+    "description": "Приготовление обеда на 12/13 человек, влажная уборка офиса. Полный рабочий день 6/1. Желательный возраст до 45 лет!",
+    "datePosted": "2026-06-26",
+    "validThrough": "2026-07-26T10:26:16+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Моматих Пласт",
+      "sameAs": "https://rabota.kz/company/5b46ece87a4ed1000ef241b0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

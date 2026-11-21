@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a507487cce86c0021fb5539",
+  "fetched_at": "2026-11-21T11:54:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNTA3NDg3Y2NlODZjMDAyMWZiNTUzOQ==",
+    "cabinetId": "650bb9518bbe362c85bb68af",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-10T04:26:47.922Z",
+    "position": "Торговый представитель",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "650bba2b8bbe362c85bb69f3",
+      "displayedName": "ТОО ВетЗащитаАзия",
+      "name": "ВетЗащитаАзия",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-16T12:39:19.390Z",
+      "cabinetId": "650bb9518bbe362c85bb68af",
+      "id": "Q29tcGFueTo2NTBiYmEyYjhiYmUzNjJjODViYjY5ZjM=",
+      "location": {
+        "name": "Костанай"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Ответственность",
+      "Коммуникабельность"
+    ],
+    "_id": "6a507487cce86c0021fb5539",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"12fkd\",\"text\":\" Описание вакансии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2ice\",\"text\":\"Передвижение по определенному маршруту по городу и посещение торговых точек с целью формирования заказа\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"53dm9\",\"text\":\"Продвижение новых товаров в ассортименте компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adcec\",\"text\":\"Обеспечение постоянного присутствия всего ассортимента товара на вверенных торговых точках\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1lrl8\",\"text\":\"Осуществление мерчандайзинга товара на прилавках\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbam6\",\"text\":\"Консультирование клиентов по вопросам свойств и качества товаров, а также их выкладки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uk9f\",\"text\":\"Расширение клиентской базы на вверенной территории\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"99sp1\",\"text\":\"Организация рекламных акций и контроль за их проведением1.Ветеринарное или медицинское образование желательно, но не обязательно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9jkt\",\"text\":\"Ветеринарное или медицинское образование желательно +30% к окладу! Но не обязательно!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1u5fs\",\"text\":\"Уверенный пользователь ПК: MS Word, MS Excel\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6j22i\",\"text\":\"Ведение деловых переговоров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hloe\",\"text\":\"Проведение презентаций\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2su7m\",\"text\":\"Знание документооборота\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTA3NDg3Y2NlODZjMDAyMWZiNTUzOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a507487cce86c0021fb5539",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a507487cce86c0021fb5539",
+          "position": "Торговый представитель",
+          "id": "Sm9iOjZhNTA3NDg3Y2NlODZjMDAyMWZiNTUzOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "650bba2b8bbe362c85bb69f3",
+    "description": " Описание вакансии\nПередвижение по определенному маршруту по городу и посещение торговых точек с целью формирования заказа\nПродвижение новых товаров в ассортименте компании\nОбеспечение постоянного присутствия всего ассортимента товара на вверенных торговых точках\nОсуществление мерчандайзинга товара на прилавках\nКонсультирование клиентов по вопросам свойств и качества товаров, а также их выкладки\nРасширение клиентской базы на вверенной территории\nОрганизация рекламных акций и контроль за их проведением1.Ветеринарное или медицинское образование желательно, но не обязательно\nВетеринарное или медицинское образование желательно +30% к окладу! Но не обязательно!\nУверенный пользователь ПК: MS Word, MS Excel\nВедение деловых переговоров\nПроведение презентаций\nЗнание документооборота",
+    "createdAt": "2026-07-10T04:26:47.915Z",
+    "stats": {
+      "views": 78,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель",
+    "description": " Описание вакансии\nПередвижение по определенному маршруту по городу и посещение торговых точек с целью формирования заказа\nПродвижение новых товаров в ассортименте компании\nОбеспечение постоянного присутствия всего ассортимента товара на вверенных торговых точках\nОсуществление мерчандайзинга товара на прилавках\nКонсультирование клиентов по вопросам свойств и качества товаров, а также их выкладки\nРасширение клиентской базы на вверенной территории\nОрганизация рекламных акций и контроль за их проведением1.Ветеринарное или медицинское образование желательно, но не обязательно\nВетеринарное или медицинское образование желательно +30% к окладу! Но не обязательно!\nУверенный пользователь ПК: MS Word, MS Excel\nВедение деловых переговоров\nПроведение презентаций\nЗнание документооборота",
+    "datePosted": "2026-07-10",
+    "validThrough": "2026-08-10T04:26:47+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО ВетЗащитаАзия",
+      "sameAs": "https://rabota.kz/company/650bba2b8bbe362c85bb69f3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

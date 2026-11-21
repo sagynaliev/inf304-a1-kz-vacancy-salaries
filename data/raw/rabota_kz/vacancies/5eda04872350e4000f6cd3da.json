@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/5eda04872350e4000f6cd3da",
+  "fetched_at": "2026-11-21T11:43:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjVlZGEwNDg3MjM1MGU0MDAwZjZjZDNkYQ==",
+    "cabinetId": "5d66084782eb41000fd39b22",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-13T06:11:10.807Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 169000,
+      "to": 169000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d6610a2758052000fafeee6",
+      "displayedName": null,
+      "name": "ALG Company",
+      "orgType": 4,
+      "bin": null,
+      "verified": "2019-08-28T06:17:00.061Z",
+      "cabinetId": "5d66084782eb41000fd39b22",
+      "id": "Q29tcGFueTo1ZDY2MTBhMjc1ODA1MjAwMGZhZmVlZTY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Аккуратность"
+    ],
+    "_id": "5eda04872350e4000f6cd3da",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7i09i\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8si8b\",\"text\":\"Уборка помещений\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7alkc\",\"text\":\"Уборка склада\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2al2l\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t1bf\",\"text\":\"Наличие санитарной книжки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e52te\",\"text\":\"Аккуратность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73ll9\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d455b\",\"text\":\"Оформление по ТК РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9vc2c\",\"text\":\"Режим работы - пн-пт\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e365r\",\"text\":\"Рабочий день - 09.00 до 18.00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87epi\",\"text\":\"Развозка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cmtll\",\"text\":\"Обед.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjVlZGEwNDg3MjM1MGU0MDAwZjZjZDNkYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "5eda04872350e4000f6cd3da",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "5eda04872350e4000f6cd3da",
+          "position": "Уборщица",
+          "id": "Sm9iOjVlZGEwNDg3MjM1MGU0MDAwZjZjZDNkYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d6610a2758052000fafeee6",
+    "description": "Обязанности:\nУборка помещений\nУборка склада\nТребования:\nНаличие санитарной книжки\nАккуратность\nУсловия:\nОформление по ТК РК\nРежим работы - пн-пт\nРабочий день - 09.00 до 18.00\nРазвозка\nОбед.",
+    "createdAt": "2020-06-05T08:38:31.087Z",
+    "stats": {
+      "views": 94,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "Обязанности:\nУборка помещений\nУборка склада\nТребования:\nНаличие санитарной книжки\nАккуратность\nУсловия:\nОформление по ТК РК\nРежим работы - пн-пт\nРабочий день - 09.00 до 18.00\nРазвозка\nОбед.",
+    "datePosted": "2020-06-05",
+    "validThrough": "2020-07-05T08:38:31+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ALG Company",
+      "sameAs": "https://rabota.kz/company/5d6610a2758052000fafeee6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 169000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

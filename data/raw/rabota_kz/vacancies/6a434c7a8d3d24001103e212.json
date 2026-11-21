@@ -1,0 +1,100 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D0%BA/6a434c7a8d3d24001103e212",
+  "fetched_at": "2026-11-21T11:49:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNDM0YzdhOGQzZDI0MDAxMTAzZTIxMg==",
+    "cabinetId": "66e83520058a6501a186cd7a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-25T07:14:59.444Z",
+    "position": "Дворник",
+    "status": "approved",
+    "salary": {
+      "from": 170000,
+      "to": 210000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68b7d7da1c25cc002172887c",
+      "displayedName": "ОСИ \"Рапсодия-37\"",
+      "name": "Рапсодия",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-12-23T12:48:40.023Z",
+      "cabinetId": "66e83520058a6501a186cd7a",
+      "id": "Q29tcGFueTo2OGI3ZDdkYTFjMjVjYzAwMjE3Mjg4N2M=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a434c7a8d3d24001103e212",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d1sim\",\"text\":\"В жилой комплекс требуется дворник\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkikj\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"407i3\",\"text\":\"· Уборка территории (уборка снега в зимнее время), полив газонов в летнее время.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8232k\",\"text\":\"· Поддержание чистоты.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cna8a\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"72pfe\",\"text\":\"· Официальное трудоустройство;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8689\",\"text\":\"· График работы 6/1, пн - пт.: с 08:00 до 16:00; сб.: с 08:00 до 12:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dqjfg\",\"text\":\"· Заработная плата 1 раз в месяц 170 000 тг. на руки;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"894ck\",\"text\":\"· Официальное трудоустройство;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"95u1j\",\"text\":\"· Возможно проживание;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDM0YzdhOGQzZDI0MDAxMTAzZTIxMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a434c7a8d3d24001103e212",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a434c7a8d3d24001103e212",
+          "position": "Дворник",
+          "id": "Sm9iOjZhNDM0YzdhOGQzZDI0MDAxMTAzZTIxMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68b7d7da1c25cc002172887c",
+    "description": "В жилой комплекс требуется дворник\nОбязанности:\n· Уборка территории (уборка снега в зимнее время), полив газонов в летнее время.\n· Поддержание чистоты.\nУсловия:\n· Официальное трудоустройство;\n· График работы 6/1, пн - пт.: с 08:00 до 16:00; сб.: с 08:00 до 12:00\n· Заработная плата 1 раз в месяц 170 000 тг. на руки;\n· Официальное трудоустройство;\n· Возможно проживание;",
+    "createdAt": "2026-06-30T04:56:26.128Z",
+    "stats": {
+      "views": 131,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Дворник",
+    "description": "В жилой комплекс требуется дворник\nОбязанности:\n· Уборка территории (уборка снега в зимнее время), полив газонов в летнее время.\n· Поддержание чистоты.\nУсловия:\n· Официальное трудоустройство;\n· График работы 6/1, пн - пт.: с 08:00 до 16:00; сб.: с 08:00 до 12:00\n· Заработная плата 1 раз в месяц 170 000 тг. на руки;\n· Официальное трудоустройство;\n· Возможно проживание;",
+    "datePosted": "2026-06-30",
+    "validThrough": "2026-07-30T04:56:26+00:00",
+    "employmentType": [],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ОСИ \"Рапсодия-37\"",
+      "sameAs": "https://rabota.kz/company/68b7d7da1c25cc002172887c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 210000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

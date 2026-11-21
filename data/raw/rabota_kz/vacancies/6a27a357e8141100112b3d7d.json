@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A4%D0%B0%D1%81%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a27a357e8141100112b3d7d",
+  "fetched_at": "2026-11-21T11:58:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMjdhMzU3ZTgxNDExMDAxMTJiM2Q3ZA==",
+    "cabinetId": "6a24484e4587600051298a0c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-09T05:23:35.230Z",
+    "position": "Фасовщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 610000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a27a2c60bdceb0069131286",
+      "displayedName": "Сафоновский мясокомбинат ",
+      "name": "МДО",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a24484e4587600051298a0c",
+      "id": "Q29tcGFueTo2YTI3YTJjNjBiZGNlYjAwNjkxMzEyODY=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Фасовка товара ",
+      "Маркировка товара ",
+      "Соблюдение санитарных норм "
+    ],
+    "_id": "6a27a357e8141100112b3d7d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8nb06\",\"text\":\"Требуются сотрудники на производство\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fenu6\",\"text\":\"Открыт набор на вакансии:\\n— Фасовщик \\nУсловия:\\n• Оплата от 3000 рублей за смену\\n• Бесплатное 3-разовое питание\\n• Бесплатное проживание\\n• Еженедельные авансы\\n• График 6/1\\n• Выплата зарплаты без задержек\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fibc0\",\"text\":\"Рассматриваем кандидатов без опыта работы. Обучение проводится на месте.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"r55l\",\"text\":\"Количество мест ограничено.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjdhMzU3ZTgxNDExMDAxMTJiM2Q3ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a27a357e8141100112b3d7d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a27a357e8141100112b3d7d",
+          "position": "Фасовщик",
+          "id": "Sm9iOjZhMjdhMzU3ZTgxNDExMDAxMTJiM2Q3ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a27a2c60bdceb0069131286",
+    "description": "Требуются сотрудники на производство\n\nОткрыт набор на вакансии:\n— Фасовщик \nУсловия:\n• Оплата от 3000 рублей за смену\n• Бесплатное 3-разовое питание\n• Бесплатное проживание\n• Еженедельные авансы\n• График 6/1\n• Выплата зарплаты без задержек\n\nРассматриваем кандидатов без опыта работы. Обучение проводится на месте.\n\nКоличество мест ограничено.\n",
+    "createdAt": "2026-06-09T05:23:35.229Z",
+    "stats": {
+      "views": 166,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Фасовщик",
+    "description": "Требуются сотрудники на производство\n\nОткрыт набор на вакансии:\n— Фасовщик \nУсловия:\n• Оплата от 3000 рублей за смену\n• Бесплатное 3-разовое питание\n• Бесплатное проживание\n• Еженедельные авансы\n• График 6/1\n• Выплата зарплаты без задержек\n\nРассматриваем кандидатов без опыта работы. Обучение проводится на месте.\n\nКоличество мест ограничено.\n",
+    "datePosted": "2026-06-09",
+    "validThrough": "2026-07-09T05:23:35+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Сафоновский мясокомбинат ",
+      "sameAs": "https://rabota.kz/company/6a27a2c60bdceb0069131286"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 610000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

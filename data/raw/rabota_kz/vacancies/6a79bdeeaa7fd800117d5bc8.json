@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%81%D1%82/6a79bdeeaa7fd800117d5bc8",
+  "fetched_at": "2026-11-21T11:42:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNzliZGVlYWE3ZmQ4MDAxMTdkNWJjOA==",
+    "cabinetId": "6a79bc2088b04d00211e61ec",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-03T05:16:10.861Z",
+    "position": "Методист",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 270000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a79bcd31e19a9002de37f6e",
+      "displayedName": "Департамент международного сотрудничества",
+      "name": "Карагандинский технический университет имени Абылкаса Сагинова",
+      "orgType": 15,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a79bc2088b04d00211e61ec",
+      "id": "Q29tcGFueTo2YTc5YmNkMzFlMTlhOTAwMmRlMzdmNmU=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [
+      "Знание английского языка и казахского языка",
+      "Высшее образование",
+      "Уверенный пользователь ПК"
+    ],
+    "_id": "6a79bdeeaa7fd800117d5bc8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"58dg8\",\"text\":\"Требуется сотрудник на должность Методист международного отдела НАО «Карагандинского технического университета имени Абылкаса Сагинова» Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8uau3\",\"text\":\"• консультация по вопросам международных стажировок магистрантов и докторантов; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1a0q\",\"text\":\"• консультация студентов КарТУ по вопросам обучения за рубежом;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"abme1\",\"text\":\" • оформление приказов иностранным преподавателям, пребывающих в КарТУ по программам обмена; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f1qsm\",\"text\":\"• осуществление электронной переписки с представителями иностранных и отечественных ВУЗов; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bfv8o\",\"text\":\"• осуществление переводов официальных писем в зарубежные организации и входящей корреспонденции на иностранный язык; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mahp\",\"text\":\"• осуществление взаимодействия с миграционной полицией в части постановки на учет, оформления приглашений, продления виз для иностранных обучающихся, иностранных ППС, уведомления о прекращении/завершении обучения иностранных граждан; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9mh8b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5flo6\",\"text\":\"Требования: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dvvvf\",\"text\":\"• высшее образование; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55qg3\",\"text\":\"• знание английского языка на уровне Upper-Intermediate (B2); • знание казахского языка; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o9gj\",\"text\":\"• уверенный пользователь ПК (MS Word, MS Exсel); \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ogos\",\"text\":\"• знание делопроизводства; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"at2o0\",\"text\":\"• опыт работы приветствуется \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cagpi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7cdkj\",\"text\":\"Условия труда: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4e98k\",\"text\":\"• полный рабочий день 5/2; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3g4tn\",\"text\":\"• полный соц. пакет \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5j8th\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6g5tp\",\"text\":\"Заработная плата обсуждается по итогам собеседования \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzliZGVlYWE3ZmQ4MDAxMTdkNWJjOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a79bdeeaa7fd800117d5bc8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a79bdeeaa7fd800117d5bc8",
+          "position": "Методист",
+          "id": "Sm9iOjZhNzliZGVlYWE3ZmQ4MDAxMTdkNWJjOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a79bcd31e19a9002de37f6e",
+    "description": "Требуется сотрудник на должность Методист международного отдела НАО «Карагандинского технического университета имени Абылкаса Сагинова» Обязанности: \n• консультация по вопросам международных стажировок магистрантов и докторантов; \n• консультация студентов КарТУ по вопросам обучения за рубежом;\n • оформление приказов иностранным преподавателям, пребывающих в КарТУ по программам обмена; \n• осуществление электронной переписки с представителями иностранных и отечественных ВУЗов; \n• осуществление переводов официальных писем в зарубежные организации и входящей корреспонденции на иностранный язык; \n• осуществление взаимодействия с миграционной полицией в части постановки на учет, оформления приглашений, продления виз для иностранных обучающихся, иностранных ППС, уведомления о прекращении/завершении обучения иностранных граждан; \n\nТребования: \n• высшее образование; \n• знание английского языка на уровне Upper-Intermediate (B2); • знание казахского языка; \n• уверенный пользователь ПК (MS Word, MS Exсel); \n• знание делопроизводства; \n• опыт работы приветствуется \n\nУсловия труда: \n• полный рабочий день 5/2; \n• полный соц. пакет \n\nЗаработная плата обсуждается по итогам собеседования ",
+    "createdAt": "2026-08-10T12:02:54.551Z",
+    "stats": {
+      "views": 154,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Методист",
+    "description": "Требуется сотрудник на должность Методист международного отдела НАО «Карагандинского технического университета имени Абылкаса Сагинова» Обязанности: \n• консультация по вопросам международных стажировок магистрантов и докторантов; \n• консультация студентов КарТУ по вопросам обучения за рубежом;\n • оформление приказов иностранным преподавателям, пребывающих в КарТУ по программам обмена; \n• осуществление электронной переписки с представителями иностранных и отечественных ВУЗов; \n• осуществление переводов официальных писем в зарубежные организации и входящей корреспонденции на иностранный язык; \n• осуществление взаимодействия с миграционной полицией в части постановки на учет, оформления приглашений, продления виз для иностранных обучающихся, иностранных ППС, уведомления о прекращении/завершении обучения иностранных граждан; \n\nТребования: \n• высшее образование; \n• знание английского языка на уровне Upper-Intermediate (B2); • знание казахского языка; \n• уверенный пользователь ПК (MS Word, MS Exсel); \n• знание делопроизводства; \n• опыт работы приветствуется \n\nУсловия труда: \n• полный рабочий день 5/2; \n• полный соц. пакет \n\nЗаработная плата обсуждается по итогам собеседования ",
+    "datePosted": "2026-08-10",
+    "validThrough": "2026-09-10T12:02:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Департамент международного сотрудничества",
+      "sameAs": "https://rabota.kz/company/6a79bcd31e19a9002de37f6e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 270000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

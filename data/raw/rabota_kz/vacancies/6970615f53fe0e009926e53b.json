@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%B4%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B0/6970615f53fe0e009926e53b",
+  "fetched_at": "2026-11-21T12:10:32+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NzA2MTVmNTNmZTBlMDA5OTI2ZTUzYg==",
+    "cabinetId": "6970604e8cf9fe0039e6e37c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-21T05:17:19.615Z",
+    "position": "Медсестра",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "697060ffd23764005dcdd6eb",
+      "displayedName": "ИП КАЖЫМУРАТ",
+      "name": "КАЖЫМУРАТ",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6970604e8cf9fe0039e6e37c",
+      "id": "Q29tcGFueTo2OTcwNjBmZmQyMzc2NDAwNWRjZGQ2ZWI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Внутривенные инъекции",
+      "Внутримышечные инъекции",
+      "Навыки межличностного общения"
+    ],
+    "_id": "6970615f53fe0e009926e53b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3vgsb\",\"text\":\"Процедурный кабинет приглашает медсестру после окончания колледжа/учебы — если у тебя есть базовые знания и практика, но ты хочешь уверенно начать работу под руководством наставника и стать сильным специалистом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":31,\"length\":40,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4r024\",\"text\":\"Мы готовы обучить, поставить руку и довести до уверенной самостоятельной работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":10,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hm72\",\"text\":\"Что ты будешь делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eddih\",\"text\":\"Работа в процедурном кабинете (под контролем старшей медсестры)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"nijn\",\"text\":\"Постановка внутривенных/внутримышечных инъекций\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ejrc\",\"text\":\"Подготовка кабинета и соблюдение стерильности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1997q\",\"text\":\"Ведение простых записей / карточек пациентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2sdg\",\"text\":\"Мы дадим тебе:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vh6j\",\"text\":\"Стажировку + обучение с наставником\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":35,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p2sh\",\"text\":\"Пошаговую систему обучения (не “бросаем” одну)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"63pr6\",\"text\":\"Практику каждый день — реальный рост навыков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6d0m\",\"text\":\"Дружный женский коллектив и поддержку\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4la18\",\"text\":\"Возможность вырасти до уверенной медсестры процедурного кабинета и получать стабильный доход\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":23,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"foi10\",\"text\":\"Кого мы ищем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f28tg\",\"text\":\"мед. образование (университет/колледж/училище)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7401\",\"text\":\"Базовые знания + минимальная практика\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"140uj\",\"text\":\"Желание учиться и развиваться\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ananh\",\"text\":\"Аккуратность, чистоплотность, уважение к пациентам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"890gl\",\"text\":\"Ответственность и дисциплина (для нас это важно)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frnsh\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4pl3\",\"text\":\"Оплата: стажировка оплачивается\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":8,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bbou5\",\"text\":\"Выплаты: стабильно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzA2MTVmNTNmZTBlMDA5OTI2ZTUzYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6970615f53fe0e009926e53b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6970615f53fe0e009926e53b",
+          "position": "Медсестра",
+          "id": "Sm9iOjY5NzA2MTVmNTNmZTBlMDA5OTI2ZTUzYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "697060ffd23764005dcdd6eb",
+    "description": "Процедурный кабинет приглашает медсестру после окончания колледжа/учебы — если у тебя есть базовые знания и практика, но ты хочешь уверенно начать работу под руководством наставника и стать сильным специалистом.\nМы готовы обучить, поставить руку и довести до уверенной самостоятельной работы.\nЧто ты будешь делать:\nРабота в процедурном кабинете (под контролем старшей медсестры)\nПостановка внутривенных/внутримышечных инъекций\nПодготовка кабинета и соблюдение стерильности\nВедение простых записей / карточек пациентов\nМы дадим тебе:\nСтажировку + обучение с наставником\nПошаговую систему обучения (не “бросаем” одну)\nПрактику каждый день — реальный рост навыков\nДружный женский коллектив и поддержку\nВозможность вырасти до уверенной медсестры процедурного кабинета и получать стабильный доход\nКого мы ищем:\nмед. образование (университет/колледж/училище)\nБазовые знания + минимальная практика\nЖелание учиться и развиваться\nАккуратность, чистоплотность, уважение к пациентам\nОтветственность и дисциплина (для нас это важно)\nУсловия:\nОплата: стажировка оплачивается\nВыплаты: стабильно",
+    "createdAt": "2026-01-21T05:17:19.605Z",
+    "stats": {
+      "views": 105,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Медсестра",
+    "description": "Процедурный кабинет приглашает медсестру после окончания колледжа/учебы — если у тебя есть базовые знания и практика, но ты хочешь уверенно начать работу под руководством наставника и стать сильным специалистом.\nМы готовы обучить, поставить руку и довести до уверенной самостоятельной работы.\nЧто ты будешь делать:\nРабота в процедурном кабинете (под контролем старшей медсестры)\nПостановка внутривенных/внутримышечных инъекций\nПодготовка кабинета и соблюдение стерильности\nВедение простых записей / карточек пациентов\nМы дадим тебе:\nСтажировку + обучение с наставником\nПошаговую систему обучения (не “бросаем” одну)\nПрактику каждый день — реальный рост навыков\nДружный женский коллектив и поддержку\nВозможность вырасти до уверенной медсестры процедурного кабинета и получать стабильный доход\nКого мы ищем:\nмед. образование (университет/колледж/училище)\nБазовые знания + минимальная практика\nЖелание учиться и развиваться\nАккуратность, чистоплотность, уважение к пациентам\nОтветственность и дисциплина (для нас это важно)\nУсловия:\nОплата: стажировка оплачивается\nВыплаты: стабильно",
+    "datePosted": "2026-01-21",
+    "validThrough": "2026-02-21T05:17:19+00:00",
+    "employmentType": [
+      "full",
+      "intern",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП КАЖЫМУРАТ",
+      "sameAs": "https://rabota.kz/company/697060ffd23764005dcdd6eb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

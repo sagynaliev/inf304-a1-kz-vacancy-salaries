@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A1%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA%20%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D0%B8/68c7baa6329cb7005173753e",
+  "fetched_at": "2026-11-21T11:50:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY4YzdiYWE2MzI5Y2I3MDA1MTczNzUzZQ==",
+    "cabinetId": "68c7b8e3d1fa61001137a976",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-18T04:38:54.604Z",
+    "position": "Сборщик мебели",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68c7b9ec41434b00459321f6",
+      "displayedName": "BR.MEBEL",
+      "name": "Чистякова",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68c7b8e3d1fa61001137a976",
+      "id": "Q29tcGFueTo2OGM3YjllYzQxNDM0YjAwNDU5MzIxZjY=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Работа на станках",
+      "Аккуратность",
+      "Соблюдение трудовой дисциплины"
+    ],
+    "_id": "68c7baa6329cb7005173753e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fdumk\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5kqts\",\"text\":\"· Опыт работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vbjh\",\"text\":\"· Ответственность, коммуникабельность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hj9i\",\"text\":\"· Умение читать чертежи и схемы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvsk5\",\"text\":\"· Внимательность, аккуратность,\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9p7pi\",\"text\":\"· Точность и внимательность к деталям\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sdnm\",\"text\":\"· Умение работать в коллективе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpvo8\",\"text\":\"· Ориентация на клиента \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c18qk\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dv4ta\",\"text\":\"Распил, сборка корпусной мебели по чертежам и схемам. установка – \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dse4j\",\"text\":\"Поддержание порядка на рабочем месте. Контроль качества готовых изделий.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4YzdiYWE2MzI5Y2I3MDA1MTczNzUzZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "68c7baa6329cb7005173753e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "68c7baa6329cb7005173753e",
+          "position": "Сборщик мебели",
+          "id": "Sm9iOjY4YzdiYWE2MzI5Y2I3MDA1MTczNzUzZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68c7b9ec41434b00459321f6",
+    "description": "Требования:\n· Опыт работы\n· Ответственность, коммуникабельность\n· Умение читать чертежи и схемы.\n· Внимательность, аккуратность,\n· Точность и внимательность к деталям\n· Умение работать в коллективе\n· Ориентация на клиента \nОбязанности:\nРаспил, сборка корпусной мебели по чертежам и схемам. установка – \nПоддержание порядка на рабочем месте. Контроль качества готовых изделий.",
+    "createdAt": "2025-09-15T07:05:10.494Z",
+    "stats": {
+      "views": 90,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сборщик мебели",
+    "description": "Требования:\n· Опыт работы\n· Ответственность, коммуникабельность\n· Умение читать чертежи и схемы.\n· Внимательность, аккуратность,\n· Точность и внимательность к деталям\n· Умение работать в коллективе\n· Ориентация на клиента \nОбязанности:\nРаспил, сборка корпусной мебели по чертежам и схемам. установка – \nПоддержание порядка на рабочем месте. Контроль качества готовых изделий.",
+    "datePosted": "2025-09-15",
+    "validThrough": "2025-10-15T07:05:10+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "BR.MEBEL",
+      "sameAs": "https://rabota.kz/company/68c7b9ec41434b00459321f6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

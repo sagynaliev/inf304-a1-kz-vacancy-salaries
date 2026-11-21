@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D1%82%D0%BE%D0%BB%D1%8F%D1%80/6989798d292ea900b1b4479b",
+  "fetched_at": "2026-11-21T12:08:57+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5ODk3OThkMjkyZWE5MDBiMWI0NDc5Yg==",
+    "cabinetId": "698973a77914f500114cbcda",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-09T06:07:09.889Z",
+    "position": "Столяр",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69897796292ea900b1b445e8",
+      "displayedName": "Рекламатрест",
+      "name": "Рекламатрест-1996",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-09T12:49:22.775Z",
+      "cabinetId": "698973a77914f500114cbcda",
+      "id": "Q29tcGFueTo2OTg5Nzc5NjI5MmVhOTAwYjFiNDQ1ZTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работа на деревообрабатывающих станках",
+      "Шлифование",
+      "Умение читать чертежи"
+    ],
+    "_id": "6989798d292ea900b1b4479b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8du3l\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1okr3\",\"text\":\"работа на деревообрабатывающих станках;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2cd5p\",\"text\":\"шлифовальные работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41d2n\",\"text\":\"уборка рабочего места.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cgfo\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"57ut7\",\"text\":\"пунктуальность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b27mj\",\"text\":\"внимательность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"91hmo\",\"text\":\"умение читать чертежи;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3vhnu\",\"text\":\"соблюдение правил безопасности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d6hol\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l74v\",\"text\":\"официальное трудоустройство;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fuv3k\",\"text\":\"ежегодный оплачиваемый отпуск 24 дня;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ad0ac\",\"text\":\"средства защиты;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1oflq\",\"text\":\"рабочая одежда;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cdvba\",\"text\":\"отапливаемый цех;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7duru\",\"text\":\"рабочие перерывы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODk3OThkMjkyZWE5MDBiMWI0NDc5Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6989798d292ea900b1b4479b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6989798d292ea900b1b4479b",
+          "position": "Столяр",
+          "id": "Sm9iOjY5ODk3OThkMjkyZWE5MDBiMWI0NDc5Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69897796292ea900b1b445e8",
+    "description": "Обязанности:\nработа на деревообрабатывающих станках;\nшлифовальные работы;\nуборка рабочего места.\nТребования:\nпунктуальность;\nвнимательность;\nумение читать чертежи;\nсоблюдение правил безопасности.\nУсловия:\nофициальное трудоустройство;\nежегодный оплачиваемый отпуск 24 дня;\nсредства защиты;\nрабочая одежда;\nотапливаемый цех;\nрабочие перерывы.",
+    "createdAt": "2026-02-09T06:07:09.887Z",
+    "stats": {
+      "views": 92,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Столяр",
+    "description": "Обязанности:\nработа на деревообрабатывающих станках;\nшлифовальные работы;\nуборка рабочего места.\nТребования:\nпунктуальность;\nвнимательность;\nумение читать чертежи;\nсоблюдение правил безопасности.\nУсловия:\nофициальное трудоустройство;\nежегодный оплачиваемый отпуск 24 дня;\nсредства защиты;\nрабочая одежда;\nотапливаемый цех;\nрабочие перерывы.",
+    "datePosted": "2026-02-09",
+    "validThrough": "2026-03-09T06:07:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Рекламатрест",
+      "sameAs": "https://rabota.kz/company/69897796292ea900b1b445e8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

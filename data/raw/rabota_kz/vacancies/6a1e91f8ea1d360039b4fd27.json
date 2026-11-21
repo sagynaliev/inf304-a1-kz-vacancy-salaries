@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80/6a1e91f8ea1d360039b4fd27",
+  "fetched_at": "2026-11-21T11:45:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMWU5MWY4ZWExZDM2MDAzOWI0ZmQyNw==",
+    "cabinetId": "6901f51a6f2e350099340a87",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T09:43:12.041Z",
+    "position": "Кассир",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6901f81e6f2e350099340c9e",
+      "displayedName": "продуктовый магазин \"Family Market\"",
+      "name": " \"Family Market Company\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-14T12:54:50.732Z",
+      "cabinetId": "6901f51a6f2e350099340a87",
+      "id": "Q29tcGFueTo2OTAxZjgxZTZmMmUzNTAwOTkzNDBjOWU=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Работа за кассой и в при-кассовой зоне",
+      "Работа с POS-терминалами",
+      "Материальная ответственность"
+    ],
+    "_id": "6a1e91f8ea1d360039b4fd27",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dtono\",\"text\":\"В продуктовый магазин требуется продавец- КАССИР со сменный графиком. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1k2bm\",\"text\":\"Место работы Базовая 2/4\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ft0on\",\"text\":\"Время работы первый день с 7.00 до 18.00 второй с 12.00 до 23.00 график 2/2. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cvkb\",\"text\":\"Основная работа за кассой и в при-кассовой зоне. Знание кассовых дисциплин, работа с POS-терминалами. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rn73\",\"text\":\"Проведение наличного и безналичного расчета, выдача сдачи. Внимательность, ответственность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2i76q\",\"text\":\"з/п 200000 тг на руки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"at50f\",\"text\":\"Оформление трудоустройство+ соц. пакет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1mj0\",\"text\":\"звоните в рабочее время с 8.00-17.00 +77059682869\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMWU5MWY4ZWExZDM2MDAzOWI0ZmQyNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a1e91f8ea1d360039b4fd27",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a1e91f8ea1d360039b4fd27",
+          "position": "Кассир",
+          "id": "Sm9iOjZhMWU5MWY4ZWExZDM2MDAzOWI0ZmQyNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6901f81e6f2e350099340c9e",
+    "description": "В продуктовый магазин требуется продавец- КАССИР со сменный графиком. \nМесто работы Базовая 2/4\nВремя работы первый день с 7.00 до 18.00 второй с 12.00 до 23.00 график 2/2. \nОсновная работа за кассой и в при-кассовой зоне. Знание кассовых дисциплин, работа с POS-терминалами. \nПроведение наличного и безналичного расчета, выдача сдачи. Внимательность, ответственность.\nз/п 200000 тг на руки\nОформление трудоустройство+ соц. пакет.\nзвоните в рабочее время с 8.00-17.00 +77059682869",
+    "createdAt": "2026-06-02T08:19:04.642Z",
+    "stats": {
+      "views": 157,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир",
+    "description": "В продуктовый магазин требуется продавец- КАССИР со сменный графиком. \nМесто работы Базовая 2/4\nВремя работы первый день с 7.00 до 18.00 второй с 12.00 до 23.00 график 2/2. \nОсновная работа за кассой и в при-кассовой зоне. Знание кассовых дисциплин, работа с POS-терминалами. \nПроведение наличного и безналичного расчета, выдача сдачи. Внимательность, ответственность.\nз/п 200000 тг на руки\nОформление трудоустройство+ соц. пакет.\nзвоните в рабочее время с 8.00-17.00 +77059682869",
+    "datePosted": "2026-06-02",
+    "validThrough": "2026-07-02T08:19:04+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "продуктовый магазин \"Family Market\"",
+      "sameAs": "https://rabota.kz/company/6901f81e6f2e350099340c9e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

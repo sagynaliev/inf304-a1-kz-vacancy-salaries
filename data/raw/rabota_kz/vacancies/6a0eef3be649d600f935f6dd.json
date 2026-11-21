@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A0%D0%B8%D1%8D%D0%BB%D1%82%D0%BE%D1%80/6a0eef3be649d600f935f6dd",
+  "fetched_at": "2026-11-21T11:59:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMGVlZjNiZTY0OWQ2MDBmOTM1ZjZkZA==",
+    "cabinetId": "6a0eeafcd95b480021877486",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-21T11:40:43.410Z",
+    "position": "Риэлтор",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 2500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0eee988d839100b14e6cae",
+      "displayedName": "ТОО \"Агентство недвижимости Legenda\" ",
+      "name": "\"Агентство недвижимости Legenda\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-22T12:55:06.650Z",
+      "cabinetId": "6a0eeafcd95b480021877486",
+      "id": "Q29tcGFueTo2YTBlZWU5ODhkODM5MTAwYjE0ZTZjYWU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Шустрый",
+      "Упертый",
+      "Настойчивый "
+    ],
+    "_id": "6a0eef3be649d600f935f6dd",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8mh9i\",\"text\":\"Требуется риэлтор\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"281du\",\"text\":\"Агентство недвижимости Legenda приглашает в команду риэлтора.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eu9ao\",\"text\":\"📌 Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmmvo\",\"text\":\"— Консультирование клиентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"edfa8\",\"text\":\"— Подбор и показ объектов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p9e9\",\"text\":\"— Сопровождение сделок\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4kqpa\",\"text\":\"— Обзвон холодной базы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"pf9s\",\"text\":\"📅 График:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a7bc\",\"text\":\"Пн– Пт: 9:30–18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0sg5\",\"text\":\"Сб: 10:00–13:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6a393\",\"text\":\"💰 Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3g0ma\",\"text\":\"Сдельный доход от 500 000 тг и выше, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4j8a8\",\"text\":\"Старт 50/50 от комиссии, 2/3 сделка 60/40,4/5 сделка 70/30, рост дохода по результатам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37pvt\",\"text\":\"⚡ Ищем шустрых, активных и нацеленных на результат\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eh2lv\",\"text\":\"🚫 Студентов не рассматриваем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"14au6\",\"text\":\"📩 Откликайтесь — свяжемся с вами! Для контакта прошу писать на уатс апп Индира 87022550808.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGVlZjNiZTY0OWQ2MDBmOTM1ZjZkZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0eef3be649d600f935f6dd",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0eef3be649d600f935f6dd",
+          "position": "Риэлтор",
+          "id": "Sm9iOjZhMGVlZjNiZTY0OWQ2MDBmOTM1ZjZkZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0eee988d839100b14e6cae",
+    "description": "Требуется риэлтор\nАгентство недвижимости Legenda приглашает в команду риэлтора.\n📌 Обязанности:\n— Консультирование клиентов\n— Подбор и показ объектов\n— Сопровождение сделок\n— Обзвон холодной базы\n📅 График:\nПн– Пт: 9:30–18:00\nСб: 10:00–13:00\n💰 Условия:\nСдельный доход от 500 000 тг и выше, \nСтарт 50/50 от комиссии, 2/3 сделка 60/40,4/5 сделка 70/30, рост дохода по результатам\n⚡ Ищем шустрых, активных и нацеленных на результат\n🚫 Студентов не рассматриваем\n📩 Откликайтесь — свяжемся с вами! Для контакта прошу писать на уатс апп Индира 87022550808.",
+    "createdAt": "2026-05-21T11:40:43.407Z",
+    "stats": {
+      "views": 122,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Риэлтор",
+    "description": "Требуется риэлтор\nАгентство недвижимости Legenda приглашает в команду риэлтора.\n📌 Обязанности:\n— Консультирование клиентов\n— Подбор и показ объектов\n— Сопровождение сделок\n— Обзвон холодной базы\n📅 График:\nПн– Пт: 9:30–18:00\nСб: 10:00–13:00\n💰 Условия:\nСдельный доход от 500 000 тг и выше, \nСтарт 50/50 от комиссии, 2/3 сделка 60/40,4/5 сделка 70/30, рост дохода по результатам\n⚡ Ищем шустрых, активных и нацеленных на результат\n🚫 Студентов не рассматриваем\n📩 Откликайтесь — свяжемся с вами! Для контакта прошу писать на уатс апп Индира 87022550808.",
+    "datePosted": "2026-05-21",
+    "validThrough": "2026-06-21T11:40:43+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Агентство недвижимости Legenda\" ",
+      "sameAs": "https://rabota.kz/company/6a0eee988d839100b14e6cae"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 2500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

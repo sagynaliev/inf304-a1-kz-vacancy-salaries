@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%B0%D1%80%D1%8C%20%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8F/6a82e2e051882500115986a5",
+  "fetched_at": "2026-11-21T11:50:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhODJlMmUwNTE4ODI1MDAxMTU5ODZhNQ==",
+    "cabinetId": "6a3a6aa87977dc005183fec5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-17T10:30:56.637Z",
+    "position": "Секретарь руководителя",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3a6cde992369014d66a060",
+      "displayedName": "Посольство ЮАР в РК",
+      "name": "Посольство ЮАР в РК",
+      "orgType": 5,
+      "bin": null,
+      "verified": "2026-06-23T12:23:23.102Z",
+      "cabinetId": "6a3a6aa87977dc005183fec5",
+      "id": "Q29tcGFueTo2YTNhNmNkZTk5MjM2OTAxNGQ2NmEwNjA=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a82e2e051882500115986a5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cfd2a\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akjl\",\"text\":\"JOB VACANCY: SOCIAL SECRETARY\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cvnm\",\"text\":\"Closing Date: 04 September 2026\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5k4j7\",\"text\":\"The South African Embassy in Astana, Kazakhstan, is looking for a Social Secretary to support the Ambassador.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":66,\"length\":6,\"style\":\"BOLD\"},{\"offset\":73,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6mlk1\",\"text\":\"The Social Secretary will manage the Office of the Ambassador by professionally performing the following key duties: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5j2bn\",\"text\":\"Provide secretarial and administrative support to the Ambassador.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ph2u\",\"text\":\"Plan and arrange social events and manage protocol services.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jo08\",\"text\":\"Arrange travel and logistics for meetings and conferences.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9r55\",\"text\":\"Perform secretariat and translator duties during engagements with the Ambassador.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"876a\",\"text\":\"Deliver high-quality public service following the Batho Pele principles.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7i3ar\",\"text\":\"Other related ad-hoc tasks as requested by the Ambassador.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cbb7\",\"text\":\"Requirements\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"679g6\",\"text\":\"Grade 12 (Matric) plus a 1-year Secretarial Diploma or Certificate.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dbggg\",\"text\":\"At least 3 years of experience as a secretary, clerk, or receptionist.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bf8dp\",\"text\":\"Strong computer, typing, and communication skills.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3c9q5\",\"text\":\"Excellent networking skills and a professional, polite attitude.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4eg6h\",\"text\":\"Fluency in English and the local languages.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hv3p\",\"text\":\"How to Apply\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8r0r\",\"text\":\"Hand-deliver your CV, certificates and cover letter to the Embassy’s Reception in a sealed envelope.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ecoi\",\"text\":\"Complete the application form in the Embassy (will be provided); \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4i288\",\"text\":\"Make it for the attention of: The Head of Administration, Mr SK Pillay: \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fb5l\",\"text\":\"Label the envelope: Application for the Social Secretary Post\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":25,\"length\":36,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"uqej\",\"text\":\"All applications must be dropped off by the closing date of 04 September 2026.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":65,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8mok\",\"text\":\"Please Note: Only short-listed candidates who meet all technical criteria will be contacted for interviews and practical testing.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"det1e\",\"text\":\"For enquiries:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sf6c\",\"text\":\"Email: pillaysk@dirco.gov.za; tilegenovas@dirco.gov.za \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[{\"offset\":8,\"length\":21,\"key\":0},{\"offset\":31,\"length\":24,\"key\":1}],\"data\":{}},{\"key\":\"b84a2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"gltl\",\"text\":\"Address: Kosmonavtov Street, 62A\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5q301\",\"text\":\"Business Centre Presidential Plaza, 7th floor\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ml8n\",\"text\":\"ASTANA, Kazakhstan\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{\"0\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:pillaysk@dirco.gov.za\",\"url\":\"mailto:pillaysk@dirco.gov.za\"}},\"1\":{\"type\":\"LINK\",\"mutability\":\"MUTABLE\",\"data\":{\"href\":\"mailto:tilegenovas@dirco.gov.za\",\"url\":\"mailto:tilegenovas@dirco.gov.za\"}}}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODJlMmUwNTE4ODI1MDAxMTU5ODZhNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a82e2e051882500115986a5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a82e2e051882500115986a5",
+          "position": "Секретарь руководителя",
+          "id": "Sm9iOjZhODJlMmUwNTE4ODI1MDAxMTU5ODZhNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3a6cde992369014d66a060",
+    "description": "\nJOB VACANCY: SOCIAL SECRETARY\nClosing Date: 04 September 2026\nThe South African Embassy in Astana, Kazakhstan, is looking for a Social Secretary to support the Ambassador.\nThe Social Secretary will manage the Office of the Ambassador by professionally performing the following key duties: \nProvide secretarial and administrative support to the Ambassador.\nPlan and arrange social events and manage protocol services.\nArrange travel and logistics for meetings and conferences.\nPerform secretariat and translator duties during engagements with the Ambassador.\nDeliver high-quality public service following the Batho Pele principles.\nOther related ad-hoc tasks as requested by the Ambassador.\nRequirements\nGrade 12 (Matric) plus a 1-year Secretarial Diploma or Certificate.\nAt least 3 years of experience as a secretary, clerk, or receptionist.\nStrong computer, typing, and communication skills.\nExcellent networking skills and a professional, polite attitude.\nFluency in English and the local languages.\nHow to Apply\nHand-deliver your CV, certificates and cover letter to the Embassy’s Reception in a sealed envelope.\nComplete the application form in the Embassy (will be provided); \nMake it for the attention of: The Head of Administration, Mr SK Pillay: \nLabel the envelope: Application for the Social Secretary Post\nAll applications must be dropped off by the closing date of 04 September 2026.\nPlease Note: Only short-listed candidates who meet all technical criteria will be contacted for interviews and practical testing.\nFor enquiries:\nEmail: pillaysk@dirco.gov.za; tilegenovas@dirco.gov.za \n\nAddress: Kosmonavtov Street, 62A\nBusiness Centre Presidential Plaza, 7th floor\nASTANA, Kazakhstan",
+    "createdAt": "2026-08-17T10:30:56.611Z",
+    "stats": {
+      "views": 183,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Секретарь руководителя",
+    "description": "\nJOB VACANCY: SOCIAL SECRETARY\nClosing Date: 04 September 2026\nThe South African Embassy in Astana, Kazakhstan, is looking for a Social Secretary to support the Ambassador.\nThe Social Secretary will manage the Office of the Ambassador by professionally performing the following key duties: \nProvide secretarial and administrative support to the Ambassador.\nPlan and arrange social events and manage protocol services.\nArrange travel and logistics for meetings and conferences.\nPerform secretariat and translator duties during engagements with the Ambassador.\nDeliver high-quality public service following the Batho Pele principles.\nOther related ad-hoc tasks as requested by the Ambassador.\nRequirements\nGrade 12 (Matric) plus a 1-year Secretarial Diploma or Certificate.\nAt least 3 years of experience as a secretary, clerk, or receptionist.\nStrong computer, typing, and communication skills.\nExcellent networking skills and a professional, polite attitude.\nFluency in English and the local languages.\nHow to Apply\nHand-deliver your CV, certificates and cover letter to the Embassy’s Reception in a sealed envelope.\nComplete the application form in the Embassy (will be provided); \nMake it for the attention of: The Head of Administration, Mr SK Pillay: \nLabel the envelope: Application for the Social Secretary Post\nAll applications must be dropped off by the closing date of 04 September 2026.\nPlease Note: Only short-listed candidates who meet all technical criteria will be contacted for interviews and practical testing.\nFor enquiries:\nEmail: pillaysk@dirco.gov.za; tilegenovas@dirco.gov.za \n\nAddress: Kosmonavtov Street, 62A\nBusiness Centre Presidential Plaza, 7th floor\nASTANA, Kazakhstan",
+    "datePosted": "2026-08-17",
+    "validThrough": "2026-09-17T10:30:56+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Посольство ЮАР в РК",
+      "sameAs": "https://rabota.kz/company/6a3a6cde992369014d66a060"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

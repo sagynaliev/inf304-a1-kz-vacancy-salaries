@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20%D0%B0%D0%B2%D1%82%D0%BE/6a3d6dac731f1700a5ec46a5",
+  "fetched_at": "2026-11-21T11:55:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhM2Q2ZGFjNzMxZjE3MDBhNWVjNDZhNQ==",
+    "cabinetId": "6a3d6a4916388400996c8776",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-25T18:04:55.167Z",
+    "position": "Менеджер по продажам авто",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3d6bc2e7d1c50075aae258",
+      "displayedName": null,
+      "name": "Leader Car Trading",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a3d6a4916388400996c8776",
+      "id": "Q29tcGFueTo2YTNkNmJjMmU3ZDFjNTAwNzVhYWUyNTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Коммуникабельность",
+      "Внимательность к деталям"
+    ],
+    "_id": "6a3d6dac731f1700a5ec46a5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1638q\",\"text\":\"Менеджер по продажам автомобилей из США\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ndmo\",\"text\":\"Мы занимаемся привозом автомобилей из США под ключ в Казахстан и расширяем команду.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bao9\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dg54s\",\"text\":\"• Обрабатывать входящие заявки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"210vm\",\"text\":\"• Консультировать клиентов по подбору автомобилей.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3d5q\",\"text\":\"• Вести клиента от первого обращения до подписания договора.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4evn\",\"text\":\"• Работать в CRM-системе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5kgog\",\"text\":\"• Выполнять план продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6f3qh\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5r6bi\",\"text\":\"• Высокий доход без потолка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5nus8\",\"text\":\"• Оклад + процент от продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bheg3\",\"text\":\"• Горячие заявки от рекламы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"34hd4\",\"text\":\"• Обучение продукту и продажам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cdb7\",\"text\":\"• Возможность карьерного роста до руководителя отдела продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"76j5o\",\"text\":\"Наш идеальный кандидат:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6q4\",\"text\":\"• Любит общение и продажи.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2noa8\",\"text\":\"• Умеет находить подход к людям.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g20c\",\"text\":\"• Ответственный и дисциплинированный.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aupob\",\"text\":\"• Опыт в продажах будет преимуществом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"au1ps\",\"text\":\"• Интересуется автомобилями.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ioqj\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fj70l\",\"text\":\"• Полная занятость.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dug13\",\"text\":\"• График обсуждается.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cl04u\",\"text\":\"• Работа в офисе / удаленно (по договоренности).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8mjdb\",\"text\":\"• Доход зависит от результата и может значительно превышать среднерыночный уровень.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfhdp\",\"text\":\"Если хочешь зарабатывать и развиваться в автомобильном бизнесе — отправляй резюме или пиши в WhatsApp.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2Q2ZGFjNzMxZjE3MDBhNWVjNDZhNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3d6dac731f1700a5ec46a5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3d6dac731f1700a5ec46a5",
+          "position": "Менеджер по продажам авто",
+          "id": "Sm9iOjZhM2Q2ZGFjNzMxZjE3MDBhNWVjNDZhNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3d6bc2e7d1c50075aae258",
+    "description": "Менеджер по продажам автомобилей из США\nМы занимаемся привозом автомобилей из США под ключ в Казахстан и расширяем команду.\nЧто нужно делать:\n• Обрабатывать входящие заявки.\n• Консультировать клиентов по подбору автомобилей.\n• Вести клиента от первого обращения до подписания договора.\n• Работать в CRM-системе.\n• Выполнять план продаж.\nЧто мы предлагаем:\n• Высокий доход без потолка.\n• Оклад + процент от продаж.\n• Горячие заявки от рекламы.\n• Обучение продукту и продажам.\n• Возможность карьерного роста до руководителя отдела продаж.\nНаш идеальный кандидат:\n• Любит общение и продажи.\n• Умеет находить подход к людям.\n• Ответственный и дисциплинированный.\n• Опыт в продажах будет преимуществом.\n• Интересуется автомобилями.\nУсловия:\n• Полная занятость.\n• График обсуждается.\n• Работа в офисе / удаленно (по договоренности).\n• Доход зависит от результата и может значительно превышать среднерыночный уровень.\nЕсли хочешь зарабатывать и развиваться в автомобильном бизнесе — отправляй резюме или пиши в WhatsApp.",
+    "createdAt": "2026-06-25T18:04:28.757Z",
+    "stats": {
+      "views": 206,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам авто",
+    "description": "Менеджер по продажам автомобилей из США\nМы занимаемся привозом автомобилей из США под ключ в Казахстан и расширяем команду.\nЧто нужно делать:\n• Обрабатывать входящие заявки.\n• Консультировать клиентов по подбору автомобилей.\n• Вести клиента от первого обращения до подписания договора.\n• Работать в CRM-системе.\n• Выполнять план продаж.\nЧто мы предлагаем:\n• Высокий доход без потолка.\n• Оклад + процент от продаж.\n• Горячие заявки от рекламы.\n• Обучение продукту и продажам.\n• Возможность карьерного роста до руководителя отдела продаж.\nНаш идеальный кандидат:\n• Любит общение и продажи.\n• Умеет находить подход к людям.\n• Ответственный и дисциплинированный.\n• Опыт в продажах будет преимуществом.\n• Интересуется автомобилями.\nУсловия:\n• Полная занятость.\n• График обсуждается.\n• Работа в офисе / удаленно (по договоренности).\n• Доход зависит от результата и может значительно превышать среднерыночный уровень.\nЕсли хочешь зарабатывать и развиваться в автомобильном бизнесе — отправляй резюме или пиши в WhatsApp.",
+    "datePosted": "2026-06-25",
+    "validThrough": "2026-07-25T18:04:28+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Leader Car Trading",
+      "sameAs": "https://rabota.kz/company/6a3d6bc2e7d1c50075aae258"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

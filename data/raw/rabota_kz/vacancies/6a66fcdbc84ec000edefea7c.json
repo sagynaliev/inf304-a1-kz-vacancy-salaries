@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20%D0%BB%D0%BE%D0%B3%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%83%D1%81%D0%BB%D1%83%D0%B3/6a66fcdbc84ec000edefea7c",
+  "fetched_at": "2026-11-21T11:52:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjZmY2RiYzg0ZWMwMDBlZGVmZWE3Yw==",
+    "cabinetId": "6a66f9ddd0d72d01ad49b8ea",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-30T12:15:27.369Z",
+    "position": "Менеджер по продажам логистических услуг",
+    "status": "approved",
+    "salary": {
+      "from": 230000,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a66fab768b8fd002dec5617",
+      "displayedName": "CDEK",
+      "name": "\"СДЭК- СЕРВИС ДОСТАВКИ ЭКСПРЕСС КУРЬЕР\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-27T12:25:50.736Z",
+      "cabinetId": "6a66f9ddd0d72d01ad49b8ea",
+      "id": "Q29tcGFueTo2YTY2ZmFiNzY4YjhmZDAwMmRlYzU2MTc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Телефонные переговоры",
+      "Деловое общение",
+      "Навыки переговоров"
+    ],
+    "_id": "6a66fcdbc84ec000edefea7c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1s4rd\",\"text\":\"Компания CDEK открывает первый крупный отдел продаж в Казахстане. Мы формируем сильный B2B-отдел продаж и ищем амбициозных специалистов, готовых развиваться и расти вместе с компанией. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"},{\"offset\":87,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"esjvk\",\"text\":\"Формат - Телемаркетинг/Колл-центр \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvath\",\"text\":\"Продаем полный спектр логистических услуги для юр. лиц. База залита в CRM (Полностью автоматизированно). Звонки исходящие. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ds1uh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a2fe\",\"text\":\"График 5/2, 9:00-18:00 (сб/вс и гос. праздники - выходные)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":58,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"46j0s\",\"text\":\"Доход и возможности роста:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"91jmn\",\"text\":\"Оклад на позиции младшего менеджера - 230 000 тг + % от продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":38,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"enmj7\",\"text\":\"Прозрачная система карьерного роста: пересмотр позиции и оклада каждые 3 месяца по результатам работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":63,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"90n49\",\"text\":\"Средний доход менеджеров - от 400 000 тг\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ru3e\",\"text\":\"WhatsApp +77079938285 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9qqe2\",\"text\":\"Адрес офиса Шевченко 165Б\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"11ovs\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjZmY2RiYzg0ZWMwMDBlZGVmZWE3Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a66fcdbc84ec000edefea7c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a66fcdbc84ec000edefea7c",
+          "position": "Менеджер по продажам логистических услуг",
+          "id": "Sm9iOjZhNjZmY2RiYzg0ZWMwMDBlZGVmZWE3Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a66fab768b8fd002dec5617",
+    "description": "Компания CDEK открывает первый крупный отдел продаж в Казахстане. Мы формируем сильный B2B-отдел продаж и ищем амбициозных специалистов, готовых развиваться и расти вместе с компанией. \nФормат - Телемаркетинг/Колл-центр \nПродаем полный спектр логистических услуги для юр. лиц. База залита в CRM (Полностью автоматизированно). Звонки исходящие. \n\nГрафик 5/2, 9:00-18:00 (сб/вс и гос. праздники - выходные)\nДоход и возможности роста:\nОклад на позиции младшего менеджера - 230 000 тг + % от продаж\nПрозрачная система карьерного роста: пересмотр позиции и оклада каждые 3 месяца по результатам работы\nСредний доход менеджеров - от 400 000 тг\nWhatsApp +77079938285 \nАдрес офиса Шевченко 165Б\n",
+    "createdAt": "2026-07-27T06:38:19.886Z",
+    "stats": {
+      "views": 306,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам логистических услуг",
+    "description": "Компания CDEK открывает первый крупный отдел продаж в Казахстане. Мы формируем сильный B2B-отдел продаж и ищем амбициозных специалистов, готовых развиваться и расти вместе с компанией. \nФормат - Телемаркетинг/Колл-центр \nПродаем полный спектр логистических услуги для юр. лиц. База залита в CRM (Полностью автоматизированно). Звонки исходящие. \n\nГрафик 5/2, 9:00-18:00 (сб/вс и гос. праздники - выходные)\nДоход и возможности роста:\nОклад на позиции младшего менеджера - 230 000 тг + % от продаж\nПрозрачная система карьерного роста: пересмотр позиции и оклада каждые 3 месяца по результатам работы\nСредний доход менеджеров - от 400 000 тг\nWhatsApp +77079938285 \nАдрес офиса Шевченко 165Б\n",
+    "datePosted": "2026-07-27",
+    "validThrough": "2026-08-27T06:38:19+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "CDEK",
+      "sameAs": "https://rabota.kz/company/6a66fab768b8fd002dec5617"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

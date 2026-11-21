@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C-%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D0%B8%D0%BA/6a6721ec76c7b601ddf637c8",
+  "fetched_at": "2026-11-21T11:52:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjcyMWVjNzZjN2I2MDFkZGY2MzdjOA==",
+    "cabinetId": "6a635919fce2f500d5f28f54",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-03T05:14:54.125Z",
+    "position": "Слесарь-ремонтник",
+    "status": "approved",
+    "salary": {
+      "from": 357000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a635a49236eba00110d394a",
+      "displayedName": "Ecoton Shygys",
+      "name": "Ecoton Shygys",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-24T12:31:06.148Z",
+      "cabinetId": "6a635919fce2f500d5f28f54",
+      "id": "Q29tcGFueTo2YTYzNWE0OTIzNmViYTAwMTEwZDM5NGE=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [],
+    "_id": "6a6721ec76c7b601ddf637c8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7jtc0\",\"text\":\"выполнять техническое обслуживание, технический и капитальный ремонт производственного оборудования\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"brfaq\",\"text\":\"производить разборку, сборку, регулировку и испытание узлов и механизмов оборудования\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"664td\",\"text\":\"выявлять причины неисправностей оборудования и принимать меры по их устранению\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4j39j\",\"text\":\"выполнять замену изношенных деталей, узлов и механизмов\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1e01l\",\"text\":\"производить слесарную обработку деталей с применением ручного и механического инструмента\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"94gb3\",\"text\":\"выполнять монтаж, демонтаж и наладку производственного оборудования\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29k94\",\"text\":\"участвовать в аварийных ремонтах и оперативном восстановлении работоспособности оборудования\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"blqlc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjcyMWVjNzZjN2I2MDFkZGY2MzdjOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a6721ec76c7b601ddf637c8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a6721ec76c7b601ddf637c8",
+          "position": "Слесарь-ремонтник",
+          "id": "Sm9iOjZhNjcyMWVjNzZjN2I2MDFkZGY2MzdjOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a635a49236eba00110d394a",
+    "description": "Выполнять техническое обслуживание, технический и капитальный ремонт производственного оборудования\nпроизводить разборку, сборку, регулировку и испытание узлов и механизмов оборудования\nвыявлять причины неисправностей оборудования и принимать меры по их устранению\nвыполнять замену изношенных деталей, узлов и механизмов\nпроизводить слесарную обработку деталей с применением ручного и механического инструмента\nвыполнять монтаж, демонтаж и наладку производственного оборудования\nучаствовать в аварийных ремонтах и оперативном восстановлении работоспособности оборудования\n",
+    "createdAt": "2026-07-27T09:16:28.809Z",
+    "stats": {
+      "views": 134,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь-ремонтник",
+    "description": "Выполнять техническое обслуживание, технический и капитальный ремонт производственного оборудования\nпроизводить разборку, сборку, регулировку и испытание узлов и механизмов оборудования\nвыявлять причины неисправностей оборудования и принимать меры по их устранению\nвыполнять замену изношенных деталей, узлов и механизмов\nпроизводить слесарную обработку деталей с применением ручного и механического инструмента\nвыполнять монтаж, демонтаж и наладку производственного оборудования\nучаствовать в аварийных ремонтах и оперативном восстановлении работоспособности оборудования\n",
+    "datePosted": "2026-07-27",
+    "validThrough": "2026-08-27T09:16:28+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Ecoton Shygys",
+      "sameAs": "https://rabota.kz/company/6a635a49236eba00110d394a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

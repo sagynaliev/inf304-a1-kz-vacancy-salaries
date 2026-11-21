@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6965d4385fd4090039f7d3ab",
+  "fetched_at": "2026-11-21T12:12:14+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NjVkNDM4NWZkNDA5MDAzOWY3ZDNhYg==",
+    "cabinetId": "6965d06bb3d2620039264b76",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-13T05:12:24.181Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6965d2ddf46ba201ddb18c03",
+      "displayedName": "ФИРМА \"ДАРА Ltd\"",
+      "name": "ФИРМА \"ДАРА Ltd\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-13T12:41:39.628Z",
+      "cabinetId": "6965d06bb3d2620039264b76",
+      "id": "Q29tcGFueTo2OTY1ZDJkZGY0NmJhMjAxZGRiMThjMDM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Помощь в ведении бухгалтерского учета",
+      "Знание казахского и русского языков",
+      "Знание китайского языка"
+    ],
+    "_id": "6965d4385fd4090039f7d3ab",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9hpnc\",\"text\":\"Ищем бухгалтера с бухгалтерскими знаниями и опытом работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40arm\",\"text\":\"Кандидат должен владеть русским, казахским и китайским языками.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"akib8\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"figrv\",\"text\":\"\\t•Ведение бухгалтерского и налогового учёта\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4f5km\",\"text\":\"\\t•Работа с первичными документами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5inmr\",\"text\":\"\\t•Подготовка отчётности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a99a3\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6o6mv\",\"text\":\"\\t•Бухгалтерские знания и опыт работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chh63\",\"text\":\"\\t•Знание русского, казахского и китайского языков\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mbqj\",\"text\":\"\\t•Ответственность и внимательность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjVkNDM4NWZkNDA5MDAzOWY3ZDNhYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6965d4385fd4090039f7d3ab",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6965d4385fd4090039f7d3ab",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjY5NjVkNDM4NWZkNDA5MDAzOWY3ZDNhYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6965d2ddf46ba201ddb18c03",
+    "description": "Ищем бухгалтера с бухгалтерскими знаниями и опытом работы.\nКандидат должен владеть русским, казахским и китайским языками.\nОбязанности:\n\t•Ведение бухгалтерского и налогового учёта\n\t•Работа с первичными документами\n\t•Подготовка отчётности\nТребования:\n\t•Бухгалтерские знания и опыт работы\n\t•Знание русского, казахского и китайского языков\n\t•Ответственность и внимательность",
+    "createdAt": "2026-01-13T05:12:24.177Z",
+    "stats": {
+      "views": 101,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Ищем бухгалтера с бухгалтерскими знаниями и опытом работы.\nКандидат должен владеть русским, казахским и китайским языками.\nОбязанности:\n\t•Ведение бухгалтерского и налогового учёта\n\t•Работа с первичными документами\n\t•Подготовка отчётности\nТребования:\n\t•Бухгалтерские знания и опыт работы\n\t•Знание русского, казахского и китайского языков\n\t•Ответственность и внимательность",
+    "datePosted": "2026-01-13",
+    "validThrough": "2026-02-13T05:12:24+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ФИРМА \"ДАРА Ltd\"",
+      "sameAs": "https://rabota.kz/company/6965d2ddf46ba201ddb18c03"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6aa919be88f1ea00d50d5eaa",
+  "fetched_at": "2026-11-21T11:46:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYTkxOWJlODhmMWVhMDBkNTBkNWVhYQ==",
+    "cabinetId": "6aa9179b337a21001129ed82",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-15T10:11:34.837Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa9183c337a21001129edf0",
+      "displayedName": "КазЮнит",
+      "name": "КазЮнит-20",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aa9179b337a21001129ed82",
+      "id": "Q29tcGFueTo2YWE5MTgzYzMzN2EyMTAwMTEyOWVkZjA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Умение вести телефонные переговоры",
+      "Базовые знания компьютера",
+      "Ответственность"
+    ],
+    "_id": "6aa919be88f1ea00d50d5eaa",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"30v3h\",\"text\":\"График 5/2 с 10:00 до 17:00 Обед с 13:00 до 14:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9tsoh\",\"text\":\"Суббота-воскресенье и праздничные отдыхаем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7l1e5\",\"text\":\"Оклад + бонусы от продаж (250-450 тысяч в среднем)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6s0ga\",\"text\":\"Готовы рассмотреть кандидатов с инвалидностью!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35o53\",\"text\":\"Самое важное!!!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dr760\",\"text\":\"Умение вести телефонные переговоры и базовые знания работы компьютера.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"76seu\",\"text\":\"Рассмотрим без опыта, если быстро обучаетесь!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7n3hs\",\"text\":\"Остальные вопросы на собеседовании!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2kfnd\",\"text\":\"+7 708 545 7030 писать в рабочее время!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTkxOWJlODhmMWVhMDBkNTBkNWVhYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa919be88f1ea00d50d5eaa",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa919be88f1ea00d50d5eaa",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYTkxOWJlODhmMWVhMDBkNTBkNWVhYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa9183c337a21001129edf0",
+    "description": "График 5/2 с 10:00 до 17:00 Обед с 13:00 до 14:00\nСуббота-воскресенье и праздничные отдыхаем\nОклад + бонусы от продаж (250-450 тысяч в среднем)\nГотовы рассмотреть кандидатов с инвалидностью!\nСамое важное!!!\nУмение вести телефонные переговоры и базовые знания работы компьютера.\nРассмотрим без опыта, если быстро обучаетесь!\nОстальные вопросы на собеседовании!\n+7 708 545 7030 писать в рабочее время!",
+    "createdAt": "2026-09-15T10:11:10.390Z",
+    "stats": {
+      "views": 144,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "График 5/2 с 10:00 до 17:00 Обед с 13:00 до 14:00\nСуббота-воскресенье и праздничные отдыхаем\nОклад + бонусы от продаж (250-450 тысяч в среднем)\nГотовы рассмотреть кандидатов с инвалидностью!\nСамое важное!!!\nУмение вести телефонные переговоры и базовые знания работы компьютера.\nРассмотрим без опыта, если быстро обучаетесь!\nОстальные вопросы на собеседовании!\n+7 708 545 7030 писать в рабочее время!",
+    "datePosted": "2026-09-15",
+    "validThrough": "2026-10-15T10:11:10+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "КазЮнит",
+      "sameAs": "https://rabota.kz/company/6aa9183c337a21001129edf0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

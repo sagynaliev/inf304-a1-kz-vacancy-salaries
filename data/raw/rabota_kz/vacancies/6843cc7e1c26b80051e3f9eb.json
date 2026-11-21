@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82/6843cc7e1c26b80051e3f9eb",
+  "fetched_at": "2026-11-21T12:08:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY4NDNjYzdlMWMyNmI4MDA1MWUzZjllYg==",
+    "cabinetId": "65d9d45dd6f7164d799f6ed7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-10T15:44:24.106Z",
+    "position": "Консультант",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 295000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "65d9d60ed295780d95534bb1",
+      "displayedName": null,
+      "name": "Искакова",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "65d9d45dd6f7164d799f6ed7",
+      "id": "Q29tcGFueTo2NWQ5ZDYwZWQyOTU3ODBkOTU1MzRiYjE=",
+      "location": {
+        "name": "Кокшетау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Возраст от 20 до 50 лет",
+      "Аккуратность",
+      "Коммуникабельность"
+    ],
+    "_id": "6843cc7e1c26b80051e3f9eb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4hdgt\",\"text\":\"В связи расширением и открытия новой торговой точки примем на работу консультанта с навыками продавца\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3e23q\",\"text\":\"Обязанности: консультировать клиентов по товару и услугам компании консультировать о наличии товара на складе и по ценам товара вести документацию работать с клиентской базой выполнять план по продажам проводить акции\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"997fm\",\"text\":\"Требования: коммуникабельность умение вести диалог ответственность умение работать в команде умение работать с документацией.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4NDNjYzdlMWMyNmI4MDA1MWUzZjllYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6843cc7e1c26b80051e3f9eb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6843cc7e1c26b80051e3f9eb",
+          "position": "Консультант",
+          "id": "Sm9iOjY4NDNjYzdlMWMyNmI4MDA1MWUzZjllYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "65d9d60ed295780d95534bb1",
+    "description": "В связи расширением и открытия новой торговой точки примем на работу консультанта с навыками продавца\nОбязанности: консультировать клиентов по товару и услугам компании консультировать о наличии товара на складе и по ценам товара вести документацию работать с клиентской базой выполнять план по продажам проводить акции\nТребования: коммуникабельность умение вести диалог ответственность умение работать в команде умение работать с документацией.",
+    "createdAt": "2025-06-07T05:22:06.916Z",
+    "stats": {
+      "views": 63,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Консультант",
+    "description": "В связи расширением и открытия новой торговой точки примем на работу консультанта с навыками продавца\nОбязанности: консультировать клиентов по товару и услугам компании консультировать о наличии товара на складе и по ценам товара вести документацию работать с клиентской базой выполнять план по продажам проводить акции\nТребования: коммуникабельность умение вести диалог ответственность умение работать в команде умение работать с документацией.",
+    "datePosted": "2025-06-07",
+    "validThrough": "2025-07-07T05:22:06+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Искакова",
+      "sameAs": "https://rabota.kz/company/65d9d60ed295780d95534bb1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 295000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

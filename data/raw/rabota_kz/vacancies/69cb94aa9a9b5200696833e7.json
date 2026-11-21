@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B0/69cb94aa9a9b5200696833e7",
+  "fetched_at": "2026-11-21T12:05:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5Y2I5NGFhOWE5YjUyMDA2OTY4MzNlNw==",
+    "cabinetId": "69cb93b79a9b520069683390",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-31T09:32:26.728Z",
+    "position": "Ассистент директора",
+    "status": "approved",
+    "salary": {
+      "from": 50000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69cb944feab5a40075ed8825",
+      "displayedName": "Andas 01",
+      "name": "Andas 01",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-31T11:56:00.679Z",
+      "cabinetId": "69cb93b79a9b520069683390",
+      "id": "Q29tcGFueTo2OWNiOTQ0ZmVhYjVhNDAwNzVlZDg4MjU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69cb94aa9a9b5200696833e7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"674ll\",\"text\":\"Вакансия: Ассистент (удалённо, 3 часа в день)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qqec\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9emqn\",\"text\":\"Зарплата: 50 000 тенге в месяц. После моего обучения, стоимость которого 3,5 миллиона тенге, я буду делиться полученными знаниями. Обучение систематизирует бизнес, помогает привлекать и нанимать сотрудников, повышая эффективность компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"77tgk\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2g01\",\"text\":\"Мы — тендерная компания в промышленной сфере. Наша философия — совершенствоваться каждый раз и быть лучше. Мы стремимся к постоянному развитию и повышению качества.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"77atq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8guft\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9uuap\",\"text\":\"Сбор информации по запросам (через WhatsApp) и внесение данных в общую базу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qjtd\",\"text\":\"Отслеживание и, при необходимости, переписка с зарубежными контрагентами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0v14\",\"text\":\"Контроль выполнения задач, формирование списков, ежедневная сводка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ioqd\",\"text\":\"Ведение документооборота, контроль договоров.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4326\",\"text\":\"Приём звонков по рабочим вопросам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7p9p6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"63a4r\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mg8d\",\"text\":\"Внимательность к деталям, системность, аккуратность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7knrp\",\"text\":\"Уверенное владение таблицами (Excel, Google Sheets).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cak2q\",\"text\":\"Грамотная письменная и устная речь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bdfcu\",\"text\":\"Быстрая реакция, умение работать в динамике.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fuor7\",\"text\":\"Доступ к компьютеру и стабильный интернет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"l49g\",\"text\":\"Готовность работать удалённо, 3 часа в день.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fv49b\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqb88\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"27bhm\",\"text\":\"Удалённый формат, гибкий график, стабильные 3 часа в день.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dvql0\",\"text\":\"После обучения — возможность применить знания в работе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cb4c3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fu9dc\",\"text\":\"Если ты внимательно прочитал все условия, напиши «Я прочитал, мне интересно» и расскажи, почему мы должны выбрать именно тебя.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Y2I5NGFhOWE5YjUyMDA2OTY4MzNlNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69cb94aa9a9b5200696833e7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69cb94aa9a9b5200696833e7",
+          "position": "Ассистент директора",
+          "id": "Sm9iOjY5Y2I5NGFhOWE5YjUyMDA2OTY4MzNlNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69cb944feab5a40075ed8825",
+    "description": "Вакансия: Ассистент (удалённо, 3 часа в день)\n\nЗарплата: 50 000 тенге в месяц. После моего обучения, стоимость которого 3,5 миллиона тенге, я буду делиться полученными знаниями. Обучение систематизирует бизнес, помогает привлекать и нанимать сотрудников, повышая эффективность компании.\n\nМы — тендерная компания в промышленной сфере. Наша философия — совершенствоваться каждый раз и быть лучше. Мы стремимся к постоянному развитию и повышению качества.\n\nОбязанности:\nСбор информации по запросам (через WhatsApp) и внесение данных в общую базу.\nОтслеживание и, при необходимости, переписка с зарубежными контрагентами.\nКонтроль выполнения задач, формирование списков, ежедневная сводка.\nВедение документооборота, контроль договоров.\nПриём звонков по рабочим вопросам.\n\nТребования:\nВнимательность к деталям, системность, аккуратность.\nУверенное владение таблицами (Excel, Google Sheets).\nГрамотная письменная и устная речь.\nБыстрая реакция, умение работать в динамике.\nДоступ к компьютеру и стабильный интернет.\nГотовность работать удалённо, 3 часа в день.\n\nУсловия:\nУдалённый формат, гибкий график, стабильные 3 часа в день.\nПосле обучения — возможность применить знания в работе.\n\nЕсли ты внимательно прочитал все условия, напиши «Я прочитал, мне интересно» и расскажи, почему мы должны выбрать именно тебя.",
+    "createdAt": "2026-03-31T09:32:26.718Z",
+    "stats": {
+      "views": 165,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент директора",
+    "description": "Вакансия: Ассистент (удалённо, 3 часа в день)\n\nЗарплата: 50 000 тенге в месяц. После моего обучения, стоимость которого 3,5 миллиона тенге, я буду делиться полученными знаниями. Обучение систематизирует бизнес, помогает привлекать и нанимать сотрудников, повышая эффективность компании.\n\nМы — тендерная компания в промышленной сфере. Наша философия — совершенствоваться каждый раз и быть лучше. Мы стремимся к постоянному развитию и повышению качества.\n\nОбязанности:\nСбор информации по запросам (через WhatsApp) и внесение данных в общую базу.\nОтслеживание и, при необходимости, переписка с зарубежными контрагентами.\nКонтроль выполнения задач, формирование списков, ежедневная сводка.\nВедение документооборота, контроль договоров.\nПриём звонков по рабочим вопросам.\n\nТребования:\nВнимательность к деталям, системность, аккуратность.\nУверенное владение таблицами (Excel, Google Sheets).\nГрамотная письменная и устная речь.\nБыстрая реакция, умение работать в динамике.\nДоступ к компьютеру и стабильный интернет.\nГотовность работать удалённо, 3 часа в день.\n\nУсловия:\nУдалённый формат, гибкий график, стабильные 3 часа в день.\nПосле обучения — возможность применить знания в работе.\n\nЕсли ты внимательно прочитал все условия, напиши «Я прочитал, мне интересно» и расскажи, почему мы должны выбрать именно тебя.",
+    "datePosted": "2026-03-31",
+    "validThrough": "2026-04-30T09:32:26+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Andas 01",
+      "sameAs": "https://rabota.kz/company/69cb944feab5a40075ed8825"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 50000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

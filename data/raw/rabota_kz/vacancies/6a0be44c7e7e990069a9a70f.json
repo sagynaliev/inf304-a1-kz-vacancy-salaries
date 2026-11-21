@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9E%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA/6a0be44c7e7e990069a9a70f",
+  "fetched_at": "2026-11-21T12:00:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMGJlNDRjN2U3ZTk5MDA2OWE5YTcwZg==",
+    "cabinetId": "695cd5757722970045af7d35",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-19T04:17:16.378Z",
+    "position": "Охранник",
+    "status": "approved",
+    "salary": {
+      "from": 220000,
+      "to": 225000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "695cd6cadb14200045f01cfb",
+      "displayedName": "ТОО «Каблан С»",
+      "name": "Каблан С",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-06T12:28:09.687Z",
+      "cabinetId": "695cd5757722970045af7d35",
+      "id": "Q29tcGFueTo2OTVjZDZjYWRiMTQyMDAwNDVmMDFjZmI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Охрана закрепленных объектов"
+    ],
+    "_id": "6a0be44c7e7e990069a9a70f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bpoqr\",\"text\":\"На ТМК требуются охранники, возраст 19-58 лет, без судимостей! График сутки через трое(1/3). Официальное трудоустройство, полный соц. пакет, оплачиваемый трудовой отпуск, стабильная заработная плата на банковскую карту, чистыми выходит 220 000-225 000 тг в месяц. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGJlNDRjN2U3ZTk5MDA2OWE5YTcwZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0be44c7e7e990069a9a70f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0be44c7e7e990069a9a70f",
+          "position": "Охранник",
+          "id": "Sm9iOjZhMGJlNDRjN2U3ZTk5MDA2OWE5YTcwZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "695cd6cadb14200045f01cfb",
+    "description": "На ТМК требуются охранники, возраст 19-58 лет, без судимостей! График сутки через трое(1/3). Официальное трудоустройство, полный соц. пакет, оплачиваемый трудовой отпуск, стабильная заработная плата на банковскую карту, чистыми выходит 220 000-225 000 тг в месяц. ",
+    "createdAt": "2026-05-19T04:17:16.376Z",
+    "stats": {
+      "views": 456,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Охранник",
+    "description": "На ТМК требуются охранники, возраст 19-58 лет, без судимостей! График сутки через трое(1/3). Официальное трудоустройство, полный соц. пакет, оплачиваемый трудовой отпуск, стабильная заработная плата на банковскую карту, чистыми выходит 220 000-225 000 тг в месяц. ",
+    "datePosted": "2026-05-19",
+    "validThrough": "2026-06-19T04:17:16+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО «Каблан С»",
+      "sameAs": "https://rabota.kz/company/695cd6cadb14200045f01cfb"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 225000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

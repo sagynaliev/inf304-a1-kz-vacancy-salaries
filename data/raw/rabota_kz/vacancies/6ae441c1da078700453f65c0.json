@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6ae441c1da078700453f65c0",
+  "fetched_at": "2026-11-21T11:40:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZTQ0MWMxZGEwNzg3MDA0NTNmNjVjMA==",
+    "cabinetId": "69d74d742688bc0011298d15",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-30T07:05:37.485Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": 100000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69d74e340d76df0021283923",
+      "displayedName": "ТОО Artisoft",
+      "name": "Artisoft",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-09T12:55:26.469Z",
+      "cabinetId": "69d74d742688bc0011298d15",
+      "id": "Q29tcGFueTo2OWQ3NGUzNDBkNzZkZjAwMjEyODM5MjM=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "project"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Наличие автомобиля ",
+      "Выезд в командировки по региону ЮКО ",
+      "Права опыт вождения"
+    ],
+    "_id": "6ae441c1da078700453f65c0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"f98e7\",\"text\":\"в ТОО Artisoft.kz открыта вакансия водителя- установщика на проектную/времненную занятость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15gua\",\"text\":\"Условия: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"r59c\",\"text\":\"свой автомобиль\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"716ep\",\"text\":\"права категории B \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k8nq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTQ0MWMxZGEwNzg3MDA0NTNmNjVjMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae441c1da078700453f65c0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae441c1da078700453f65c0",
+          "position": "Водитель",
+          "id": "Sm9iOjZhZTQ0MWMxZGEwNzg3MDA0NTNmNjVjMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69d74e340d76df0021283923",
+    "description": "В ТОО Artisoft.kz открыта вакансия водителя- установщика на проектную/времненную занятость\nУсловия: \nсвой автомобиль\nправа категории B \n",
+    "createdAt": "2026-10-30T07:05:37.483Z",
+    "stats": {
+      "views": 54,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "В ТОО Artisoft.kz открыта вакансия водителя- установщика на проектную/времненную занятость\nУсловия: \nсвой автомобиль\nправа категории B \n",
+    "datePosted": "2026-10-30",
+    "validThrough": "2026-11-30T07:05:37+00:00",
+    "employmentType": [
+      "full",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Artisoft",
+      "sameAs": "https://rabota.kz/company/69d74e340d76df0021283923"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 100000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA/69e71602a7f9ce00219c8499",
+  "fetched_at": "2026-11-21T12:03:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5ZTcxNjAyYTdmOWNlMDAyMTljODQ5OQ==",
+    "cabinetId": "69e7127aa13ef20011f06b07",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-21T06:15:30.117Z",
+    "position": "Инженер-механик",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e7149aa3ff1d005d3bbb88",
+      "displayedName": "ТОО Александровское",
+      "name": "Александровское",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-21T12:34:39.320Z",
+      "cabinetId": "69e7127aa13ef20011f06b07",
+      "id": "Q29tcGFueTo2OWU3MTQ5YWEzZmYxZDAwNWQzYmJiODg=",
+      "location": {
+        "name": "Петропавловск"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Петропавловск"
+    },
+    "skills": [
+      "Знание сельхозтехники - К700, Белорус и т.д.",
+      "Опыт работы с коллективом",
+      "Ответственность и честность"
+    ],
+    "_id": "69e71602a7f9ce00219c8499",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cg1ar\",\"text\":\"Нужен инженер по сельхозтехнике в село Александровка, р-н Магжана Жумабаева, (СКО).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qlbq\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a477l\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2oidg\",\"text\":\"Знание сельхоз техники (К-700, Т-150, Белорус, Комбайн Esil)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6temo\",\"text\":\"Опыт работы с сельхоз техникой: от 3х лет и более \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"s3v8\",\"text\":\"Ответственность, честность и желание работать в деревне\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"an40u\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6llp0\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"re0a\",\"text\":\"Ремонт и обслуживание сельхоз техники в МТМ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvueu\",\"text\":\"Выезд на поля при необходимости во время посевной и уборочной компании\\n\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9g3pf\",\"text\":\" Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a2n1u\",\"text\":\"Жилье предоставляется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"78te2\",\"text\":\"Размер заработной платы: Договорная\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9p6gu\",\"text\":\"Выплата заработной платы: 1 раз в месяц с 1 по 5 число \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTcxNjAyYTdmOWNlMDAyMTljODQ5OQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e71602a7f9ce00219c8499",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e71602a7f9ce00219c8499",
+          "position": "Инженер-механик",
+          "id": "Sm9iOjY5ZTcxNjAyYTdmOWNlMDAyMTljODQ5OQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e7149aa3ff1d005d3bbb88",
+    "description": "Нужен инженер по сельхозтехнике в село Александровка, р-н Магжана Жумабаева, (СКО).\n \nТребования:\nЗнание сельхоз техники (К-700, Т-150, Белорус, Комбайн Esil)\nОпыт работы с сельхоз техникой: от 3х лет и более \nОтветственность, честность и желание работать в деревне\n\nОбязанности:\nРемонт и обслуживание сельхоз техники в МТМ\nВыезд на поля при необходимости во время посевной и уборочной компании\n\n Условия:\nЖилье предоставляется\nРазмер заработной платы: Договорная\nВыплата заработной платы: 1 раз в месяц с 1 по 5 число ",
+    "createdAt": "2026-04-21T06:15:30.114Z",
+    "stats": {
+      "views": 46,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер-механик",
+    "description": "Нужен инженер по сельхозтехнике в село Александровка, р-н Магжана Жумабаева, (СКО).\n \nТребования:\nЗнание сельхоз техники (К-700, Т-150, Белорус, Комбайн Esil)\nОпыт работы с сельхоз техникой: от 3х лет и более \nОтветственность, честность и желание работать в деревне\n\nОбязанности:\nРемонт и обслуживание сельхоз техники в МТМ\nВыезд на поля при необходимости во время посевной и уборочной компании\n\n Условия:\nЖилье предоставляется\nРазмер заработной платы: Договорная\nВыплата заработной платы: 1 раз в месяц с 1 по 5 число ",
+    "datePosted": "2026-04-21",
+    "validThrough": "2026-05-21T06:15:30+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Александровское",
+      "sameAs": "https://rabota.kz/company/69e7149aa3ff1d005d3bbb88"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Петропавловск"
+      }
+    }
+  }
+}

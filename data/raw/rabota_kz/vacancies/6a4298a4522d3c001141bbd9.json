@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA%20%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%BE%D0%B2%D1%8B%D1%85%20%D0%BE%D0%BA%D0%BE%D0%BD%20%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B8/6a4298a4522d3c001141bbd9",
+  "fetched_at": "2026-11-21T11:55:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNDI5OGE0NTIyZDNjMDAxMTQxYmJkOQ==",
+    "cabinetId": "6a42955ddbb4bb0011881d4e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-29T16:09:08.977Z",
+    "position": "Сборщик пластиковых окон ученики",
+    "status": "approved",
+    "salary": {
+      "from": 275000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a42975c522d3c001141bb13",
+      "displayedName": "oknakz",
+      "name": "Oknakz",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-30T12:13:47.448Z",
+      "cabinetId": "6a42955ddbb4bb0011881d4e",
+      "id": "Q29tcGFueTo2YTQyOTc1YzUyMmQzYzAwMTE0MWJiMTM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Работа руками "
+    ],
+    "_id": "6a4298a4522d3c001141bbd9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8la8r\",\"text\":\"требуются сборщики и ученики на производство пластиковых окон и алюминиевых конструкций возраст от 21 года до 55 лет работа в цеху 8 часовой рабочий день официальное трудоустройство \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDI5OGE0NTIyZDNjMDAxMTQxYmJkOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a4298a4522d3c001141bbd9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a4298a4522d3c001141bbd9",
+          "position": "Сборщик пластиковых окон ученики",
+          "id": "Sm9iOjZhNDI5OGE0NTIyZDNjMDAxMTQxYmJkOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a42975c522d3c001141bb13",
+    "description": "Требуются сборщики и ученики на производство пластиковых окон и алюминиевых конструкций возраст от 21 года до 55 лет работа в цеху 8 часовой рабочий день официальное трудоустройство ",
+    "createdAt": "2026-06-29T16:09:08.973Z",
+    "stats": {
+      "views": 224,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сборщик пластиковых окон ученики",
+    "description": "Требуются сборщики и ученики на производство пластиковых окон и алюминиевых конструкций возраст от 21 года до 55 лет работа в цеху 8 часовой рабочий день официальное трудоустройство ",
+    "datePosted": "2026-06-29",
+    "validThrough": "2026-07-29T16:09:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "oknakz",
+      "sameAs": "https://rabota.kz/company/6a42975c522d3c001141bb13"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

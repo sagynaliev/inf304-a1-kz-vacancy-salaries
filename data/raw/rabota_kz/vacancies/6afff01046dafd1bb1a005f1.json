@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6afff01046dafd1bb1a005f1",
+  "fetched_at": "2026-11-21T11:40:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZmZmMDEwNDZkYWZkMWJiMWEwMDVmMQ==",
+    "cabinetId": "6affed92f8694905194ebf93",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-20T07:00:32.111Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6affef6e15087e034553977e",
+      "displayedName": "Compass Group 2020",
+      "name": "Compass Group 2020",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-20T10:38:25.160Z",
+      "cabinetId": "6affed92f8694905194ebf93",
+      "id": "Q29tcGFueTo2YWZmZWY2ZTE1MDg3ZTAzNDU1Mzk3N2U=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6afff01046dafd1bb1a005f1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eemi7\",\"text\":\"Базовые знания базы 1С и Excel, выписка ЭСФ И АВР, реализация, разнесение банка, работа с кабинетом налогоплательщика \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ft8pn\",\"text\":\"График 5/2 с 08:00 до 17:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aiulf\",\"text\":\"полный соц. пакет \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ahv1\",\"text\":\"Корпоративы \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f2u09\",\"text\":\"Дружелюбный и понимающий коллектив \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"brll7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZmZmMDEwNDZkYWZkMWJiMWEwMDVmMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6afff01046dafd1bb1a005f1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6afff01046dafd1bb1a005f1",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhZmZmMDEwNDZkYWZkMWJiMWEwMDVmMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6affef6e15087e034553977e",
+    "description": "Базовые знания базы 1С и Excel, выписка ЭСФ И АВР, реализация, разнесение банка, работа с кабинетом налогоплательщика \nГрафик 5/2 с 08:00 до 17:00\nполный соц. пакет \nКорпоративы \nДружелюбный и понимающий коллектив \n",
+    "createdAt": "2026-11-20T07:00:32.009Z",
+    "stats": {
+      "views": 14,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Базовые знания базы 1С и Excel, выписка ЭСФ И АВР, реализация, разнесение банка, работа с кабинетом налогоплательщика \nГрафик 5/2 с 08:00 до 17:00\nполный соц. пакет \nКорпоративы \nДружелюбный и понимающий коллектив \n",
+    "datePosted": "2026-11-20",
+    "validThrough": "2026-12-20T07:00:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Compass Group 2020",
+      "sameAs": "https://rabota.kz/company/6affef6e15087e034553977e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

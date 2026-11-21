@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D1%89%D0%B8%D0%BA/69f07ac1437a560011a1a098",
+  "fetched_at": "2026-11-21T12:02:22+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZjA3YWMxNDM3YTU2MDAxMWExYTA5OA==",
+    "cabinetId": "69aaa12be634a501ad4cc6dc",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-28T09:18:10.404Z",
+    "position": "Арматурщик",
+    "status": "approved",
+    "salary": {
+      "from": 270000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f076f013a537005d27c260",
+      "displayedName": "ТОО \"СТРОЙ-ТЕХ-ЭКСПЕРТ\"",
+      "name": "Строй-тех-эксперт",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-28T12:29:19.867Z",
+      "cabinetId": "69aaa12be634a501ad4cc6dc",
+      "id": "Q29tcGFueTo2OWYwNzZmMDEzYTUzNzAwNWQyN2MyNjA=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Изготовление и вязка арматурных каркасов",
+      "Чтение чертежей",
+      "Физическая выносливость"
+    ],
+    "_id": "69f07ac1437a560011a1a098",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"br1pf\",\"text\":\"В компанию срочно требуются арматурщики с опытом работы. Изготовление и вязка арматурных каркасов для буронабивных свай. Создание арматурных конструкции, гнутьё стержней и другие операций по сборке арматурных каркасов в соответствий с требованиями и согласно чертежу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"lf1i\",\"text\":\"Требования: физическая выносливость, ответственное отношение к работе, пунктуальность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gnoc\",\"text\":\"Условия: Официальное оформление согласно ТК РК. Выдача спец. одежды и СИЗ. Предоставление обеда за счет компаний. Развозка служебным транспортом согласно регламенту с 8-00 до 20-00 часов. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjA3YWMxNDM3YTU2MDAxMWExYTA5OA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f07ac1437a560011a1a098",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f07ac1437a560011a1a098",
+          "position": "Арматурщик",
+          "id": "Sm9iOjY5ZjA3YWMxNDM3YTU2MDAxMWExYTA5OA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f076f013a537005d27c260",
+    "description": "В компанию срочно требуются арматурщики с опытом работы. Изготовление и вязка арматурных каркасов для буронабивных свай. Создание арматурных конструкции, гнутьё стержней и другие операций по сборке арматурных каркасов в соответствий с требованиями и согласно чертежу.\nТребования: физическая выносливость, ответственное отношение к работе, пунктуальность.\nУсловия: Официальное оформление согласно ТК РК. Выдача спец. одежды и СИЗ. Предоставление обеда за счет компаний. Развозка служебным транспортом согласно регламенту с 8-00 до 20-00 часов. ",
+    "createdAt": "2026-04-28T09:15:45.456Z",
+    "stats": {
+      "views": 71,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Арматурщик",
+    "description": "В компанию срочно требуются арматурщики с опытом работы. Изготовление и вязка арматурных каркасов для буронабивных свай. Создание арматурных конструкции, гнутьё стержней и другие операций по сборке арматурных каркасов в соответствий с требованиями и согласно чертежу.\nТребования: физическая выносливость, ответственное отношение к работе, пунктуальность.\nУсловия: Официальное оформление согласно ТК РК. Выдача спец. одежды и СИЗ. Предоставление обеда за счет компаний. Развозка служебным транспортом согласно регламенту с 8-00 до 20-00 часов. ",
+    "datePosted": "2026-04-28",
+    "validThrough": "2026-05-28T09:15:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"СТРОЙ-ТЕХ-ЭКСПЕРТ\"",
+      "sameAs": "https://rabota.kz/company/69f076f013a537005d27c260"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

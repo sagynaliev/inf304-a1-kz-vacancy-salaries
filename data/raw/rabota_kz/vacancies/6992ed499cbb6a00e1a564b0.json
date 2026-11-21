@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%B5%D1%87%D0%B0%D1%82%D0%BD%D0%B8%D0%BA/6992ed499cbb6a00e1a564b0",
+  "fetched_at": "2026-11-21T12:08:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5OTJlZDQ5OWNiYjZhMDBlMWE1NjRiMA==",
+    "cabinetId": "698ebe2857d4030045bc0faf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-16T10:11:21.280Z",
+    "position": "Печатник",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "698ec158c7cc2b0011e6897c",
+      "displayedName": "Chemolgan Food Station",
+      "name": "Chemolgan Food Station",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "698ebe2857d4030045bc0faf",
+      "id": "Q29tcGFueTo2OThlYzE1OGM3Y2MyYjAwMTFlNjg5N2M=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "•\tКонтроль качества печати ",
+      "•\tПодготовка и настройка печатного станка ",
+      "•\tОбслуживание оборудования"
+    ],
+    "_id": "6992ed499cbb6a00e1a564b0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"blevg\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ae0o5\",\"text\":\"Требуется печатник глубокой печати\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"},{\"offset\":0,\"length\":34,\"style\":\"ITALIC\"},{\"offset\":0,\"length\":34,\"style\":\"UNDERLINE\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"est3k\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"865p4\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ed3d\",\"text\":\"Подготовка и настройка печатного станка к тиражу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mpqc\",\"text\":\"Контроль подачи материала и натяжения полотна\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nlse\",\"text\":\"Подготовка, смешивание и контроль вязкости красок\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"13u5i\",\"text\":\"Контроль качества печати (цветопередача, совмещение, отсутствие брака)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6k4a0\",\"text\":\"Обслуживание оборудования\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e5kk3\",\"text\":\"Требования:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fb4un\",\"text\":\"Опыт работы печатником глубокой печати от 3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a5mfp\",\"text\":\"Знание технологии глубокой печати\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1v0lv\",\"text\":\"Понимание свойств плёночных и бумажных материалов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9aga2\",\"text\":\"Навыки контроля качества печати\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cqfb\",\"text\":\"Будет преимуществом:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8615n\",\"text\":\"Техническое образование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ucar\",\"text\":\"Опыт работы на современных многокрасочных линиях\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3scno\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"},{\"offset\":0,\"length\":14,\"style\":\"UNDERLINE\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dl2v6\",\"text\":\"График работы 5/2\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"797qj\",\"text\":\"Стабильную работу в производственной компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4atr\",\"text\":\"Официальное трудоустройство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7j2ka\",\"text\":\"Конкурентную заработную плату\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fbi52\",\"text\":\"Обучение и профессиональный рост\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7fp6t\",\"text\":\"Дружный коллектив\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"372mm\",\"text\":\"Завод находится в Алматинской области, с. Жибек жолы (ст. Чемолган).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTJlZDQ5OWNiYjZhMDBlMWE1NjRiMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6992ed499cbb6a00e1a564b0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6992ed499cbb6a00e1a564b0",
+          "position": "Печатник",
+          "id": "Sm9iOjY5OTJlZDQ5OWNiYjZhMDBlMWE1NjRiMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "698ec158c7cc2b0011e6897c",
+    "description": " \nТребуется печатник глубокой печати\n\nОбязанности:\nПодготовка и настройка печатного станка к тиражу\nКонтроль подачи материала и натяжения полотна\nПодготовка, смешивание и контроль вязкости красок\nКонтроль качества печати (цветопередача, совмещение, отсутствие брака)\nОбслуживание оборудования\nТребования:\nОпыт работы печатником глубокой печати от 3 лет\nЗнание технологии глубокой печати\nПонимание свойств плёночных и бумажных материалов\nНавыки контроля качества печати\nБудет преимуществом:\nТехническое образование\nОпыт работы на современных многокрасочных линиях\nМы предлагаем:\nГрафик работы 5/2\nСтабильную работу в производственной компании\nОфициальное трудоустройство\nКонкурентную заработную плату\nОбучение и профессиональный рост\nДружный коллектив\nЗавод находится в Алматинской области, с. Жибек жолы (ст. Чемолган).",
+    "createdAt": "2026-02-16T10:11:21.258Z",
+    "stats": {
+      "views": 114,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Печатник",
+    "description": " \nТребуется печатник глубокой печати\n\nОбязанности:\nПодготовка и настройка печатного станка к тиражу\nКонтроль подачи материала и натяжения полотна\nПодготовка, смешивание и контроль вязкости красок\nКонтроль качества печати (цветопередача, совмещение, отсутствие брака)\nОбслуживание оборудования\nТребования:\nОпыт работы печатником глубокой печати от 3 лет\nЗнание технологии глубокой печати\nПонимание свойств плёночных и бумажных материалов\nНавыки контроля качества печати\nБудет преимуществом:\nТехническое образование\nОпыт работы на современных многокрасочных линиях\nМы предлагаем:\nГрафик работы 5/2\nСтабильную работу в производственной компании\nОфициальное трудоустройство\nКонкурентную заработную плату\nОбучение и профессиональный рост\nДружный коллектив\nЗавод находится в Алматинской области, с. Жибек жолы (ст. Чемолган).",
+    "datePosted": "2026-02-16",
+    "validThrough": "2026-03-16T10:11:21+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Chemolgan Food Station",
+      "sameAs": "https://rabota.kz/company/698ec158c7cc2b0011e6897c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

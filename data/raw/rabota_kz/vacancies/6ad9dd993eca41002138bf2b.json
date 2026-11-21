@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A4%D0%B0%D1%80%D0%BC%D0%B0%D1%86%D0%B5%D0%B2%D1%82/6ad9dd993eca41002138bf2b",
+  "fetched_at": "2026-11-21T11:41:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZDlkZDk5M2VjYTQxMDAyMTM4YmYyYg==",
+    "cabinetId": "637f38225f1e54062d0d8e1c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-22T09:55:37.712Z",
+    "position": "Фармацевт",
+    "status": "approved",
+    "salary": {
+      "from": 220000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "637f396e83b90606395cff70",
+      "displayedName": "ATAMIRAS.S",
+      "name": "ATAMIRAS.S",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "637f38225f1e54062d0d8e1c",
+      "id": "Q29tcGFueTo2MzdmMzk2ZTgzYjkwNjA2Mzk1Y2ZmNzA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность ",
+      "Учет товаров",
+      "Розничная торговля"
+    ],
+    "_id": "6ad9dd993eca41002138bf2b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"flvj7\",\"text\":\" В сеть аптек Алмасат требуются фармацевты по адресам- Сейфуллина 106/39, Розыбакиева 181А, ул. Толеби, 285/8 (Сайран), мкр. \\\"Калкаман\\\", 5/1 н. п.73, Орджоникидзе, 227. Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":179,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"98j9v\",\"text\":\"Реализация и отпуск товара: Продажа лекарственных средств и медицинских изделий, а также их отпуск строго по рецептам врачей. [1, 2]\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":27,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkff3\",\"text\":\"Фармацевтическое консультирование: Помощь покупателям в выборе препаратов безрецептурного отпуска, информирование об их дозировках, правилах приема, противопоказаниях и побочных эффектах.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8vumi\",\"text\":\"Контроль и учет: Проверка сроков годности, температурных режимов хранения, ведение аптечной документации и участие в приеме поступающих товаров\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8s4n\",\"text\":\"Требования: Организованность, ответственность, пунктуальность, коммуникабельность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"93fes\",\"text\":\"Условия: График работы 2/2, своевременная оплата труда, бонусы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":63,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDlkZDk5M2VjYTQxMDAyMTM4YmYyYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad9dd993eca41002138bf2b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad9dd993eca41002138bf2b",
+          "position": "Фармацевт",
+          "id": "Sm9iOjZhZDlkZDk5M2VjYTQxMDAyMTM4YmYyYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "637f396e83b90606395cff70",
+    "description": " В сеть аптек Алмасат требуются фармацевты по адресам- Сейфуллина 106/39, Розыбакиева 181А, ул. Толеби, 285/8 (Сайран), мкр. \"Калкаман\", 5/1 н. п.73, Орджоникидзе, 227. Обязанности:\nРеализация и отпуск товара: Продажа лекарственных средств и медицинских изделий, а также их отпуск строго по рецептам врачей. [1, 2]\nФармацевтическое консультирование: Помощь покупателям в выборе препаратов безрецептурного отпуска, информирование об их дозировках, правилах приема, противопоказаниях и побочных эффектах.\nКонтроль и учет: Проверка сроков годности, температурных режимов хранения, ведение аптечной документации и участие в приеме поступающих товаров\nТребования: Организованность, ответственность, пунктуальность, коммуникабельность\nУсловия: График работы 2/2, своевременная оплата труда, бонусы.",
+    "createdAt": "2026-10-22T09:55:37.696Z",
+    "stats": {
+      "views": 36,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Фармацевт",
+    "description": " В сеть аптек Алмасат требуются фармацевты по адресам- Сейфуллина 106/39, Розыбакиева 181А, ул. Толеби, 285/8 (Сайран), мкр. \"Калкаман\", 5/1 н. п.73, Орджоникидзе, 227. Обязанности:\nРеализация и отпуск товара: Продажа лекарственных средств и медицинских изделий, а также их отпуск строго по рецептам врачей. [1, 2]\nФармацевтическое консультирование: Помощь покупателям в выборе препаратов безрецептурного отпуска, информирование об их дозировках, правилах приема, противопоказаниях и побочных эффектах.\nКонтроль и учет: Проверка сроков годности, температурных режимов хранения, ведение аптечной документации и участие в приеме поступающих товаров\nТребования: Организованность, ответственность, пунктуальность, коммуникабельность\nУсловия: График работы 2/2, своевременная оплата труда, бонусы.",
+    "datePosted": "2026-10-22",
+    "validThrough": "2026-11-22T09:55:37+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ATAMIRAS.S",
+      "sameAs": "https://rabota.kz/company/637f396e83b90606395cff70"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

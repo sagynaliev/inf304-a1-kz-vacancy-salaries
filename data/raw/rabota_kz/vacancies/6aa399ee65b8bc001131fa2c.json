@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%BE%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8/6aa399ee65b8bc001131fa2c",
+  "fetched_at": "2026-11-21T11:46:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYTM5OWVlNjViOGJjMDAxMTMxZmEyYw==",
+    "cabinetId": "6aa3992c4b5a57002d56148d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-11T06:05:06.755Z",
+    "position": "Менеджер приемной комиссии",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa399b70795c50011e9e24c",
+      "displayedName": "WeGlobal",
+      "name": "WeGlobal",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aa3992c4b5a57002d56148d",
+      "id": "Q29tcGFueTo2YWEzOTliNzA3OTVjNTAwMTFlOWUyNGM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6aa399ee65b8bc001131fa2c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"73gjn\",\"text\":\"WeGlobal — вакансия\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aplgu\",\"text\":\"Команда WeGlobal ищет активного и коммуникабельного сотрудника!\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"326ie\",\"text\":\"Особенно рассматриваем кандидатов с опытом работы в приёмной комиссии университетов Казахстана. Если вы консультировали абитуриентов, помогали им с поступлением и умеете грамотно общаться с людьми — эта вакансия точно для вас!\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":95,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c32hf\",\"text\":\"Требования:\\n• Опыт работы в приёмной комиссии университета;\\n• Опыт в продажах или консультировании — плюс, но не обязателен;\\n• Свободный русский язык и грамотная речь;\\n• Умение общаться с родителями и учащимися;\\n• Коммуникабельность, активность и ответственность;\\n• Собственный ноутбук — обязательно.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m7nn\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1sfnr\",\"text\":\"Условия:\\nОфлайн формат работы;\\nАстана, ул. Керей Жанибек хандар, 5/1;\\nВозможность роста и развития.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"deqf5\",\"text\":\"Если вы подходите под требования и вам интересна вакансия — напишите мне\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":60,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jkhq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bu314\",\"text\":\"Будем рады видеть вас в команде WeGlobal \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":32,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTM5OWVlNjViOGJjMDAxMTMxZmEyYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa399ee65b8bc001131fa2c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa399ee65b8bc001131fa2c",
+          "position": "Менеджер приемной комиссии",
+          "id": "Sm9iOjZhYTM5OWVlNjViOGJjMDAxMTMxZmEyYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa399b70795c50011e9e24c",
+    "description": "WeGlobal — вакансия\n\nКоманда WeGlobal ищет активного и коммуникабельного сотрудника!\n\nОсобенно рассматриваем кандидатов с опытом работы в приёмной комиссии университетов Казахстана. Если вы консультировали абитуриентов, помогали им с поступлением и умеете грамотно общаться с людьми — эта вакансия точно для вас!\n\nТребования:\n• Опыт работы в приёмной комиссии университета;\n• Опыт в продажах или консультировании — плюс, но не обязателен;\n• Свободный русский язык и грамотная речь;\n• Умение общаться с родителями и учащимися;\n• Коммуникабельность, активность и ответственность;\n• Собственный ноутбук — обязательно.\n\nУсловия:\nОфлайн формат работы;\nАстана, ул. Керей Жанибек хандар, 5/1;\nВозможность роста и развития.\n\nЕсли вы подходите под требования и вам интересна вакансия — напишите мне\n\n\nБудем рады видеть вас в команде WeGlobal ",
+    "createdAt": "2026-09-11T06:04:30.888Z",
+    "stats": {
+      "views": 257,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер приемной комиссии",
+    "description": "WeGlobal — вакансия\n\nКоманда WeGlobal ищет активного и коммуникабельного сотрудника!\n\nОсобенно рассматриваем кандидатов с опытом работы в приёмной комиссии университетов Казахстана. Если вы консультировали абитуриентов, помогали им с поступлением и умеете грамотно общаться с людьми — эта вакансия точно для вас!\n\nТребования:\n• Опыт работы в приёмной комиссии университета;\n• Опыт в продажах или консультировании — плюс, но не обязателен;\n• Свободный русский язык и грамотная речь;\n• Умение общаться с родителями и учащимися;\n• Коммуникабельность, активность и ответственность;\n• Собственный ноутбук — обязательно.\n\nУсловия:\nОфлайн формат работы;\nАстана, ул. Керей Жанибек хандар, 5/1;\nВозможность роста и развития.\n\nЕсли вы подходите под требования и вам интересна вакансия — напишите мне\n\n\nБудем рады видеть вас в команде WeGlobal ",
+    "datePosted": "2026-09-11",
+    "validThrough": "2026-10-11T06:04:30+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "WeGlobal",
+      "sameAs": "https://rabota.kz/company/6aa399b70795c50011e9e24c"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

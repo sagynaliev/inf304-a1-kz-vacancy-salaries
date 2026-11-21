@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6abe125054da050201730784",
+  "fetched_at": "2026-11-21T11:44:33+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYmUxMjUwNTRkYTA1MDIwMTczMDc4NA==",
+    "cabinetId": "69fb18d1a3443700210cf0f7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-01T07:57:04.915Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 500,
+      "to": 1100,
+      "currency": "EUR"
+    },
+    "info": [],
+    "company": {
+      "_id": "69fb1d24bd155100bd78963d",
+      "displayedName": "АЛСИ ",
+      "name": "АЛСИ Торговая Сеть",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-02T12:27:55.756Z",
+      "cabinetId": "69fb18d1a3443700210cf0f7",
+      "id": "Q29tcGFueTo2OWZiMWQyNGJkMTU1MTAwYmQ3ODk2M2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Грамотная коммуникация с клиентами",
+      "Работа с информацией и документацией",
+      "Уверенное владение ПК и офисными программами"
+    ],
+    "_id": "6abe125054da050201730784",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6l9vo\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"80mhv\",\"text\":\"Приглашаем в команду ответственного и коммуникабельного специалиста на удалённую работу. Если вы легко находите общий язык с людьми, умеете работать с информацией и уверенно пользуетесь компьютером — будем рады познакомиться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fuf1h\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"afcng\",\"text\":\"общение с клиентами в удобных каналах связи;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9nnj6\",\"text\":\"обработка входящих обращений и запросов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvp0s\",\"text\":\"консультирование по вопросам клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"789d2\",\"text\":\"ведение необходимой информации и отчетности;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cqvv\",\"text\":\"работа с возражениями и поддержание качественного сервиса.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bp996\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsqkd\",\"text\":\"грамотная письменная и устная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tnk6\",\"text\":\"внимательность и ответственность;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bns3\",\"text\":\"уверенное пользование ПК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cplv3\",\"text\":\"умение работать с таблицами и онлайн-сервисами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4kuhc\",\"text\":\"желание развиваться и обучаться новому.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"94cnb\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p542\",\"text\":\"полностью удалённый формат работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jidl\",\"text\":\"обучение и помощь на старте;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3bd3i\",\"text\":\"поддержку руководителя и команды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9atrf\",\"text\":\"возможность профессионального развития;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cib75\",\"text\":\"работу из дома или любого удобного места.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"17k8k\",\"text\":\"Если вам интересна вакансия и вы хотите развиваться в сфере работы с клиентами — будем рады получить ваш отклик.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmUxMjUwNTRkYTA1MDIwMTczMDc4NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abe125054da050201730784",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abe125054da050201730784",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYmUxMjUwNTRkYTA1MDIwMTczMDc4NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69fb1d24bd155100bd78963d",
+    "description": " \nПриглашаем в команду ответственного и коммуникабельного специалиста на удалённую работу. Если вы легко находите общий язык с людьми, умеете работать с информацией и уверенно пользуетесь компьютером — будем рады познакомиться.\nОбязанности:\nобщение с клиентами в удобных каналах связи;\nобработка входящих обращений и запросов;\nконсультирование по вопросам клиентов;\nведение необходимой информации и отчетности;\nработа с возражениями и поддержание качественного сервиса.\nТребования:\nграмотная письменная и устная речь;\nвнимательность и ответственность;\nуверенное пользование ПК;\nумение работать с таблицами и онлайн-сервисами;\nжелание развиваться и обучаться новому.\nМы предлагаем:\nполностью удалённый формат работы;\nобучение и помощь на старте;\nподдержку руководителя и команды;\nвозможность профессионального развития;\nработу из дома или любого удобного места.\nЕсли вам интересна вакансия и вы хотите развиваться в сфере работы с клиентами — будем рады получить ваш отклик.",
+    "createdAt": "2026-10-01T07:57:04.907Z",
+    "stats": {
+      "views": 147,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": " \nПриглашаем в команду ответственного и коммуникабельного специалиста на удалённую работу. Если вы легко находите общий язык с людьми, умеете работать с информацией и уверенно пользуетесь компьютером — будем рады познакомиться.\nОбязанности:\nобщение с клиентами в удобных каналах связи;\nобработка входящих обращений и запросов;\nконсультирование по вопросам клиентов;\nведение необходимой информации и отчетности;\nработа с возражениями и поддержание качественного сервиса.\nТребования:\nграмотная письменная и устная речь;\nвнимательность и ответственность;\nуверенное пользование ПК;\nумение работать с таблицами и онлайн-сервисами;\nжелание развиваться и обучаться новому.\nМы предлагаем:\nполностью удалённый формат работы;\nобучение и помощь на старте;\nподдержку руководителя и команды;\nвозможность профессионального развития;\nработу из дома или любого удобного места.\nЕсли вам интересна вакансия и вы хотите развиваться в сфере работы с клиентами — будем рады получить ваш отклик.",
+    "datePosted": "2026-10-01",
+    "validThrough": "2026-11-01T07:57:04+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛСИ ",
+      "sameAs": "https://rabota.kz/company/69fb1d24bd155100bd78963d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": 1100
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

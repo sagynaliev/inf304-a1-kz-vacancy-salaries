@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80-%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86%20%D0%B2%20%D1%81%D0%B5%D1%82%D1%8C%20%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BE%D0%B2/6a9575165b51c400b1149897",
+  "fetched_at": "2026-11-21T11:48:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOTU3NTE2NWI1MWM0MDBiMTE0OTg5Nw==",
+    "cabinetId": "6a957476ef578e01415e1f0e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-31T12:36:35.722Z",
+    "position": "Кассир-продавец в сеть мини-маркетов",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 220000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9574d1ef40e40135f698f0",
+      "displayedName": "KEY ONE",
+      "name": "KEY ONE",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a957476ef578e01415e1f0e",
+      "id": "Q29tcGFueTo2YTk1NzRkMWVmNDBlNDAxMzVmNjk4ZjA=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a9575165b51c400b1149897",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"85lf4\",\"text\":\"Наша сеть на рынке представлена с 2018 года в городах Алматы и Астаны. На данный момент у нас 100 магазинов и огромные планы на развитие и расширение нашей сети\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":160,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"86u81\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"oo2s\",\"text\":\"Пишите на Whatsapp по номеру +77717375690\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ds6u2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"gnv2\",\"text\":\"Задачи:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6o92p\",\"text\":\"Работать на кассе (нал/безналичный расчет, всему научим)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"72n0r\",\"text\":\"Выкладывать товары и следить за их свежестью\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drdj9\",\"text\":\"Поддерживать порядок в зале\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8hel6\",\"text\":\"Присматривать за утренней выпечкой (вкусно пахнет, предупреждаем заранее )\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9df52\",\"text\":\"Участвовать в ревизиях (раз в 3 месяца)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35fvi\",\"text\":\"Мы предлагаем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9oooj\",\"text\":\"✅ Своевременную выплату заработной платы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cuh05\",\"text\":\"заработная плата выплачивается до 10 числа каждого месяца\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2hmu\",\"text\":\"еженедельные авансы предоставляются со второго месяца работы в компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":36,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3a2cf\",\"text\":\"✅ Возможность карьерного роста и профессионального развития.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2918o\",\"text\":\"✅ Официальное трудоустройство согласно Трудовому кодексу РК (пенсионные и социальные отчисления)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9npkv\",\"text\":\"✅ График работы: 2/2, с 08:00 до 23:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":17,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6d20h\",\"text\":\"✅ Заработная плата: 220 000 ₸ оклад на руки + бонусы до 20.000 от продаж мини-маркета\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":20,\"length\":23,\"style\":\"BOLD\"},{\"offset\":53,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rolc\",\"text\":\"🚖 Такси за счет компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":22,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6dgbp\",\"text\":\"После 23:00 компания оплачивает такси через Яндекс Go\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":6,\"length\":5,\"style\":\"BOLD\"},{\"offset\":44,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dr2bs\",\"text\":\"Поездки осуществляются в пределах города.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":23,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5uusk\",\"text\":\"Лимит на одну поездку до 3 500 ₸\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":9,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"14pm5\",\"text\":\"🎓 Рассматриваем кандидатов без опыта работы. Если у вас нет опыта, но есть желание учиться и развиваться, мы всему обучим. Обучение проводится за счет компании под руководством опытных наставников\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":42,\"style\":\"BOLD\"},{\"offset\":143,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8isc0\",\"text\":\"У нас около 40 Минимаркетов по г. Астана (Правый и Левый берег)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cs6g3\",\"text\":\"Хочешь попробовать? Напиши — подскажу, как выйти на смену в ближайший магазин \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":78,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"56mpi\",\"text\":\"Пишите на Whatsapp по номеру +77717375690\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTU3NTE2NWI1MWM0MDBiMTE0OTg5Nw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9575165b51c400b1149897",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9575165b51c400b1149897",
+          "position": "Кассир-продавец в сеть мини-маркетов",
+          "id": "Sm9iOjZhOTU3NTE2NWI1MWM0MDBiMTE0OTg5Nw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9574d1ef40e40135f698f0",
+    "description": "Наша сеть на рынке представлена с 2018 года в городах Алматы и Астаны. На данный момент у нас 100 магазинов и огромные планы на развитие и расширение нашей сети\n\nПишите на Whatsapp по номеру +77717375690\n\nЗадачи:\nРаботать на кассе (нал/безналичный расчет, всему научим)\nВыкладывать товары и следить за их свежестью\nПоддерживать порядок в зале\nПрисматривать за утренней выпечкой (вкусно пахнет, предупреждаем заранее )\nУчаствовать в ревизиях (раз в 3 месяца)\nМы предлагаем\n✅ Своевременную выплату заработной платы:\nзаработная плата выплачивается до 10 числа каждого месяца\nеженедельные авансы предоставляются со второго месяца работы в компании\n✅ Возможность карьерного роста и профессионального развития.\n✅ Официальное трудоустройство согласно Трудовому кодексу РК (пенсионные и социальные отчисления)\n✅ График работы: 2/2, с 08:00 до 23:00\n✅ Заработная плата: 220 000 ₸ оклад на руки + бонусы до 20.000 от продаж мини-маркета\n🚖 Такси за счет компании\nПосле 23:00 компания оплачивает такси через Яндекс Go\nПоездки осуществляются в пределах города.\nЛимит на одну поездку до 3 500 ₸\n🎓 Рассматриваем кандидатов без опыта работы. Если у вас нет опыта, но есть желание учиться и развиваться, мы всему обучим. Обучение проводится за счет компании под руководством опытных наставников\nУ нас около 40 Минимаркетов по г. Астана (Правый и Левый берег)\nХочешь попробовать? Напиши — подскажу, как выйти на смену в ближайший магазин \nПишите на Whatsapp по номеру +77717375690",
+    "createdAt": "2026-08-31T12:35:34.723Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир-продавец в сеть мини-маркетов",
+    "description": "Наша сеть на рынке представлена с 2018 года в городах Алматы и Астаны. На данный момент у нас 100 магазинов и огромные планы на развитие и расширение нашей сети\n\nПишите на Whatsapp по номеру +77717375690\n\nЗадачи:\nРаботать на кассе (нал/безналичный расчет, всему научим)\nВыкладывать товары и следить за их свежестью\nПоддерживать порядок в зале\nПрисматривать за утренней выпечкой (вкусно пахнет, предупреждаем заранее )\nУчаствовать в ревизиях (раз в 3 месяца)\nМы предлагаем\n✅ Своевременную выплату заработной платы:\nзаработная плата выплачивается до 10 числа каждого месяца\nеженедельные авансы предоставляются со второго месяца работы в компании\n✅ Возможность карьерного роста и профессионального развития.\n✅ Официальное трудоустройство согласно Трудовому кодексу РК (пенсионные и социальные отчисления)\n✅ График работы: 2/2, с 08:00 до 23:00\n✅ Заработная плата: 220 000 ₸ оклад на руки + бонусы до 20.000 от продаж мини-маркета\n🚖 Такси за счет компании\nПосле 23:00 компания оплачивает такси через Яндекс Go\nПоездки осуществляются в пределах города.\nЛимит на одну поездку до 3 500 ₸\n🎓 Рассматриваем кандидатов без опыта работы. Если у вас нет опыта, но есть желание учиться и развиваться, мы всему обучим. Обучение проводится за счет компании под руководством опытных наставников\nУ нас около 40 Минимаркетов по г. Астана (Правый и Левый берег)\nХочешь попробовать? Напиши — подскажу, как выйти на смену в ближайший магазин \nПишите на Whatsapp по номеру +77717375690",
+    "datePosted": "2026-08-31",
+    "validThrough": "2026-09-30T12:35:34+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "KEY ONE",
+      "sameAs": "https://rabota.kz/company/6a9574d1ef40e40135f698f0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

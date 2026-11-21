@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5%20%D1%81%20%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8/6a2a8bbacf328800b13443b3",
+  "fetched_at": "2026-11-21T11:57:40+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMmE4YmJhY2YzMjg4MDBiMTM0NDNiMw==",
+    "cabinetId": "6a2a899ccc55dc008d21f04c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-11T10:19:38.762Z",
+    "position": "Специалист по работе с клиентами",
+    "status": "approved",
+    "salary": {
+      "from": 800000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2a8af5773dbe0051658874",
+      "displayedName": "Verdict24",
+      "name": "Времена",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a2a899ccc55dc008d21f04c",
+      "id": "Q29tcGFueTo2YTJhOGFmNTc3M2RiZTAwNTE2NTg4NzQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ведение переговоров",
+      "Работа с возражениями",
+      "Консультирование клиентов"
+    ],
+    "_id": "6a2a8bbacf328800b13443b3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"efn84\",\"text\":\"Мы - финансовая компания с отлаженными процессами и понятной системой мотивации. Ищем менеджера по работе с клиентами, для которого важны честность, порядочность и результат.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":86,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mdbg\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6uvj8\",\"text\":\"Полностью удалённый формат работы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fg9lr\",\"text\":\"График: 5/2, понедельник - пятница;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2s466\",\"text\":\"Фиксированная окладная часть + % от результата;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fm3nt\",\"text\":\"Своевременные выплаты заработной платы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f16k\",\"text\":\"Обучение и поддержка на этапе адаптации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f83ho\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8l76k\",\"text\":\"Консультирование клиентов по действующим финансовым продуктам и договорным обязательствам;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8gg0r\",\"text\":\"Помощь клиентам в подборе оптимального графика исполнения обязательств;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bklcu\",\"text\":\"Информирование о способах удалённого урегулирования вопросов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ckokr\",\"text\":\"Ведение отчётности в CRM-системе по итогам взаимодействия.\\n\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e7j2l\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f381h\",\"text\":\"Грамотная устная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"24ee6\",\"text\":\"Навыки ведения переговоров;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vce3\",\"text\":\"Наличие ПК и стабильного интернета.\\nОткликайтесь, если готовы стать частью нашей команды.\\n\\n\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmE4YmJhY2YzMjg4MDBiMTM0NDNiMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2a8bbacf328800b13443b3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2a8bbacf328800b13443b3",
+          "position": "Специалист по работе с клиентами",
+          "id": "Sm9iOjZhMmE4YmJhY2YzMjg4MDBiMTM0NDNiMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2a8af5773dbe0051658874",
+    "description": "Мы - финансовая компания с отлаженными процессами и понятной системой мотивации. Ищем менеджера по работе с клиентами, для которого важны честность, порядочность и результат.\n\nУсловия:\nПолностью удалённый формат работы;\nГрафик: 5/2, понедельник - пятница;\nФиксированная окладная часть + % от результата;\nСвоевременные выплаты заработной платы;\nОбучение и поддержка на этапе адаптации.\nОбязанности:\nКонсультирование клиентов по действующим финансовым продуктам и договорным обязательствам;\nПомощь клиентам в подборе оптимального графика исполнения обязательств;\nИнформирование о способах удалённого урегулирования вопросов;\nВедение отчётности в CRM-системе по итогам взаимодействия.\n\nТребования:\nГрамотная устная речь;\nНавыки ведения переговоров;\nНаличие ПК и стабильного интернета.\nОткликайтесь, если готовы стать частью нашей команды.\n\n",
+    "createdAt": "2026-06-11T10:19:38.751Z",
+    "stats": {
+      "views": 326,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по работе с клиентами",
+    "description": "Мы - финансовая компания с отлаженными процессами и понятной системой мотивации. Ищем менеджера по работе с клиентами, для которого важны честность, порядочность и результат.\n\nУсловия:\nПолностью удалённый формат работы;\nГрафик: 5/2, понедельник - пятница;\nФиксированная окладная часть + % от результата;\nСвоевременные выплаты заработной платы;\nОбучение и поддержка на этапе адаптации.\nОбязанности:\nКонсультирование клиентов по действующим финансовым продуктам и договорным обязательствам;\nПомощь клиентам в подборе оптимального графика исполнения обязательств;\nИнформирование о способах удалённого урегулирования вопросов;\nВедение отчётности в CRM-системе по итогам взаимодействия.\n\nТребования:\nГрамотная устная речь;\nНавыки ведения переговоров;\nНаличие ПК и стабильного интернета.\nОткликайтесь, если готовы стать частью нашей команды.\n\n",
+    "datePosted": "2026-06-11",
+    "validThrough": "2026-07-11T10:19:38+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Verdict24",
+      "sameAs": "https://rabota.kz/company/6a2a8af5773dbe0051658874"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

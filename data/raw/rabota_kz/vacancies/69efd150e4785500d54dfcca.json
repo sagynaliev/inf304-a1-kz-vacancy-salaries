@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%82%D1%8B%D1%80%D0%B0%D1%83/%D0%9F%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/69efd150e4785500d54dfcca",
+  "fetched_at": "2026-11-21T12:02:33+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZWZkMTUwZTQ3ODU1MDBkNTRkZmNjYQ==",
+    "cabinetId": "69efcc1fa7f1360011b6397c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-27T21:13:59.062Z",
+    "position": "Представитель",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69efcec59fabb80021b4e34a",
+      "displayedName": "Издательство",
+      "name": "Издательство Монблан",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69efcc1fa7f1360011b6397c",
+      "id": "Q29tcGFueTo2OWVmY2VjNTlmYWJiODAwMjFiNGUzNGE=",
+      "location": {
+        "name": "Атырау"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Атырау"
+    },
+    "skills": [
+      "Пунктуальность",
+      "Ответственность",
+      "Коммуникабельность."
+    ],
+    "_id": "69efd150e4785500d54dfcca",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"63bi3\",\"text\":\"Российская компания (B2B-сектор, сфера деятельности: издательская деятельность, полиграфическое производство) ищет представителя в Казахстане для поддержки операционной деятельности и взаимодействия с локальными партнёрами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnrrl\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51huj\",\"text\":\"Формат работы:\\n Частичная занятость, проектная работа (несколько задач в месяц, по необходимости)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3io6v\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kh42\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6tfr0\",\"text\":\"Представление интересов компании в Казахстане \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2gaad\",\"text\":\"Выполнение локальных поручений (документы, встречи, контроль процессов) \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"50d2\",\"text\":\"Содействие в организации поставок / проектов \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3a231\",\"text\":\"Предоставление краткой отчётности по выполненным задачам \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3r4fo\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1s6u1\",\"text\":\"Проживание в Казахстане (желательно Атырау) \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"asl4p\",\"text\":\"Ответственность и соблюдение сроков \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"26vvq\",\"text\":\"Умение самостоятельно организовывать работу \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8vhs3\",\"text\":\"Умение работать с персональным компьютером и базовыми программами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g24s\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6kve\",\"text\":\"Оплата: 200-300 usd на начальном этапе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41s34\",\"text\":\"Частичная занятость, Гибкий график \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2dsf\",\"text\":\"Долгосрочное сотрудничество при успешной работе \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5q88a\",\"text\":\"Возможность расширения роли \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qjuc\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2t6r9\",\"text\":\"Отклик:\\n Кратко расскажите о своём опыте и текущей занятости\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZWZkMTUwZTQ3ODU1MDBkNTRkZmNjYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69efd150e4785500d54dfcca",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69efd150e4785500d54dfcca",
+          "position": "Представитель",
+          "id": "Sm9iOjY5ZWZkMTUwZTQ3ODU1MDBkNTRkZmNjYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69efcec59fabb80021b4e34a",
+    "description": "Российская компания (B2B-сектор, сфера деятельности: издательская деятельность, полиграфическое производство) ищет представителя в Казахстане для поддержки операционной деятельности и взаимодействия с локальными партнёрами.\n\nФормат работы:\n Частичная занятость, проектная работа (несколько задач в месяц, по необходимости)\n\nОбязанности:\nПредставление интересов компании в Казахстане \nВыполнение локальных поручений (документы, встречи, контроль процессов) \nСодействие в организации поставок / проектов \nПредоставление краткой отчётности по выполненным задачам \nТребования:\nПроживание в Казахстане (желательно Атырау) \nОтветственность и соблюдение сроков \nУмение самостоятельно организовывать работу \nУмение работать с персональным компьютером и базовыми программами.\nУсловия:\nОплата: 200-300 usd на начальном этапе\nЧастичная занятость, Гибкий график \nДолгосрочное сотрудничество при успешной работе \nВозможность расширения роли \n\nОтклик:\n Кратко расскажите о своём опыте и текущей занятости",
+    "createdAt": "2026-04-27T21:12:48.398Z",
+    "stats": {
+      "views": 58,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Представитель",
+    "description": "Российская компания (B2B-сектор, сфера деятельности: издательская деятельность, полиграфическое производство) ищет представителя в Казахстане для поддержки операционной деятельности и взаимодействия с локальными партнёрами.\n\nФормат работы:\n Частичная занятость, проектная работа (несколько задач в месяц, по необходимости)\n\nОбязанности:\nПредставление интересов компании в Казахстане \nВыполнение локальных поручений (документы, встречи, контроль процессов) \nСодействие в организации поставок / проектов \nПредоставление краткой отчётности по выполненным задачам \nТребования:\nПроживание в Казахстане (желательно Атырау) \nОтветственность и соблюдение сроков \nУмение самостоятельно организовывать работу \nУмение работать с персональным компьютером и базовыми программами.\nУсловия:\nОплата: 200-300 usd на начальном этапе\nЧастичная занятость, Гибкий график \nДолгосрочное сотрудничество при успешной работе \nВозможность расширения роли \n\nОтклик:\n Кратко расскажите о своём опыте и текущей занятости",
+    "datePosted": "2026-04-27",
+    "validThrough": "2026-05-27T21:12:48+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Издательство",
+      "sameAs": "https://rabota.kz/company/69efcec59fabb80021b4e34a"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Атырау"
+      }
+    }
+  }
+}

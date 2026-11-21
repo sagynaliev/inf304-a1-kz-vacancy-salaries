@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D1%89%D0%B8%D0%BA/69f1e11d19a0170011f89667",
+  "fetched_at": "2026-11-21T12:02:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZjFlMTFkMTlhMDE3MDAxMWY4OTY2Nw==",
+    "cabinetId": "69f0728313a537005d27c05b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-30T07:02:22.835Z",
+    "position": "Каменщик",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f0741084caad00512f088b",
+      "displayedName": "ТОО АрхВэтСтрой",
+      "name": "АрхВэтСтрой",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-28T12:29:54.554Z",
+      "cabinetId": "69f0728313a537005d27c05b",
+      "id": "Q29tcGFueTo2OWYwNzQxMDg0Y2FhZDAwNTEyZjA4OGI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Кладка различных конструкций",
+      "Технические знания",
+      "Работа с инструментами"
+    ],
+    "_id": "69f1e11d19a0170011f89667",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fr1e4\",\"text\":\" Работа в г. Усть-Каменогорск. Каменщик — это квалифицированный строитель, возводящий стены, фундаменты и конструкции из кирпича, блоков и камня. Ключевые навыки включают умение читать чертежи, владение методами кирпичной и блочной кладки, использование инструментов (кельма, уровень), понимание свойств материалов и соблюдение техники безопасности. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5mt04\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emidv\",\"text\":\"Обратная связь: с. т. Виталий +7-705-502-59-75 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjFlMTFkMTlhMDE3MDAxMWY4OTY2Nw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f1e11d19a0170011f89667",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f1e11d19a0170011f89667",
+          "position": "Каменщик",
+          "id": "Sm9iOjY5ZjFlMTFkMTlhMDE3MDAxMWY4OTY2Nw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f0741084caad00512f088b",
+    "description": " Работа в г. Усть-Каменогорск. Каменщик — это квалифицированный строитель, возводящий стены, фундаменты и конструкции из кирпича, блоков и камня. Ключевые навыки включают умение читать чертежи, владение методами кирпичной и блочной кладки, использование инструментов (кельма, уровень), понимание свойств материалов и соблюдение техники безопасности. \n \nОбратная связь: с. т. Виталий +7-705-502-59-75 ",
+    "createdAt": "2026-04-29T10:44:45.683Z",
+    "stats": {
+      "views": 52,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Каменщик",
+    "description": " Работа в г. Усть-Каменогорск. Каменщик — это квалифицированный строитель, возводящий стены, фундаменты и конструкции из кирпича, блоков и камня. Ключевые навыки включают умение читать чертежи, владение методами кирпичной и блочной кладки, использование инструментов (кельма, уровень), понимание свойств материалов и соблюдение техники безопасности. \n \nОбратная связь: с. т. Виталий +7-705-502-59-75 ",
+    "datePosted": "2026-04-29",
+    "validThrough": "2026-05-29T10:44:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО АрхВэтСтрой",
+      "sameAs": "https://rabota.kz/company/69f0741084caad00512f088b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

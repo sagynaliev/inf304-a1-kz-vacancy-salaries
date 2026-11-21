@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82/6a7967056183ec00390aafaf",
+  "fetched_at": "2026-11-21T11:51:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhNzk2NzA1NjE4M2VjMDAzOTBhYWZhZg==",
+    "cabinetId": "6a7962819063a40021cd7817",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-10T05:52:05.825Z",
+    "position": "Консультант",
+    "status": "approved",
+    "salary": {
+      "from": 160000,
+      "to": 180000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7963acd727b0002d653098",
+      "displayedName": "\"Дилижанс\"",
+      "name": "Зиновьева",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a7962819063a40021cd7817",
+      "id": "Q29tcGFueTo2YTc5NjNhY2Q3MjdiMDAwMmQ2NTMwOTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Клиенториентированность",
+      "Стрессоустойчивость",
+      "Наыки шитья приветствуются"
+    ],
+    "_id": "6a7967056183ec00390aafaf",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2pjtd\",\"text\":\"В салон карнавальных костюмов Дилижанс-шоу требуется костюмер.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f638q\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"483ra\",\"text\":\"· помощь клиентам в подборе образа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d2gpq\",\"text\":\"· подготовка костюмов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9tjl\",\"text\":\"· поддержание порядка в салоне, уход за костюмами и реквизитами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"es1pf\",\"text\":\"· консультирование в салоне и по телефону (звонки, Whatsapp)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ar4q7\",\"text\":\"· помощь в инвентаризации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kprs\",\"text\":\"Возраст от 23 до 46 лет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9kf8\",\"text\":\"Можно без опыта в подобной сфере, есть обучение\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nq27\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cneos\",\"text\":\"· ответственность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40usa\",\"text\":\"· коммуникабельность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6mhuu\",\"text\":\"· стрессоустойчивость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4nb0\",\"text\":\"· выносливость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7lhbh\",\"text\":\"· опыт работы значения не имеет, приветствуются навыки шитья и творческий подход\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ekkn\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5otpg\",\"text\":\"· график работы: 5/2, с 10:00 до 19:00 или с 11:00 до 20:00.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vqia\",\"text\":\"· выходные плавающие.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4n7f\",\"text\":\"· своевременная выплата заработной платы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzk2NzA1NjE4M2VjMDAzOTBhYWZhZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7967056183ec00390aafaf",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7967056183ec00390aafaf",
+          "position": "Консультант",
+          "id": "Sm9iOjZhNzk2NzA1NjE4M2VjMDAzOTBhYWZhZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7963acd727b0002d653098",
+    "description": "В салон карнавальных костюмов Дилижанс-шоу требуется костюмер.\nОбязанности:\n· помощь клиентам в подборе образа\n· подготовка костюмов\n· поддержание порядка в салоне, уход за костюмами и реквизитами\n· консультирование в салоне и по телефону (звонки, Whatsapp)\n· помощь в инвентаризации\nВозраст от 23 до 46 лет.\nМожно без опыта в подобной сфере, есть обучение\nТребования:\n· ответственность\n· коммуникабельность\n· стрессоустойчивость\n· выносливость\n· опыт работы значения не имеет, приветствуются навыки шитья и творческий подход\nУсловия:\n· график работы: 5/2, с 10:00 до 19:00 или с 11:00 до 20:00.\n· выходные плавающие.\n· своевременная выплата заработной платы",
+    "createdAt": "2026-08-10T05:52:05.822Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Консультант",
+    "description": "В салон карнавальных костюмов Дилижанс-шоу требуется костюмер.\nОбязанности:\n· помощь клиентам в подборе образа\n· подготовка костюмов\n· поддержание порядка в салоне, уход за костюмами и реквизитами\n· консультирование в салоне и по телефону (звонки, Whatsapp)\n· помощь в инвентаризации\nВозраст от 23 до 46 лет.\nМожно без опыта в подобной сфере, есть обучение\nТребования:\n· ответственность\n· коммуникабельность\n· стрессоустойчивость\n· выносливость\n· опыт работы значения не имеет, приветствуются навыки шитья и творческий подход\nУсловия:\n· график работы: 5/2, с 10:00 до 19:00 или с 11:00 до 20:00.\n· выходные плавающие.\n· своевременная выплата заработной платы",
+    "datePosted": "2026-08-10",
+    "validThrough": "2026-09-10T05:52:05+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "\"Дилижанс\"",
+      "sameAs": "https://rabota.kz/company/6a7963acd727b0002d653098"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 180000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

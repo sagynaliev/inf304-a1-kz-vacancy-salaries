@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a421010b163f301ad02d3d5",
+  "fetched_at": "2026-11-21T11:55:28+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNDIxMDEwYjE2M2YzMDFhZDAyZDNkNQ==",
+    "cabinetId": "6a32c277b576b400d59af102",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-29T06:26:24.580Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a32c33c778aea0141c0de83",
+      "displayedName": "ALASTOR",
+      "name": "ALASTOR",
+      "orgType": 27,
+      "bin": null,
+      "verified": "2026-06-18T12:17:26.702Z",
+      "cabinetId": "6a32c277b576b400d59af102",
+      "id": "Q29tcGFueTo2YTMyYzMzYzc3OGFlYTAxNDFjMGRlODM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "1c",
+      "Платить налоги",
+      "Выписать счёт-фактуру"
+    ],
+    "_id": "6a421010b163f301ad02d3d5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1kcbn\",\"text\":\"Требуется опытный бухгалтер на полную занятость. Кандидат должен уверенно владеть бухгалтерским учетом в Республике Казахстан и программами 1С, иметь опыт ведения импортно-экспортных операций, своевременно выполнять все бухгалтерские и налоговые задачи компании, а также свободно владеть русским языком.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDIxMDEwYjE2M2YzMDFhZDAyZDNkNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a421010b163f301ad02d3d5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a421010b163f301ad02d3d5",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhNDIxMDEwYjE2M2YzMDFhZDAyZDNkNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a32c33c778aea0141c0de83",
+    "description": "Требуется опытный бухгалтер на полную занятость. Кандидат должен уверенно владеть бухгалтерским учетом в Республике Казахстан и программами 1С, иметь опыт ведения импортно-экспортных операций, своевременно выполнять все бухгалтерские и налоговые задачи компании, а также свободно владеть русским языком.",
+    "createdAt": "2026-06-29T06:26:24.578Z",
+    "stats": {
+      "views": 153,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Требуется опытный бухгалтер на полную занятость. Кандидат должен уверенно владеть бухгалтерским учетом в Республике Казахстан и программами 1С, иметь опыт ведения импортно-экспортных операций, своевременно выполнять все бухгалтерские и налоговые задачи компании, а также свободно владеть русским языком.",
+    "datePosted": "2026-06-29",
+    "validThrough": "2026-07-29T06:26:24+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ALASTOR",
+      "sameAs": "https://rabota.kz/company/6a32c33c778aea0141c0de83"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

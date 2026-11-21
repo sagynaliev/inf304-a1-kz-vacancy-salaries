@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a86bb3badef550045a78e30",
+  "fetched_at": "2026-11-21T11:49:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhODZiYjNiYWRlZjU1MDA0NWE3OGUzMA==",
+    "cabinetId": "6a86b930e282920099184037",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-20T08:32:51.023Z",
+    "position": "Озеленитель",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a86baad797b75005135c67c",
+      "displayedName": "Green Line",
+      "name": "Green Line Construction Astana",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-20T10:51:54.408Z",
+      "cabinetId": "6a86b930e282920099184037",
+      "id": "Q29tcGFueTo2YTg2YmFhZDc5N2I3NTAwNTEzNWM2N2M=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a86bb3badef550045a78e30",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"77n7r\",\"text\":\" Требуется рабочий на озеленение ( мужчина ) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"366vn\",\"text\":\"Обед от организации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"729tk\",\"text\":\" Воскресенье выходной \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODZiYjNiYWRlZjU1MDA0NWE3OGUzMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a86bb3badef550045a78e30",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a86bb3badef550045a78e30",
+          "position": "Озеленитель",
+          "id": "Sm9iOjZhODZiYjNiYWRlZjU1MDA0NWE3OGUzMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a86baad797b75005135c67c",
+    "description": " Требуется рабочий на озеленение ( мужчина ) \nОбед от организации\n Воскресенье выходной ",
+    "createdAt": "2026-08-20T08:30:51.154Z",
+    "stats": {
+      "views": 159,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Озеленитель",
+    "description": " Требуется рабочий на озеленение ( мужчина ) \nОбед от организации\n Воскресенье выходной ",
+    "datePosted": "2026-08-20",
+    "validThrough": "2026-09-20T08:30:51+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Green Line",
+      "sameAs": "https://rabota.kz/company/6a86baad797b75005135c67c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

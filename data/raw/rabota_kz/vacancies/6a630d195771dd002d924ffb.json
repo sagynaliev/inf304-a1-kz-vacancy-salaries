@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a630d195771dd002d924ffb",
+  "fetched_at": "2026-11-21T11:53:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNjMwZDE5NTc3MWRkMDAyZDkyNGZmYg==",
+    "cabinetId": "5d6f6d0f8b702b000f630038",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-24T07:03:38.964Z",
+    "position": "Торговый представитель",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d6f6e06d661d8000f766811",
+      "displayedName": "",
+      "name": "АИФcosmetic",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2019-09-04T09:47:24.680Z",
+      "cabinetId": "5d6f6d0f8b702b000f630038",
+      "id": "Q29tcGFueTo1ZDZmNmUwNmQ2NjFkODAwMGY3NjY4MTE=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Целеустремленность ",
+      "Ответственность ",
+      "Умение общаться с людьми"
+    ],
+    "_id": "6a630d195771dd002d924ffb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4k86c\",\"text\":\"Компания АИФ cosmetic имеет большой опыт работы на рынке красоты, занимает лидирующие позиции в Казахстане и является эксклюзивным официальным дистрибьютором, широкого спектра профессиональных брендов Beauty индустрии. Мы зарекомендовали себя как компания, профессиональная в своем деле и идущая в ногу с модными тенденциями, способная удовлетворять высокие стандарты наших клиентов. В настоящее время компания активно развивается на всей территории Казахстана, предлагая инновационные и перспективные торговые марки мастерам Beauty индустрии!\\nПриглашаем в свою команду целеустремленных, активных, нацеленных на успех профессионалов.\\nОбязанности: Реализация и продвижение косметики известных торговых марок: \\\"LUXVISAGE\\\", \\\"Фитокосметик\\\", \\\"Белгейтс\\\", \\\"Алва\\\", \\\"XXI век\\\", \\\"Sola mio\\\", \\\"AURELIA\\\", \\\"PLATINUM\\\" и др.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":543,\"length\":89,\"style\":\"ITALIC\"},{\"offset\":633,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpn02\",\"text\":\"работа с торговыми точками по г. Темиртау\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8697n\",\"text\":\"выполнение планов продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"85ua2\",\"text\":\"развитие вверенной территории\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6e9bs\",\"text\":\"презентация продукции\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d48er\",\"text\":\"регулярное посещение клиентов по маршруту\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ugms\",\"text\":\"Что хотим от кандидата:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"flo07\",\"text\":\"Активная жизненная позиция\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37nlu\",\"text\":\"Самостоятельность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cach5\",\"text\":\"Ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bkm1d\",\"text\":\"коммуникационные навыки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"avt2v\",\"text\":\"Исполнительность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a9b1l\",\"text\":\"Быстрая обучаемость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5i2rr\",\"text\":\"Что предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b96af\",\"text\":\"Работу в большой компании, с многолетней успешной историей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dol47\",\"text\":\"оклад+%\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"borgg\",\"text\":\"Обучение, тренинги, мастер-классы, поездки на конференции за рубеж отличившимся сотрудникам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"732gs\",\"text\":\"Возможность для развития\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ba7se\",\"text\":\"Оформление с полным соц. пакетом, полноценным отпуском, больничным - всё как у людей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbjji\",\"text\":\"График работы - с 09.00 до 18.00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ec657\",\"text\":\"корпоративная связь, проездные\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjMwZDE5NTc3MWRkMDAyZDkyNGZmYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a630d195771dd002d924ffb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a630d195771dd002d924ffb",
+          "position": "Торговый представитель",
+          "id": "Sm9iOjZhNjMwZDE5NTc3MWRkMDAyZDkyNGZmYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d6f6e06d661d8000f766811",
+    "description": "Компания АИФ cosmetic имеет большой опыт работы на рынке красоты, занимает лидирующие позиции в Казахстане и является эксклюзивным официальным дистрибьютором, широкого спектра профессиональных брендов Beauty индустрии. Мы зарекомендовали себя как компания, профессиональная в своем деле и идущая в ногу с модными тенденциями, способная удовлетворять высокие стандарты наших клиентов. В настоящее время компания активно развивается на всей территории Казахстана, предлагая инновационные и перспективные торговые марки мастерам Beauty индустрии!\nПриглашаем в свою команду целеустремленных, активных, нацеленных на успех профессионалов.\nОбязанности: Реализация и продвижение косметики известных торговых марок: \"LUXVISAGE\", \"Фитокосметик\", \"Белгейтс\", \"Алва\", \"XXI век\", \"Sola mio\", \"AURELIA\", \"PLATINUM\" и др.\nработа с торговыми точками по г. Темиртау\nвыполнение планов продаж\nразвитие вверенной территории\nпрезентация продукции\nрегулярное посещение клиентов по маршруту\nЧто хотим от кандидата:\nАктивная жизненная позиция\nСамостоятельность\nОтветственность\nкоммуникационные навыки\nИсполнительность\nБыстрая обучаемость\nЧто предлагаем:\nРаботу в большой компании, с многолетней успешной историей\nоклад+%\nОбучение, тренинги, мастер-классы, поездки на конференции за рубеж отличившимся сотрудникам\nВозможность для развития\nОформление с полным соц. пакетом, полноценным отпуском, больничным - всё как у людей\nГрафик работы - с 09.00 до 18.00\nкорпоративная связь, проездные",
+    "createdAt": "2026-07-24T06:58:33.282Z",
+    "stats": {
+      "views": 74,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель",
+    "description": "Компания АИФ cosmetic имеет большой опыт работы на рынке красоты, занимает лидирующие позиции в Казахстане и является эксклюзивным официальным дистрибьютором, широкого спектра профессиональных брендов Beauty индустрии. Мы зарекомендовали себя как компания, профессиональная в своем деле и идущая в ногу с модными тенденциями, способная удовлетворять высокие стандарты наших клиентов. В настоящее время компания активно развивается на всей территории Казахстана, предлагая инновационные и перспективные торговые марки мастерам Beauty индустрии!\nПриглашаем в свою команду целеустремленных, активных, нацеленных на успех профессионалов.\nОбязанности: Реализация и продвижение косметики известных торговых марок: \"LUXVISAGE\", \"Фитокосметик\", \"Белгейтс\", \"Алва\", \"XXI век\", \"Sola mio\", \"AURELIA\", \"PLATINUM\" и др.\nработа с торговыми точками по г. Темиртау\nвыполнение планов продаж\nразвитие вверенной территории\nпрезентация продукции\nрегулярное посещение клиентов по маршруту\nЧто хотим от кандидата:\nАктивная жизненная позиция\nСамостоятельность\nОтветственность\nкоммуникационные навыки\nИсполнительность\nБыстрая обучаемость\nЧто предлагаем:\nРаботу в большой компании, с многолетней успешной историей\nоклад+%\nОбучение, тренинги, мастер-классы, поездки на конференции за рубеж отличившимся сотрудникам\nВозможность для развития\nОформление с полным соц. пакетом, полноценным отпуском, больничным - всё как у людей\nГрафик работы - с 09.00 до 18.00\nкорпоративная связь, проездные",
+    "datePosted": "2026-07-24",
+    "validThrough": "2026-08-24T06:58:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АИФcosmetic",
+      "sameAs": "https://rabota.kz/company/5d6f6e06d661d8000f766811"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

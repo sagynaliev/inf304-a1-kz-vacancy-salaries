@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6ad9b572991843002d66c64c",
+  "fetched_at": "2026-11-21T11:41:20+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZDliNTcyOTkxODQzMDAyZDY2YzY0Yw==",
+    "cabinetId": "6ad9b11f6693731fe9cab364",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-22T07:12:51.492Z",
+    "position": "Специалист по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ad9b391c63af41ff51cea59",
+      "displayedName": "ТОО \"Ауыл Телеком\"",
+      "name": "\"Ауыл Телеком\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ad9b11f6693731fe9cab364",
+      "id": "Q29tcGFueTo2YWQ5YjM5MWM2M2FmNDFmZjUxY2VhNTk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Навыки продаж и консультирования клиентов",
+      "Понимание принципов работы мобильных сетей",
+      "Привлечение клиентов"
+    ],
+    "_id": "6ad9b572991843002d66c64c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9fceo\",\"text\":\" Хантер Департамента продаж и корпоративного бизнеса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ufhq\",\"text\":\"Основные обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a9kf\",\"text\":\"1. Организация и участие в запуске БС (координация на местах);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0ohr\",\"text\":\"2. Сотрудничество с сельскими магазинами и предприятиями для размещения рекламы услуг АТ; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"93eop\",\"text\":\"3. Проведение презентаций услуг (FWA/4G, GPON и др.) \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c6j5v\",\"text\":\"4. Активное привлечение абонентов (полевые продажи), применение элементов телемаркетинга;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bov56\",\"text\":\"5. Взаимодействие с акиматами и локальными структурами;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9lflk\",\"text\":\"6. Проведение полевых исследований (спрос, покрытие, конкуренты);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d3c2\",\"text\":\"7. Формирование и сдача отчетности по продажам;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qb6u\",\"text\":\"Подключение абонентов (при необходимости). \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDliNTcyOTkxODQzMDAyZDY2YzY0Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad9b572991843002d66c64c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad9b572991843002d66c64c",
+          "position": "Специалист по продажам",
+          "id": "Sm9iOjZhZDliNTcyOTkxODQzMDAyZDY2YzY0Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ad9b391c63af41ff51cea59",
+    "description": " Хантер Департамента продаж и корпоративного бизнеса.\nОсновные обязанности: \n1. Организация и участие в запуске БС (координация на местах);\n2. Сотрудничество с сельскими магазинами и предприятиями для размещения рекламы услуг АТ; \n3. Проведение презентаций услуг (FWA/4G, GPON и др.) \n4. Активное привлечение абонентов (полевые продажи), применение элементов телемаркетинга;\n5. Взаимодействие с акиматами и локальными структурами;\n6. Проведение полевых исследований (спрос, покрытие, конкуренты);\n7. Формирование и сдача отчетности по продажам;\nПодключение абонентов (при необходимости). ",
+    "createdAt": "2026-10-22T07:04:18.141Z",
+    "stats": {
+      "views": 35,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по продажам",
+    "description": " Хантер Департамента продаж и корпоративного бизнеса.\nОсновные обязанности: \n1. Организация и участие в запуске БС (координация на местах);\n2. Сотрудничество с сельскими магазинами и предприятиями для размещения рекламы услуг АТ; \n3. Проведение презентаций услуг (FWA/4G, GPON и др.) \n4. Активное привлечение абонентов (полевые продажи), применение элементов телемаркетинга;\n5. Взаимодействие с акиматами и локальными структурами;\n6. Проведение полевых исследований (спрос, покрытие, конкуренты);\n7. Формирование и сдача отчетности по продажам;\nПодключение абонентов (при необходимости). ",
+    "datePosted": "2026-10-22",
+    "validThrough": "2026-11-22T07:04:18+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Ауыл Телеком\"",
+      "sameAs": "https://rabota.kz/company/6ad9b391c63af41ff51cea59"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 180000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

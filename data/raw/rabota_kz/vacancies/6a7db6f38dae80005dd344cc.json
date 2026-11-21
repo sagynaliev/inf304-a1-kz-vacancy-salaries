@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B5/6a7db6f38dae80005dd344cc",
+  "fetched_at": "2026-11-21T11:50:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhN2RiNmYzOGRhZTgwMDA1ZGQzNDRjYw==",
+    "cabinetId": "6a7448c2e39a94002d3af687",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-13T12:37:29.158Z",
+    "position": "Специалист по технической поддержке",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7449e3e39a94002d3af72c",
+      "displayedName": "«RestoIT»",
+      "name": "«RestoIT»",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-06T12:17:18.467Z",
+      "cabinetId": "6a7448c2e39a94002d3af687",
+      "id": "Q29tcGFueTo2YTc0NDllM2UzOWE5NDAwMmQzYWY3MmM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Диагностика IT инфраструктуры и ПО",
+      "Интеграции и оборудование",
+      "Работа с клиентом и удаленная поддержка"
+    ],
+    "_id": "6a7db6f38dae80005dd344cc",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"b51mo\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33m5l\",\"text\":\"Инженер технической поддержки iiko\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jcd2\",\"text\":\"Мы — компания RestoIT, специализируемся на автоматизации ресторанного бизнеса и внедрении системы iiko.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8m94\",\"text\":\"Ищем инженера технической поддержки, который хочет развиваться в IT-сфере и работать с востребованными технологиями автоматизации бизнеса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"86pvf\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ddmp\",\"text\":\"Заработную плату: оклад + KPI (без потолка)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4mfh8\",\"text\":\"Полное обучение и ввод в должность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eod53\",\"text\":\"График работы 5/2, с 10:00 до 19:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a45mb\",\"text\":\"Своевременную выплату заработной платы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ceie0\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecp3q\",\"text\":\"Приём и обработка заявок клиентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f8asu\",\"text\":\"Консультирование пользователей по программному обеспечению\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fscl0\",\"text\":\"Настройка и сопровождение системы iiko\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aqg0f\",\"text\":\"Выезды к клиентам при необходимости\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qfdg\",\"text\":\"Установка и настройка оборудования и программного обеспечения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4uij0\",\"text\":\"Обучение клиентов работе в системе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3to9m\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3r3sb\",\"text\":\"Грамотная речь и навыки общения\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"et3hm\",\"text\":\"Ответственность и организованность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1l3jd\",\"text\":\"Быстрая обучаемость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8a7n9\",\"text\":\"Уверенное владение ПК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7p3ff\",\"text\":\"Базовые знания локальных сетей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5go03\",\"text\":\"Навыки переустановки операционной системы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fp03\",\"text\":\"Понимание устройства ПК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3oj64\",\"text\":\"Рассматриваем кандидатов:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"acpv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0ejb\",\"text\":\"С профильным образованием и хорошим знанием ПК и желанием развиваться в IT-сфере.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"58me7\",\"text\":\"Опытом работы в технической поддержке или системного администратора\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dhbhj\",\"text\":\"Будет преимуществом:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cs9ip\",\"text\":\"Опыт работы с iiko\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8blr3\",\"text\":\"Опыт работы в технической поддержке\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qd71\",\"text\":\"Система оплаты труда\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3lbiu\",\"text\":\"Первые 3 месяца\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7duh\",\"text\":\"Фиксированный оклад за должность инженера технической поддержки — 220 000 тенге.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":80,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dambi\",\"text\":\"Доплата за функционал ведение складского учета и админстративной офисной работы — 150 000 тенге в месяц.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":104,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ej9tr\",\"text\":\"После прохождения обучения и получения сертификата iiko\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":55,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5hlc\",\"text\":\"Базовый оклад — 100 000 тенге;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5luo4\",\"text\":\"Дополнительно оплачиваются все выполненные задачи по установленным тарифам. Базовые задачи поступают непрерывно и выполнить план не сложно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"arshf\",\"text\":\"Бонус за выполнение 150+ задач в месяц - 25.000 тг\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d71ts\",\"text\":\"Каждая выполненная задача имеет фиксированную стоимость. Доход сотрудника напрямую зависит от объема выполненных работ.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ig15\",\"text\":\"При выполнении задач на сумму свыше 100 000 тенге применяется повышающий коэффициент, что позволяет дополнительно увеличить доход.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vlp2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdf98\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5t1l6\",\"text\":\"В общей сложности к начислению заработной платы со всем функционалом от 350000 тенге\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2RiNmYzOGRhZTgwMDA1ZGQzNDRjYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7db6f38dae80005dd344cc",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7db6f38dae80005dd344cc",
+          "position": "Специалист по технической поддержке",
+          "id": "Sm9iOjZhN2RiNmYzOGRhZTgwMDA1ZGQzNDRjYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7449e3e39a94002d3af72c",
+    "description": " \nИнженер технической поддержки iiko\nМы — компания RestoIT, специализируемся на автоматизации ресторанного бизнеса и внедрении системы iiko.\nИщем инженера технической поддержки, который хочет развиваться в IT-сфере и работать с востребованными технологиями автоматизации бизнеса.\nМы предлагаем:\nЗаработную плату: оклад + KPI (без потолка)\nПолное обучение и ввод в должность\nГрафик работы 5/2, с 10:00 до 19:00\nСвоевременную выплату заработной платы\nОбязанности:\nПриём и обработка заявок клиентов\nКонсультирование пользователей по программному обеспечению\nНастройка и сопровождение системы iiko\nВыезды к клиентам при необходимости\nУстановка и настройка оборудования и программного обеспечения\nОбучение клиентов работе в системе\nТребования:\nГрамотная речь и навыки общения\nОтветственность и организованность\nБыстрая обучаемость\nУверенное владение ПК\nБазовые знания локальных сетей\nНавыки переустановки операционной системы\nПонимание устройства ПК\nРассматриваем кандидатов:\n\nС профильным образованием и хорошим знанием ПК и желанием развиваться в IT-сфере.\nОпытом работы в технической поддержке или системного администратора\nБудет преимуществом:\nОпыт работы с iiko\nОпыт работы в технической поддержке\nСистема оплаты труда\nПервые 3 месяца\nФиксированный оклад за должность инженера технической поддержки — 220 000 тенге.\nДоплата за функционал ведение складского учета и админстративной офисной работы — 150 000 тенге в месяц.\nПосле прохождения обучения и получения сертификата iiko\nБазовый оклад — 100 000 тенге;\nДополнительно оплачиваются все выполненные задачи по установленным тарифам. Базовые задачи поступают непрерывно и выполнить план не сложно.\nБонус за выполнение 150+ задач в месяц - 25.000 тг\nКаждая выполненная задача имеет фиксированную стоимость. Доход сотрудника напрямую зависит от объема выполненных работ.\nПри выполнении задач на сумму свыше 100 000 тенге применяется повышающий коэффициент, что позволяет дополнительно увеличить доход.\n\n\nВ общей сложности к начислению заработной платы со всем функционалом от 350000 тенге",
+    "createdAt": "2026-08-13T12:22:11.183Z",
+    "stats": {
+      "views": 201,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по технической поддержке",
+    "description": " \nИнженер технической поддержки iiko\nМы — компания RestoIT, специализируемся на автоматизации ресторанного бизнеса и внедрении системы iiko.\nИщем инженера технической поддержки, который хочет развиваться в IT-сфере и работать с востребованными технологиями автоматизации бизнеса.\nМы предлагаем:\nЗаработную плату: оклад + KPI (без потолка)\nПолное обучение и ввод в должность\nГрафик работы 5/2, с 10:00 до 19:00\nСвоевременную выплату заработной платы\nОбязанности:\nПриём и обработка заявок клиентов\nКонсультирование пользователей по программному обеспечению\nНастройка и сопровождение системы iiko\nВыезды к клиентам при необходимости\nУстановка и настройка оборудования и программного обеспечения\nОбучение клиентов работе в системе\nТребования:\nГрамотная речь и навыки общения\nОтветственность и организованность\nБыстрая обучаемость\nУверенное владение ПК\nБазовые знания локальных сетей\nНавыки переустановки операционной системы\nПонимание устройства ПК\nРассматриваем кандидатов:\n\nС профильным образованием и хорошим знанием ПК и желанием развиваться в IT-сфере.\nОпытом работы в технической поддержке или системного администратора\nБудет преимуществом:\nОпыт работы с iiko\nОпыт работы в технической поддержке\nСистема оплаты труда\nПервые 3 месяца\nФиксированный оклад за должность инженера технической поддержки — 220 000 тенге.\nДоплата за функционал ведение складского учета и админстративной офисной работы — 150 000 тенге в месяц.\nПосле прохождения обучения и получения сертификата iiko\nБазовый оклад — 100 000 тенге;\nДополнительно оплачиваются все выполненные задачи по установленным тарифам. Базовые задачи поступают непрерывно и выполнить план не сложно.\nБонус за выполнение 150+ задач в месяц - 25.000 тг\nКаждая выполненная задача имеет фиксированную стоимость. Доход сотрудника напрямую зависит от объема выполненных работ.\nПри выполнении задач на сумму свыше 100 000 тенге применяется повышающий коэффициент, что позволяет дополнительно увеличить доход.\n\n\nВ общей сложности к начислению заработной платы со всем функционалом от 350000 тенге",
+    "datePosted": "2026-08-13",
+    "validThrough": "2026-09-13T12:22:11+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "«RestoIT»",
+      "sameAs": "https://rabota.kz/company/6a7449e3e39a94002d3af72c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

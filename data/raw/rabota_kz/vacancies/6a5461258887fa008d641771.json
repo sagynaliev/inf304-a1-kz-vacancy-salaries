@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C-%D1%81%D0%B0%D0%BD%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA/6a5461258887fa008d641771",
+  "fetched_at": "2026-11-21T11:54:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNTQ2MTI1ODg4N2ZhMDA4ZDY0MTc3MQ==",
+    "cabinetId": "6965fc114bcd9b001176ede1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-13T03:53:09.468Z",
+    "position": "Слесарь-сантехник",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6965fcbf0f3b1a002d18ebd0",
+      "displayedName": null,
+      "name": "Байтерек Техно",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-13T12:30:21.563Z",
+      "cabinetId": "6965fc114bcd9b001176ede1",
+      "id": "Q29tcGFueTo2OTY1ZmNiZjBmM2IxYTAwMmQxOGViZDA=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ищем слесаря-сантехника, можно без опыта"
+    ],
+    "_id": "6a5461258887fa008d641771",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3hu6j\",\"text\":\"Требуется слесарь-сантехник \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47j6\",\"text\":\"Можно без опыта, обучим\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ddpm\",\"text\":\"график 5/2 с 9:00-18:00, суббота до обеда \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6qb1l\",\"text\":\"оплата от 350 000тг ежемесячно + доплата за переработки + бонусы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3nuj\",\"text\":\"Рассматриваем соискателей до 30 лет. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cm3d1\",\"text\":\"Язык - русский\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3l7qb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"jgn4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNTQ2MTI1ODg4N2ZhMDA4ZDY0MTc3MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a5461258887fa008d641771",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a5461258887fa008d641771",
+          "position": "Слесарь-сантехник",
+          "id": "Sm9iOjZhNTQ2MTI1ODg4N2ZhMDA4ZDY0MTc3MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6965fcbf0f3b1a002d18ebd0",
+    "description": "Требуется слесарь-сантехник \nМожно без опыта, обучим\nграфик 5/2 с 9:00-18:00, суббота до обеда \nоплата от 350 000тг ежемесячно + доплата за переработки + бонусы\nРассматриваем соискателей до 30 лет. \nЯзык - русский\n\n",
+    "createdAt": "2026-07-13T03:53:09.466Z",
+    "stats": {
+      "views": 102,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Слесарь-сантехник",
+    "description": "Требуется слесарь-сантехник \nМожно без опыта, обучим\nграфик 5/2 с 9:00-18:00, суббота до обеда \nоплата от 350 000тг ежемесячно + доплата за переработки + бонусы\nРассматриваем соискателей до 30 лет. \nЯзык - русский\n\n",
+    "datePosted": "2026-07-13",
+    "validThrough": "2026-08-13T03:53:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Байтерек Техно",
+      "sameAs": "https://rabota.kz/company/6965fcbf0f3b1a002d18ebd0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

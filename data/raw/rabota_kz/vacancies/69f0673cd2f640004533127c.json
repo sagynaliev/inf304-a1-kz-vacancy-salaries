@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%B0%D0%BD%D1%86%D0%BE%D1%80/69f0673cd2f640004533127c",
+  "fetched_at": "2026-11-21T12:02:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZjA2NzNjZDJmNjQwMDA0NTMzMTI3Yw==",
+    "cabinetId": "69f06509915bd8005107119a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-28T07:52:37.606Z",
+    "position": "Танцор",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f0670751b89b0045460e52",
+      "displayedName": "WOW Entertainment",
+      "name": "WOW Entertainment",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69f06509915bd8005107119a",
+      "id": "Q29tcGFueTo2OWYwNjcwNzUxYjg5YjAwNDU0NjBlNTI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69f0673cd2f640004533127c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"atslf\",\"text\":\"ХОЧЕШЬ ЗАРАБАТЫВАТЬ 300 000+ И ПРИ ЭТОМ ТАНЦЕВАТЬ, ОБЩАТЬСЯ И БЫТЬ В ЦЕНТРЕ ВНИМАНИЯ?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5eugp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dr2ud\",\"text\":\"Тогда тебе в команду WOW Entertainment \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7b2sg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ueel\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hlo0\",\"text\":\"— Вести прямые эфиры\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3nmpb\",\"text\":\"— Общаться со зрителями\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vm3s\",\"text\":\"— Петь, танцевать, участвовать в конкурсах\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gsu0\",\"text\":\"— Создавать настроение и набирать аудиторию\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehari\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"apst4\",\"text\":\"Доход:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fcdr7\",\"text\":\"— 300 000 фикс\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cngjh\",\"text\":\"— + 50 000 бонус за дисциплину\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c24os\",\"text\":\"— + ежедневные бонусы за выполнение целей \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d07qe\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1pof\",\"text\":\" График: 6/1, с 12:00 до 20:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ddren\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a6j4\",\"text\":\"Опыт не обязателен:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f741v\",\"text\":\"— Обучим с нуля\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35mj7\",\"text\":\"— Хореографы помогут прокачать навыки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15e6g\",\"text\":\"— Менеджеры будут рядом на каждом этапе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"acv59\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjA2NzNjZDJmNjQwMDA0NTMzMTI3Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f0673cd2f640004533127c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f0673cd2f640004533127c",
+          "position": "Танцор",
+          "id": "Sm9iOjY5ZjA2NzNjZDJmNjQwMDA0NTMzMTI3Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f0670751b89b0045460e52",
+    "description": "ХОЧЕШЬ ЗАРАБАТЫВАТЬ 300 000+ И ПРИ ЭТОМ ТАНЦЕВАТЬ, ОБЩАТЬСЯ И БЫТЬ В ЦЕНТРЕ ВНИМАНИЯ?\n\nТогда тебе в команду WOW Entertainment \n\nЧто нужно делать:\n— Вести прямые эфиры\n— Общаться со зрителями\n— Петь, танцевать, участвовать в конкурсах\n— Создавать настроение и набирать аудиторию\n\nДоход:\n— 300 000 фикс\n— + 50 000 бонус за дисциплину\n— + ежедневные бонусы за выполнение целей \n\n График: 6/1, с 12:00 до 20:00\n\nОпыт не обязателен:\n— Обучим с нуля\n— Хореографы помогут прокачать навыки\n— Менеджеры будут рядом на каждом этапе\n",
+    "createdAt": "2026-04-28T07:52:28.728Z",
+    "stats": {
+      "views": 85,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Танцор",
+    "description": "ХОЧЕШЬ ЗАРАБАТЫВАТЬ 300 000+ И ПРИ ЭТОМ ТАНЦЕВАТЬ, ОБЩАТЬСЯ И БЫТЬ В ЦЕНТРЕ ВНИМАНИЯ?\n\nТогда тебе в команду WOW Entertainment \n\nЧто нужно делать:\n— Вести прямые эфиры\n— Общаться со зрителями\n— Петь, танцевать, участвовать в конкурсах\n— Создавать настроение и набирать аудиторию\n\nДоход:\n— 300 000 фикс\n— + 50 000 бонус за дисциплину\n— + ежедневные бонусы за выполнение целей \n\n График: 6/1, с 12:00 до 20:00\n\nОпыт не обязателен:\n— Обучим с нуля\n— Хореографы помогут прокачать навыки\n— Менеджеры будут рядом на каждом этапе\n",
+    "datePosted": "2026-04-28",
+    "validThrough": "2026-05-28T07:52:28+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "WOW Entertainment",
+      "sameAs": "https://rabota.kz/company/69f0670751b89b0045460e52"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

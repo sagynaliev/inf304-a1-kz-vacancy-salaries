@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B0%D0%B2%D1%82%D0%BE%D0%B2%D0%BE%D0%B7%D0%B0/6abb5e4911fb0f0051bed84d",
+  "fetched_at": "2026-11-21T11:44:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYmI1ZTQ5MTFmYjBmMDA1MWJlZDg0ZA==",
+    "cabinetId": "6abb537b97343f008dd1c514",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-29T06:44:25.755Z",
+    "position": "Водитель автовоза",
+    "status": "approved",
+    "salary": {
+      "from": 500,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6abb59c3724a2b001142511e",
+      "displayedName": "ИП \"Транс Сервис\"",
+      "name": "ИП \"Транс Сервис\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-09-29T12:12:08.571Z",
+      "cabinetId": "6abb537b97343f008dd1c514",
+      "id": "Q29tcGFueTo2YWJiNTljMzcyNGEyYjAwMTE0MjUxMWU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Безопасное вождение",
+      "Базовые технические знания",
+      "Работа с документами и логистикой"
+    ],
+    "_id": "6abb5e4911fb0f0051bed84d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"953jc\",\"text\":\"Работа связана с рейсами, безопасное вождение тягача, погрузка и разгрузка машин, крепление груза, оформление транспортных накладных, акт приёма передачи, контроль технического состояния\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYmI1ZTQ5MTFmYjBmMDA1MWJlZDg0ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6abb5e4911fb0f0051bed84d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6abb5e4911fb0f0051bed84d",
+          "position": "Водитель автовоза",
+          "id": "Sm9iOjZhYmI1ZTQ5MTFmYjBmMDA1MWJlZDg0ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6abb59c3724a2b001142511e",
+    "description": "Работа связана с рейсами, безопасное вождение тягача, погрузка и разгрузка машин, крепление груза, оформление транспортных накладных, акт приёма передачи, контроль технического состояния",
+    "createdAt": "2026-09-29T06:44:25.755Z",
+    "stats": {
+      "views": 60,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель автовоза",
+    "description": "Работа связана с рейсами, безопасное вождение тягача, погрузка и разгрузка машин, крепление груза, оформление транспортных накладных, акт приёма передачи, контроль технического состояния",
+    "datePosted": "2026-09-29",
+    "validThrough": "2026-10-29T06:44:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП \"Транс Сервис\"",
+      "sameAs": "https://rabota.kz/company/6abb59c3724a2b001142511e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

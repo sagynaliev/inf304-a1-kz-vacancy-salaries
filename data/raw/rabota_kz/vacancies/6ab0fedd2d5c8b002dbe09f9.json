@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%AE%D1%80%D0%B8%D1%81%D1%82/6ab0fedd2d5c8b002dbe09f9",
+  "fetched_at": "2026-11-21T11:45:39+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYjBmZWRkMmQ1YzhiMDAyZGJlMDlmOQ==",
+    "cabinetId": "6ab0fd9dd9661000bd0ccb82",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-21T09:54:37.371Z",
+    "position": "Юрист",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab0fe0e2d5c8b002dbe09a7",
+      "displayedName": "Инкай",
+      "name": "Инкай",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ab0fd9dd9661000bd0ccb82",
+      "id": "Q29tcGFueTo2YWIwZmUwZTJkNWM4YjAwMmRiZTA5YTc=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Ответственность, исполнительность, самоотдач"
+    ],
+    "_id": "6ab0fedd2d5c8b002dbe09f9",
+    "jobVisibility": "published",
+    "descriptionRaw": "Юрист с готовностью к обучению, правовой анализ, юридическая экспертиза документов.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjBmZWRkMmQ1YzhiMDAyZGJlMDlmOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab0fedd2d5c8b002dbe09f9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab0fedd2d5c8b002dbe09f9",
+          "position": "Юрист",
+          "id": "Sm9iOjZhYjBmZWRkMmQ1YzhiMDAyZGJlMDlmOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab0fe0e2d5c8b002dbe09a7",
+    "description": "Юрист с готовностью к обучению, правовой анализ, юридическая экспертиза документов.",
+    "createdAt": "2026-09-21T09:54:37.370Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Юрист",
+    "description": "Юрист с готовностью к обучению, правовой анализ, юридическая экспертиза документов.",
+    "datePosted": "2026-09-21",
+    "validThrough": "2026-10-21T09:54:37+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Инкай",
+      "sameAs": "https://rabota.kz/company/6ab0fe0e2d5c8b002dbe09a7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

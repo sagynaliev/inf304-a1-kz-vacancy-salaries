@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%B2%D0%B0%D1%80%2C%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D1%80%D0%B8%D1%81%D1%83/69650e4421296100ed2a7fee",
+  "fetched_at": "2026-11-21T12:12:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NjUwZTQ0MjEyOTYxMDBlZDJhN2ZlZQ==",
+    "cabinetId": "69650d626fc4ee00458e1016",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-12T15:07:48.750Z",
+    "position": "Повар, специалист по рису",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69650dbf84af850105d1868f",
+      "displayedName": "ИП \"Хаджиева М.Б.\"",
+      "name": "Хаджиева",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69650d626fc4ee00458e1016",
+      "id": "Q29tcGFueTo2OTY1MGRiZjg0YWY4NTAxMDVkMTg2OGY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Специалист по рису для приготовления паельи"
+    ],
+    "_id": "69650e4421296100ed2a7fee",
+    "jobVisibility": "published",
+    "descriptionRaw": null,
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjUwZTQ0MjEyOTYxMDBlZDJhN2ZlZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69650e4421296100ed2a7fee",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69650e4421296100ed2a7fee",
+          "position": "Повар, специалист по рису",
+          "id": "Sm9iOjY5NjUwZTQ0MjEyOTYxMDBlZDJhN2ZlZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69650dbf84af850105d1868f",
+    "description": null,
+    "createdAt": "2026-01-12T15:07:48.750Z",
+    "stats": {
+      "views": 48,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Повар, специалист по рису",
+    "description": null,
+    "datePosted": "2026-01-12",
+    "validThrough": "2026-02-12T15:07:48+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП \"Хаджиева М.Б.\"",
+      "sameAs": "https://rabota.kz/company/69650dbf84af850105d1868f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

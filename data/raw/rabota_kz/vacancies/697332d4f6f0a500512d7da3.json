@@ -1,0 +1,100 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%B0%D1%80%D0%BA%D1%88%D0%B5%D0%B9%D0%B4%D0%B5%D1%80%20%D1%81%20%D0%BE%D0%BF%D1%8B%D1%82%D0%BE%D0%BC%20%D0%BD%D0%B0%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D1%85%20%D0%BA%D0%B0%D1%80%D1%8C%D0%B5%D1%80%D0%B0%D1%85/697332d4f6f0a500512d7da3",
+  "fetched_at": "2026-11-21T12:10:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "moreThan6",
+    "id": "Sm9iOjY5NzMzMmQ0ZjZmMGE1MDA1MTJkN2RhMw==",
+    "cabinetId": "6368eef280b276341174b1b1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-23T08:35:32.194Z",
+    "position": "Маркшейдер с опытом на открытых карьерах",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68d50b6fff94d800212363a7",
+      "displayedName": "ТОО \"AcCent recruiting company\"",
+      "name": "\"AcCent recruiting company\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6368eef280b276341174b1b1",
+      "id": "Q29tcGFueTo2OGQ1MGI2ZmZmOTRkODAwMjEyMzYzYTc=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Обязателен опыт на открытых карьерах",
+      "Готовность к переезду в другой регион"
+    ],
+    "_id": "697332d4f6f0a500512d7da3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1aspv\",\"text\":\"Маркшейдер в Жамбылскую область\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"19b72\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"20l9h\",\"text\":\"Высшее профильное образование\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"395a6\",\"text\":\"Опыт работы на открытых карьерах не менее 6 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"88ae7\",\"text\":\"Знание нормативной документации в области горных работ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frnqk\",\"text\":\"Уверенное владение маркшейдерскими и геодезическими приборами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rj3k\",\"text\":\"Умение работать с топографическими картами и программным обеспечением для обработки данных\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2f17c\",\"text\":\"Готовность к переезду в Жамбылскую область\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73ju6\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftig6\",\"text\":\"· Полное маркшейдерское сопровождение открытых горных работ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fig4\",\"text\":\"· Контроль соблюдения проектных контуров, отметок и параметров карьера\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"55dc5\",\"text\":\"· Проведение инструментальных съёмок и расчёт объёмов горных масс\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ssds\",\"text\":\"· Подготовка и актуализация маркшейдерских планов, разрезов и исполнительной документации\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5h6t5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3flfl\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"94vnd\",\"text\":\"Пятидневная рабочая неделя (не вахта)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52o9v\",\"text\":\"Медицинская страховка, оплата мобильной связи, развозка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9dtvn\",\"text\":\"Предоставление жилья, возможность переезда с семьёй\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8p61f\",\"text\":\"Наличие детского сада, школы, мед. центра на территории производственного комплекса \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzMzMmQ0ZjZmMGE1MDA1MTJkN2RhMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "697332d4f6f0a500512d7da3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "697332d4f6f0a500512d7da3",
+          "position": "Маркшейдер с опытом на открытых карьерах",
+          "id": "Sm9iOjY5NzMzMmQ0ZjZmMGE1MDA1MTJkN2RhMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68d50b6fff94d800212363a7",
+    "description": "Маркшейдер в Жамбылскую область\nТребования:\nВысшее профильное образование\nОпыт работы на открытых карьерах не менее 6 лет\nЗнание нормативной документации в области горных работ\nУверенное владение маркшейдерскими и геодезическими приборами\nУмение работать с топографическими картами и программным обеспечением для обработки данных\nГотовность к переезду в Жамбылскую область\nОбязанности:\n· Полное маркшейдерское сопровождение открытых горных работ\n· Контроль соблюдения проектных контуров, отметок и параметров карьера\n· Проведение инструментальных съёмок и расчёт объёмов горных масс\n· Подготовка и актуализация маркшейдерских планов, разрезов и исполнительной документации\n\nУсловия:\nПятидневная рабочая неделя (не вахта)\nМедицинская страховка, оплата мобильной связи, развозка\nПредоставление жилья, возможность переезда с семьёй\nНаличие детского сада, школы, мед. центра на территории производственного комплекса ",
+    "createdAt": "2026-01-23T08:35:32.181Z",
+    "stats": {
+      "views": 48,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Маркшейдер с опытом на открытых карьерах",
+    "description": "Маркшейдер в Жамбылскую область\nТребования:\nВысшее профильное образование\nОпыт работы на открытых карьерах не менее 6 лет\nЗнание нормативной документации в области горных работ\nУверенное владение маркшейдерскими и геодезическими приборами\nУмение работать с топографическими картами и программным обеспечением для обработки данных\nГотовность к переезду в Жамбылскую область\nОбязанности:\n· Полное маркшейдерское сопровождение открытых горных работ\n· Контроль соблюдения проектных контуров, отметок и параметров карьера\n· Проведение инструментальных съёмок и расчёт объёмов горных масс\n· Подготовка и актуализация маркшейдерских планов, разрезов и исполнительной документации\n\nУсловия:\nПятидневная рабочая неделя (не вахта)\nМедицинская страховка, оплата мобильной связи, развозка\nПредоставление жилья, возможность переезда с семьёй\nНаличие детского сада, школы, мед. центра на территории производственного комплекса ",
+    "datePosted": "2026-01-23",
+    "validThrough": "2026-02-23T08:35:32+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"AcCent recruiting company\"",
+      "sameAs": "https://rabota.kz/company/68d50b6fff94d800212363a7"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

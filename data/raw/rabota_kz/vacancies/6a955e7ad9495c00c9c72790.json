@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9B%D0%B5%D0%BF%D1%89%D0%B8%D0%BA/6a955e7ad9495c00c9c72790",
+  "fetched_at": "2026-11-21T11:48:20+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTU1ZTdhZDk0OTVjMDBjOWM3Mjc5MA==",
+    "cabinetId": "6a955d8d7d8ac401d10ecb25",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-31T10:59:06.091Z",
+    "position": "Лепщик",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a955e097d8ac401d10ecb85",
+      "displayedName": "ИП Мамины",
+      "name": "Мамины",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a955d8d7d8ac401d10ecb25",
+      "id": "Q29tcGFueTo2YTk1NWUwOTdkOGFjNDAxZDEwZWNiODU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6a955e7ad9495c00c9c72790",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"evr3\",\"text\":\"Требуются лепщицы в цех по производству полуфабрикатов. Лепим пельмени, вареники, манты. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7vanh\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7mpf1\",\"text\":\"Жартылай фабрикат өндіретін цехқа лепщицалар (тұшпара, вареник, мәнті түйетін қыз-келіншектер) қажет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":101,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTU1ZTdhZDk0OTVjMDBjOWM3Mjc5MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a955e7ad9495c00c9c72790",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a955e7ad9495c00c9c72790",
+          "position": "Лепщик",
+          "id": "Sm9iOjZhOTU1ZTdhZDk0OTVjMDBjOWM3Mjc5MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a955e097d8ac401d10ecb85",
+    "description": "Требуются лепщицы в цех по производству полуфабрикатов. Лепим пельмени, вареники, манты. \n\nЖартылай фабрикат өндіретін цехқа лепщицалар (тұшпара, вареник, мәнті түйетін қыз-келіншектер) қажет.",
+    "createdAt": "2026-08-31T10:59:06.087Z",
+    "stats": {
+      "views": 172,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Лепщик",
+    "description": "Требуются лепщицы в цех по производству полуфабрикатов. Лепим пельмени, вареники, манты. \n\nЖартылай фабрикат өндіретін цехқа лепщицалар (тұшпара, вареник, мәнті түйетін қыз-келіншектер) қажет.",
+    "datePosted": "2026-08-31",
+    "validThrough": "2026-09-30T10:59:06+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП Мамины",
+      "sameAs": "https://rabota.kz/company/6a955e097d8ac401d10ecb85"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

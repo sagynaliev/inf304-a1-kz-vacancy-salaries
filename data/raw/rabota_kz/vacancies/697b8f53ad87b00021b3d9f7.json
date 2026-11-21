@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%9F%D0%BE%D0%B2%D0%B0%D1%80/697b8f53ad87b00021b3d9f7",
+  "fetched_at": "2026-11-21T12:09:29+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5N2I4ZjUzYWQ4N2IwMDAyMWIzZDlmNw==",
+    "cabinetId": "697b8dea6a0314005d76b145",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-29T16:48:19.599Z",
+    "position": "Повар",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "697b8eb892378f00bdf3d78c",
+      "displayedName": "Delfin_bakery",
+      "name": "Имангазина",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "697b8dea6a0314005d76b145",
+      "id": "Q29tcGFueTo2OTdiOGViODkyMzc4ZjAwYmRmM2Q3OGM=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "Повар на салаты ",
+      "Ответственность ",
+      "Чистоплотность"
+    ],
+    "_id": "697b8f53ad87b00021b3d9f7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8kq8p\",\"text\":\"Требуется повар на салаты\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5N2I4ZjUzYWQ4N2IwMDAyMWIzZDlmNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "697b8f53ad87b00021b3d9f7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "697b8f53ad87b00021b3d9f7",
+          "position": "Повар",
+          "id": "Sm9iOjY5N2I4ZjUzYWQ4N2IwMDAyMWIzZDlmNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "697b8eb892378f00bdf3d78c",
+    "description": "Требуется повар на салаты",
+    "createdAt": "2026-01-29T16:48:19.598Z",
+    "stats": {
+      "views": 84,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Повар",
+    "description": "Требуется повар на салаты",
+    "datePosted": "2026-01-29",
+    "validThrough": "2026-02-28T16:48:19+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Delfin_bakery",
+      "sameAs": "https://rabota.kz/company/697b8eb892378f00bdf3d78c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9F%D0%B0%D1%80%D0%B8%D0%BA%D0%BC%D0%B0%D1%85%D0%B5%D1%80/6a16f5eb2ae8a30011331782",
+  "fetched_at": "2026-11-21T11:59:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMTZmNWViMmFlOGEzMDAxMTMzMTc4Mg==",
+    "cabinetId": "6a16f398f1663e00c9d55c75",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-27T13:47:23.675Z",
+    "position": "Парикмахер",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a16f48516f6900011c51847",
+      "displayedName": null,
+      "name": "Akniet",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a16f398f1663e00c9d55c75",
+      "id": "Q29tcGFueTo2YTE2ZjQ4NTE2ZjY5MDAwMTFjNTE4NDc=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "shift",
+      "piecework"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Мужской и женский мастер",
+      "Универсал"
+    ],
+    "_id": "6a16f5eb2ae8a30011331782",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5a7r8\",\"text\":\"Требуется парикмахер мужской и женский (можно универсал), мастер маникюра и педикюра. Условия работы, з. плата договорная.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff7k3\",\"text\":\"Локация ул. Абая (16 школа, магазин Спутник)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTZmNWViMmFlOGEzMDAxMTMzMTc4Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a16f5eb2ae8a30011331782",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a16f5eb2ae8a30011331782",
+          "position": "Парикмахер",
+          "id": "Sm9iOjZhMTZmNWViMmFlOGEzMDAxMTMzMTc4Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a16f48516f6900011c51847",
+    "description": "Требуется парикмахер мужской и женский (можно универсал), мастер маникюра и педикюра. Условия работы, з. плата договорная.\nЛокация ул. Абая (16 школа, магазин Спутник)",
+    "createdAt": "2026-05-27T13:47:23.673Z",
+    "stats": {
+      "views": 78,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Парикмахер",
+    "description": "Требуется парикмахер мужской и женский (можно универсал), мастер маникюра и педикюра. Условия работы, з. плата договорная.\nЛокация ул. Абая (16 школа, магазин Спутник)",
+    "datePosted": "2026-05-27",
+    "validThrough": "2026-06-27T13:47:23+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "shift",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Akniet",
+      "sameAs": "https://rabota.kz/company/6a16f48516f6900011c51847"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

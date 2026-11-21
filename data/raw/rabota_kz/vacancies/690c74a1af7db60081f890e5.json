@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20%D0%B1%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80%D0%B0/690c74a1af7db60081f890e5",
+  "fetched_at": "2026-11-21T11:58:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5MGM3NGExYWY3ZGI2MDA4MWY4OTBlNQ==",
+    "cabinetId": "690c355bbc4260008d5cc3c4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-03T05:27:26.479Z",
+    "position": "Помощник бухгалтера",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "690c73dfb788d100c96faed2",
+      "displayedName": "",
+      "name": "«БухЭталон»",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-11-06T12:37:29.973Z",
+      "cabinetId": "690c355bbc4260008d5cc3c4",
+      "id": "Q29tcGFueTo2OTBjNzNkZmI3ODhkMTAwYzk2ZmFlZDI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Бухгалтерское образование",
+      "Внимательность",
+      "Ответственность"
+    ],
+    "_id": "690c74a1af7db60081f890e5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8op5h\",\"text\":\"Наша компания ищет внимательного и опытного специалиста, который хочет работать в дружной команде, где ценят компетентность, инициативу и качественный результат.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4e65l\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"duc8c\",\"text\":\"Мы предоставляем возможности для профессионального развития и карьерного роста!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":79,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fem0j\",\"text\":\"Что предстоит делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6crl2\",\"text\":\"Обрабатывать первичную документацию (выписки банка) и заводить её в 1С;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ap0i\",\"text\":\"Сверять данные между первичкой, банковскими выписками и учётом в 1С;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6073o\",\"text\":\"Запрашивать акты сверки;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kfti\",\"text\":\"Оперативно отвечать на запросы руководителя и ведущего бухгалтера;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"canjb\",\"text\":\"Выполнять прочие поручения ведущего бухгалтера по работе с первичкой.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jbad\",\"text\":\"Наши ожидания\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6io95\",\"text\":\"Средне-специальное или высшее экономическое/бухгалтерское образование (можно последний курс);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1eje4\",\"text\":\"Опыт работы с первичной документацией от 6 месяцев;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"66idi\",\"text\":\"Уверенный пользователь 1С 8.3 Предприятие, Excel и Word;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8nh7p\",\"text\":\"Грамотная письменная и устная речь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4remh\",\"text\":\"Личные качества: внимательность к деталям, ответственность, дисциплина и вежливое общение с клиентами и коллегами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dei5c\",\"text\":\"Формат работы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nt75\",\"text\":\"Пятидневная рабочая неделя: с 09:00 до 18:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1o0mp\",\"text\":\"Оформление по трудовому договору;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"26a6g\",\"text\":\"Испытательный срок — 3 месяца.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2d108\",\"text\":\"Что предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"djsi3\",\"text\":\"Чёткие инструкции и наставничество от ведущего бухгалтера;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlarq\",\"text\":\"Дружную команду, открытый обмен знаниями и поддержку;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7q12q\",\"text\":\"Современные инструменты (облачная 1С, корпоративный чат, система учёта задач).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29neb\",\"text\":\"Если вы хотите работать в компании, где важны качество, развитие и уважение — мы ждем ваше резюме!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5MGM3NGExYWY3ZGI2MDA4MWY4OTBlNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "690c74a1af7db60081f890e5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "690c74a1af7db60081f890e5",
+          "position": "Помощник бухгалтера",
+          "id": "Sm9iOjY5MGM3NGExYWY3ZGI2MDA4MWY4OTBlNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "690c73dfb788d100c96faed2",
+    "description": "Наша компания ищет внимательного и опытного специалиста, который хочет работать в дружной команде, где ценят компетентность, инициативу и качественный результат.\n\nМы предоставляем возможности для профессионального развития и карьерного роста!\nЧто предстоит делать:\nОбрабатывать первичную документацию (выписки банка) и заводить её в 1С;\nСверять данные между первичкой, банковскими выписками и учётом в 1С;\nЗапрашивать акты сверки;\nОперативно отвечать на запросы руководителя и ведущего бухгалтера;\nВыполнять прочие поручения ведущего бухгалтера по работе с первичкой.\nНаши ожидания\nСредне-специальное или высшее экономическое/бухгалтерское образование (можно последний курс);\nОпыт работы с первичной документацией от 6 месяцев;\nУверенный пользователь 1С 8.3 Предприятие, Excel и Word;\nГрамотная письменная и устная речь;\nЛичные качества: внимательность к деталям, ответственность, дисциплина и вежливое общение с клиентами и коллегами.\nФормат работы\nПятидневная рабочая неделя: с 09:00 до 18:00;\nОформление по трудовому договору;\nИспытательный срок — 3 месяца.\nЧто предлагаем:\nЧёткие инструкции и наставничество от ведущего бухгалтера;\nДружную команду, открытый обмен знаниями и поддержку;\nСовременные инструменты (облачная 1С, корпоративный чат, система учёта задач).\nЕсли вы хотите работать в компании, где важны качество, развитие и уважение — мы ждем ваше резюме!",
+    "createdAt": "2025-11-06T10:12:49.092Z",
+    "stats": {
+      "views": 278,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник бухгалтера",
+    "description": "Наша компания ищет внимательного и опытного специалиста, который хочет работать в дружной команде, где ценят компетентность, инициативу и качественный результат.\n\nМы предоставляем возможности для профессионального развития и карьерного роста!\nЧто предстоит делать:\nОбрабатывать первичную документацию (выписки банка) и заводить её в 1С;\nСверять данные между первичкой, банковскими выписками и учётом в 1С;\nЗапрашивать акты сверки;\nОперативно отвечать на запросы руководителя и ведущего бухгалтера;\nВыполнять прочие поручения ведущего бухгалтера по работе с первичкой.\nНаши ожидания\nСредне-специальное или высшее экономическое/бухгалтерское образование (можно последний курс);\nОпыт работы с первичной документацией от 6 месяцев;\nУверенный пользователь 1С 8.3 Предприятие, Excel и Word;\nГрамотная письменная и устная речь;\nЛичные качества: внимательность к деталям, ответственность, дисциплина и вежливое общение с клиентами и коллегами.\nФормат работы\nПятидневная рабочая неделя: с 09:00 до 18:00;\nОформление по трудовому договору;\nИспытательный срок — 3 месяца.\nЧто предлагаем:\nЧёткие инструкции и наставничество от ведущего бухгалтера;\nДружную команду, открытый обмен знаниями и поддержку;\nСовременные инструменты (облачная 1С, корпоративный чат, система учёта задач).\nЕсли вы хотите работать в компании, где важны качество, развитие и уважение — мы ждем ваше резюме!",
+    "datePosted": "2025-11-06",
+    "validThrough": "2025-12-06T10:12:49+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "«БухЭталон»",
+      "sameAs": "https://rabota.kz/company/690c73dfb788d100c96faed2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

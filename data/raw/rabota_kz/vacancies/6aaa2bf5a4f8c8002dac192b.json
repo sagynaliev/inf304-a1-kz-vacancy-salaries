@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0/6aaa2bf5a4f8c8002dac192b",
+  "fetched_at": "2026-11-21T11:46:23+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYWEyYmY1YTRmOGM4MDAyZGFjMTkyYg==",
+    "cabinetId": "6aaa27d191b67301c517adf0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-16T05:41:09.192Z",
+    "position": "Уборщица",
+    "status": "approved",
+    "salary": {
+      "from": 199000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aaa29eca4f8c8002dac1811",
+      "displayedName": "REISSWOLF Kazakhstan",
+      "name": "REISSWOLF Kazakhstan",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-16T10:22:27.952Z",
+      "cabinetId": "6aaa27d191b67301c517adf0",
+      "id": "Q29tcGFueTo2YWFhMjllY2E0ZjhjODAwMmRhYzE4MTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Пунктуальность",
+      "Умение работать в коллективе",
+      "Без вредных привычек"
+    ],
+    "_id": "6aaa2bf5a4f8c8002dac192b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7c1o\",\"text\":\"Требуется уборщица для влажной уборки офиса и складов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d5f0j\",\"text\":\"Без вредных привычек. Возраст от 18 до 40 лет. Мы находимся в районе Татарка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYWEyYmY1YTRmOGM4MDAyZGFjMTkyYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aaa2bf5a4f8c8002dac192b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aaa2bf5a4f8c8002dac192b",
+          "position": "Уборщица",
+          "id": "Sm9iOjZhYWEyYmY1YTRmOGM4MDAyZGFjMTkyYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aaa29eca4f8c8002dac1811",
+    "description": "Требуется уборщица для влажной уборки офиса и складов.\nБез вредных привычек. Возраст от 18 до 40 лет. Мы находимся в районе Татарка.",
+    "createdAt": "2026-09-16T05:41:09.191Z",
+    "stats": {
+      "views": 83,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица",
+    "description": "Требуется уборщица для влажной уборки офиса и складов.\nБез вредных привычек. Возраст от 18 до 40 лет. Мы находимся в районе Татарка.",
+    "datePosted": "2026-09-16",
+    "validThrough": "2026-10-16T05:41:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "REISSWOLF Kazakhstan",
+      "sameAs": "https://rabota.kz/company/6aaa29eca4f8c8002dac1811"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

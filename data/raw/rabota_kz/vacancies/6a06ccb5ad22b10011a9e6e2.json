@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D0%BB%D0%B4%D1%8B%D0%BA%D0%BE%D1%80%D0%B3%D0%B0%D0%BD/%D0%92%D0%B5%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0%D1%80/6a06ccb5ad22b10011a9e6e2",
+  "fetched_at": "2026-11-21T12:00:38+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDZjY2I1YWQyMmIxMDAxMWE5ZTZlMg==",
+    "cabinetId": "69e75c88170ea0002121ef15",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-15T07:35:18.009Z",
+    "position": "Ветеринар",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e75fd3a2d29e00117ca958",
+      "displayedName": "KazFoodProducts",
+      "name": "KazFoodProducts",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69e75c88170ea0002121ef15",
+      "id": "Q29tcGFueTo2OWU3NWZkM2EyZDI5ZTAwMTE3Y2E5NTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Талдыкорган"
+    },
+    "skills": [
+      "Ветеринария",
+      "Среднее или высшее специальное образование",
+      "Ответственность"
+    ],
+    "_id": "6a06ccb5ad22b10011a9e6e2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6dq0e\",\"text\":\"Компании \\\"ТастобеАгроФуд\\\" срочно требуется Ветеринарный врач!!! Место работы с. Тастобе, Талдыкорганская обл. Зарплата от 300 000 тенге на руки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5bm9a\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1brdf\",\"text\":\"Требования к кандидату:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1i1vj\",\"text\":\"Высшее или среднее соответствующее образование;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff4jt\",\"text\":\"Знание ветеринарии, стандартов и норм на производстве;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cg4eo\",\"text\":\"Владение современными технологиями, повышающих продуктивность и воспроизводство КРС;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dujtq\",\"text\":\"Владение технологией приготовления кормов и комбикормов, составления рационов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ckil5\",\"text\":\"Знание технологий разведения животных, в частности КРС;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9j1vf\",\"text\":\"Опыт по специальности не менее 3 х лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bcr6b\",\"text\":\"Желание расти и развиваться.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d34fp\",\"text\":\"Опыт управления людьми – предпочтительно.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o06u\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aq0eo\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d2efi\",\"text\":\"Животноводство (КРС) и обеспечение качественного ухода за ними;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlccr\",\"text\":\"Обеспечение оптимальных условий содержания и кормления животных, чтобы добиться высокого качества скота;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4rs0\",\"text\":\"Отвечать за правильность технологий и соблюдение стандартов и норм;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c104q\",\"text\":\"Контролировать разведение уже имеющегося скота;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eosc6\",\"text\":\"Контроль качества продукции;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejd4o\",\"text\":\"Разработка кормовых программ и рецептов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7avti\",\"text\":\"Разработка рекомендаций по кормлению животных (схемы, питательность рационов и т. д.);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cp76b\",\"text\":\"Оптимизация технологического процесса;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3klth\",\"text\":\"Консультирование специалистов предприятия.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87giv\",\"text\":\"Условия сотрудничества:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"elnu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a570n\",\"text\":\"Место работы: МТФ, пос. Тастобе (в 40 км от г. Талдыкорган);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5u4vj\",\"text\":\"Стабильная зарплата \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"601f4\",\"text\":\"Дружный коллектив;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7seqv\",\"text\":\"Проживание/питание за счет работодателя в случае переезда;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5raat\",\"text\":\"Остальные вопросы при собеседовании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vuif\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3vi4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8684f\",\"text\":\"Ключевые навыки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bvdb0\",\"text\":\"Ветеринария\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDZjY2I1YWQyMmIxMDAxMWE5ZTZlMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a06ccb5ad22b10011a9e6e2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a06ccb5ad22b10011a9e6e2",
+          "position": "Ветеринар",
+          "id": "Sm9iOjZhMDZjY2I1YWQyMmIxMDAxMWE5ZTZlMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e75fd3a2d29e00117ca958",
+    "description": "Компании \"ТастобеАгроФуд\" срочно требуется Ветеринарный врач!!! Место работы с. Тастобе, Талдыкорганская обл. Зарплата от 300 000 тенге на руки\n\nТребования к кандидату:\nВысшее или среднее соответствующее образование;\nЗнание ветеринарии, стандартов и норм на производстве;\nВладение современными технологиями, повышающих продуктивность и воспроизводство КРС;\nВладение технологией приготовления кормов и комбикормов, составления рационов;\nЗнание технологий разведения животных, в частности КРС;\nОпыт по специальности не менее 3 х лет\nЖелание расти и развиваться.\nОпыт управления людьми – предпочтительно.\n\nОбязанности:\nЖивотноводство (КРС) и обеспечение качественного ухода за ними;\nОбеспечение оптимальных условий содержания и кормления животных, чтобы добиться высокого качества скота;\nОтвечать за правильность технологий и соблюдение стандартов и норм;\nКонтролировать разведение уже имеющегося скота;\nКонтроль качества продукции;\nРазработка кормовых программ и рецептов;\nРазработка рекомендаций по кормлению животных (схемы, питательность рационов и т. д.);\nОптимизация технологического процесса;\nКонсультирование специалистов предприятия.\nУсловия сотрудничества:\n\nМесто работы: МТФ, пос. Тастобе (в 40 км от г. Талдыкорган);\nСтабильная зарплата \nДружный коллектив;\nПроживание/питание за счет работодателя в случае переезда;\nОстальные вопросы при собеседовании.\n\n\nКлючевые навыки\nВетеринария",
+    "createdAt": "2026-05-15T07:35:17.998Z",
+    "stats": {
+      "views": 114,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ветеринар",
+    "description": "Компании \"ТастобеАгроФуд\" срочно требуется Ветеринарный врач!!! Место работы с. Тастобе, Талдыкорганская обл. Зарплата от 300 000 тенге на руки\n\nТребования к кандидату:\nВысшее или среднее соответствующее образование;\nЗнание ветеринарии, стандартов и норм на производстве;\nВладение современными технологиями, повышающих продуктивность и воспроизводство КРС;\nВладение технологией приготовления кормов и комбикормов, составления рационов;\nЗнание технологий разведения животных, в частности КРС;\nОпыт по специальности не менее 3 х лет\nЖелание расти и развиваться.\nОпыт управления людьми – предпочтительно.\n\nОбязанности:\nЖивотноводство (КРС) и обеспечение качественного ухода за ними;\nОбеспечение оптимальных условий содержания и кормления животных, чтобы добиться высокого качества скота;\nОтвечать за правильность технологий и соблюдение стандартов и норм;\nКонтролировать разведение уже имеющегося скота;\nКонтроль качества продукции;\nРазработка кормовых программ и рецептов;\nРазработка рекомендаций по кормлению животных (схемы, питательность рационов и т. д.);\nОптимизация технологического процесса;\nКонсультирование специалистов предприятия.\nУсловия сотрудничества:\n\nМесто работы: МТФ, пос. Тастобе (в 40 км от г. Талдыкорган);\nСтабильная зарплата \nДружный коллектив;\nПроживание/питание за счет работодателя в случае переезда;\nОстальные вопросы при собеседовании.\n\n\nКлючевые навыки\nВетеринария",
+    "datePosted": "2026-05-15",
+    "validThrough": "2026-06-15T07:35:17+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "KazFoodProducts",
+      "sameAs": "https://rabota.kz/company/69e75fd3a2d29e00117ca958"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Талдыкорган"
+      }
+    }
+  }
+}

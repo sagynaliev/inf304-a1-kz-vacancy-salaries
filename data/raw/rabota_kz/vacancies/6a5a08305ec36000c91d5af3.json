@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a5a08305ec36000c91d5af3",
+  "fetched_at": "2026-11-21T11:53:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNWEwODMwNWVjMzYwMDBjOTFkNWFmMw==",
+    "cabinetId": "6a59e48a771fb10021a89bce",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-17T10:47:12.715Z",
+    "position": "Руководитель",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a59fb37e29dc50069020d92",
+      "displayedName": "I WASH KZ ",
+      "name": "\"I WASH KZ (Ай Вош Кз)\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-17T12:49:42.866Z",
+      "cabinetId": "6a59e48a771fb10021a89bce",
+      "id": "Q29tcGFueTo2YTU5ZmIzN2UyOWRjNTAwNjkwMjBkOTI=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Ответственность",
+      "Аналитическое мышление и работа с отчетами ",
+      "Техническое понимание основных процессов"
+    ],
+    "_id": "6a5a08305ec36000c91d5af3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"584u0\",\"text\":\"Должность: Управляющий автомойкой самообслуживания\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5nu7d\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ei10m\",\"text\":\"Ключевые компетенции:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"adnth\",\"text\":\"· Операционное управление: обеспечение бесперебойной работы моечного оборудования (учет и заказ автохимии, контроль и оплата коммунальных услуг и пр)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eoj24\",\"text\":\"· Клиентский сервис: разрешение конфликтных ситуаций, обучение клиентов правилам пользования постами, повышение лояльности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"53un3\",\"text\":\"· Администрирование: ведение кассовой отчетности, инкассация, работа с системами видеонаблюдения, контроль соблюдения стандартов чистоты.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"al6sf\",\"text\":\"· Продажи и развитие: привлечение клиентов, продвижение дополнительных услуг \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ptmi\",\"text\":\"· Техническая подкованность: мелкий ремонт оборудования своими руками, взаимодействие с сервисной службой при серьезных поломках.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dpl0g\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1s4h\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ef87\",\"text\":\"· Ответственность, исполнительность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"913g7\",\"text\":\"· Опыт управления объектом в сфере услуг от 1 года\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2arl9\",\"text\":\"· Техническое образование (желательно)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b3se\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cj3ec\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"36env\",\"text\":\"· Оклад от 250 000 Т + процент от прибыли компании\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eve8b\",\"text\":\"· Официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bs54e\",\"text\":\"· График 5/2 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ivd6\",\"text\":\"· Возможны по необходимости выезды в выходные\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"gk4h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNWEwODMwNWVjMzYwMDBjOTFkNWFmMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a5a08305ec36000c91d5af3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a5a08305ec36000c91d5af3",
+          "position": "Руководитель",
+          "id": "Sm9iOjZhNWEwODMwNWVjMzYwMDBjOTFkNWFmMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a59fb37e29dc50069020d92",
+    "description": "Должность: Управляющий автомойкой самообслуживания\n \nКлючевые компетенции:\n· Операционное управление: обеспечение бесперебойной работы моечного оборудования (учет и заказ автохимии, контроль и оплата коммунальных услуг и пр)\n· Клиентский сервис: разрешение конфликтных ситуаций, обучение клиентов правилам пользования постами, повышение лояльности.\n· Администрирование: ведение кассовой отчетности, инкассация, работа с системами видеонаблюдения, контроль соблюдения стандартов чистоты.\n· Продажи и развитие: привлечение клиентов, продвижение дополнительных услуг \n· Техническая подкованность: мелкий ремонт оборудования своими руками, взаимодействие с сервисной службой при серьезных поломках.\n\nТребования:\n· Ответственность, исполнительность\n· Опыт управления объектом в сфере услуг от 1 года\n· Техническое образование (желательно)\n\nУсловия:\n· Оклад от 250 000 Т + процент от прибыли компании\n· Официальное трудоустройство\n· График 5/2 \n· Возможны по необходимости выезды в выходные\n",
+    "createdAt": "2026-07-17T10:47:12.712Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Руководитель",
+    "description": "Должность: Управляющий автомойкой самообслуживания\n \nКлючевые компетенции:\n· Операционное управление: обеспечение бесперебойной работы моечного оборудования (учет и заказ автохимии, контроль и оплата коммунальных услуг и пр)\n· Клиентский сервис: разрешение конфликтных ситуаций, обучение клиентов правилам пользования постами, повышение лояльности.\n· Администрирование: ведение кассовой отчетности, инкассация, работа с системами видеонаблюдения, контроль соблюдения стандартов чистоты.\n· Продажи и развитие: привлечение клиентов, продвижение дополнительных услуг \n· Техническая подкованность: мелкий ремонт оборудования своими руками, взаимодействие с сервисной службой при серьезных поломках.\n\nТребования:\n· Ответственность, исполнительность\n· Опыт управления объектом в сфере услуг от 1 года\n· Техническое образование (желательно)\n\nУсловия:\n· Оклад от 250 000 Т + процент от прибыли компании\n· Официальное трудоустройство\n· График 5/2 \n· Возможны по необходимости выезды в выходные\n",
+    "datePosted": "2026-07-17",
+    "validThrough": "2026-08-17T10:47:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "I WASH KZ ",
+      "sameAs": "https://rabota.kz/company/6a59fb37e29dc50069020d92"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

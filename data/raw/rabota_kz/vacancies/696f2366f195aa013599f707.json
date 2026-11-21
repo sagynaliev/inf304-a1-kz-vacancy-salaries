@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D1%82%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%B2%20%D1%82%D0%B8%D0%BA%20%D1%82%D0%BE%D0%BA%D0%B5/696f2366f195aa013599f707",
+  "fetched_at": "2026-11-21T12:10:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NmYyMzY2ZjE5NWFhMDEzNTk5ZjcwNw==",
+    "cabinetId": "696f12392a7a53003997421c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-20T06:42:11.790Z",
+    "position": "Стример в тик токе",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696f2219dfb79900450c9118",
+      "displayedName": "TOO \"Royal Care\"",
+      "name": "\"Royal Care\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "696f12392a7a53003997421c",
+      "id": "Q29tcGFueTo2OTZmMjIxOWRmYjc5OTAwNDUwYzkxMTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Навык продаж",
+      "Коммуникация и харизма",
+      "Знание продукта"
+    ],
+    "_id": "696f2366f195aa013599f707",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"89sjc\",\"text\":\"Ищем опытного стримера для ведения прямых эфиров с продажами в TikTok.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7vub\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"92u0d\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8endl\",\"text\":\"— возраст 20–35 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cidq5\",\"text\":\"— русскоязычный и казахоязычный (обязательно)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9iran\",\"text\":\"— опыт в стриминг-продажах от 1 до 3 лет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"670d0\",\"text\":\"— уверенная речь и умение продавать в прямом эфире\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p2ad\",\"text\":\"— не бояться камеры, активность и харизма\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1n9he\",\"text\":\"— ответственность и пунктуальность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fosfr\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ainq4\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"anf1h\",\"text\":\"— проведение регулярных стримов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64ppq\",\"text\":\"— активное взаимодействие с аудиторией\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejiog\",\"text\":\"— выполнение планов по продажам\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2q7v7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5npo5\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4q37\",\"text\":\"— гибкий график\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c85r2\",\"text\":\"— достойная оплата (фикс / % — обсуждается)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ef1hf\",\"text\":\"— долгосрочное сотрудничество\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NmYyMzY2ZjE5NWFhMDEzNTk5ZjcwNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696f2366f195aa013599f707",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696f2366f195aa013599f707",
+          "position": "Стример в тик токе",
+          "id": "Sm9iOjY5NmYyMzY2ZjE5NWFhMDEzNTk5ZjcwNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696f2219dfb79900450c9118",
+    "description": "Ищем опытного стримера для ведения прямых эфиров с продажами в TikTok.\n\nТребования:\n— возраст 20–35 лет\n— русскоязычный и казахоязычный (обязательно)\n— опыт в стриминг-продажах от 1 до 3 лет\n— уверенная речь и умение продавать в прямом эфире\n— не бояться камеры, активность и харизма\n— ответственность и пунктуальность\n\nОбязанности:\n— проведение регулярных стримов\n— активное взаимодействие с аудиторией\n— выполнение планов по продажам\n\nУсловия:\n— гибкий график\n— достойная оплата (фикс / % — обсуждается)\n— долгосрочное сотрудничество",
+    "createdAt": "2026-01-20T06:40:38.426Z",
+    "stats": {
+      "views": 63,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Стример в тик токе",
+    "description": "Ищем опытного стримера для ведения прямых эфиров с продажами в TikTok.\n\nТребования:\n— возраст 20–35 лет\n— русскоязычный и казахоязычный (обязательно)\n— опыт в стриминг-продажах от 1 до 3 лет\n— уверенная речь и умение продавать в прямом эфире\n— не бояться камеры, активность и харизма\n— ответственность и пунктуальность\n\nОбязанности:\n— проведение регулярных стримов\n— активное взаимодействие с аудиторией\n— выполнение планов по продажам\n\nУсловия:\n— гибкий график\n— достойная оплата (фикс / % — обсуждается)\n— долгосрочное сотрудничество",
+    "datePosted": "2026-01-20",
+    "validThrough": "2026-02-20T06:40:38+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO \"Royal Care\"",
+      "sameAs": "https://rabota.kz/company/696f2219dfb79900450c9118"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

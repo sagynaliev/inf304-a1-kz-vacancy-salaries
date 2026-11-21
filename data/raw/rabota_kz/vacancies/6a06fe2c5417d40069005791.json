@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a06fe2c5417d40069005791",
+  "fetched_at": "2026-11-21T12:00:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMDZmZTJjNTQxN2Q0MDA2OTAwNTc5MQ==",
+    "cabinetId": "6a06fa635417d400690055cf",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-15T11:06:20.538Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a06fd35d2f92d00bd1d5381",
+      "displayedName": "ИП 2BROTHERS",
+      "name": "Arteo",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-05-15T11:54:22.112Z",
+      "cabinetId": "6a06fa635417d400690055cf",
+      "id": "Q29tcGFueTo2YTA2ZmQzNWQyZjkyZDAwYmQxZDUzODE=",
+      "location": {
+        "name": "Кокшетау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Ответственность ",
+      "Адаптивность "
+    ],
+    "_id": "6a06fe2c5417d40069005791",
+    "jobVisibility": "published",
+    "descriptionRaw": "Обязанности:\nОбзвон клиентов и работа с базой \n• Активный поиск и привлечение новых клиентов\n• Проведение встреч и консультация клиентов\n• Ведение сделок в CRM-системе\n• Продажа услуг компании и сопровождение клиентов\nОбзвон \nТребования:\nОфисный стиль одежды (классика)\nГрамотная речь\nЗнание казахского и русского языка\nКоммуникабельность\nОтветственность\nУмение работать в команде\nУсловия:\n\nГрафик работы 5/2\nВремя работы: с 10:00 до 20:00\nЗаработная плата: зп 150 000тг бонусы + 5% от продаж\nОбед за счёт компании\nДружный коллектив\nКомфортный офис в центре Алматы",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDZmZTJjNTQxN2Q0MDA2OTAwNTc5MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a06fe2c5417d40069005791",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a06fe2c5417d40069005791",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMDZmZTJjNTQxN2Q0MDA2OTAwNTc5MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a06fd35d2f92d00bd1d5381",
+    "description": "Обязанности:\nОбзвон клиентов и работа с базой \n• Активный поиск и привлечение новых клиентов\n• Проведение встреч и консультация клиентов\n• Ведение сделок в CRM-системе\n• Продажа услуг компании и сопровождение клиентов\nОбзвон \nТребования:\nОфисный стиль одежды (классика)\nГрамотная речь\nЗнание казахского и русского языка\nКоммуникабельность\nОтветственность\nУмение работать в команде\nУсловия:\n\nГрафик работы 5/2\nВремя работы: с 10:00 до 20:00\nЗаработная плата: зп 150 000тг бонусы + 5% от продаж\nОбед за счёт компании\nДружный коллектив\nКомфортный офис в центре Алматы",
+    "createdAt": "2026-05-15T11:06:20.537Z",
+    "stats": {
+      "views": 277,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Обязанности:\nОбзвон клиентов и работа с базой \n• Активный поиск и привлечение новых клиентов\n• Проведение встреч и консультация клиентов\n• Ведение сделок в CRM-системе\n• Продажа услуг компании и сопровождение клиентов\nОбзвон \nТребования:\nОфисный стиль одежды (классика)\nГрамотная речь\nЗнание казахского и русского языка\nКоммуникабельность\nОтветственность\nУмение работать в команде\nУсловия:\n\nГрафик работы 5/2\nВремя работы: с 10:00 до 20:00\nЗаработная плата: зп 150 000тг бонусы + 5% от продаж\nОбед за счёт компании\nДружный коллектив\nКомфортный офис в центре Алматы",
+    "datePosted": "2026-05-15",
+    "validThrough": "2026-06-15T11:06:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ИП 2BROTHERS",
+      "sameAs": "https://rabota.kz/company/6a06fd35d2f92d00bd1d5381"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

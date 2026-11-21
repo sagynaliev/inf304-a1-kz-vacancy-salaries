@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80/6a3bb80b8546850069565d3b",
+  "fetched_at": "2026-11-21T11:47:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhM2JiODBiODU0Njg1MDA2OTU2NWQzYg==",
+    "cabinetId": "6a3bb4af951084005dbb1058",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-09T10:54:09.235Z",
+    "position": "Продавец-кассир",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a3bb7666a6e72023123e7f7",
+      "displayedName": "Минимаркет Наурыз и Best Beer",
+      "name": "Trade Retail Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-24T12:04:10.912Z",
+      "cabinetId": "6a3bb4af951084005dbb1058",
+      "id": "Q29tcGFueTo2YTNiYjc2NjZhNmU3MjAyMzEyM2U3Zjc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Пунктуальность",
+      "Работа с покупателями"
+    ],
+    "_id": "6a3bb80b8546850069565d3b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5j302\",\"text\":\"Требуются продавцы разливных напитков (пиво) в сеть магазинов \\\"Best Beer\\\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":73,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5acf9\",\"text\":\"Адреса: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cs56f\",\"text\":\"Жамбыла 98\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tjaq\",\"text\":\"Навои 310\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cgsi2\",\"text\":\"мкр Жетысу-1 д. 9А\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8bepj\",\"text\":\"Жарокова д. 128/52\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7nhji\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjvi5\",\"text\":\"•⁠ ⁠Продажа разливных напитков (пиво)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"783la\",\"text\":\"• Работа на кассе, работа по залу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6kibe\",\"text\":\"•⁠ ⁠Консультирование покупателей\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"503gc\",\"text\":\"•⁠ ⁠Поддержание чистоты на рабочем месте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"di9pd\",\"text\":\"•⁠ ⁠Контроль сроков годности и качества продукции\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r9kr\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74obc\",\"text\":\"Условия:\\n• сменный график работы 4/2 с 08:00 до 23:00\\n•⁠ ⁠официальное трудоустройство\\n•⁠ ⁠стабильная заработная плата оклад + бонусы, дорожные, 250тыс тг\\n•⁠ ⁠молодой дружный коллектив, карьерный рост\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2JiODBiODU0Njg1MDA2OTU2NWQzYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3bb80b8546850069565d3b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3bb80b8546850069565d3b",
+          "position": "Продавец-кассир",
+          "id": "Sm9iOjZhM2JiODBiODU0Njg1MDA2OTU2NWQzYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a3bb7666a6e72023123e7f7",
+    "description": "Требуются продавцы разливных напитков (пиво) в сеть магазинов \"Best Beer\"\nАдреса: \nЖамбыла 98\nНавои 310\nмкр Жетысу-1 д. 9А\nЖарокова д. 128/52\nОбязанности:\n•⁠ ⁠Продажа разливных напитков (пиво)\n• Работа на кассе, работа по залу\n•⁠ ⁠Консультирование покупателей\n•⁠ ⁠Поддержание чистоты на рабочем месте\n•⁠ ⁠Контроль сроков годности и качества продукции\n\nУсловия:\n• сменный график работы 4/2 с 08:00 до 23:00\n•⁠ ⁠официальное трудоустройство\n•⁠ ⁠стабильная заработная плата оклад + бонусы, дорожные, 250тыс тг\n•⁠ ⁠молодой дружный коллектив, карьерный рост",
+    "createdAt": "2026-06-24T10:57:15.474Z",
+    "stats": {
+      "views": 310,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-кассир",
+    "description": "Требуются продавцы разливных напитков (пиво) в сеть магазинов \"Best Beer\"\nАдреса: \nЖамбыла 98\nНавои 310\nмкр Жетысу-1 д. 9А\nЖарокова д. 128/52\nОбязанности:\n•⁠ ⁠Продажа разливных напитков (пиво)\n• Работа на кассе, работа по залу\n•⁠ ⁠Консультирование покупателей\n•⁠ ⁠Поддержание чистоты на рабочем месте\n•⁠ ⁠Контроль сроков годности и качества продукции\n\nУсловия:\n• сменный график работы 4/2 с 08:00 до 23:00\n•⁠ ⁠официальное трудоустройство\n•⁠ ⁠стабильная заработная плата оклад + бонусы, дорожные, 250тыс тг\n•⁠ ⁠молодой дружный коллектив, карьерный рост",
+    "datePosted": "2026-06-24",
+    "validThrough": "2026-07-24T10:57:15+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Минимаркет Наурыз и Best Beer",
+      "sameAs": "https://rabota.kz/company/6a3bb7666a6e72023123e7f7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

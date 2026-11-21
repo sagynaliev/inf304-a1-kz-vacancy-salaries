@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20IIKO%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B2%20%D1%81%D1%84%D0%B5%D1%80%D0%B5%20HoReCa/6a744ab2e39a94002d3af7e6",
+  "fetched_at": "2026-11-21T11:42:58+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNzQ0YWIyZTM5YTk0MDAyZDNhZjdlNg==",
+    "cabinetId": "6a7448c2e39a94002d3af687",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-21T11:49:15.332Z",
+    "position": "Менеджер по продажам IIKO (автоматизация в сфере HoReCa)",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7449e3e39a94002d3af72c",
+      "displayedName": "«RestoIT»",
+      "name": "«RestoIT»",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-06T12:17:18.467Z",
+      "cabinetId": "6a7448c2e39a94002d3af687",
+      "id": "Q29tcGFueTo2YTc0NDllM2UzOWE5NDAwMmQzYWY3MmM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Высокие коммуникативные качества",
+      "Опыт работы в холодных продажах  B2B",
+      "Опыт работы в сфере HoReCa"
+    ],
+    "_id": "6a744ab2e39a94002d3af7e6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fkros\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4dj58\",\"text\":\"Менеджер по продажам iiko\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cpr0e\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"mt0d\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6057g\",\"text\":\"Resto IT — официальный партнёр iiko в Казахстане.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":49,\"style\":\"BOLD\"},{\"offset\":0,\"length\":49,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bjrdp\",\"text\":\"Мы автоматизируем рестораны, кафе и бары, помогая бизнесу контролировать расходы, повышать эффективность и управлять заведением на основе реальных данных.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":154,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3iq76\",\"text\":\"Мы ищем менеджера по продажам, который умеет выстраивать отношения с клиентами, выявлять их потребности и стремится к высоким доходам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":134,\"style\":\"ITALIC\"},{\"offset\":8,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p5lc\",\"text\":\"Наше преимущество — круглосуточная техническая поддержка клиентов 24/7, которая помогает заведениям получать помощь специалистов в любое время суток.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":70,\"style\":\"BOLD\"},{\"offset\":0,\"length\":148,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fl1v7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"rj6g\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9efi2\",\"text\":\"Что предстоит делать\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"auu26\",\"text\":\"Искать новых клиентов и работать с холодной базой.\\nПроводить звонки и встречи с собственниками заведений.\\nПрезентовать iiko, выявлять потребности и закрывать сделки.\\nВести клиентов в CRM и предлагать дополнительные продукты действующим клиентам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6m66h\",\"text\":\"Обучение продукту предоставляем. Первые встречи проводим вместе с руководителем отдела продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdq29\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bo5j0\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7t7i\",\"text\":\"Оклад 300 000 ₸ + 50 % с продаж лицензий.\\nГрафик 5/2, с 10:00 до 19:00.\\nАдрес: Алматы, ул. Казыбек би, 65.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":72,\"length\":34,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ah8h\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsa0s\",\"text\":\"После освоения продукта можно перейти на агентский формат с комиссией до 100% стоимости продажи лицензии — без привязки к офису и графику.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f22va\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"du32o\",\"text\":\"Кого ищем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a7q6v\",\"text\":\"Грамотного, дисциплинированного и активного человека, который не боится холодных продаж, умеет вести переговоры и нацелен на результат. Опыт в B2B, IT или HoReCa будет преимуществом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":182,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"10faj\",\"text\":\"Как откликнуться\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9m02r\",\"text\":\"Отправьте резюме и коротко ответьте в сопроводительном: почему хотите продавать именно iiko?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":92,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzQ0YWIyZTM5YTk0MDAyZDNhZjdlNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a744ab2e39a94002d3af7e6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a744ab2e39a94002d3af7e6",
+          "position": "Менеджер по продажам IIKO (автоматизация в сфере HoReCa)",
+          "id": "Sm9iOjZhNzQ0YWIyZTM5YTk0MDAyZDNhZjdlNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7449e3e39a94002d3af72c",
+    "description": "\nМенеджер по продажам iiko\n\n \nResto IT — официальный партнёр iiko в Казахстане.\nМы автоматизируем рестораны, кафе и бары, помогая бизнесу контролировать расходы, повышать эффективность и управлять заведением на основе реальных данных.\nМы ищем менеджера по продажам, который умеет выстраивать отношения с клиентами, выявлять их потребности и стремится к высоким доходам.\nНаше преимущество — круглосуточная техническая поддержка клиентов 24/7, которая помогает заведениям получать помощь специалистов в любое время суток.\n\n\nЧто предстоит делать\nИскать новых клиентов и работать с холодной базой.\nПроводить звонки и встречи с собственниками заведений.\nПрезентовать iiko, выявлять потребности и закрывать сделки.\nВести клиентов в CRM и предлагать дополнительные продукты действующим клиентам.\nОбучение продукту предоставляем. Первые встречи проводим вместе с руководителем отдела продаж.\n\nУсловия\nОклад 300 000 ₸ + 50 % с продаж лицензий.\nГрафик 5/2, с 10:00 до 19:00.\nАдрес: Алматы, ул. Казыбек би, 65.\n\nПосле освоения продукта можно перейти на агентский формат с комиссией до 100% стоимости продажи лицензии — без привязки к офису и графику.\n\nКого ищем\nГрамотного, дисциплинированного и активного человека, который не боится холодных продаж, умеет вести переговоры и нацелен на результат. Опыт в B2B, IT или HoReCa будет преимуществом.\nКак откликнуться\nОтправьте резюме и коротко ответьте в сопроводительном: почему хотите продавать именно iiko?",
+    "createdAt": "2026-08-06T08:49:54.240Z",
+    "stats": {
+      "views": 254,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам IIKO (автоматизация в сфере HoReCa)",
+    "description": "\nМенеджер по продажам iiko\n\n \nResto IT — официальный партнёр iiko в Казахстане.\nМы автоматизируем рестораны, кафе и бары, помогая бизнесу контролировать расходы, повышать эффективность и управлять заведением на основе реальных данных.\nМы ищем менеджера по продажам, который умеет выстраивать отношения с клиентами, выявлять их потребности и стремится к высоким доходам.\nНаше преимущество — круглосуточная техническая поддержка клиентов 24/7, которая помогает заведениям получать помощь специалистов в любое время суток.\n\n\nЧто предстоит делать\nИскать новых клиентов и работать с холодной базой.\nПроводить звонки и встречи с собственниками заведений.\nПрезентовать iiko, выявлять потребности и закрывать сделки.\nВести клиентов в CRM и предлагать дополнительные продукты действующим клиентам.\nОбучение продукту предоставляем. Первые встречи проводим вместе с руководителем отдела продаж.\n\nУсловия\nОклад 300 000 ₸ + 50 % с продаж лицензий.\nГрафик 5/2, с 10:00 до 19:00.\nАдрес: Алматы, ул. Казыбек би, 65.\n\nПосле освоения продукта можно перейти на агентский формат с комиссией до 100% стоимости продажи лицензии — без привязки к офису и графику.\n\nКого ищем\nГрамотного, дисциплинированного и активного человека, который не боится холодных продаж, умеет вести переговоры и нацелен на результат. Опыт в B2B, IT или HoReCa будет преимуществом.\nКак откликнуться\nОтправьте резюме и коротко ответьте в сопроводительном: почему хотите продавать именно iiko?",
+    "datePosted": "2026-08-06",
+    "validThrough": "2026-09-06T08:49:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "«RestoIT»",
+      "sameAs": "https://rabota.kz/company/6a7449e3e39a94002d3af72c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

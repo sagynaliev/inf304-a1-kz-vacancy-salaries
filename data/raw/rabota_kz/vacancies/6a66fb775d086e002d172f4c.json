@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6a66fb775d086e002d172f4c",
+  "fetched_at": "2026-11-21T11:53:01+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjZmYjc3NWQwODZlMDAyZDE3MmY0Yw==",
+    "cabinetId": "6a66f61ec84ec000edefe508",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-27T06:32:23.151Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a66f9fcd4aeea00a5fe00ec",
+      "displayedName": "BioHayat",
+      "name": "BioHayat Kids",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-27T12:26:14.987Z",
+      "cabinetId": "6a66f61ec84ec000edefe508",
+      "id": "Q29tcGFueTo2YTY2ZjlmY2Q0YWVlYTAwYTVmZTAwZWM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание казахского языка",
+      "Коммуникабельность",
+      "Стрессоустойчивость "
+    ],
+    "_id": "6a66fb775d086e002d172f4c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"20rru\",\"text\":\"Тұрақты клиенттермен жұмыс жөніндегі менеджер\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"69ch1\",\"text\":\"Табыс: 250 000 – 1 500 000 ₸\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"asoma\",\"text\":\"BIOHAYAT — Қазақстандағы дәрумендер мен биологиялық белсенді қоспалар нарығында 15 жылдан астам жұмыс істеп келе жатқан жетекші компаниялардың бірі. Компанияның кеңеюіне байланысты тұрақты клиенттермен жұмыс жөніндегі менеджерді жұмысқа шақырамыз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4i790\",\"text\":\"Міндеттері:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0j8s\",\"text\":\"Бұрын өнімімізді сатып алған клиенттермен телефон арқылы байланысу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dakvq\",\"text\":\"Клиенттерге өнім бойынша кеңес беру;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dqamt\",\"text\":\"Қайта тапсырыс рәсімдеуге көмектесу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"64k7a\",\"text\":\"Компанияның жаңа өнімдерін ұсыну;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff8s6\",\"text\":\"CRM жүйесінде тапсырыстарды рәсімдеу.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"48ref\",\"text\":\"Клиент іздеу талап етілмейді. Суық қоңыраулар жоқ. Сіз тек компанияның тұрақты клиенттерімен жұмыс жасайсыз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":50,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3r9nj\",\"text\":\"Біз не ұсынамыз:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"krjp\",\"text\":\"Табыс: 250 000 – 1 500 000 ₸;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bpfi1\",\"text\":\"Жалақы апта сайын, әр сәрсенбі күні төленеді;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcugc\",\"text\":\"Сатылым нәтижесіне байланысты жоғары пайыздық сыйақы;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2llrs\",\"text\":\"Тәжірибесі жоқ үміткерлерге толық оқыту;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c712d\",\"text\":\"Мансаптық өсу мүмкіндігі;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4q9a3\",\"text\":\"Басшы мен тәлімгер тарапынан тұрақты қолдау;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tcac\",\"text\":\"Заманауи әрі жайлы жұмыс кеңсесі.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8r6v8\",\"text\":\"Жұмыс кестесі:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"esn71\",\"text\":\"5/2 немесе 6/1;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"21cfn\",\"text\":\"09:30–18:30.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekp92\",\"text\":\"Талаптар:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"csgn\",\"text\":\"Қазақ тілінде еркін сөйлей білу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eraea\",\"text\":\"Клиенттермен тиімді қарым-қатынас жасай білу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8h40v\",\"text\":\"Жауапкершілік және нәтижеге бағытталу;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6nkdr\",\"text\":\"Жоғары табыс табуға деген ынта.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fdl31\",\"text\":\"Сату саласындағы тәжірибе құпталады, бірақ міндетті емес. Барлық қажетті білім мен дағдыларды компания есебінен үйретеміз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6luoj\",\"text\":\"Егер тұрақты компанияда жұмыс істеп, кәсіби дамып және жоғары табыс тапқыңыз келсе, түйіндемеңізді жіберіңіз. Біз сізді BIOHAYAT командасында көруге қуаныштымыз.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"96k1n\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1so5o\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjZmYjc3NWQwODZlMDAyZDE3MmY0Yw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a66fb775d086e002d172f4c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a66fb775d086e002d172f4c",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhNjZmYjc3NWQwODZlMDAyZDE3MmY0Yw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a66f9fcd4aeea00a5fe00ec",
+    "description": "Тұрақты клиенттермен жұмыс жөніндегі менеджер\nТабыс: 250 000 – 1 500 000 ₸\nBIOHAYAT — Қазақстандағы дәрумендер мен биологиялық белсенді қоспалар нарығында 15 жылдан астам жұмыс істеп келе жатқан жетекші компаниялардың бірі. Компанияның кеңеюіне байланысты тұрақты клиенттермен жұмыс жөніндегі менеджерді жұмысқа шақырамыз.\nМіндеттері:\nБұрын өнімімізді сатып алған клиенттермен телефон арқылы байланысу;\nКлиенттерге өнім бойынша кеңес беру;\nҚайта тапсырыс рәсімдеуге көмектесу;\nКомпанияның жаңа өнімдерін ұсыну;\nCRM жүйесінде тапсырыстарды рәсімдеу.\nКлиент іздеу талап етілмейді. Суық қоңыраулар жоқ. Сіз тек компанияның тұрақты клиенттерімен жұмыс жасайсыз.\nБіз не ұсынамыз:\nТабыс: 250 000 – 1 500 000 ₸;\nЖалақы апта сайын, әр сәрсенбі күні төленеді;\nСатылым нәтижесіне байланысты жоғары пайыздық сыйақы;\nТәжірибесі жоқ үміткерлерге толық оқыту;\nМансаптық өсу мүмкіндігі;\nБасшы мен тәлімгер тарапынан тұрақты қолдау;\nЗаманауи әрі жайлы жұмыс кеңсесі.\nЖұмыс кестесі:\n5/2 немесе 6/1;\n09:30–18:30.\nТалаптар:\nҚазақ тілінде еркін сөйлей білу;\nКлиенттермен тиімді қарым-қатынас жасай білу;\nЖауапкершілік және нәтижеге бағытталу;\nЖоғары табыс табуға деген ынта.\nСату саласындағы тәжірибе құпталады, бірақ міндетті емес. Барлық қажетті білім мен дағдыларды компания есебінен үйретеміз.\nЕгер тұрақты компанияда жұмыс істеп, кәсіби дамып және жоғары табыс тапқыңыз келсе, түйіндемеңізді жіберіңіз. Біз сізді BIOHAYAT командасында көруге қуаныштымыз.\n\n",
+    "createdAt": "2026-07-27T06:32:23.115Z",
+    "stats": {
+      "views": 155,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Тұрақты клиенттермен жұмыс жөніндегі менеджер\nТабыс: 250 000 – 1 500 000 ₸\nBIOHAYAT — Қазақстандағы дәрумендер мен биологиялық белсенді қоспалар нарығында 15 жылдан астам жұмыс істеп келе жатқан жетекші компаниялардың бірі. Компанияның кеңеюіне байланысты тұрақты клиенттермен жұмыс жөніндегі менеджерді жұмысқа шақырамыз.\nМіндеттері:\nБұрын өнімімізді сатып алған клиенттермен телефон арқылы байланысу;\nКлиенттерге өнім бойынша кеңес беру;\nҚайта тапсырыс рәсімдеуге көмектесу;\nКомпанияның жаңа өнімдерін ұсыну;\nCRM жүйесінде тапсырыстарды рәсімдеу.\nКлиент іздеу талап етілмейді. Суық қоңыраулар жоқ. Сіз тек компанияның тұрақты клиенттерімен жұмыс жасайсыз.\nБіз не ұсынамыз:\nТабыс: 250 000 – 1 500 000 ₸;\nЖалақы апта сайын, әр сәрсенбі күні төленеді;\nСатылым нәтижесіне байланысты жоғары пайыздық сыйақы;\nТәжірибесі жоқ үміткерлерге толық оқыту;\nМансаптық өсу мүмкіндігі;\nБасшы мен тәлімгер тарапынан тұрақты қолдау;\nЗаманауи әрі жайлы жұмыс кеңсесі.\nЖұмыс кестесі:\n5/2 немесе 6/1;\n09:30–18:30.\nТалаптар:\nҚазақ тілінде еркін сөйлей білу;\nКлиенттермен тиімді қарым-қатынас жасай білу;\nЖауапкершілік және нәтижеге бағытталу;\nЖоғары табыс табуға деген ынта.\nСату саласындағы тәжірибе құпталады, бірақ міндетті емес. Барлық қажетті білім мен дағдыларды компания есебінен үйретеміз.\nЕгер тұрақты компанияда жұмыс істеп, кәсіби дамып және жоғары табыс тапқыңыз келсе, түйіндемеңізді жіберіңіз. Біз сізді BIOHAYAT командасында көруге қуаныштымыз.\n\n",
+    "datePosted": "2026-07-27",
+    "validThrough": "2026-08-27T06:32:23+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "BioHayat",
+      "sameAs": "https://rabota.kz/company/6a66f9fcd4aeea00a5fe00ec"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

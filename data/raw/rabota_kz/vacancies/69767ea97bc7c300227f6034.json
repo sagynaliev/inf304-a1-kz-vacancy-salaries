@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A0%D1%83%D0%B4%D0%BD%D1%8B%D0%B9/%D0%94%D0%B5%D0%BD%D0%B5%D1%80%D1%89%D0%B8%D0%BA%20/69767ea97bc7c300227f6034",
+  "fetched_at": "2026-11-21T12:09:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NzY3ZWE5N2JjN2MzMDAyMjdmNjAzNA==",
+    "cabinetId": "6936ec9320ed41002d4b47d8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-25T20:36:31.239Z",
+    "position": "Денерщик ",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 280000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69767dca8587d500c971e17e",
+      "displayedName": "Doner Kebab",
+      "name": "Doner Kebab",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6936ec9320ed41002d4b47d8",
+      "id": "Q29tcGFueTo2OTc2N2RjYTg1ODdkNTAwYzk3MWUxN2U=",
+      "location": {
+        "name": "Рудный"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Рудный"
+    },
+    "skills": [
+      "Стрессоустойчивость",
+      "Ответственность ",
+      "Обучаемость "
+    ],
+    "_id": "69767ea97bc7c300227f6034",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8did6\",\"text\":\"Требуется Денерщик в кафе Doner Kebab по трассе на постоянной основе\\nОбязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":69,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccsg1\",\"text\":\"Обслуживание клиентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"76v4u\",\"text\":\"Выполнение заказов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"22f4b\",\"text\":\"Подготовка к смене в начале дня \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ra6e\",\"text\":\"Уборка после окончания смены\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bsiq3\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5evvi\",\"text\":\"Терпеливость и надежность \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ed85l\",\"text\":\"Усидчивость и трудолюбие\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7g9q9\",\"text\":\"Соблюдение графика \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fbd12\",\"text\":\"Отсутствие параллельной занятости (работы, учеба)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d8ag2\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a67t9\",\"text\":\"Обучение на месте без опыта работы \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2d1oi\",\"text\":\"Оплачиваемая стажировка в полную смену\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ff56o\",\"text\":\"Ежедневная оплата \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dv2v6\",\"text\":\"Стабильная работа на постоянной основе \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bcp43\",\"text\":\"Развоз до дома\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51soi\",\"text\":\"Смена с 10:00 до 22:00 \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8tk83\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzY3ZWE5N2JjN2MzMDAyMjdmNjAzNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69767ea97bc7c300227f6034",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69767ea97bc7c300227f6034",
+          "position": "Денерщик ",
+          "id": "Sm9iOjY5NzY3ZWE5N2JjN2MzMDAyMjdmNjAzNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69767dca8587d500c971e17e",
+    "description": "Требуется Денерщик в кафе Doner Kebab по трассе на постоянной основе\nОбязанности:\nОбслуживание клиентов\nВыполнение заказов\nПодготовка к смене в начале дня \nУборка после окончания смены\nТребования:\nТерпеливость и надежность \nУсидчивость и трудолюбие\nСоблюдение графика \nОтсутствие параллельной занятости (работы, учеба)\nУсловия:\nОбучение на месте без опыта работы \nОплачиваемая стажировка в полную смену\nЕжедневная оплата \nСтабильная работа на постоянной основе \nРазвоз до дома\nСмена с 10:00 до 22:00 \n",
+    "createdAt": "2026-01-25T20:35:53.424Z",
+    "stats": {
+      "views": 117,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Денерщик ",
+    "description": "Требуется Денерщик в кафе Doner Kebab по трассе на постоянной основе\nОбязанности:\nОбслуживание клиентов\nВыполнение заказов\nПодготовка к смене в начале дня \nУборка после окончания смены\nТребования:\nТерпеливость и надежность \nУсидчивость и трудолюбие\nСоблюдение графика \nОтсутствие параллельной занятости (работы, учеба)\nУсловия:\nОбучение на месте без опыта работы \nОплачиваемая стажировка в полную смену\nЕжедневная оплата \nСтабильная работа на постоянной основе \nРазвоз до дома\nСмена с 10:00 до 22:00 \n",
+    "datePosted": "2026-01-25",
+    "validThrough": "2026-02-25T20:35:53+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Doner Kebab",
+      "sameAs": "https://rabota.kz/company/69767dca8587d500c971e17e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 280000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Рудный"
+      }
+    }
+  }
+}

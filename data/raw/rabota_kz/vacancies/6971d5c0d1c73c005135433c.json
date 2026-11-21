@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6971d5c0d1c73c005135433c",
+  "fetched_at": "2026-11-21T12:10:18+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NzFkNWMwZDFjNzNjMDA1MTM1NDMzYw==",
+    "cabinetId": "63ecae752d9725006b574fce",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-22T07:46:08.221Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "63ee32bad00f5a009211ec6a",
+      "displayedName": "TOO Ocean Fresh Group ",
+      "name": "Ocean Fresh Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-22T12:37:01.463Z",
+      "cabinetId": "63ecae752d9725006b574fce",
+      "id": "Q29tcGFueTo2M2VlMzJiYWQwMGY1YTAwOTIxMWVjNmE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Управление продажами",
+      "Аналитика продаж",
+      "Развитие продаж"
+    ],
+    "_id": "6971d5c0d1c73c005135433c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"amtbd\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"228g4\",\"text\":\"Вас приветствует компания \\\"Ocean Fresh Group\\\".\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6725j\",\"text\":\"Миссией компании является обеспечение высокого качества и разнообразия свежих продуктов по честной и разумной цене при этом сохраняя и заботясь об окружающей нас среде. На протяжении 13 лет мы импортируем в Казахстан охлажденную рыбу, морепродукты, мраморное мясо, фрукты и овощи, сыры, оливковые масла от лучших мировых производителей, обеспечивая высочайшие стандарты доставки, хранения и транспортировки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6caht\",\"text\":\"В связи с расширением отдела продаж требуются Менеджера, результативные и позитивные люди, которые умеют находить подход к любому клиенту!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"99aec\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"86mu0\",\"text\":\"- Работа с базой клиентов компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a3hq6\",\"text\":\"- Поиск и подключение новых клиентов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0prb\",\"text\":\"- Выезд на встречи, привлечение новых торговых точек и заключение договоров.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3llqk\",\"text\":\"- Отрабатывать поступающие заказы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ocig\",\"text\":\"- Ежедневная, еженедельная, ежемесячная отчетность и планирование по работе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6clsa\",\"text\":\"- Отслеживание сроков и оплат клиентов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3btu2\",\"text\":\"- Контроль доставки товара клиентам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5b42h\",\"text\":\"- Мониторинг рынка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bgqkb\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8qa16\",\"text\":\"- Опыт работы в сфере продаж не менее 2 лет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8fpi1\",\"text\":\"- Умение вести переговоры и убеждать.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nbuv\",\"text\":\"- Дисциплинированность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3lb82\",\"text\":\"- Ответственность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5halm\",\"text\":\"- Целеустремленность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9e9l1\",\"text\":\"- Знание офисных программ.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bos9f\",\"text\":\"- Знание программы 1С, уверенный пользователь ПК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3bhgr\",\"text\":\"- Опыт в продажах или в ресторанно-гостиничном бизнесе будет плюсом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e8n67\",\"text\":\"Условия труда.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ei6sl\",\"text\":\"- Официальное трудоустройство.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emcu5\",\"text\":\"- График 5/2.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3cbhl\",\"text\":\"- Карьерный рост\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ei9c7\",\"text\":\"- Бонусная система поощрения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vidj\",\"text\":\"- Оплата сотовой связи.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dcncm\",\"text\":\"- Компенсация бензина.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"rc0l\",\"text\":\"- Дружный коллектив.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6r4pb\",\"text\":\"Если Вы профессионал своего дело то добро пожаловать к нам!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1n27m\",\"text\":\"У нас Вы получите огромный опыт, карьерный рост.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1shu7\",\"text\":\"Мы ждём профессионалов!!!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzFkNWMwZDFjNzNjMDA1MTM1NDMzYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6971d5c0d1c73c005135433c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6971d5c0d1c73c005135433c",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5NzFkNWMwZDFjNzNjMDA1MTM1NDMzYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "63ee32bad00f5a009211ec6a",
+    "description": " \nВас приветствует компания \"Ocean Fresh Group\".\nМиссией компании является обеспечение высокого качества и разнообразия свежих продуктов по честной и разумной цене при этом сохраняя и заботясь об окружающей нас среде. На протяжении 13 лет мы импортируем в Казахстан охлажденную рыбу, морепродукты, мраморное мясо, фрукты и овощи, сыры, оливковые масла от лучших мировых производителей, обеспечивая высочайшие стандарты доставки, хранения и транспортировки.\nВ связи с расширением отдела продаж требуются Менеджера, результативные и позитивные люди, которые умеют находить подход к любому клиенту!\nОбязанности:\n- Работа с базой клиентов компании.\n- Поиск и подключение новых клиентов.\n- Выезд на встречи, привлечение новых торговых точек и заключение договоров.\n- Отрабатывать поступающие заказы.\n- Ежедневная, еженедельная, ежемесячная отчетность и планирование по работе.\n- Отслеживание сроков и оплат клиентов.\n- Контроль доставки товара клиентам.\n- Мониторинг рынка.\nТребования:\n- Опыт работы в сфере продаж не менее 2 лет.\n- Умение вести переговоры и убеждать.\n- Дисциплинированность.\n- Ответственность.\n- Целеустремленность.\n- Знание офисных программ.\n- Знание программы 1С, уверенный пользователь ПК.\n- Опыт в продажах или в ресторанно-гостиничном бизнесе будет плюсом.\nУсловия труда.\n- Официальное трудоустройство.\n- График 5/2.\n- Карьерный рост\n- Бонусная система поощрения.\n- Оплата сотовой связи.\n- Компенсация бензина.\n- Дружный коллектив.\nЕсли Вы профессионал своего дело то добро пожаловать к нам!\nУ нас Вы получите огромный опыт, карьерный рост.\nМы ждём профессионалов!!!",
+    "createdAt": "2026-01-22T07:46:08.205Z",
+    "stats": {
+      "views": 143,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": " \nВас приветствует компания \"Ocean Fresh Group\".\nМиссией компании является обеспечение высокого качества и разнообразия свежих продуктов по честной и разумной цене при этом сохраняя и заботясь об окружающей нас среде. На протяжении 13 лет мы импортируем в Казахстан охлажденную рыбу, морепродукты, мраморное мясо, фрукты и овощи, сыры, оливковые масла от лучших мировых производителей, обеспечивая высочайшие стандарты доставки, хранения и транспортировки.\nВ связи с расширением отдела продаж требуются Менеджера, результативные и позитивные люди, которые умеют находить подход к любому клиенту!\nОбязанности:\n- Работа с базой клиентов компании.\n- Поиск и подключение новых клиентов.\n- Выезд на встречи, привлечение новых торговых точек и заключение договоров.\n- Отрабатывать поступающие заказы.\n- Ежедневная, еженедельная, ежемесячная отчетность и планирование по работе.\n- Отслеживание сроков и оплат клиентов.\n- Контроль доставки товара клиентам.\n- Мониторинг рынка.\nТребования:\n- Опыт работы в сфере продаж не менее 2 лет.\n- Умение вести переговоры и убеждать.\n- Дисциплинированность.\n- Ответственность.\n- Целеустремленность.\n- Знание офисных программ.\n- Знание программы 1С, уверенный пользователь ПК.\n- Опыт в продажах или в ресторанно-гостиничном бизнесе будет плюсом.\nУсловия труда.\n- Официальное трудоустройство.\n- График 5/2.\n- Карьерный рост\n- Бонусная система поощрения.\n- Оплата сотовой связи.\n- Компенсация бензина.\n- Дружный коллектив.\nЕсли Вы профессионал своего дело то добро пожаловать к нам!\nУ нас Вы получите огромный опыт, карьерный рост.\nМы ждём профессионалов!!!",
+    "datePosted": "2026-01-22",
+    "validThrough": "2026-02-22T07:46:08+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO Ocean Fresh Group ",
+      "sameAs": "https://rabota.kz/company/63ee32bad00f5a009211ec6a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

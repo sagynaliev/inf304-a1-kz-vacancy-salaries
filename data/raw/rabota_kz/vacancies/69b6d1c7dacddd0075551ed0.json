@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BD%D1%82/69b6d1c7dacddd0075551ed0",
+  "fetched_at": "2026-11-21T12:06:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YjZkMWM3ZGFjZGRkMDA3NTU1MWVkMA==",
+    "cabinetId": "69b6cf73dacddd0075551cc3",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-15T15:36:13.935Z",
+    "position": "Официант",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b6d09c8bc31d0165295502",
+      "displayedName": "Traveler’s coffee ",
+      "name": "Traveler’s coffee Kazakhstan",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69b6cf73dacddd0075551cc3",
+      "id": "Q29tcGFueTo2OWI2ZDA5YzhiYzMxZDAxNjUyOTU1MDI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69b6d1c7dacddd0075551ed0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dj05e\",\"text\":\"В кофейню Traveler’s Coffee требуется официант\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4sc7r\",\"text\":\"Мы ищем активного и ответственного сотрудника, который любит общение с людьми и хочет работать в дружной команде.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1f840\",\"text\":\"Обязанности:\\n\\t•Встреча и обслуживание гостей\\n\\t•Приём заказов и работа с гостями\\n\\t•Подача блюд и напитков\\n\\t•Поддержание чистоты и порядка в зале\\n\\t•Консультация гостей по меню\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qrnr\",\"text\":\"Требования:\\n\\t•Опыт работы в сфере общепита от 1 года\\n\\t•Пунктуальность и ответственность\\n\\t•Доброжелательность и вежливость\\n\\t•Умение работать в команде\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f124l\",\"text\":\"Условия:\\n• График работы 2/2\\n• Официальное трудоустройство\\n• Бесплатное питание\\n• Развозка персонала\\n• Дружный коллектив\\n• Возможность карьерного роста\\nЕсли вы любите работать с людьми и хотите стать частью нашей команды — будем рады видеть вас в Traveler's Coffee \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f0r37\",\"text\":\"\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YjZkMWM3ZGFjZGRkMDA3NTU1MWVkMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69b6d1c7dacddd0075551ed0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69b6d1c7dacddd0075551ed0",
+          "position": "Официант",
+          "id": "Sm9iOjY5YjZkMWM3ZGFjZGRkMDA3NTU1MWVkMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b6d09c8bc31d0165295502",
+    "description": "В кофейню Traveler’s Coffee требуется официант\n\nМы ищем активного и ответственного сотрудника, который любит общение с людьми и хочет работать в дружной команде.\n\nОбязанности:\n\t•Встреча и обслуживание гостей\n\t•Приём заказов и работа с гостями\n\t•Подача блюд и напитков\n\t•Поддержание чистоты и порядка в зале\n\t•Консультация гостей по меню\n\nТребования:\n\t•Опыт работы в сфере общепита от 1 года\n\t•Пунктуальность и ответственность\n\t•Доброжелательность и вежливость\n\t•Умение работать в команде\n\nУсловия:\n• График работы 2/2\n• Официальное трудоустройство\n• Бесплатное питание\n• Развозка персонала\n• Дружный коллектив\n• Возможность карьерного роста\nЕсли вы любите работать с людьми и хотите стать частью нашей команды — будем рады видеть вас в Traveler's Coffee \n\n\n",
+    "createdAt": "2026-03-15T15:35:35.110Z",
+    "stats": {
+      "views": 126,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Официант",
+    "description": "В кофейню Traveler’s Coffee требуется официант\n\nМы ищем активного и ответственного сотрудника, который любит общение с людьми и хочет работать в дружной команде.\n\nОбязанности:\n\t•Встреча и обслуживание гостей\n\t•Приём заказов и работа с гостями\n\t•Подача блюд и напитков\n\t•Поддержание чистоты и порядка в зале\n\t•Консультация гостей по меню\n\nТребования:\n\t•Опыт работы в сфере общепита от 1 года\n\t•Пунктуальность и ответственность\n\t•Доброжелательность и вежливость\n\t•Умение работать в команде\n\nУсловия:\n• График работы 2/2\n• Официальное трудоустройство\n• Бесплатное питание\n• Развозка персонала\n• Дружный коллектив\n• Возможность карьерного роста\nЕсли вы любите работать с людьми и хотите стать частью нашей команды — будем рады видеть вас в Traveler's Coffee \n\n\n",
+    "datePosted": "2026-03-15",
+    "validThrough": "2026-04-15T15:35:35+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Traveler’s coffee ",
+      "sameAs": "https://rabota.kz/company/69b6d09c8bc31d0165295502"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

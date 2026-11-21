@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80/69fb09fa65041300b19be5f2",
+  "fetched_at": "2026-11-21T12:01:41+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZmIwOWZhNjUwNDEzMDBiMTliZTVmMg==",
+    "cabinetId": "69fb07c8d63ca107b9cf6404",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-06T09:29:30.728Z",
+    "position": "Продавец-кассир",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69fb096c65041300b19be595",
+      "displayedName": "ТОО \"ALC Trade\"",
+      "name": "ALC Trade",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-06T12:58:27.107Z",
+      "cabinetId": "69fb07c8d63ca107b9cf6404",
+      "id": "Q29tcGFueTo2OWZiMDk2YzY1MDQxMzAwYjE5YmU1OTU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работа с кассой и POS-терминалом",
+      "Разлив пива и приготовление напитков",
+      "Обслуживание и консультирование гостей"
+    ],
+    "_id": "69fb09fa65041300b19be5f2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"djh4q\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"deisq\",\"text\":\"Обслуживание гостей бара\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"80j31\",\"text\":\"Работа с кассой и POS-терминалом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1h39b\",\"text\":\"Прием наличной и безналичной оплаты\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1cr1e\",\"text\":\"Разлив пива и продажа напитков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0uni\",\"text\":\"Приготовление кофе и простых напитков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ccv7\",\"text\":\"Консультирование гостей по ассортименту\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vmc1\",\"text\":\"Выкладка товара и контроль витрин\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2h37a\",\"text\":\"Поддержание чистоты и порядка на рабочем месте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33s68\",\"text\":\"Контроль сроков годности продукции\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eq33c\",\"text\":\"Участие в приемке товара и инвентаризации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6724r\",\"text\":\"Соблюдение санитарных норм и стандартов обслуживания\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49nr9\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b1b9n\",\"text\":\"Опыт работы продавцом-кассиром или в сфере обслуживания приветствуется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dngqo\",\"text\":\"Знание кассовой дисциплины и работа с POS-терминалом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"95eu\",\"text\":\"Умение работать с пивным оборудованием и разливными напитками приветствуется\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"29k5o\",\"text\":\"Ответственность, внимательность, честность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"elk8h\",\"text\":\"Вежливое общение с гостями и умение работать в команде\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"90a5n\",\"text\":\"Готовность работать по сменному графику\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6e7o\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9j6tn\",\"text\":\"Работа 2/2, с 11:00 до 23:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dukds\",\"text\":\"Своевременная выплата заработной платы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cq5n1\",\"text\":\"Обучение и стажировка на рабочем месте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7o1id\",\"text\":\"Комфортные условия труда\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfhmj\",\"text\":\"Возможность карьерного роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"as753\",\"text\":\"Официальное трудоустройство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ea2vq\",\"text\":\"Вечерняя развозка (при необходимости)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZmIwOWZhNjUwNDEzMDBiMTliZTVmMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69fb09fa65041300b19be5f2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69fb09fa65041300b19be5f2",
+          "position": "Продавец-кассир",
+          "id": "Sm9iOjY5ZmIwOWZhNjUwNDEzMDBiMTliZTVmMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69fb096c65041300b19be595",
+    "description": " Обязанности:\nОбслуживание гостей бара\nРабота с кассой и POS-терминалом\nПрием наличной и безналичной оплаты\nРазлив пива и продажа напитков\nПриготовление кофе и простых напитков\nКонсультирование гостей по ассортименту\nВыкладка товара и контроль витрин\nПоддержание чистоты и порядка на рабочем месте\nКонтроль сроков годности продукции\nУчастие в приемке товара и инвентаризации\nСоблюдение санитарных норм и стандартов обслуживания\nТребования:\nОпыт работы продавцом-кассиром или в сфере обслуживания приветствуется\nЗнание кассовой дисциплины и работа с POS-терминалом\nУмение работать с пивным оборудованием и разливными напитками приветствуется\nОтветственность, внимательность, честность\nВежливое общение с гостями и умение работать в команде\nГотовность работать по сменному графику\nУсловия:\nРабота 2/2, с 11:00 до 23:00\nСвоевременная выплата заработной платы\nОбучение и стажировка на рабочем месте\nКомфортные условия труда\nВозможность карьерного роста\nОфициальное трудоустройство\nВечерняя развозка (при необходимости)",
+    "createdAt": "2026-05-06T09:29:30.718Z",
+    "stats": {
+      "views": 80,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-кассир",
+    "description": " Обязанности:\nОбслуживание гостей бара\nРабота с кассой и POS-терминалом\nПрием наличной и безналичной оплаты\nРазлив пива и продажа напитков\nПриготовление кофе и простых напитков\nКонсультирование гостей по ассортименту\nВыкладка товара и контроль витрин\nПоддержание чистоты и порядка на рабочем месте\nКонтроль сроков годности продукции\nУчастие в приемке товара и инвентаризации\nСоблюдение санитарных норм и стандартов обслуживания\nТребования:\nОпыт работы продавцом-кассиром или в сфере обслуживания приветствуется\nЗнание кассовой дисциплины и работа с POS-терминалом\nУмение работать с пивным оборудованием и разливными напитками приветствуется\nОтветственность, внимательность, честность\nВежливое общение с гостями и умение работать в команде\nГотовность работать по сменному графику\nУсловия:\nРабота 2/2, с 11:00 до 23:00\nСвоевременная выплата заработной платы\nОбучение и стажировка на рабочем месте\nКомфортные условия труда\nВозможность карьерного роста\nОфициальное трудоустройство\nВечерняя развозка (при необходимости)",
+    "datePosted": "2026-05-06",
+    "validThrough": "2026-06-06T09:29:30+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ALC Trade\"",
+      "sameAs": "https://rabota.kz/company/69fb096c65041300b19be595"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

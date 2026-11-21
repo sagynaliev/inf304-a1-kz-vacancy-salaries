@@ -1,0 +1,113 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9F%D0%BE%D1%80%D1%82%D0%BD%D0%BE%D0%B9-%D0%B7%D0%B0%D0%BA%D1%80%D0%BE%D0%B9%D1%89%D0%B8%D0%BA%20%D0%B2%20%D0%90%D0%B2%D1%82%D0%BE%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%B5%20/6a96a58bad233f0039afa15f",
+  "fetched_at": "2026-11-21T11:48:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhOTZhNThiYWQyMzNmMDAzOWFmYTE1Zg==",
+    "cabinetId": "6a969bbdf62bd702d955cef6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-01T11:20:48.278Z",
+    "position": "Портной-закройщик в Автоателье ",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a969f5fce5604002dcf5301",
+      "displayedName": null,
+      "name": "NiRo Lux KZ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-01T12:26:16.372Z",
+      "cabinetId": "6a969bbdf62bd702d955cef6",
+      "id": "Q29tcGFueTo2YTk2OWY1ZmNlNTYwNDAwMmRjZjUzMDE=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "intern",
+      "piecework"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Тяга к обучению",
+      "Терпиливость"
+    ],
+    "_id": "6a96a58bad233f0039afa15f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8ol05\",\"text\":\"Приглашаем молодых людей в возрасте до 40 лет для работы в Автоателье в качестве портной-закройщик. \\nРабота состоит из перетяжки сидений, рулей, потолков, изготовление автомобильных ковриков и т. д.\\nОбучение 2 месяца.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTZhNThiYWQyMzNmMDAzOWFmYTE1Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a96a58bad233f0039afa15f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a96a58bad233f0039afa15f",
+          "position": "Портной-закройщик в Автоателье ",
+          "id": "Sm9iOjZhOTZhNThiYWQyMzNmMDAzOWFmYTE1Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a969f5fce5604002dcf5301",
+    "description": "Приглашаем молодых людей в возрасте до 40 лет для работы в Автоателье в качестве портной-закройщик. \nРабота состоит из перетяжки сидений, рулей, потолков, изготовление автомобильных ковриков и т. д.\nОбучение 2 месяца.",
+    "createdAt": "2026-09-01T10:14:35.917Z",
+    "stats": {
+      "views": 78,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Портной-закройщик в Автоателье ",
+    "description": "Приглашаем молодых людей в возрасте до 40 лет для работы в Автоателье в качестве портной-закройщик. \nРабота состоит из перетяжки сидений, рулей, потолков, изготовление автомобильных ковриков и т. д.\nОбучение 2 месяца.",
+    "datePosted": "2026-09-01",
+    "validThrough": "2026-10-01T10:14:35+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "intern",
+      "piecework"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "NiRo Lux KZ",
+      "sameAs": "https://rabota.kz/company/6a969f5fce5604002dcf5301"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

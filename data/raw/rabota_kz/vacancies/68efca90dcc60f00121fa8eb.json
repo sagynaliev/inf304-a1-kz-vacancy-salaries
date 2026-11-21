@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/68efca90dcc60f00121fa8eb",
+  "fetched_at": "2026-11-21T11:45:06+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY4ZWZjYTkwZGNjNjBmMDAxMjFmYThlYg==",
+    "cabinetId": "68c281f830dadb002125293a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-24T15:57:48.312Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 3000,
+      "to": null,
+      "currency": "EUR"
+    },
+    "info": [],
+    "company": {
+      "_id": "68c284b511cd680039e88fd6",
+      "displayedName": "VODÁREK TRANSPORT a.s.",
+      "name": "VODÁREK TRANSPORT",
+      "orgType": 4,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68c281f830dadb002125293a",
+      "id": "Q29tcGFueTo2OGMyODRiNTExY2Q2ODAwMzllODhmZDY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Комуникабельность",
+      "Опыт работы по Европе",
+      "Способность обучаться новому"
+    ],
+    "_id": "68efca90dcc60f00121fa8eb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dnu8m\",\"text\":\"Описание вакансии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"87eqt\",\"text\":\"Работа водителем автовоза в чешской фирме, задача перевозить автомобили на автовозе компании. Работа по всей Европе. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rage\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9smia\",\"text\":\"Требования к кандидату:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2s3nb\",\"text\":\"Опыт работы в данной сфере или высокая способность к обучению\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"823ma\",\"text\":\"Самостоятельность в выполнении задач\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"r0b\",\"text\":\"Технические и практические навыки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"11lld\",\"text\":\"Развитые коммуникативные навыки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9kkj3\",\"text\":\"Водительская категория C+E, карта в тахограф\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"90nfi\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"anifc\",\"text\":\"Обучение и адаптация под руководством опытных инструкторов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"718dn\",\"text\":\"Мотивационная и конкурентоспособная заработная плата\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egs42\",\"text\":\"Современный автопарк EURO VI\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rdrd\",\"text\":\"Выходные дома или возможность работать на каденцию\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp4ro\",\"text\":\"Работу в стабильной компании с собственной сервисной службой и шиномонтажом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehlou\",\"text\":\"Кандидаты которые уже находятся на территории Чехии и имеют действующее разрешение на работу и проживание в приоритете.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4ZWZjYTkwZGNjNjBmMDAxMjFmYThlYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "68efca90dcc60f00121fa8eb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "68efca90dcc60f00121fa8eb",
+          "position": "Водитель",
+          "id": "Sm9iOjY4ZWZjYTkwZGNjNjBmMDAxMjFmYThlYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68c284b511cd680039e88fd6",
+    "description": "Описание вакансии\nРабота водителем автовоза в чешской фирме, задача перевозить автомобили на автовозе компании. Работа по всей Европе. \n\nТребования к кандидату:\nОпыт работы в данной сфере или высокая способность к обучению\nСамостоятельность в выполнении задач\nТехнические и практические навыки\nРазвитые коммуникативные навыки\nВодительская категория C+E, карта в тахограф\nМы предлагаем:\nОбучение и адаптация под руководством опытных инструкторов\nМотивационная и конкурентоспособная заработная плата\nСовременный автопарк EURO VI\nВыходные дома или возможность работать на каденцию\nРаботу в стабильной компании с собственной сервисной службой и шиномонтажом\nКандидаты которые уже находятся на территории Чехии и имеют действующее разрешение на работу и проживание в приоритете.",
+    "createdAt": "2025-10-15T16:23:44.550Z",
+    "stats": {
+      "views": 172,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Описание вакансии\nРабота водителем автовоза в чешской фирме, задача перевозить автомобили на автовозе компании. Работа по всей Европе. \n\nТребования к кандидату:\nОпыт работы в данной сфере или высокая способность к обучению\nСамостоятельность в выполнении задач\nТехнические и практические навыки\nРазвитые коммуникативные навыки\nВодительская категория C+E, карта в тахограф\nМы предлагаем:\nОбучение и адаптация под руководством опытных инструкторов\nМотивационная и конкурентоспособная заработная плата\nСовременный автопарк EURO VI\nВыходные дома или возможность работать на каденцию\nРаботу в стабильной компании с собственной сервисной службой и шиномонтажом\nКандидаты которые уже находятся на территории Чехии и имеют действующее разрешение на работу и проживание в приоритете.",
+    "datePosted": "2025-10-15",
+    "validThrough": "2025-11-15T16:23:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "VODÁREK TRANSPORT a.s.",
+      "sameAs": "https://rabota.kz/company/68c284b511cd680039e88fd6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "EUR",
+      "value": 3000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

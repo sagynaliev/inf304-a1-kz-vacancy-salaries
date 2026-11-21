@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6ac66dd52618a40ba995736d",
+  "fetched_at": "2026-11-21T11:44:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYzY2ZGQ1MjYxOGE0MGJhOTk1NzM2ZA==",
+    "cabinetId": "6ac66bcec36efe01352231b8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-07T16:05:41.068Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ac66cdfa30bdc0bc1ce6bcb",
+      "displayedName": "Белый Ветер",
+      "name": "Белый Ветер KZ",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ac66bcec36efe01352231b8",
+      "id": "Q29tcGFueTo2YWM2NmNkZmEzMGJkYzBiYzFjZTZiY2I=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6ac66dd52618a40ba995736d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5jf66\",\"text\":\"Менеджер интернет-магазина\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzY2ZGQ1MjYxOGE0MGJhOTk1NzM2ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac66dd52618a40ba995736d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac66dd52618a40ba995736d",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYzY2ZGQ1MjYxOGE0MGJhOTk1NzM2ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ac66cdfa30bdc0bc1ce6bcb",
+    "description": "Менеджер интернет-магазина",
+    "createdAt": "2026-10-07T16:05:41.067Z",
+    "stats": {
+      "views": 98,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Менеджер интернет-магазина",
+    "datePosted": "2026-10-07",
+    "validThrough": "2026-11-07T16:05:41+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Белый Ветер",
+      "sameAs": "https://rabota.kz/company/6ac66cdfa30bdc0bc1ce6bcb"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

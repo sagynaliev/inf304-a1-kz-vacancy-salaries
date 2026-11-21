@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6998527642adbe0021e3ebf4",
+  "fetched_at": "2026-11-21T12:07:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OTg1Mjc2NDJhZGJlMDAyMWUzZWJmNA==",
+    "cabinetId": "6998503744ac0f0011302917",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-20T12:24:42.630Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699851a4e86b94005d794909",
+      "displayedName": null,
+      "name": "Кодерлайн",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6998503744ac0f0011302917",
+      "id": "Q29tcGFueTo2OTk4NTFhNGU4NmI5NDAwNWQ3OTQ5MDk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Опыт работы с B2B обязатлен!",
+      "Знание казахского и русского языка",
+      "Знание документооборота"
+    ],
+    "_id": "6998527642adbe0021e3ebf4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"363ok\",\"text\":\"Мы внедряем и сопровождаем продукты 1С в Казахстане и работаем в B2B-сегменте с бизнесом разного масштаба.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsii\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"783f0\",\"text\":\"Сейчас ищем сильного менеджера по продажам с опытом в B2B и пониманием документооборота — человека, который умеет работать с холодной и тёплой базой и доводить клиента до сделки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4b1j6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e0td1\",\"text\":\"Что по условиям:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aab5g\",\"text\":\"✔ Доход без потолка — высокий % от продаж;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4cdbm\",\"text\":\"✔ 300 000 ₸ — реальный доход при выполнении плана по звонкам;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ss8v\",\"text\":\"✔ Бонусы за встречи + % от закрытых сделок;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dq23t\",\"text\":\"✔ Активные менеджеры выходят на 600 000–800 000 ₸ в месяц;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8d8k2\",\"text\":\"✔ Готовая клиентская база и востребованный продукт (автоматизация бизнеса — стабильный спрос).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6djo4\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1ttl\",\"text\":\"Работа из офиса:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3l6vj\",\"text\":\"Алматы, ул. Серкебаева 107 к1, офис 12, 3 этаж (БЦ «Комфорт»).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6d7fb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTg1Mjc2NDJhZGJlMDAyMWUzZWJmNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6998527642adbe0021e3ebf4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6998527642adbe0021e3ebf4",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5OTg1Mjc2NDJhZGJlMDAyMWUzZWJmNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699851a4e86b94005d794909",
+    "description": "Мы внедряем и сопровождаем продукты 1С в Казахстане и работаем в B2B-сегменте с бизнесом разного масштаба.\n\nСейчас ищем сильного менеджера по продажам с опытом в B2B и пониманием документооборота — человека, который умеет работать с холодной и тёплой базой и доводить клиента до сделки.\n\nЧто по условиям:\n✔ Доход без потолка — высокий % от продаж;\n✔ 300 000 ₸ — реальный доход при выполнении плана по звонкам;\n✔ Бонусы за встречи + % от закрытых сделок;\n✔ Активные менеджеры выходят на 600 000–800 000 ₸ в месяц;\n✔ Готовая клиентская база и востребованный продукт (автоматизация бизнеса — стабильный спрос).\n\nРабота из офиса:\nАлматы, ул. Серкебаева 107 к1, офис 12, 3 этаж (БЦ «Комфорт»).\n",
+    "createdAt": "2026-02-20T12:24:22.211Z",
+    "stats": {
+      "views": 166,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Мы внедряем и сопровождаем продукты 1С в Казахстане и работаем в B2B-сегменте с бизнесом разного масштаба.\n\nСейчас ищем сильного менеджера по продажам с опытом в B2B и пониманием документооборота — человека, который умеет работать с холодной и тёплой базой и доводить клиента до сделки.\n\nЧто по условиям:\n✔ Доход без потолка — высокий % от продаж;\n✔ 300 000 ₸ — реальный доход при выполнении плана по звонкам;\n✔ Бонусы за встречи + % от закрытых сделок;\n✔ Активные менеджеры выходят на 600 000–800 000 ₸ в месяц;\n✔ Готовая клиентская база и востребованный продукт (автоматизация бизнеса — стабильный спрос).\n\nРабота из офиса:\nАлматы, ул. Серкебаева 107 к1, офис 12, 3 этаж (БЦ «Комфорт»).\n",
+    "datePosted": "2026-02-20",
+    "validThrough": "2026-03-20T12:24:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Кодерлайн",
+      "sameAs": "https://rabota.kz/company/699851a4e86b94005d794909"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

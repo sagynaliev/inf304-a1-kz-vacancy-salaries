@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%20%D0%9E%D0%92/6970ce22f155b9012975e703",
+  "fetched_at": "2026-11-21T12:10:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NzBjZTIyZjE1NWI5MDEyOTc1ZTcwMw==",
+    "cabinetId": "67c98136ff709b0106ffbe5d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-21T13:01:22.031Z",
+    "position": "Инженер проектировщик ОВ",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67c9827723ff440a4d534174",
+      "displayedName": "DN architects and engineering partners",
+      "name": "DN architects and engineering partners",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-21T12:43:32.302Z",
+      "cabinetId": "67c98136ff709b0106ffbe5d",
+      "id": "Q29tcGFueTo2N2M5ODI3NzIzZmY0NDBhNGQ1MzQxNzQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6970ce22f155b9012975e703",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"953ea\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fs0gu\",\"text\":\"Выполнение раздела ОВ жилых и общественных зданий\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8bnsg\",\"text\":\" Обработка чертежей со смежными разделами \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1760c\",\"text\":\" Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1t2bs\",\"text\":\"Высшее профильное образование, техническое\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2tjj\",\"text\":\"уверенное владение персональным компьютером, навыки работы в программах AutoCad, Revit (обязательно)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eit8a\",\"text\":\"Опыт работы от 3лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"estm0\",\"text\":\"Исполнительность, высокий уровень ответственности, умение принимать самостоятельно решения, требовательность, четкость, структурированность, умение работать в коллективе.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"flvu7\",\"text\":\"Условия:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9vlso\",\"text\":\"Официальное трудоустройство по ТК РК;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecd7b\",\"text\":\"Своевременная заработная плата и оплачиваемые отпуска;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4hd8a\",\"text\":\"5-ти дневная рабочая неделя с 9.00 до 18.00 ( обед с 13.00 до 14.00)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4806\",\"text\":\"Комфортный и стильный офис в районе центрального парка;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fd1qc\",\"text\":\"Высокая корпоративная культура, дружественная обстановка на рабочем месте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9v6qv\",\"text\":\"​​​​\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzBjZTIyZjE1NWI5MDEyOTc1ZTcwMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6970ce22f155b9012975e703",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6970ce22f155b9012975e703",
+          "position": "Инженер проектировщик ОВ",
+          "id": "Sm9iOjY5NzBjZTIyZjE1NWI5MDEyOTc1ZTcwMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67c9827723ff440a4d534174",
+    "description": " Обязанности:\nВыполнение раздела ОВ жилых и общественных зданий\n Обработка чертежей со смежными разделами \n Требования:\nВысшее профильное образование, техническое\nуверенное владение персональным компьютером, навыки работы в программах AutoCad, Revit (обязательно)\nОпыт работы от 3лет\nИсполнительность, высокий уровень ответственности, умение принимать самостоятельно решения, требовательность, четкость, структурированность, умение работать в коллективе.\nУсловия:\nОфициальное трудоустройство по ТК РК;\nСвоевременная заработная плата и оплачиваемые отпуска;\n5-ти дневная рабочая неделя с 9.00 до 18.00 ( обед с 13.00 до 14.00)\nКомфортный и стильный офис в районе центрального парка;\nВысокая корпоративная культура, дружественная обстановка на рабочем месте.\n​​​​",
+    "createdAt": "2026-01-21T13:01:22.019Z",
+    "stats": {
+      "views": 59,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер проектировщик ОВ",
+    "description": " Обязанности:\nВыполнение раздела ОВ жилых и общественных зданий\n Обработка чертежей со смежными разделами \n Требования:\nВысшее профильное образование, техническое\nуверенное владение персональным компьютером, навыки работы в программах AutoCad, Revit (обязательно)\nОпыт работы от 3лет\nИсполнительность, высокий уровень ответственности, умение принимать самостоятельно решения, требовательность, четкость, структурированность, умение работать в коллективе.\nУсловия:\nОфициальное трудоустройство по ТК РК;\nСвоевременная заработная плата и оплачиваемые отпуска;\n5-ти дневная рабочая неделя с 9.00 до 18.00 ( обед с 13.00 до 14.00)\nКомфортный и стильный офис в районе центрального парка;\nВысокая корпоративная культура, дружественная обстановка на рабочем месте.\n​​​​",
+    "datePosted": "2026-01-21",
+    "validThrough": "2026-02-21T13:01:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "DN architects and engineering partners",
+      "sameAs": "https://rabota.kz/company/67c9827723ff440a4d534174"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

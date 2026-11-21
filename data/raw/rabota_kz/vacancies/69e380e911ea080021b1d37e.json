@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D1%82/69e380e911ea080021b1d37e",
+  "fetched_at": "2026-11-21T12:03:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZTM4MGU5MTFlYTA4MDAyMWIxZDM3ZQ==",
+    "cabinetId": "69e3801a11ea080021b1d30b",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-18T13:02:33.094Z",
+    "position": "Кассир-операционист",
+    "status": "approved",
+    "salary": {
+      "from": 14000,
+      "to": 14000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e3807f0dda4500116e70dd",
+      "displayedName": "STATUS",
+      "name": "Бегалин",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-04-20T12:35:10.980Z",
+      "cabinetId": "69e3801a11ea080021b1d30b",
+      "id": "Q29tcGFueTo2OWUzODA3ZjBkZGE0NTAwMTE2ZTcwZGQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Дружелюбие",
+      "Опрятный внешний вид"
+    ],
+    "_id": "69e380e911ea080021b1d37e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eahqh\",\"text\":\" Ищем ответственную и дружелюбную девушку для работы в современный компьютерный клуб\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fv4fe\",\"text\":\"Обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"fk0gt\",\"text\":\"Встреча и обслуживание гостей\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"50cq9\",\"text\":\"Работа с кассой\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d55dn\",\"text\":\"Требования\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"167ns\",\"text\":\"Ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6l0lm\",\"text\":\"Дружелюбие\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cp51f\",\"text\":\"Коммуникабельность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ssol\",\"text\":\"Готовность работать с кассовым аппаратом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e9tq1\",\"text\":\"Условия\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4kehu\",\"text\":\"Гибкий график (подойдёт для студентов)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"vve7\",\"text\":\"Комфортное рабочее место\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTM4MGU5MTFlYTA4MDAyMWIxZDM3ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e380e911ea080021b1d37e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e380e911ea080021b1d37e",
+          "position": "Кассир-операционист",
+          "id": "Sm9iOjY5ZTM4MGU5MTFlYTA4MDAyMWIxZDM3ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e3807f0dda4500116e70dd",
+    "description": " Ищем ответственную и дружелюбную девушку для работы в современный компьютерный клуб\n\nОбязанности\nВстреча и обслуживание гостей\nРабота с кассой\nТребования\nОтветственность\nДружелюбие\nКоммуникабельность\nГотовность работать с кассовым аппаратом\nУсловия\nГибкий график (подойдёт для студентов)\nКомфортное рабочее место",
+    "createdAt": "2026-04-18T13:02:33.091Z",
+    "stats": {
+      "views": 161,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир-операционист",
+    "description": " Ищем ответственную и дружелюбную девушку для работы в современный компьютерный клуб\n\nОбязанности\nВстреча и обслуживание гостей\nРабота с кассой\nТребования\nОтветственность\nДружелюбие\nКоммуникабельность\nГотовность работать с кассовым аппаратом\nУсловия\nГибкий график (подойдёт для студентов)\nКомфортное рабочее место",
+    "datePosted": "2026-04-18",
+    "validThrough": "2026-05-18T13:02:33+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "STATUS",
+      "sameAs": "https://rabota.kz/company/69e3807f0dda4500116e70dd"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 14000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

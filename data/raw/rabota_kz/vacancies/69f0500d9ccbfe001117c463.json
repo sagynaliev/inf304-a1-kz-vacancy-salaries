@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%D1%87%D0%B8%D0%BA/69f0500d9ccbfe001117c463",
+  "fetched_at": "2026-11-21T12:02:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5ZjA1MDBkOWNjYmZlMDAxMTE3YzQ2Mw==",
+    "cabinetId": "66361a26d7664110a1c36369",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-28T06:18:24.855Z",
+    "position": "Переводчик",
+    "status": "approved",
+    "salary": {
+      "from": 450000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66361ce94888134dd945df03",
+      "displayedName": "ТОО Квант груп",
+      "name": "Квант груп",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-05-06T12:17:53.850Z",
+      "cabinetId": "66361a26d7664110a1c36369",
+      "id": "Q29tcGFueTo2NjM2MWNlOTQ4ODgxMzRkZDk0NWRmMDM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [
+      "Ответственность",
+      "Многозадачность"
+    ],
+    "_id": "69f0500d9ccbfe001117c463",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"csecf\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"76fhp\",\"text\":\"Письменный и устный перевод с китайского языка на русский и казахский и обратно\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"85fe7\",\"text\":\"Сопровождение переговоров и рабочих встреч с китайскими специалистами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ea6q5\",\"text\":\"Перевод технической и строительной документации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1liag\",\"text\":\"Обеспечение языковой поддержки на строительной площадке\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rl6g\",\"text\":\"Ведение деловой переписки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2r5hc\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5bhg0\",\"text\":\"Свободное владение китайским языком\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9le80\",\"text\":\"Обязательное знание русского и казахского языков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3m7vj\",\"text\":\"Опыт устного и письменного перевода (желательно в строительной/технической сфере)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"am18s\",\"text\":\"Знание строительной терминологии будет преимуществом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cfbfc\",\"text\":\"Внимательность, ответственность, стрессоустойчивость\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ef671\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"e280f\",\"text\":\"Работа на объекте строительства\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5saa6\",\"text\":\"Официальное трудоустройство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rj0j\",\"text\":\"Вод. право обязательно для вождения автотранспорта компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cm3r8\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjA1MDBkOWNjYmZlMDAxMTE3YzQ2Mw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f0500d9ccbfe001117c463",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f0500d9ccbfe001117c463",
+          "position": "Переводчик",
+          "id": "Sm9iOjY5ZjA1MDBkOWNjYmZlMDAxMTE3YzQ2Mw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66361ce94888134dd945df03",
+    "description": "Обязанности:\nПисьменный и устный перевод с китайского языка на русский и казахский и обратно\nСопровождение переговоров и рабочих встреч с китайскими специалистами\nПеревод технической и строительной документации\nОбеспечение языковой поддержки на строительной площадке\nВедение деловой переписки\nТребования:\nСвободное владение китайским языком\nОбязательное знание русского и казахского языков\nОпыт устного и письменного перевода (желательно в строительной/технической сфере)\nЗнание строительной терминологии будет преимуществом\nВнимательность, ответственность, стрессоустойчивость\nУсловия:\nРабота на объекте строительства\nОфициальное трудоустройство\nВод. право обязательно для вождения автотранспорта компании\n",
+    "createdAt": "2026-04-28T06:13:33.848Z",
+    "stats": {
+      "views": 138,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Переводчик",
+    "description": "Обязанности:\nПисьменный и устный перевод с китайского языка на русский и казахский и обратно\nСопровождение переговоров и рабочих встреч с китайскими специалистами\nПеревод технической и строительной документации\nОбеспечение языковой поддержки на строительной площадке\nВедение деловой переписки\nТребования:\nСвободное владение китайским языком\nОбязательное знание русского и казахского языков\nОпыт устного и письменного перевода (желательно в строительной/технической сфере)\nЗнание строительной терминологии будет преимуществом\nВнимательность, ответственность, стрессоустойчивость\nУсловия:\nРабота на объекте строительства\nОфициальное трудоустройство\nВод. право обязательно для вождения автотранспорта компании\n",
+    "datePosted": "2026-04-28",
+    "validThrough": "2026-05-28T06:13:33+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Квант груп",
+      "sameAs": "https://rabota.kz/company/66361ce94888134dd945df03"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

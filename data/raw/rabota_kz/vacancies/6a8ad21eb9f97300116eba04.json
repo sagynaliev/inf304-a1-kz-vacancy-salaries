@@ -1,0 +1,109 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%A3%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6a8ad21eb9f97300116eba04",
+  "fetched_at": "2026-11-21T11:49:22+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhOGFkMjFlYjlmOTczMDAxMTZlYmEwNA==",
+    "cabinetId": "6a8acd8d4cf6ab0021707824",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-23T10:57:34.299Z",
+    "position": "Упаковщик",
+    "status": "approved",
+    "salary": {
+      "from": 600000,
+      "to": 1100000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8acfee436179002160ba5a",
+      "displayedName": "ООО МАК",
+      "name": "МАК",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a8acd8d4cf6ab0021707824",
+      "id": "Q29tcGFueTo2YThhY2ZlZTQzNjE3OTAwMjE2MGJhNWE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "Упаковка и фасовка",
+      "Поддержание порядка на рабочем месте"
+    ],
+    "_id": "6a8ad21eb9f97300116eba04",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"289g9\",\"text\":\"Работа (вахта): Упаковщики, Фасовщики, Разнорабочие (Питание + Жилье)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d57ch\",\"text\":\"Текст объявления:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5tvff\",\"text\":\"Крупные пищевые производства приглашают на работу граждан Республики Казахстан!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9hvhn\",\"text\":\"Ищем сотрудников на рабочие специальности (мужчины и женщины, можно без опыта):\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b87c2\",\"text\":\"Упаковщики\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b92gn\",\"text\":\"Фасовщики\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"di3ep\",\"text\":\"Разнорабочие\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84k7g\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b5uvf\",\"text\":\"Стабильный заработок: от 17 000тг за смену. Оплата производится регулярно 1 раз в месяц (без задержек).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p4u9\",\"text\":\"Бесплатное проживание: комфортные условия в общежитиях или хостелах за счет компании.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ch1\",\"text\":\"Бесплатное питание: полноценное 3-разовое горячее питание на производстве.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cdg5p\",\"text\":\"Удобный график: 6/1 (дневные, вечерние и ночные смены).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aguuu\",\"text\":\"Трансфер: организован бесплатный проезд до места работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1qgnd\",\"text\":\"Помощь с документами: оформление всех необходимых разрешительных документов для легальной работы — авансом за счет компании (вычеты производятся позже из заработной платы).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dkrq3\",\"text\":\"Наличие действующего УЛ РК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGFkMjFlYjlmOTczMDAxMTZlYmEwNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8ad21eb9f97300116eba04",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8ad21eb9f97300116eba04",
+          "position": "Упаковщик",
+          "id": "Sm9iOjZhOGFkMjFlYjlmOTczMDAxMTZlYmEwNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8acfee436179002160ba5a",
+    "description": "Работа (вахта): Упаковщики, Фасовщики, Разнорабочие (Питание + Жилье)\nТекст объявления:\nКрупные пищевые производства приглашают на работу граждан Республики Казахстан!\nИщем сотрудников на рабочие специальности (мужчины и женщины, можно без опыта):\nУпаковщики\nФасовщики\nРазнорабочие\nМы предлагаем:\nСтабильный заработок: от 17 000тг за смену. Оплата производится регулярно 1 раз в месяц (без задержек).\nБесплатное проживание: комфортные условия в общежитиях или хостелах за счет компании.\nБесплатное питание: полноценное 3-разовое горячее питание на производстве.\nУдобный график: 6/1 (дневные, вечерние и ночные смены).\nТрансфер: организован бесплатный проезд до места работы.\nПомощь с документами: оформление всех необходимых разрешительных документов для легальной работы — авансом за счет компании (вычеты производятся позже из заработной платы).\nНаличие действующего УЛ РК.",
+    "createdAt": "2026-08-23T10:57:34.296Z",
+    "stats": {
+      "views": 417,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Упаковщик",
+    "description": "Работа (вахта): Упаковщики, Фасовщики, Разнорабочие (Питание + Жилье)\nТекст объявления:\nКрупные пищевые производства приглашают на работу граждан Республики Казахстан!\nИщем сотрудников на рабочие специальности (мужчины и женщины, можно без опыта):\nУпаковщики\nФасовщики\nРазнорабочие\nМы предлагаем:\nСтабильный заработок: от 17 000тг за смену. Оплата производится регулярно 1 раз в месяц (без задержек).\nБесплатное проживание: комфортные условия в общежитиях или хостелах за счет компании.\nБесплатное питание: полноценное 3-разовое горячее питание на производстве.\nУдобный график: 6/1 (дневные, вечерние и ночные смены).\nТрансфер: организован бесплатный проезд до места работы.\nПомощь с документами: оформление всех необходимых разрешительных документов для легальной работы — авансом за счет компании (вычеты производятся позже из заработной платы).\nНаличие действующего УЛ РК.",
+    "datePosted": "2026-08-23",
+    "validThrough": "2026-09-23T10:57:34+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ООО МАК",
+      "sameAs": "https://rabota.kz/company/6a8acfee436179002160ba5a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1100000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

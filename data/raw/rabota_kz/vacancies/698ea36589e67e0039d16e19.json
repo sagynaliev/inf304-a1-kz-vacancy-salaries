@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%94%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA/698ea36589e67e0039d16e19",
+  "fetched_at": "2026-11-21T12:08:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OGVhMzY1ODllNjdlMDAzOWQxNmUxOQ==",
+    "cabinetId": "698db096afe45801ad97ff42",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-13T04:07:01.809Z",
+    "position": "Доставщик",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 880000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "698ea2811bdb300039911e0b",
+      "displayedName": "Яндекс Еда",
+      "name": "ИП Рубин ЛТД",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "698db096afe45801ad97ff42",
+      "id": "Q29tcGFueTo2OThlYTI4MTFiZGIzMDAwMzk5MTFlMGI=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Соблюдение стандартов сервиса",
+      "Доставка Еды",
+      "Ответственность"
+    ],
+    "_id": "698ea36589e67e0039d16e19",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8i4jp\",\"text\":\"Официальный партнер сервиса Яндекс Go Еда в городе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a94ta\",\"text\":\"Шымкент приглашает к сотрудничеству курьеров. Открыт набор для пеших, велокурьеров, а также водителей на авто и МОТО.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f62hl\",\"text\":\"Опыт работы не требуется. Обучаем, выдаем инвентарь и выводим на линию в день обращения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5168m\",\"text\":\"ДОХОД И ВЫПЛАТЫ: Мы предлагаем одни из самых высоких ставок в городе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"997qm\",\"text\":\"Автокурьеры: доход до 880 000 тенге в месяц.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ugoo\",\"text\":\"Пешие и велокурьеры: доход до 511 000 тенге в месяц.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"i6ee\",\"text\":\"Выплаты производятся еженедельно на карту.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3fn9v\",\"text\":\"Предусмотрены доплаты в часы высокого спроса, бонусы за выполнение планов и чаевые от клиентов 100% идут вам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3hup\",\"text\":\"УСЛОВИЯ РАБОТЫ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1opkp\",\"text\":\"Полностью гибкий график. Вы сами выбираете время работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3016b\",\"text\":\"Плановые слоты на выбор: 2, 4, 6, 8, 10 или 12 часов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bk0r\",\"text\":\"Свободные слоты: можно выходить на линию всего на 1 час.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ah3cj\",\"text\":\"Локация на выбор. Работайте в 1-2 удобных для вас районах (рядом с домом или учебой).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6836a\",\"text\":\"Комфортные заказы. Максимальный вес доставки ограничен 5 кг.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9cr81\",\"text\":\"Выдаем термосумку.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cs0cj\",\"text\":\"Отсутствие испытательного срока.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8iuu2\",\"text\":\"ОБЯЗАННОСТИ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"15nnq\",\"text\":\"Доставка оплаченных заказов из ресторанов и магазинов клиентам.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6714f\",\"text\":\"Соблюдение стандартов сервиса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dtub\",\"text\":\"ТРЕБОВАНИЯ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qlbm\",\"text\":\"Наличие смартфона на базе Android (версия 7.0 и выше) или iOs (версия 13 и выше).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44buk\",\"text\":\"Ответственность, пунктуальность и доброжелательность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aketf\",\"text\":\"Умение пользоваться навигатором в приложении Яндекс Pro.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OGVhMzY1ODllNjdlMDAzOWQxNmUxOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698ea36589e67e0039d16e19",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698ea36589e67e0039d16e19",
+          "position": "Доставщик",
+          "id": "Sm9iOjY5OGVhMzY1ODllNjdlMDAzOWQxNmUxOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "698ea2811bdb300039911e0b",
+    "description": "Официальный партнер сервиса Яндекс Go Еда в городе\nШымкент приглашает к сотрудничеству курьеров. Открыт набор для пеших, велокурьеров, а также водителей на авто и МОТО.\nОпыт работы не требуется. Обучаем, выдаем инвентарь и выводим на линию в день обращения.\nДОХОД И ВЫПЛАТЫ: Мы предлагаем одни из самых высоких ставок в городе.\nАвтокурьеры: доход до 880 000 тенге в месяц.\nПешие и велокурьеры: доход до 511 000 тенге в месяц.\nВыплаты производятся еженедельно на карту.\nПредусмотрены доплаты в часы высокого спроса, бонусы за выполнение планов и чаевые от клиентов 100% идут вам.\nУСЛОВИЯ РАБОТЫ:\nПолностью гибкий график. Вы сами выбираете время работы.\nПлановые слоты на выбор: 2, 4, 6, 8, 10 или 12 часов.\nСвободные слоты: можно выходить на линию всего на 1 час.\nЛокация на выбор. Работайте в 1-2 удобных для вас районах (рядом с домом или учебой).\nКомфортные заказы. Максимальный вес доставки ограничен 5 кг.\nВыдаем термосумку.\nОтсутствие испытательного срока.\nОБЯЗАННОСТИ:\nДоставка оплаченных заказов из ресторанов и магазинов клиентам.\nСоблюдение стандартов сервиса.\nТРЕБОВАНИЯ:\nНаличие смартфона на базе Android (версия 7.0 и выше) или iOs (версия 13 и выше).\nОтветственность, пунктуальность и доброжелательность.\nУмение пользоваться навигатором в приложении Яндекс Pro.",
+    "createdAt": "2026-02-13T04:07:01.775Z",
+    "stats": {
+      "views": 157,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Доставщик",
+    "description": "Официальный партнер сервиса Яндекс Go Еда в городе\nШымкент приглашает к сотрудничеству курьеров. Открыт набор для пеших, велокурьеров, а также водителей на авто и МОТО.\nОпыт работы не требуется. Обучаем, выдаем инвентарь и выводим на линию в день обращения.\nДОХОД И ВЫПЛАТЫ: Мы предлагаем одни из самых высоких ставок в городе.\nАвтокурьеры: доход до 880 000 тенге в месяц.\nПешие и велокурьеры: доход до 511 000 тенге в месяц.\nВыплаты производятся еженедельно на карту.\nПредусмотрены доплаты в часы высокого спроса, бонусы за выполнение планов и чаевые от клиентов 100% идут вам.\nУСЛОВИЯ РАБОТЫ:\nПолностью гибкий график. Вы сами выбираете время работы.\nПлановые слоты на выбор: 2, 4, 6, 8, 10 или 12 часов.\nСвободные слоты: можно выходить на линию всего на 1 час.\nЛокация на выбор. Работайте в 1-2 удобных для вас районах (рядом с домом или учебой).\nКомфортные заказы. Максимальный вес доставки ограничен 5 кг.\nВыдаем термосумку.\nОтсутствие испытательного срока.\nОБЯЗАННОСТИ:\nДоставка оплаченных заказов из ресторанов и магазинов клиентам.\nСоблюдение стандартов сервиса.\nТРЕБОВАНИЯ:\nНаличие смартфона на базе Android (версия 7.0 и выше) или iOs (версия 13 и выше).\nОтветственность, пунктуальность и доброжелательность.\nУмение пользоваться навигатором в приложении Яндекс Pro.",
+    "datePosted": "2026-02-13",
+    "validThrough": "2026-03-13T04:07:01+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Яндекс Еда",
+      "sameAs": "https://rabota.kz/company/698ea2811bdb300039911e0b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 880000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

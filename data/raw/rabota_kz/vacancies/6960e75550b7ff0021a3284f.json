@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D0%BC%D0%B5%D1%82%D1%87%D0%B8%D0%BA/6960e75550b7ff0021a3284f",
+  "fetched_at": "2026-11-21T12:12:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NjBlNzU1NTBiN2ZmMDAyMWEzMjg0Zg==",
+    "cabinetId": "6960e4d69766d50069054737",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-09T13:00:14.333Z",
+    "position": "Сметчик",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6960e6951227010099890c6e",
+      "displayedName": "Филиал \"Чайна Харбоур Инжиниринг Компания ЛТД.\" в Казахстане",
+      "name": "Филиал \"Чайна Харбоур Инжиниринг Компания ЛТД.\" в Казахстане",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-09T12:16:43.431Z",
+      "cabinetId": "6960e4d69766d50069054737",
+      "id": "Q29tcGFueTo2OTYwZTY5NTEyMjcwMTAwOTk4OTBjNmU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Программа АВС",
+      "Умение читать по чертежам ",
+      "Внимательность "
+    ],
+    "_id": "6960e75550b7ff0021a3284f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1bs3s\",\"text\":\"Основные обязанности\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vjbe\",\"text\":\"Составление сметной документации по проектам строительства, ремонта и монтажных работ.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"afrd0\",\"text\":\" Чтение и анализ проектных чертежей, схем, спецификаций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c88ck\",\"text\":\"Использование специализированных программ АВС\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"23uqq\",\"text\":\"Расчет объемов работ, материалов и затрат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"880d8\",\"text\":\"Подготовка отчетов и пояснительных записок для заказчика.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dvrvo\",\"text\":\"Взаимодействие с проектировщиками, инженерами и подрядчиками.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"edpfc\",\"text\":\" Требования \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b66cp\",\"text\":\"Профильное образование (строительное, инженерное, экономическое).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"df0gf\",\"text\":\"Знание нормативной базы (СНиП).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dka9t\",\"text\":\"Навыки чтения схем, чертежей и проектной документации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"106jo\",\"text\":\"Владение сметными программами и Excel.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"875hc\",\"text\":\" Внимательность, ответственность, умение работать с большим объемом данных.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjBlNzU1NTBiN2ZmMDAyMWEzMjg0Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6960e75550b7ff0021a3284f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6960e75550b7ff0021a3284f",
+          "position": "Сметчик",
+          "id": "Sm9iOjY5NjBlNzU1NTBiN2ZmMDAyMWEzMjg0Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6960e6951227010099890c6e",
+    "description": "Основные обязанности\nСоставление сметной документации по проектам строительства, ремонта и монтажных работ.\n Чтение и анализ проектных чертежей, схем, спецификаций.\nИспользование специализированных программ АВС\nРасчет объемов работ, материалов и затрат.\nПодготовка отчетов и пояснительных записок для заказчика.\nВзаимодействие с проектировщиками, инженерами и подрядчиками.\n Требования \nПрофильное образование (строительное, инженерное, экономическое).\nЗнание нормативной базы (СНиП).\nНавыки чтения схем, чертежей и проектной документации.\nВладение сметными программами и Excel.\n Внимательность, ответственность, умение работать с большим объемом данных.",
+    "createdAt": "2026-01-09T11:32:37.371Z",
+    "stats": {
+      "views": 87,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сметчик",
+    "description": "Основные обязанности\nСоставление сметной документации по проектам строительства, ремонта и монтажных работ.\n Чтение и анализ проектных чертежей, схем, спецификаций.\nИспользование специализированных программ АВС\nРасчет объемов работ, материалов и затрат.\nПодготовка отчетов и пояснительных записок для заказчика.\nВзаимодействие с проектировщиками, инженерами и подрядчиками.\n Требования \nПрофильное образование (строительное, инженерное, экономическое).\nЗнание нормативной базы (СНиП).\nНавыки чтения схем, чертежей и проектной документации.\nВладение сметными программами и Excel.\n Внимательность, ответственность, умение работать с большим объемом данных.",
+    "datePosted": "2026-01-09",
+    "validThrough": "2026-02-09T11:32:37+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Филиал \"Чайна Харбоур Инжиниринг Компания ЛТД.\" в Казахстане",
+      "sameAs": "https://rabota.kz/company/6960e6951227010099890c6e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

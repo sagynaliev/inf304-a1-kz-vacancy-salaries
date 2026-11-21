@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%20%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB/69b7fdccbefcdc0249016c4f",
+  "fetched_at": "2026-11-21T12:06:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YjdmZGNjYmVmY2RjMDI0OTAxNmM0Zg==",
+    "cabinetId": "69b7fbcb160ecf00bd937a04",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-16T12:55:40.762Z",
+    "position": " Администратор-универсал",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": 315000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b7fccc3dfb58028594dd1a",
+      "displayedName": "Grilla",
+      "name": "RichShop",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-03-16T12:53:50.944Z",
+      "cabinetId": "69b7fbcb160ecf00bd937a04",
+      "id": "Q29tcGFueTo2OWI3ZmNjYzNkZmI1ODAyODU5NGRkMWE=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Знание сервиса",
+      "Работа с документацией и отчетами",
+      "Клиентоориентированность"
+    ],
+    "_id": "69b7fdccbefcdc0249016c4f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1sf5p\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"98dq3\",\"text\":\"Открытие и закрытие кассовой смены, ведение кассовой отчетности.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54c6g\",\"text\":\"Прием наличных и безналичных платежей, корректное пробитие чеков.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9b92\",\"text\":\"Консультирование гостей по меню и акциям, оформление заказов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"79noo\",\"text\":\"Контроль качества обслуживания и решение конфликтных ситуаций.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3h1p0\",\"text\":\"Контроль работы персонала в смене и соблюдения стандартов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fmj88\",\"text\":\"Выдача заказов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"13pr7\",\"text\":\"Уборка столов после гостей.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4lqd\",\"text\":\"Контроль наличия товара и расходных материалов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1f689\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dde48\",\"text\":\"Знание программы Rkeeper-7\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgnau\",\"text\":\"Внимательность при работе с документами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3e1pc\",\"text\":\"Чистоплотность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"20lgf\",\"text\":\"Опрятный внешний вид\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"31q5m\",\"text\":\"Исполнительность\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"48cdc\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ervbu\",\"text\":\"Двухразовое Питание\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8bhg2\",\"text\":\"Есть официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1q7k1\",\"text\":\"Карьерный рост\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YjdmZGNjYmVmY2RjMDI0OTAxNmM0Zg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69b7fdccbefcdc0249016c4f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69b7fdccbefcdc0249016c4f",
+          "position": " Администратор-универсал",
+          "id": "Sm9iOjY5YjdmZGNjYmVmY2RjMDI0OTAxNmM0Zg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b7fccc3dfb58028594dd1a",
+    "description": " Обязанности:\nОткрытие и закрытие кассовой смены, ведение кассовой отчетности.\nПрием наличных и безналичных платежей, корректное пробитие чеков.\nКонсультирование гостей по меню и акциям, оформление заказов.\nКонтроль качества обслуживания и решение конфликтных ситуаций.\nКонтроль работы персонала в смене и соблюдения стандартов.\nВыдача заказов.\nУборка столов после гостей.\nКонтроль наличия товара и расходных материалов.\nТребования:\nЗнание программы Rkeeper-7\nВнимательность при работе с документами.\nЧистоплотность\nОпрятный внешний вид\nИсполнительность\nУсловия:\nДвухразовое Питание\nЕсть официальное трудоустройство\nКарьерный рост",
+    "createdAt": "2026-03-16T12:55:40.648Z",
+    "stats": {
+      "views": 98,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": " Администратор-универсал",
+    "description": " Обязанности:\nОткрытие и закрытие кассовой смены, ведение кассовой отчетности.\nПрием наличных и безналичных платежей, корректное пробитие чеков.\nКонсультирование гостей по меню и акциям, оформление заказов.\nКонтроль качества обслуживания и решение конфликтных ситуаций.\nКонтроль работы персонала в смене и соблюдения стандартов.\nВыдача заказов.\nУборка столов после гостей.\nКонтроль наличия товара и расходных материалов.\nТребования:\nЗнание программы Rkeeper-7\nВнимательность при работе с документами.\nЧистоплотность\nОпрятный внешний вид\nИсполнительность\nУсловия:\nДвухразовое Питание\nЕсть официальное трудоустройство\nКарьерный рост",
+    "datePosted": "2026-03-16",
+    "validThrough": "2026-04-16T12:55:40+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Grilla",
+      "sameAs": "https://rabota.kz/company/69b7fccc3dfb58028594dd1a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 315000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

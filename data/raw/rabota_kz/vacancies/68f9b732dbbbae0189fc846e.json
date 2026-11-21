@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D0%BB%D0%B3%D0%B0%D1%80/%D0%9F%D0%BE%D0%B4%D1%81%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/68f9b732dbbbae0189fc846e",
+  "fetched_at": "2026-11-21T12:11:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY4ZjliNzMyZGJiYmFlMDE4OWZjODQ2ZQ==",
+    "cabinetId": "68f9b447c53bd70021f66453",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-15T04:21:53.335Z",
+    "position": "Подсобный рабочий",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 170000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68f9b5d0dbbbae0189fc8324",
+      "displayedName": "ТОО Талгарское УПП ОО КОС ",
+      "name": "ТОО «Талгарское Учебно- Производственное Предприятие Общественного  Объединения «Казахское Общество Слепых",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-10-23T12:12:08.249Z",
+      "cabinetId": "68f9b447c53bd70021f66453",
+      "id": "Q29tcGFueTo2OGY5YjVkMGRiYmJhZTAxODlmYzgzMjQ=",
+      "location": {
+        "name": "Талгар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Талгар"
+    },
+    "skills": [
+      "Ответсвенность",
+      "Аккуратность ",
+      "Обучаемость"
+    ],
+    "_id": "68f9b732dbbbae0189fc846e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1u5jr\",\"text\":\"На производственное предприятие требуется подсобный рабочий. Требования: ответственность, готовность к физическому труду. Опыт не требуется. График:5/2, с 8:00 до 17:00. Полный соц. пакет. Наличие каспи карточки обязательно, зарплату наличкой не выдаем! Без проблем с документами и вредных привычек, прописка город Талгар/Талгарский район. Возраст от 25 до 57 лет. Остальные вопросы при собеседовании, звонить и писать на Вацап строго в рабочие дни. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4ZjliNzMyZGJiYmFlMDE4OWZjODQ2ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "68f9b732dbbbae0189fc846e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "68f9b732dbbbae0189fc846e",
+          "position": "Подсобный рабочий",
+          "id": "Sm9iOjY4ZjliNzMyZGJiYmFlMDE4OWZjODQ2ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68f9b5d0dbbbae0189fc8324",
+    "description": "На производственное предприятие требуется подсобный рабочий. Требования: ответственность, готовность к физическому труду. Опыт не требуется. График:5/2, с 8:00 до 17:00. Полный соц. пакет. Наличие каспи карточки обязательно, зарплату наличкой не выдаем! Без проблем с документами и вредных привычек, прописка город Талгар/Талгарский район. Возраст от 25 до 57 лет. Остальные вопросы при собеседовании, звонить и писать на Вацап строго в рабочие дни. ",
+    "createdAt": "2025-10-23T05:03:46.327Z",
+    "stats": {
+      "views": 39,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Подсобный рабочий",
+    "description": "На производственное предприятие требуется подсобный рабочий. Требования: ответственность, готовность к физическому труду. Опыт не требуется. График:5/2, с 8:00 до 17:00. Полный соц. пакет. Наличие каспи карточки обязательно, зарплату наличкой не выдаем! Без проблем с документами и вредных привычек, прописка город Талгар/Талгарский район. Возраст от 25 до 57 лет. Остальные вопросы при собеседовании, звонить и писать на Вацап строго в рабочие дни. ",
+    "datePosted": "2025-10-23",
+    "validThrough": "2025-11-23T05:03:46+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Талгарское УПП ОО КОС ",
+      "sameAs": "https://rabota.kz/company/68f9b5d0dbbbae0189fc8324"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 170000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Талгар"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BD%D1%82%2C%20%D0%BF%D0%BE%D1%81%D1%83%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9%D1%89%D0%B8%D1%86%D0%B0/69e4e454cce8020039e43be8",
+  "fetched_at": "2026-11-21T12:03:14+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5ZTRlNDU0Y2NlODAyMDAzOWU0M2JlOA==",
+    "cabinetId": "69e4e0957456350039afe195",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-19T14:19:00.826Z",
+    "position": "Официант, посудомойщица",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e4e2b67456350039afe32e",
+      "displayedName": null,
+      "name": "Кафе «Ахтамар - Шашлычный рай»",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69e4e0957456350039afe195",
+      "id": "Q29tcGFueTo2OWU0ZTJiNjc0NTYzNTAwMzlhZmUzMmU=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Соблюдение санитарных норм ",
+      "Поддержание чистоты"
+    ],
+    "_id": "69e4e454cce8020039e43be8",
+    "jobVisibility": "published",
+    "descriptionRaw": "В уютное кафе требуется персонал: \nОфициант и Посудомойщица. Мы ищем ответственных, аккуратных и трудоспособных сотрудников, готовых работать в команде.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTRlNDU0Y2NlODAyMDAzOWU0M2JlOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e4e454cce8020039e43be8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e4e454cce8020039e43be8",
+          "position": "Официант, посудомойщица",
+          "id": "Sm9iOjY5ZTRlNDU0Y2NlODAyMDAzOWU0M2JlOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e4e2b67456350039afe32e",
+    "description": "В уютное кафе требуется персонал: \nОфициант и Посудомойщица. Мы ищем ответственных, аккуратных и трудоспособных сотрудников, готовых работать в команде.",
+    "createdAt": "2026-04-19T14:19:00.825Z",
+    "stats": {
+      "views": 153,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Официант, посудомойщица",
+    "description": "В уютное кафе требуется персонал: \nОфициант и Посудомойщица. Мы ищем ответственных, аккуратных и трудоспособных сотрудников, готовых работать в команде.",
+    "datePosted": "2026-04-19",
+    "validThrough": "2026-05-19T14:19:00+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Кафе «Ахтамар - Шашлычный рай»",
+      "sameAs": "https://rabota.kz/company/69e4e2b67456350039afe32e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

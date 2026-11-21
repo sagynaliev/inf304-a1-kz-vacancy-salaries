@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80/6ab249a9a45d9b0011407d3e",
+  "fetched_at": "2026-11-21T11:45:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYjI0OWE5YTQ1ZDliMDAxMTQwN2QzZQ==",
+    "cabinetId": "6aabe57dcb24b8007574f4e1",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-22T09:26:01.553Z",
+    "position": "Администратор",
+    "status": "approved",
+    "salary": {
+      "from": 280000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aabe680a1f21e0021f91055",
+      "displayedName": "",
+      "name": "SKY LION",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-18T11:32:54.939Z",
+      "cabinetId": "6aabe57dcb24b8007574f4e1",
+      "id": "Q29tcGFueTo2YWFiZTY4MGExZjIxZTAwMjFmOTEwNTU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Гибкость",
+      "Ответственность",
+      "Дисциплина"
+    ],
+    "_id": "6ab249a9a45d9b0011407d3e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7udah\",\"text\":\"Обязанности:\\n• Ведение переговоров \\n• Организационные вопросы \\n• Представление интересов организации \\n• Выполнение поручений руководителя \\n• Распределение звонков \\n• Общение с клиентами \\n• Ведение документации \\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"k4vl\",\"text\":\"Условия:\\nдополнительные бонусы, базовая подготовка, карьерный рост, дружный коллектив \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjI0OWE5YTQ1ZDliMDAxMTQwN2QzZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab249a9a45d9b0011407d3e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab249a9a45d9b0011407d3e",
+          "position": "Администратор",
+          "id": "Sm9iOjZhYjI0OWE5YTQ1ZDliMDAxMTQwN2QzZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aabe680a1f21e0021f91055",
+    "description": "Обязанности:\n• Ведение переговоров \n• Организационные вопросы \n• Представление интересов организации \n• Выполнение поручений руководителя \n• Распределение звонков \n• Общение с клиентами \n• Ведение документации \n\nУсловия:\nдополнительные бонусы, базовая подготовка, карьерный рост, дружный коллектив ",
+    "createdAt": "2026-09-22T09:26:01.553Z",
+    "stats": {
+      "views": 141,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Администратор",
+    "description": "Обязанности:\n• Ведение переговоров \n• Организационные вопросы \n• Представление интересов организации \n• Выполнение поручений руководителя \n• Распределение звонков \n• Общение с клиентами \n• Ведение документации \n\nУсловия:\nдополнительные бонусы, базовая подготовка, карьерный рост, дружный коллектив ",
+    "datePosted": "2026-09-22",
+    "validThrough": "2026-10-22T09:26:01+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SKY LION",
+      "sameAs": "https://rabota.kz/company/6aabe680a1f21e0021f91055"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

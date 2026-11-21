@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a9e60f7306411008dd5ae55",
+  "fetched_at": "2026-11-21T11:46:01+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOWU2MGY3MzA2NDExMDA4ZGQ1YWU1NQ==",
+    "cabinetId": "6a9e5bd046d53900117387c9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-17T10:34:19.395Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9e5d84306411008dd5ac7d",
+      "displayedName": "ТОО Стальтэк",
+      "name": "Стальтэк",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a9e5bd046d53900117387c9",
+      "id": "Q29tcGFueTo2YTllNWQ4NDMwNjQxMTAwOGRkNWFjN2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Активный поиск клиентов",
+      "Назначение встреч",
+      "Коммерческие предложения и презентации"
+    ],
+    "_id": "6a9e60f7306411008dd5ae55",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ee186\",\"text\":\"Работа предполагает активный поиск клиентов, развитие базы, переговоры, подготовку коммерческих предложений и ведение сделок. Роль менеджера по продажам металлпроката в Стальтэк- это не совсем офисная работа. Вы будете работать напрямую с клиентами, строить отношения, Закрывать сделки. Мы ищем специалистов, которые умеют работать с производственными объектами, строителями. У нас прозрачная система мотиваций: базовый оклад+KPI=250 000 тенге, а суммарный доход наших менеджеров составляет от 500 000 тенге до 850 000 тенге и выше.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"r4vt\",\"text\":\"- пятидневная рабочая неделя 5/2 с 09:00-18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a2ump\",\"text\":\"- обед с 13:00-14:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4utgv\",\"text\":\"- отпуск 24 календарных дня\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"alcl2\",\"text\":\"- все праздничные дни по календарю выходные\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cn0h\",\"text\":\"- комфортный офис\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f3te7\",\"text\":\"Находится офис в Турксибском районе г. Алматы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"34a61\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWU2MGY3MzA2NDExMDA4ZGQ1YWU1NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9e60f7306411008dd5ae55",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9e60f7306411008dd5ae55",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhOWU2MGY3MzA2NDExMDA4ZGQ1YWU1NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9e5d84306411008dd5ac7d",
+    "description": "Работа предполагает активный поиск клиентов, развитие базы, переговоры, подготовку коммерческих предложений и ведение сделок. Роль менеджера по продажам металлпроката в Стальтэк- это не совсем офисная работа. Вы будете работать напрямую с клиентами, строить отношения, Закрывать сделки. Мы ищем специалистов, которые умеют работать с производственными объектами, строителями. У нас прозрачная система мотиваций: базовый оклад+KPI=250 000 тенге, а суммарный доход наших менеджеров составляет от 500 000 тенге до 850 000 тенге и выше.\n- пятидневная рабочая неделя 5/2 с 09:00-18:00\n- обед с 13:00-14:00\n- отпуск 24 календарных дня\n- все праздничные дни по календарю выходные\n- комфортный офис\nНаходится офис в Турксибском районе г. Алматы\n",
+    "createdAt": "2026-09-07T07:00:07.173Z",
+    "stats": {
+      "views": 166,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Работа предполагает активный поиск клиентов, развитие базы, переговоры, подготовку коммерческих предложений и ведение сделок. Роль менеджера по продажам металлпроката в Стальтэк- это не совсем офисная работа. Вы будете работать напрямую с клиентами, строить отношения, Закрывать сделки. Мы ищем специалистов, которые умеют работать с производственными объектами, строителями. У нас прозрачная система мотиваций: базовый оклад+KPI=250 000 тенге, а суммарный доход наших менеджеров составляет от 500 000 тенге до 850 000 тенге и выше.\n- пятидневная рабочая неделя 5/2 с 09:00-18:00\n- обед с 13:00-14:00\n- отпуск 24 календарных дня\n- все праздничные дни по календарю выходные\n- комфортный офис\nНаходится офис в Турксибском районе г. Алматы\n",
+    "datePosted": "2026-09-07",
+    "validThrough": "2026-10-07T07:00:07+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Стальтэк",
+      "sameAs": "https://rabota.kz/company/6a9e5d84306411008dd5ac7d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

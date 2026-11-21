@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D1%80%D0%B0%D0%B7/%D0%A2%D3%99%D1%80%D0%B1%D0%B8%D0%B5%D1%88%D1%96%20/6a0a8731ac9a600011ca6b0a",
+  "fetched_at": "2026-11-21T12:00:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMGE4NzMxYWM5YTYwMDAxMWNhNmIwYQ==",
+    "cabinetId": "66f25b1fb124cd0279d5d1b0",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-18T03:27:45.498Z",
+    "position": "Тәрбиеші ",
+    "status": "approved",
+    "salary": {
+      "from": 175000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "66f262f754c0d400d5f84e85",
+      "displayedName": "Shanyraq kids балабақша ",
+      "name": "Shanyraq kids",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-09-25T12:31:33.171Z",
+      "cabinetId": "66f25b1fb124cd0279d5d1b0",
+      "id": "Q29tcGFueTo2NmYyNjJmNzU0YzBkNDAwZDVmODRlODU=",
+      "location": {
+        "name": "Тараз"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Тараз"
+    },
+    "skills": [],
+    "_id": "6a0a8731ac9a600011ca6b0a",
+    "jobVisibility": "published",
+    "descriptionRaw": null,
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGE4NzMxYWM5YTYwMDAxMWNhNmIwYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0a8731ac9a600011ca6b0a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0a8731ac9a600011ca6b0a",
+          "position": "Тәрбиеші ",
+          "id": "Sm9iOjZhMGE4NzMxYWM5YTYwMDAxMWNhNmIwYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "66f262f754c0d400d5f84e85",
+    "description": null,
+    "createdAt": "2026-05-18T03:27:45.498Z",
+    "stats": {
+      "views": 58,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Тәрбиеші ",
+    "description": null,
+    "datePosted": "2026-05-18",
+    "validThrough": "2026-06-18T03:27:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Shanyraq kids балабақша ",
+      "sameAs": "https://rabota.kz/company/66f262f754c0d400d5f84e85"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 175000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Тараз"
+      }
+    }
+  }
+}

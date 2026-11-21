@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BF%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5%20%D1%81%20%D0%B0%D0%BF%D1%82%D0%B5%D0%BA%D0%B0%D0%BC%D0%B8/5bf28bfc4e6b3c001176de2d",
+  "fetched_at": "2026-11-21T11:57:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjViZjI4YmZjNGU2YjNjMDAxMTc2ZGUyZA==",
+    "cabinetId": "5b39f6aec82d820145e83629",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-11T06:03:29.235Z",
+    "position": "Торговый представитель по работе с аптеками",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5b39f6af0aa3420119a148c1",
+      "displayedName": null,
+      "name": "Organic beauty",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2018-07-02T09:55:59.650Z",
+      "cabinetId": "5b39f6aec82d820145e83629",
+      "id": "Q29tcGFueTo1YjM5ZjZhZjBhYTM0MjAxMTlhMTQ4YzE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Порядочность",
+      "Стрессоустойчивость",
+      "Работоспособность"
+    ],
+    "_id": "5bf28bfc4e6b3c001176de2d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dte96\",\"text\":\"Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cc72\",\"text\":\"Осуществление максимальной реализации продукции компании( витамины, БАДы, эфирные, репейные масла)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"adhj2\",\"text\":\"Планирование продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qli2\",\"text\":\"Консультирование клиентов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5c8b2\",\"text\":\"Продвижение бренда компании на рынке\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2a094\",\"text\":\"Контроль за выставленностью и представленностью продукции в торговых точках города\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9gcpm\",\"text\":\"Расширение клиентской базы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"anptt\",\"text\":\"Выполнение поставленного плана продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2u5ks\",\"text\":\"Требования: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ddo0n\",\"text\":\"Опыт работы на данной позиции от года до 3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"etbnp\",\"text\":\"Знание города\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41mhm\",\"text\":\"Грамотное владение речью\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rjo7\",\"text\":\"Желательно наличие клиентской базы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fl823\",\"text\":\"Условия: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cv59q\",\"text\":\"Рабочая неделя 5/2\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj5og\",\"text\":\"Оклад+ бонусы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"altvc\",\"text\":\"Компенсация дорожных расходов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3j8lp\",\"text\":\"Возможно работы дополнительным пакетом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjViZjI4YmZjNGU2YjNjMDAxMTc2ZGUyZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "5bf28bfc4e6b3c001176de2d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "5bf28bfc4e6b3c001176de2d",
+          "position": "Торговый представитель по работе с аптеками",
+          "id": "Sm9iOjViZjI4YmZjNGU2YjNjMDAxMTc2ZGUyZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5b39f6af0aa3420119a148c1",
+    "description": "Обязанности: \nОсуществление максимальной реализации продукции компании( витамины, БАДы, эфирные, репейные масла)\nПланирование продаж\nКонсультирование клиентов\nПродвижение бренда компании на рынке\nКонтроль за выставленностью и представленностью продукции в торговых точках города\nРасширение клиентской базы\nВыполнение поставленного плана продаж\nТребования: \nОпыт работы на данной позиции от года до 3 лет\nЗнание города\nГрамотное владение речью\nЖелательно наличие клиентской базы\nУсловия: \nРабочая неделя 5/2\nОклад+ бонусы\nКомпенсация дорожных расходов\nВозможно работы дополнительным пакетом",
+    "createdAt": "2018-11-19T10:10:04.752Z",
+    "stats": {
+      "views": 79,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Торговый представитель по работе с аптеками",
+    "description": "Обязанности: \nОсуществление максимальной реализации продукции компании( витамины, БАДы, эфирные, репейные масла)\nПланирование продаж\nКонсультирование клиентов\nПродвижение бренда компании на рынке\nКонтроль за выставленностью и представленностью продукции в торговых точках города\nРасширение клиентской базы\nВыполнение поставленного плана продаж\nТребования: \nОпыт работы на данной позиции от года до 3 лет\nЗнание города\nГрамотное владение речью\nЖелательно наличие клиентской базы\nУсловия: \nРабочая неделя 5/2\nОклад+ бонусы\nКомпенсация дорожных расходов\nВозможно работы дополнительным пакетом",
+    "datePosted": "2018-11-19",
+    "validThrough": "2018-12-19T10:10:04+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Organic beauty",
+      "sameAs": "https://rabota.kz/company/5b39f6af0aa3420119a148c1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

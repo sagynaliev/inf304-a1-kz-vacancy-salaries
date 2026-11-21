@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9/%D0%9D%D0%B0%D1%87%D0%B8%D0%BD%D0%B0%D1%8E%D1%89%D0%B8%D0%B9%20%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/699eaa6f6534650039147009",
+  "fetched_at": "2026-11-21T12:07:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OWVhYTZmNjUzNDY1MDAzOTE0NzAwOQ==",
+    "cabinetId": "699e84db404bab005162344c",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-25T07:53:56.886Z",
+    "position": "Начинающий специалист по недвижимости",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 720000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699ea741baa9780021a34388",
+      "displayedName": "Etagi Semey",
+      "name": "Etagi Semey",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-25T12:40:15.291Z",
+      "cabinetId": "699e84db404bab005162344c",
+      "id": "Q29tcGFueTo2OTllYTc0MWJhYTk3ODAwMjFhMzQzODg=",
+      "location": {
+        "name": "Семей"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Семей"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Грамотная устная и письменная речь",
+      "Ответственность"
+    ],
+    "_id": "699eaa6f6534650039147009",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fjfee\",\"text\":\"Ведение переговоров и консультирование клиентов по вопросам покупки и продажи недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jjl4\",\"text\":\"Анализ рынка и объектов недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahpfc\",\"text\":\"Подбор и организация показов объектов недвижимости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9lfm\",\"text\":\"Сопровождение клиента на всех этапах сделки;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bunsp\",\"text\":\"Ведение базы объектов и клиентов в CRM;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cu9ot\",\"text\":\"Привлечение новых клиентов (с помощью готовых инструментов компании);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekjt\",\"text\":\"Работа с входящим потоком клиентов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fteaa\",\"text\":\"Поддержание долгосрочных профессиональных отношений с клиентами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fj0ro\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1nq4a\",\"text\":\"График работы 5/2; \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1s3o7\",\"text\":\"Корпоративная связь Билайн.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"48ntv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OWVhYTZmNjUzNDY1MDAzOTE0NzAwOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699eaa6f6534650039147009",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699eaa6f6534650039147009",
+          "position": "Начинающий специалист по недвижимости",
+          "id": "Sm9iOjY5OWVhYTZmNjUzNDY1MDAzOTE0NzAwOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699ea741baa9780021a34388",
+    "description": "Ведение переговоров и консультирование клиентов по вопросам покупки и продажи недвижимости;\nАнализ рынка и объектов недвижимости;\nПодбор и организация показов объектов недвижимости;\nСопровождение клиента на всех этапах сделки;\nВедение базы объектов и клиентов в CRM;\nПривлечение новых клиентов (с помощью готовых инструментов компании);\nРабота с входящим потоком клиентов;\nПоддержание долгосрочных профессиональных отношений с клиентами.\nУсловия:\nГрафик работы 5/2; \nКорпоративная связь Билайн.\n",
+    "createdAt": "2026-02-25T07:53:19.158Z",
+    "stats": {
+      "views": 129,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Начинающий специалист по недвижимости",
+    "description": "Ведение переговоров и консультирование клиентов по вопросам покупки и продажи недвижимости;\nАнализ рынка и объектов недвижимости;\nПодбор и организация показов объектов недвижимости;\nСопровождение клиента на всех этапах сделки;\nВедение базы объектов и клиентов в CRM;\nПривлечение новых клиентов (с помощью готовых инструментов компании);\nРабота с входящим потоком клиентов;\nПоддержание долгосрочных профессиональных отношений с клиентами.\nУсловия:\nГрафик работы 5/2; \nКорпоративная связь Билайн.\n",
+    "datePosted": "2026-02-25",
+    "validThrough": "2026-03-25T07:53:19+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Etagi Semey",
+      "sameAs": "https://rabota.kz/company/699ea741baa9780021a34388"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 720000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Семей"
+      }
+    }
+  }
+}

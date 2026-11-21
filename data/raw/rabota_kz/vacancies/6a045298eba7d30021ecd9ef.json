@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B9%20%D0%B3%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA/6a045298eba7d30021ecd9ef",
+  "fetched_at": "2026-11-21T11:57:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMDQ1Mjk4ZWJhN2QzMDAyMWVjZDllZg==",
+    "cabinetId": "67514ee80be3ae08f19e44da",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-15T09:59:01.662Z",
+    "position": "Старший грузчик",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "675150986cd7b905a91922ef",
+      "displayedName": "ТОО \"ТОП ПРОДУКТ\"",
+      "name": "\"ТОП ПРОДУКТ\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2024-12-05T11:23:59.815Z",
+      "cabinetId": "67514ee80be3ae08f19e44da",
+      "id": "Q29tcGFueTo2NzUxNTA5ODZjZDdiOTA1YTkxOTIyZWY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность",
+      "Аккуратность"
+    ],
+    "_id": "6a045298eba7d30021ecd9ef",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2oabs\",\"text\":\"Описание\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"v46d\",\"text\":\"Наша компания осуществляет хранение и доставку продуктов питания по торговым точкам г. Алматы и области\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1egbl\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9k0fb\",\"text\":\"работы по складу \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"l7nb\",\"text\":\"разгрузка-погрузка авто Газель по доставке (ежедневно утро-вечер)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6gua1\",\"text\":\"ежедневные работы внутри склада\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9nqqn\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9o585\",\"text\":\"оформление согласно ТК РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9575h\",\"text\":\"заработная плата: оклад \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc13p\",\"text\":\"график работы 5/2 с 07:30-17:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDQ1Mjk4ZWJhN2QzMDAyMWVjZDllZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a045298eba7d30021ecd9ef",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a045298eba7d30021ecd9ef",
+          "position": "Старший грузчик",
+          "id": "Sm9iOjZhMDQ1Mjk4ZWJhN2QzMDAyMWVjZDllZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "675150986cd7b905a91922ef",
+    "description": "Описание\nНаша компания осуществляет хранение и доставку продуктов питания по торговым точкам г. Алматы и области\nОбязанности:\nработы по складу \nразгрузка-погрузка авто Газель по доставке (ежедневно утро-вечер)\nежедневные работы внутри склада\nУсловия:\nоформление согласно ТК РК\nзаработная плата: оклад \nграфик работы 5/2 с 07:30-17:00",
+    "createdAt": "2026-05-13T10:29:44.670Z",
+    "stats": {
+      "views": 162,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Старший грузчик",
+    "description": "Описание\nНаша компания осуществляет хранение и доставку продуктов питания по торговым точкам г. Алматы и области\nОбязанности:\nработы по складу \nразгрузка-погрузка авто Газель по доставке (ежедневно утро-вечер)\nежедневные работы внутри склада\nУсловия:\nоформление согласно ТК РК\nзаработная плата: оклад \nграфик работы 5/2 с 07:30-17:00",
+    "datePosted": "2026-05-13",
+    "validThrough": "2026-06-13T10:29:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ТОП ПРОДУКТ\"",
+      "sameAs": "https://rabota.kz/company/675150986cd7b905a91922ef"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

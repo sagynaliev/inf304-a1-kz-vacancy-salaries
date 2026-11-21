@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/696cd724c90a3700c9617422",
+  "fetched_at": "2026-11-21T12:10:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NmNkNzI0YzkwYTM3MDBjOTYxNzQyMg==",
+    "cabinetId": "6962b0bd81d32d001177d1d9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-18T12:50:44.905Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 600000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "696cd65580b4b5002d714fb7",
+      "displayedName": null,
+      "name": "Айткалиев",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6962b0bd81d32d001177d1d9",
+      "id": "Q29tcGFueTo2OTZjZDY1NTgwYjRiNTAwMmQ3MTRmYjc=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Ответсвенность ",
+      "Пунктуальность "
+    ],
+    "_id": "696cd724c90a3700c9617422",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d2ql2\",\"text\":\"Требуются водители на КамАЗ и МАЗ длиномер, необходима категория СЕ. Работа по городу, перевозка плит, кирпичей и т. п.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NmNkNzI0YzkwYTM3MDBjOTYxNzQyMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "696cd724c90a3700c9617422",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "696cd724c90a3700c9617422",
+          "position": "Водитель",
+          "id": "Sm9iOjY5NmNkNzI0YzkwYTM3MDBjOTYxNzQyMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "696cd65580b4b5002d714fb7",
+    "description": "Требуются водители на КамАЗ и МАЗ длиномер, необходима категория СЕ. Работа по городу, перевозка плит, кирпичей и т. п.",
+    "createdAt": "2026-01-18T12:50:44.904Z",
+    "stats": {
+      "views": 537,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Требуются водители на КамАЗ и МАЗ длиномер, необходима категория СЕ. Работа по городу, перевозка плит, кирпичей и т. п.",
+    "datePosted": "2026-01-18",
+    "validThrough": "2026-02-18T12:50:44+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Айткалиев",
+      "sameAs": "https://rabota.kz/company/696cd65580b4b5002d714fb7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

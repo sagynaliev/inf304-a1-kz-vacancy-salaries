@@ -20,6 +20,15 @@ class RegionalAnalysisTests(unittest.TestCase):
         self.assertEqual(set(self.wages.wage_period), {"2026-Q2"})
         self.assertEqual(set(self.wages.wage_unit), {"KZT/month"})
 
+    def test_backup_workbook_matches_official_wages(self):
+        backup = pd.read_excel(DATA / "bns_wages_2026_q2_full.xlsx", sheet_name="7.",
+                               header=None, skiprows=6, nrows=20, usecols="A:B")
+        latin = str.maketrans({"А": "A", "К": "K", "М": "M", "о": "o", "е": "e"})
+        names = backup[0].str.translate(latin).str.split().str.join(" ")
+        names = names.replace({"Atyrau oblysy": "Atyrau"})
+        self.assertEqual(dict(zip(names, backup[1])),
+                         self.wages.set_index("region").avg_monthly_wage_kzt.to_dict())
+
     def test_real_pilot_counts(self):
         pilot = pd.read_csv(DATA / "hh_public_pilot.csv", dtype={"area_id": "string"})
         merged = integrate(pilot, self.areas, self.wages)

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%A0%D0%B0%D0%B7%D0%BD%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9/68f9c0058848490021373e01",
+  "fetched_at": "2026-11-21T12:14:29+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY4ZjljMDA1ODg0ODQ5MDAyMTM3M2UwMQ==",
+    "cabinetId": "67b86006b7d43f0b9163b49e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2025-12-23T04:19:36.657Z",
+    "position": "Разнорабочий",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "67b86151b7ef60068d38930a",
+      "displayedName": null,
+      "name": "УКЛПК",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-02-24T11:51:21.280Z",
+      "cabinetId": "67b86006b7d43f0b9163b49e",
+      "id": "Q29tcGFueTo2N2I4NjE1MWI3ZWY2MDA2OGQzODkzMGE=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Подготовка котельного оборудования к работе",
+      "Управление работой",
+      "Аварийная остановка"
+    ],
+    "_id": "68f9c0058848490021373e01",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3cu90\",\"text\":\"Требуется разнорабочий, официальное трудоустройство, соц. пакет, график работы 5/2, столовая на территории предприятия, служебный транспорт. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY4ZjljMDA1ODg0ODQ5MDAyMTM3M2UwMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "68f9c0058848490021373e01",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "68f9c0058848490021373e01",
+          "position": "Разнорабочий",
+          "id": "Sm9iOjY4ZjljMDA1ODg0ODQ5MDAyMTM3M2UwMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "67b86151b7ef60068d38930a",
+    "description": "Требуется разнорабочий, официальное трудоустройство, соц. пакет, график работы 5/2, столовая на территории предприятия, служебный транспорт. ",
+    "createdAt": "2025-10-23T05:41:25.709Z",
+    "stats": {
+      "views": 229,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Разнорабочий",
+    "description": "Требуется разнорабочий, официальное трудоустройство, соц. пакет, график работы 5/2, столовая на территории предприятия, служебный транспорт. ",
+    "datePosted": "2025-10-23",
+    "validThrough": "2025-11-23T05:41:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "УКЛПК",
+      "sameAs": "https://rabota.kz/company/67b86151b7ef60068d38930a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BA%D0%B0/697a3042a804db00a5481c20",
+  "fetched_at": "2026-11-21T12:09:32+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5N2EzMDQyYTgwNGRiMDBhNTQ4MWMyMA==",
+    "cabinetId": "697a2e053448b200754bd99a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-28T15:51:04.878Z",
+    "position": "Мастер участка",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "697a2f1282180a0051aecc76",
+      "displayedName": "Тоо \"энергостройпроммонтаж",
+      "name": "Энергостройпроммонтаж",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-29T12:29:18.682Z",
+      "cabinetId": "697a2e053448b200754bd99a",
+      "id": "Q29tcGFueTo2OTdhMmYxMjgyMTgwYTAwNTFhZWNjNzY=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Уметь читать проектную документацию",
+      "Пользователь офис,желательно автокад",
+      "Коммуникативный"
+    ],
+    "_id": "697a3042a804db00a5481c20",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ckliq\",\"text\":\"Управление командой рабочих, знание основ строительства, обязанности составление отчетов, заполнение журналов, контроль рабочего персонала, сварочных работ, монтаж конструкции\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5N2EzMDQyYTgwNGRiMDBhNTQ4MWMyMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "697a3042a804db00a5481c20",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "697a3042a804db00a5481c20",
+          "position": "Мастер участка",
+          "id": "Sm9iOjY5N2EzMDQyYTgwNGRiMDBhNTQ4MWMyMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "697a2f1282180a0051aecc76",
+    "description": "Управление командой рабочих, знание основ строительства, обязанности составление отчетов, заполнение журналов, контроль рабочего персонала, сварочных работ, монтаж конструкции",
+    "createdAt": "2026-01-28T15:50:26.621Z",
+    "stats": {
+      "views": 97,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Мастер участка",
+    "description": "Управление командой рабочих, знание основ строительства, обязанности составление отчетов, заполнение журналов, контроль рабочего персонала, сварочных работ, монтаж конструкции",
+    "datePosted": "2026-01-28",
+    "validThrough": "2026-02-28T15:50:26+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Тоо \"энергостройпроммонтаж",
+      "sameAs": "https://rabota.kz/company/697a2f1282180a0051aecc76"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

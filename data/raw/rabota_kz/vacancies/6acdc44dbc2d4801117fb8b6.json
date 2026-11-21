@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%9A%D0%BB%D0%B0%D0%B4%D0%BE%D0%B2%D1%89%D0%B8%D0%BA/6acdc44dbc2d4801117fb8b6",
+  "fetched_at": "2026-11-21T11:43:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhY2RjNDRkYmMyZDQ4MDExMTdmYjhiNg==",
+    "cabinetId": "65dbfe7b1c98a901f5dd10ee",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-13T05:40:29.776Z",
+    "position": "Кладовщик",
+    "status": "approved",
+    "salary": {
+      "from": 220000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6acdb9363b9f210021e9974b",
+      "displayedName": null,
+      "name": "Асхар-Тау",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-13T05:24:38.394Z",
+      "cabinetId": "65dbfe7b1c98a901f5dd10ee",
+      "id": "Q29tcGFueTo2YWNkYjkzNjNiOWYyMTAwMjFlOTk3NGI=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Владение компьютером",
+      "Навыки работы с электронными таблицами",
+      "Ведение учетных ведомостей"
+    ],
+    "_id": "6acdc44dbc2d4801117fb8b6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dc8h5\",\"text\":\"Прием, хранение и выдача товарно-материальных ценностей. Участие в инвентаризации.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhY2RjNDRkYmMyZDQ4MDExMTdmYjhiNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6acdc44dbc2d4801117fb8b6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6acdc44dbc2d4801117fb8b6",
+          "position": "Кладовщик",
+          "id": "Sm9iOjZhY2RjNDRkYmMyZDQ4MDExMTdmYjhiNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6acdb9363b9f210021e9974b",
+    "description": "Прием, хранение и выдача товарно-материальных ценностей. Участие в инвентаризации.",
+    "createdAt": "2026-10-13T05:40:29.775Z",
+    "stats": {
+      "views": 39,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кладовщик",
+    "description": "Прием, хранение и выдача товарно-материальных ценностей. Участие в инвентаризации.",
+    "datePosted": "2026-10-13",
+    "validThrough": "2026-11-13T05:40:29+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Асхар-Тау",
+      "sameAs": "https://rabota.kz/company/6acdb9363b9f210021e9974b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

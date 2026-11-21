@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8%20%D0%B5/69b0e12bde77b90051afd299",
+  "fetched_at": "2026-11-21T12:06:26+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5YjBlMTJiZGU3N2I5MDA1MWFmZDI5OQ==",
+    "cabinetId": "69b0560059c3f600c99cf0a6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-11T03:27:39.713Z",
+    "position": "Водитель категории е",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 1000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69b0de3160aada001175f64d",
+      "displayedName": "Меркурий",
+      "name": "Меркурий",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69b0560059c3f600c99cf0a6",
+      "id": "Q29tcGFueTo2OWIwZGUzMTYwYWFkYTAwMTE3NWY2NGQ=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "watch"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Трудолюбие",
+      "Акуратность",
+      "Комуникабельность"
+    ],
+    "_id": "69b0e12bde77b90051afd299",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2bnf2\",\"text\":\"Работа на зерновозе скания полуприцеп. Машина не новая, но рабочая. Возим сельхоз продукцию. Сама работа в Тульской области в России. Жилье предоставляю бесплатно. Проезд до места работы компенсируем. График работы если работаешь один то 30/5 если приезжаешь с напарником то 30/30\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YjBlMTJiZGU3N2I5MDA1MWFmZDI5OQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69b0e12bde77b90051afd299",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69b0e12bde77b90051afd299",
+          "position": "Водитель категории е",
+          "id": "Sm9iOjY5YjBlMTJiZGU3N2I5MDA1MWFmZDI5OQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69b0de3160aada001175f64d",
+    "description": "Работа на зерновозе скания полуприцеп. Машина не новая, но рабочая. Возим сельхоз продукцию. Сама работа в Тульской области в России. Жилье предоставляю бесплатно. Проезд до места работы компенсируем. График работы если работаешь один то 30/5 если приезжаешь с напарником то 30/30",
+    "createdAt": "2026-03-11T03:27:39.713Z",
+    "stats": {
+      "views": 164,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель категории е",
+    "description": "Работа на зерновозе скания полуприцеп. Машина не новая, но рабочая. Возим сельхоз продукцию. Сама работа в Тульской области в России. Жилье предоставляю бесплатно. Проезд до места работы компенсируем. График работы если работаешь один то 30/5 если приезжаешь с напарником то 30/30",
+    "datePosted": "2026-03-11",
+    "validThrough": "2026-04-11T03:27:39+00:00",
+    "employmentType": "contract",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Меркурий",
+      "sameAs": "https://rabota.kz/company/69b0de3160aada001175f64d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

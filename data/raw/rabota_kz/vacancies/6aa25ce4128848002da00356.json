@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6aa25ce4128848002da00356",
+  "fetched_at": "2026-11-21T11:47:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYTI1Y2U0MTI4ODQ4MDAyZGEwMDM1Ng==",
+    "cabinetId": "6aa25a98fe8918002defe259",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-10T07:31:48.420Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa25bee128848002da002ab",
+      "displayedName": "Fire print ",
+      "name": "Fire print",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-09-10T12:24:33.966Z",
+      "cabinetId": "6aa25a98fe8918002defe259",
+      "id": "Q29tcGFueTo2YWEyNWJlZTEyODg0ODAwMmRhMDAyYWI=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Владение CorlDrow, ",
+      "Ответственный",
+      "Умение быстро обработать заявки"
+    ],
+    "_id": "6aa25ce4128848002da00356",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9cej4\",\"text\":\"Требуется работник в полиграфию, основная работа заключается в приеме заявок, обработки с клиентом, печатать на принтере стройном и цифровом. Остальное можем обговорить. Просьба если нету опыта в сфере рекламы, полиграфии не писать\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTI1Y2U0MTI4ODQ4MDAyZGEwMDM1Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa25ce4128848002da00356",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa25ce4128848002da00356",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhYTI1Y2U0MTI4ODQ4MDAyZGEwMDM1Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa25bee128848002da002ab",
+    "description": "Требуется работник в полиграфию, основная работа заключается в приеме заявок, обработки с клиентом, печатать на принтере стройном и цифровом. Остальное можем обговорить. Просьба если нету опыта в сфере рекламы, полиграфии не писать",
+    "createdAt": "2026-09-10T07:31:48.419Z",
+    "stats": {
+      "views": 157,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Требуется работник в полиграфию, основная работа заключается в приеме заявок, обработки с клиентом, печатать на принтере стройном и цифровом. Остальное можем обговорить. Просьба если нету опыта в сфере рекламы, полиграфии не писать",
+    "datePosted": "2026-09-10",
+    "validThrough": "2026-10-10T07:31:48+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Fire print ",
+      "sameAs": "https://rabota.kz/company/6aa25bee128848002da002ab"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%B2%20%D0%B2%D0%B5%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D1%83%D1%8E%20%D0%B0%D0%BF%D1%82%D0%B5%D0%BA%D1%83/6a1bfb0fe4591700119f105e",
+  "fetched_at": "2026-11-21T11:59:03+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMWJmYjBmZTQ1OTE3MDAxMTlmMTA1ZQ==",
+    "cabinetId": "6a1bf758e4591700119f0ea6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-31T09:11:40.607Z",
+    "position": "Специалист в ветеринарную аптеку",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a1bf963e4591700119f0fad",
+      "displayedName": "Фармаком, г. Костанай",
+      "name": "Фармаком импекс",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-01T06:10:05.642Z",
+      "cabinetId": "6a1bf758e4591700119f0ea6",
+      "id": "Q29tcGFueTo2YTFiZjk2M2U0NTkxNzAwMTE5ZjBmYWQ=",
+      "location": {
+        "name": "Костанай"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [
+      "Навыки в торговле",
+      "Умение коммуницировать с покупателями",
+      "Порядочность и ответственность"
+    ],
+    "_id": "6a1bfb0fe4591700119f105e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"8j93d\",\"text\":\"Требуется специалист в ветеринарную аптеку г. Тобыл Костанайская обл.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aeld7\",\"text\":\"Официальное трудоустройство\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"do4so\",\"text\":\"Стабильная заработная плата\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMWJmYjBmZTQ1OTE3MDAxMTlmMTA1ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a1bfb0fe4591700119f105e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a1bfb0fe4591700119f105e",
+          "position": "Специалист в ветеринарную аптеку",
+          "id": "Sm9iOjZhMWJmYjBmZTQ1OTE3MDAxMTlmMTA1ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a1bf963e4591700119f0fad",
+    "description": "Требуется специалист в ветеринарную аптеку г. Тобыл Костанайская обл.\nОфициальное трудоустройство\nСтабильная заработная плата",
+    "createdAt": "2026-05-31T09:10:39.278Z",
+    "stats": {
+      "views": 97,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист в ветеринарную аптеку",
+    "description": "Требуется специалист в ветеринарную аптеку г. Тобыл Костанайская обл.\nОфициальное трудоустройство\nСтабильная заработная плата",
+    "datePosted": "2026-05-31",
+    "validThrough": "2026-06-30T09:10:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Фармаком, г. Костанай",
+      "sameAs": "https://rabota.kz/company/6a1bf963e4591700119f0fad"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

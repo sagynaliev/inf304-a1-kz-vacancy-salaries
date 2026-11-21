@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D0%B0/6a328c17f609400099adb2f8",
+  "fetched_at": "2026-11-21T11:56:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMzI4YzE3ZjYwOTQwMDA5OWFkYjJmOA==",
+    "cabinetId": "6a3288e0b7537200813aa286",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-17T11:59:19.324Z",
+    "position": "Помощник менеджера",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a328ad6f6a06b00ed870ee4",
+      "displayedName": "Компания AV7",
+      "name": "\"AV7\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-06-17T12:36:27.308Z",
+      "cabinetId": "6a3288e0b7537200813aa286",
+      "id": "Q29tcGFueTo2YTMyOGFkNmY2YTA2YjAwZWQ4NzBlZTQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Телефонные переговоры",
+      "Энергия",
+      "Работа с CRM"
+    ],
+    "_id": "6a328c17f609400099adb2f8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ad0r8\",\"text\":\"ВАКАНСИЯ: ОПЕРАТОР ПО ОБЗВОНУ КЛИЕНТОВ\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":38,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5oqhi\",\"text\":\"Компания AV7 ищет сотрудника для обзвона входящих заявок.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ihlh\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2mnu\",\"text\":\"- Обзвон клиентов по готовой базе лидов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ab4e9\",\"text\":\"- Работа строго по предоставленному скрипту.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0dl6\",\"text\":\"- Уточнение информации и фиксация ответов клиентов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eoc2l\",\"text\":\"- Передача заинтересованных клиентов ответственному менеджеру.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57lis\",\"text\":\"Продажи осуществлять не нужно.\\nИскать клиентов самостоятельно не нужно.\\nРабота только по готовому скрипту.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0ebe\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6q951\",\"text\":\"- Работа в офисе 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fgsia\",\"text\":\"- График: смена 4 часа. (с 10:00-14:00 или с 15:00-19:00)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7rk8h\",\"text\":\"- Оплата: 5 000 тенге за смену.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"707ll\",\"text\":\"- Своевременная выплата заработной платы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"52muo\",\"text\":\"- Обучение и готовые скрипты предоставляются.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ap4t9\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rbuf\",\"text\":\"- Грамотная речь.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bcmu0\",\"text\":\"- Ответственность и пунктуальность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3qoq\",\"text\":\"- Умение вежливо общаться с людьми.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4qh3i\",\"text\":\"- Базовые навыки работы со смартфоном и компьютером.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bu2ea\",\"text\":\"- Опыт работы не обязателен.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5n7o9\",\"text\":\"Подойдет для:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"blmb6\",\"text\":\"- В том числе для Студентов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8agbk\",\"text\":\"- Тех, кто ищет подработку.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9h97p\",\"text\":\"- Начинающих специалистов без опыта.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cq8an\",\"text\":\"Если вам комфортно общаться по телефону и вы готовы работать в офисе несколько часов в день - будем рады видеть вас в нашей команде.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"frdq9\",\"text\":\"❗️НЕ ЗВОНИТЬ\\nСтрого общение через WhatsApp (отвечаем с 10:00 до 19:00)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8j0cn\",\"text\":\"Сразу пишите: \\\"ЗВОНАРЬ\\\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":14,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMzI4YzE3ZjYwOTQwMDA5OWFkYjJmOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a328c17f609400099adb2f8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a328c17f609400099adb2f8",
+          "position": "Помощник менеджера",
+          "id": "Sm9iOjZhMzI4YzE3ZjYwOTQwMDA5OWFkYjJmOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a328ad6f6a06b00ed870ee4",
+    "description": "ВАКАНСИЯ: ОПЕРАТОР ПО ОБЗВОНУ КЛИЕНТОВ\nКомпания AV7 ищет сотрудника для обзвона входящих заявок.\nОбязанности:\n- Обзвон клиентов по готовой базе лидов.\n- Работа строго по предоставленному скрипту.\n- Уточнение информации и фиксация ответов клиентов.\n- Передача заинтересованных клиентов ответственному менеджеру.\nПродажи осуществлять не нужно.\nИскать клиентов самостоятельно не нужно.\nРабота только по готовому скрипту.\nУсловия:\n- Работа в офисе 5/2\n- График: смена 4 часа. (с 10:00-14:00 или с 15:00-19:00)\n- Оплата: 5 000 тенге за смену.\n- Своевременная выплата заработной платы.\n- Обучение и готовые скрипты предоставляются.\nТребования:\n- Грамотная речь.\n- Ответственность и пунктуальность.\n- Умение вежливо общаться с людьми.\n- Базовые навыки работы со смартфоном и компьютером.\n- Опыт работы не обязателен.\nПодойдет для:\n- В том числе для Студентов\n- Тех, кто ищет подработку.\n- Начинающих специалистов без опыта.\nЕсли вам комфортно общаться по телефону и вы готовы работать в офисе несколько часов в день - будем рады видеть вас в нашей команде.\n❗️НЕ ЗВОНИТЬ\nСтрого общение через WhatsApp (отвечаем с 10:00 до 19:00)\nСразу пишите: \"ЗВОНАРЬ\"",
+    "createdAt": "2026-06-17T11:59:19.309Z",
+    "stats": {
+      "views": 179,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник менеджера",
+    "description": "ВАКАНСИЯ: ОПЕРАТОР ПО ОБЗВОНУ КЛИЕНТОВ\nКомпания AV7 ищет сотрудника для обзвона входящих заявок.\nОбязанности:\n- Обзвон клиентов по готовой базе лидов.\n- Работа строго по предоставленному скрипту.\n- Уточнение информации и фиксация ответов клиентов.\n- Передача заинтересованных клиентов ответственному менеджеру.\nПродажи осуществлять не нужно.\nИскать клиентов самостоятельно не нужно.\nРабота только по готовому скрипту.\nУсловия:\n- Работа в офисе 5/2\n- График: смена 4 часа. (с 10:00-14:00 или с 15:00-19:00)\n- Оплата: 5 000 тенге за смену.\n- Своевременная выплата заработной платы.\n- Обучение и готовые скрипты предоставляются.\nТребования:\n- Грамотная речь.\n- Ответственность и пунктуальность.\n- Умение вежливо общаться с людьми.\n- Базовые навыки работы со смартфоном и компьютером.\n- Опыт работы не обязателен.\nПодойдет для:\n- В том числе для Студентов\n- Тех, кто ищет подработку.\n- Начинающих специалистов без опыта.\nЕсли вам комфортно общаться по телефону и вы готовы работать в офисе несколько часов в день - будем рады видеть вас в нашей команде.\n❗️НЕ ЗВОНИТЬ\nСтрого общение через WhatsApp (отвечаем с 10:00 до 19:00)\nСразу пишите: \"ЗВОНАРЬ\"",
+    "datePosted": "2026-06-17",
+    "validThrough": "2026-07-17T11:59:19+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Компания AV7",
+      "sameAs": "https://rabota.kz/company/6a328ad6f6a06b00ed870ee4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

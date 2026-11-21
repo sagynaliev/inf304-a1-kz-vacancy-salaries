@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A0%D1%83%D0%B4%D0%BD%D1%8B%D0%B9/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%BC%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%D0%BC%20%D1%81%20%D0%BD%D0%B0%D0%B2%D1%8B%D0%BA%D0%BE%D0%BC%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D0%BD%D0%B0%20%D1%81%D1%82%D0%B0%D0%BD%D0%BA%D0%B0%D1%85%20%D1%81%20%D0%A7%D0%9F%D0%A3./6a9a4ec0c779a90011ddfce0",
+  "fetched_at": "2026-11-21T11:47:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOWE0ZWMwYzc3OWE5MDAxMWRkZmNlMA==",
+    "cabinetId": "6a9a4d2bcddec400d5845c70",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-04T04:53:20.296Z",
+    "position": "Инженер по информационным технологиям с навыком работы на станках с ЧПУ.",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a9a4deacfba750021b34af7",
+      "displayedName": "ТОО \"ТК\"Аромика\"",
+      "name": "ТК Аромика",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-04T12:42:27.337Z",
+      "cabinetId": "6a9a4d2bcddec400d5845c70",
+      "id": "Q29tcGFueTo2YTlhNGRlYWNmYmE3NTAwMjFiMzRhZjc=",
+      "location": {
+        "name": "Рудный"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "project"
+    ],
+    "location": {
+      "name": "Рудный"
+    },
+    "skills": [
+      "ЧПУ",
+      "Solid Works",
+      "Технический склад ума"
+    ],
+    "_id": "6a9a4ec0c779a90011ddfce0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6uts1\",\"text\":\"График работы с 8:00 до 17:00. 5 дней, по 8 часов/2 выходных дня.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3t113\",\"text\":\"Оплата ежемесячно:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ddvak\",\"text\":\"Опыт работы 3 года.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"am1jp\",\"text\":\"Образование не ниже среднего профессионального\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fe1fe\",\"text\":\"Трудолюбивый, Пунктуальный, Дисциплинированный, Внимательный и\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pgbu\",\"text\":\"Ответственный.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9amq9\",\"text\":\"Без вредных привычек.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cfcpn\",\"text\":\"Приходить на собеседование по адресу: г. Рудный, ул. Топоркова, 51А.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4h8no\",\"text\":\"Часы приёма: с 13:00 до 16:00. При себе иметь удостоверение личности,\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"37ca\",\"text\":\"документ об образовании и трудовую книжку.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOWE0ZWMwYzc3OWE5MDAxMWRkZmNlMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a9a4ec0c779a90011ddfce0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a9a4ec0c779a90011ddfce0",
+          "position": "Инженер по информационным технологиям с навыком работы на станках с ЧПУ.",
+          "id": "Sm9iOjZhOWE0ZWMwYzc3OWE5MDAxMWRkZmNlMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a9a4deacfba750021b34af7",
+    "description": "График работы с 8:00 до 17:00. 5 дней, по 8 часов/2 выходных дня.\nОплата ежемесячно:\nОпыт работы 3 года.\nОбразование не ниже среднего профессионального\nТрудолюбивый, Пунктуальный, Дисциплинированный, Внимательный и\nОтветственный.\nБез вредных привычек.\nПриходить на собеседование по адресу: г. Рудный, ул. Топоркова, 51А.\nЧасы приёма: с 13:00 до 16:00. При себе иметь удостоверение личности,\nдокумент об образовании и трудовую книжку.",
+    "createdAt": "2026-09-04T04:53:20.293Z",
+    "stats": {
+      "views": 104,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер по информационным технологиям с навыком работы на станках с ЧПУ.",
+    "description": "График работы с 8:00 до 17:00. 5 дней, по 8 часов/2 выходных дня.\nОплата ежемесячно:\nОпыт работы 3 года.\nОбразование не ниже среднего профессионального\nТрудолюбивый, Пунктуальный, Дисциплинированный, Внимательный и\nОтветственный.\nБез вредных привычек.\nПриходить на собеседование по адресу: г. Рудный, ул. Топоркова, 51А.\nЧасы приёма: с 13:00 до 16:00. При себе иметь удостоверение личности,\nдокумент об образовании и трудовую книжку.",
+    "datePosted": "2026-09-04",
+    "validThrough": "2026-10-04T04:53:20+00:00",
+    "employmentType": [
+      "full",
+      "project"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ТК\"Аромика\"",
+      "sameAs": "https://rabota.kz/company/6a9a4deacfba750021b34af7"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Рудный"
+      }
+    }
+  }
+}

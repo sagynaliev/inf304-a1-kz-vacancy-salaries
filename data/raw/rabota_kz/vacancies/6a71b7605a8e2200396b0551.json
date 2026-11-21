@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%B7%D0%B0%D0%BA%D1%83%D0%BF%D0%BA%D0%B0%D0%BC/6a71b7605a8e2200396b0551",
+  "fetched_at": "2026-11-21T11:51:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhNzFiNzYwNWE4ZTIyMDAzOTZiMDU1MQ==",
+    "cabinetId": "68e77da1c4b5d700113f562e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-04T09:56:48.529Z",
+    "position": "Менеджер по закупкам",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 314000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68e7892bec7358008ddbf060",
+      "displayedName": "Munai Gas Engineering",
+      "name": "Munai Gas Engineering",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-10-09T12:02:56.019Z",
+      "cabinetId": "68e77da1c4b5d700113f562e",
+      "id": "Q29tcGFueTo2OGU3ODkyYmVjNzM1ODAwOGRkYmYwNjA=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Высшее образование ",
+      "Опыт работы на тендерных площадках ",
+      "Тендерная документация"
+    ],
+    "_id": "6a71b7605a8e2200396b0551",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1dkoe\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qvjf\",\"text\":\"Участие в текущих планов производства и реализации продукции.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":61,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ijks\",\"text\":\"Своевременное составление сметно-финансовых документов, расчетов, отчетов по реализации.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":88,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5d2un\",\"text\":\"Переговоры с контрангентами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gk75\",\"text\":\"Участие в торгах, биржах, выставках по рекламе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":47,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pbo5\",\"text\":\"Сбор и подготовка тендерной документации.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzFiNzYwNWE4ZTIyMDAzOTZiMDU1MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a71b7605a8e2200396b0551",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a71b7605a8e2200396b0551",
+          "position": "Менеджер по закупкам",
+          "id": "Sm9iOjZhNzFiNzYwNWE4ZTIyMDAzOTZiMDU1MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68e7892bec7358008ddbf060",
+    "description": " Обязанности:\nУчастие в текущих планов производства и реализации продукции.\nСвоевременное составление сметно-финансовых документов, расчетов, отчетов по реализации.\nПереговоры с контрангентами.\nУчастие в торгах, биржах, выставках по рекламе.\nСбор и подготовка тендерной документации.",
+    "createdAt": "2026-08-04T09:56:48.524Z",
+    "stats": {
+      "views": 94,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по закупкам",
+    "description": " Обязанности:\nУчастие в текущих планов производства и реализации продукции.\nСвоевременное составление сметно-финансовых документов, расчетов, отчетов по реализации.\nПереговоры с контрангентами.\nУчастие в торгах, биржах, выставках по рекламе.\nСбор и подготовка тендерной документации.",
+    "datePosted": "2026-08-04",
+    "validThrough": "2026-09-04T09:56:48+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Munai Gas Engineering",
+      "sameAs": "https://rabota.kz/company/68e7892bec7358008ddbf060"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 314000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

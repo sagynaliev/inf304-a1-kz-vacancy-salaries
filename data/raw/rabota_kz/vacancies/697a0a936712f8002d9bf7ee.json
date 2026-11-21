@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80/697a0a936712f8002d9bf7ee",
+  "fetched_at": "2026-11-21T12:09:34+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5N2EwYTkzNjcxMmY4MDAyZDliZjdlZQ==",
+    "cabinetId": "6943ce192f934700996c71c4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-28T13:10:09.312Z",
+    "position": "Швейцар",
+    "status": "approved",
+    "salary": {
+      "from": 220000,
+      "to": 220000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6943cf548bee2100117eadb4",
+      "displayedName": "The Menu",
+      "name": "\"Атчибаев Нуржан\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-12-19T07:11:19.700Z",
+      "cabinetId": "6943ce192f934700996c71c4",
+      "id": "Q29tcGFueTo2OTQzY2Y1NDhiZWUyMTAwMTE3ZWFkYjQ=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "shift",
+      "intern"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Презентабельный вид",
+      "Аккуратность",
+      "Ответственность"
+    ],
+    "_id": "697a0a936712f8002d9bf7ee",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"82a2k\",\"text\":\"В престижный, уютный, новый ресторан требуется ШВЕЙЦАР\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4fntd\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1087k\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"331dp\",\"text\":\"Встреча гостей у входной двери\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dqv3g\",\"text\":\"Сопровождение гостей до гардеробной\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"etpmm\",\"text\":\"Обеспечение порядка у входной двери\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"709p3\",\"text\":\"Организация парковочных мест на парковке\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ai0m6\",\"text\":\"Сопровождение гостей с зонтом в дождливую погоду\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1n0b0\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"36mtk\",\"text\":\"Требование:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"19a0e\",\"text\":\"Мужчина возраст 25+\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aunqo\",\"text\":\"Рост от 175 см и выше\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"43upa\",\"text\":\"Знание рус и каз языков\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d0smu\",\"text\":\"Презентабельный внешний вид, \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ci7c2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tcj\",\"text\":\"Условия: оклад 220 000 тыс \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"51c72\",\"text\":\"график 5/2 с 17.00 до 05.00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"84ehu\",\"text\":\"оплату за смену 10 000 (выплата ЗП 2 раза в месяц)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5N2EwYTkzNjcxMmY4MDAyZDliZjdlZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "697a0a936712f8002d9bf7ee",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "697a0a936712f8002d9bf7ee",
+          "position": "Швейцар",
+          "id": "Sm9iOjY5N2EwYTkzNjcxMmY4MDAyZDliZjdlZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6943cf548bee2100117eadb4",
+    "description": "В престижный, уютный, новый ресторан требуется ШВЕЙЦАР\n\nОбязанности:\nВстреча гостей у входной двери\nСопровождение гостей до гардеробной\nОбеспечение порядка у входной двери\nОрганизация парковочных мест на парковке\nСопровождение гостей с зонтом в дождливую погоду\n\nТребование:\nМужчина возраст 25+\nРост от 175 см и выше\nЗнание рус и каз языков\nПрезентабельный внешний вид, \n\nУсловия: оклад 220 000 тыс \nграфик 5/2 с 17.00 до 05.00\nоплату за смену 10 000 (выплата ЗП 2 раза в месяц)",
+    "createdAt": "2026-01-28T13:09:39.818Z",
+    "stats": {
+      "views": 104,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Швейцар",
+    "description": "В престижный, уютный, новый ресторан требуется ШВЕЙЦАР\n\nОбязанности:\nВстреча гостей у входной двери\nСопровождение гостей до гардеробной\nОбеспечение порядка у входной двери\nОрганизация парковочных мест на парковке\nСопровождение гостей с зонтом в дождливую погоду\n\nТребование:\nМужчина возраст 25+\nРост от 175 см и выше\nЗнание рус и каз языков\nПрезентабельный внешний вид, \n\nУсловия: оклад 220 000 тыс \nграфик 5/2 с 17.00 до 05.00\nоплату за смену 10 000 (выплата ЗП 2 раза в месяц)",
+    "datePosted": "2026-01-28",
+    "validThrough": "2026-02-28T13:09:39+00:00",
+    "employmentType": [
+      "shift",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "The Menu",
+      "sameAs": "https://rabota.kz/company/6943cf548bee2100117eadb4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

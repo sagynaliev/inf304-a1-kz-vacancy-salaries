@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D1%8C%202%20%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8%20%D1%81%20%D0%BE%D0%BF%D1%8B%D1%82%D0%BE%D0%BC/6a158834da0eef00110809d8",
+  "fetched_at": "2026-11-21T11:59:12+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMTU4ODM0ZGEwZWVmMDAxMTA4MDlkOA==",
+    "cabinetId": "6a15856540e47f008d7ff3f9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-26T11:47:00.386Z",
+    "position": "Автослесарь 2 категории (с опытом)",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a158759da0eef0011080971",
+      "displayedName": "Глобалинк Транспортэйшн энд Лоджистикс Ворлдвайд",
+      "name": "Глобалинк Транспортэйшн энд Лоджистикс Ворлвайд",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a15856540e47f008d7ff3f9",
+      "id": "Q29tcGFueTo2YTE1ODc1OWRhMGVlZjAwMTEwODA5NzE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ремонт грузовых автомобилей и полуприцепов",
+      "Знание устройства грузовой техники",
+      "Соблюдение норм качества ремонта"
+    ],
+    "_id": "6a158834da0eef00110809d8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bifhg\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"28ve9\",\"text\":\"Компания приглашает в команду автослесаря 2 категории для работы с грузовой техникой и полуприцепами.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ri2j\",\"text\":\"📌 Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d1ue7\",\"text\":\"Ремонт и техническое обслуживание грузовых автомобилей и полуприцепов \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4inbt\",\"text\":\"Проведение диагностики неисправностей \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2snbf\",\"text\":\"Выполнение качественного ремонта в установленные сроки \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fi7f\",\"text\":\"Соблюдение стандартов ремонта и техники безопасности \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qsda\",\"text\":\"📌 Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"djkkg\",\"text\":\"Опыт работы автослесарем от 3 лет \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6qou1\",\"text\":\"Знание устройства грузовой техники \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"44sn5\",\"text\":\"Навыки ремонта и обслуживания автотранспорта \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4g733\",\"text\":\"Ответственность, пунктуальность, внимательность \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d6102\",\"text\":\"Быстрая обучаемость и дисциплина \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d27h\",\"text\":\"📌 Условия:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"daft6\",\"text\":\"Официальное трудоустройство \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"45l8c\",\"text\":\"График работы: 5/2, с 09:00 до 18:00 \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cvq8\",\"text\":\"Стабильная заработная плата\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8j3bt\",\"text\":\"Работа в стабильной компании с современным подходом к обслуживанию техники \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMTU4ODM0ZGEwZWVmMDAxMTA4MDlkOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a158834da0eef00110809d8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a158834da0eef00110809d8",
+          "position": "Автослесарь 2 категории (с опытом)",
+          "id": "Sm9iOjZhMTU4ODM0ZGEwZWVmMDAxMTA4MDlkOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a158759da0eef0011080971",
+    "description": " \nКомпания приглашает в команду автослесаря 2 категории для работы с грузовой техникой и полуприцепами.\n📌 Обязанности:\nРемонт и техническое обслуживание грузовых автомобилей и полуприцепов \nПроведение диагностики неисправностей \nВыполнение качественного ремонта в установленные сроки \nСоблюдение стандартов ремонта и техники безопасности \n📌 Требования:\nОпыт работы автослесарем от 3 лет \nЗнание устройства грузовой техники \nНавыки ремонта и обслуживания автотранспорта \nОтветственность, пунктуальность, внимательность \nБыстрая обучаемость и дисциплина \n📌 Условия:\nОфициальное трудоустройство \nГрафик работы: 5/2, с 09:00 до 18:00 \nСтабильная заработная плата\nРабота в стабильной компании с современным подходом к обслуживанию техники ",
+    "createdAt": "2026-05-26T11:47:00.383Z",
+    "stats": {
+      "views": 70,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Автослесарь 2 категории (с опытом)",
+    "description": " \nКомпания приглашает в команду автослесаря 2 категории для работы с грузовой техникой и полуприцепами.\n📌 Обязанности:\nРемонт и техническое обслуживание грузовых автомобилей и полуприцепов \nПроведение диагностики неисправностей \nВыполнение качественного ремонта в установленные сроки \nСоблюдение стандартов ремонта и техники безопасности \n📌 Требования:\nОпыт работы автослесарем от 3 лет \nЗнание устройства грузовой техники \nНавыки ремонта и обслуживания автотранспорта \nОтветственность, пунктуальность, внимательность \nБыстрая обучаемость и дисциплина \n📌 Условия:\nОфициальное трудоустройство \nГрафик работы: 5/2, с 09:00 до 18:00 \nСтабильная заработная плата\nРабота в стабильной компании с современным подходом к обслуживанию техники ",
+    "datePosted": "2026-05-26",
+    "validThrough": "2026-06-26T11:47:00+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Глобалинк Транспортэйшн энд Лоджистикс Ворлдвайд",
+      "sameAs": "https://rabota.kz/company/6a158759da0eef0011080971"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

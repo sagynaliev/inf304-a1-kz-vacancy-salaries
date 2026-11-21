@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0-%D0%BF%D0%BE%D1%81%D1%83%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9%D1%89%D0%B8%D1%86%D0%B0/6ab61986ebcce8003915517d",
+  "fetched_at": "2026-11-21T11:45:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhYjYxOTg2ZWJjY2U4MDAzOTE1NTE3ZA==",
+    "cabinetId": "6a55de023bb617001193215d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-25T06:49:42.093Z",
+    "position": "Уборщица-посудомойщица",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 170000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ab61937ad3c85002d1a604f",
+      "displayedName": "Sanremo Resort&Spa",
+      "name": "Dream Land Co",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a55de023bb617001193215d",
+      "id": "Q29tcGFueTo2YWI2MTkzN2FkM2M4NTAwMmQxYTYwNGY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6ab61986ebcce8003915517d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6pif3\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mlvq\",\"text\":\"ТРЕБУЮТСЯ УБОРЩИЦЫ В АКВАПАРК SANREMO 💦\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"54h6f\",\"text\":\"Приглашаем на работу уборщиц в новый аквапарк!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ert9\",\"text\":\"💰 Зарплата: 170 000 ₸ на руки\\n📅 График: 2/2\\n⏰ 09:00–22:00\\n🍽️ Двухразовое питание\\n🚌 Развозка после работы\\n📄 Официальное трудоустройство\\n💳 Зарплата 1 раз в месяц на карту Halyk Bank\\n📍 Кульджинский тракт, 106\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dgsrt\",\"text\":\"Обязанности: поддержание чистоты и порядка на территории аквапарка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e7kcq\",\"text\":\"Если вакансия вам подходит — пишите в WhatsApp 📲\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYjYxOTg2ZWJjY2U4MDAzOTE1NTE3ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ab61986ebcce8003915517d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ab61986ebcce8003915517d",
+          "position": "Уборщица-посудомойщица",
+          "id": "Sm9iOjZhYjYxOTg2ZWJjY2U4MDAzOTE1NTE3ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ab61937ad3c85002d1a604f",
+    "description": " \nТРЕБУЮТСЯ УБОРЩИЦЫ В АКВАПАРК SANREMO 💦\nПриглашаем на работу уборщиц в новый аквапарк!\n💰 Зарплата: 170 000 ₸ на руки\n📅 График: 2/2\n⏰ 09:00–22:00\n🍽️ Двухразовое питание\n🚌 Развозка после работы\n📄 Официальное трудоустройство\n💳 Зарплата 1 раз в месяц на карту Halyk Bank\n📍 Кульджинский тракт, 106\nОбязанности: поддержание чистоты и порядка на территории аквапарка.\nЕсли вакансия вам подходит — пишите в WhatsApp 📲",
+    "createdAt": "2026-09-25T06:49:42.078Z",
+    "stats": {
+      "views": 132,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица-посудомойщица",
+    "description": " \nТРЕБУЮТСЯ УБОРЩИЦЫ В АКВАПАРК SANREMO 💦\nПриглашаем на работу уборщиц в новый аквапарк!\n💰 Зарплата: 170 000 ₸ на руки\n📅 График: 2/2\n⏰ 09:00–22:00\n🍽️ Двухразовое питание\n🚌 Развозка после работы\n📄 Официальное трудоустройство\n💳 Зарплата 1 раз в месяц на карту Halyk Bank\n📍 Кульджинский тракт, 106\nОбязанности: поддержание чистоты и порядка на территории аквапарка.\nЕсли вакансия вам подходит — пишите в WhatsApp 📲",
+    "datePosted": "2026-09-25",
+    "validThrough": "2026-10-25T06:49:42+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Sanremo Resort&Spa",
+      "sameAs": "https://rabota.kz/company/6ab61937ad3c85002d1a604f"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 170000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%88%D0%B0%D1%80%D0%B0%D0%BB/%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%BE%D0%B2%D0%B0%D1%80%D0%B0/6a706e55c670d20069644fef",
+  "fetched_at": "2026-11-21T11:52:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNzA2ZTU1YzY3MGQyMDA2OTY0NGZlZg==",
+    "cabinetId": "6a706a2aa9d9010081c790ec",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-03T10:37:42.525Z",
+    "position": "Помощник повара",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 150000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a706b81cdcbc3005daf0666",
+      "displayedName": "Dostyk Auto Hub",
+      "name": "Dostyk Auto Hub",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-08-03T11:38:48.594Z",
+      "cabinetId": "6a706a2aa9d9010081c790ec",
+      "id": "Q29tcGFueTo2YTcwNmI4MWNkY2JjMzAwNWRhZjA2NjY=",
+      "location": {
+        "name": "Ушарал"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Ушарал"
+    },
+    "skills": [
+      "Мытье, чистка и нарезка овощей",
+      "Мытье и нарезка зелени",
+      "Мойка черной посуды"
+    ],
+    "_id": "6a706e55c670d20069644fef",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6grnd\",\"text\":\"Требуется Помощник повара\\nПервичная обработка продуктов\\nМойка, чистка и нарезка овощей\\nМойка и нарезка зелени\\nСодействие в работе повару\\nТребования:\\nСоблюдение санитарных норм\\nАккуратность и ответственность\\nУмение работать в команде\\nОпыт работы приветствуется, но не обязателен - обучаем на рабочем месте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNzA2ZTU1YzY3MGQyMDA2OTY0NGZlZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a706e55c670d20069644fef",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a706e55c670d20069644fef",
+          "position": "Помощник повара",
+          "id": "Sm9iOjZhNzA2ZTU1YzY3MGQyMDA2OTY0NGZlZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a706b81cdcbc3005daf0666",
+    "description": "Требуется Помощник повара\nПервичная обработка продуктов\nМойка, чистка и нарезка овощей\nМойка и нарезка зелени\nСодействие в работе повару\nТребования:\nСоблюдение санитарных норм\nАккуратность и ответственность\nУмение работать в команде\nОпыт работы приветствуется, но не обязателен - обучаем на рабочем месте",
+    "createdAt": "2026-08-03T10:32:53.471Z",
+    "stats": {
+      "views": 67,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Помощник повара",
+    "description": "Требуется Помощник повара\nПервичная обработка продуктов\nМойка, чистка и нарезка овощей\nМойка и нарезка зелени\nСодействие в работе повару\nТребования:\nСоблюдение санитарных норм\nАккуратность и ответственность\nУмение работать в команде\nОпыт работы приветствуется, но не обязателен - обучаем на рабочем месте",
+    "datePosted": "2026-08-03",
+    "validThrough": "2026-09-03T10:32:53+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Dostyk Auto Hub",
+      "sameAs": "https://rabota.kz/company/6a706b81cdcbc3005daf0666"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Ушарал"
+      }
+    }
+  }
+}

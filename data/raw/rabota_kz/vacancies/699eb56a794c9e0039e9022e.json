@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/699eb56a794c9e0039e9022e",
+  "fetched_at": "2026-11-21T12:07:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OWViNTZhNzk0YzllMDAzOWU5MDIyZQ==",
+    "cabinetId": "691de1c8b1aa7300993b92c6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-25T08:40:10.709Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 335000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6929a013f97cfd00214ad4b3",
+      "displayedName": "NETKOM KAZAKHSTAN",
+      "name": "NETKOM KAZAKHSTAN",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-12-01T12:30:57.004Z",
+      "cabinetId": "691de1c8b1aa7300993b92c6",
+      "id": "Q29tcGFueTo2OTI5YTAxM2Y5N2NmZDAwMjE0YWQ0YjM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Уверенный русский и английский язык",
+      "Наличие ноутбука и стабильного интернета",
+      "Навыки ведения переговоров и закрытия сделок"
+    ],
+    "_id": "699eb56a794c9e0039e9022e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"71emb\",\"text\":\"Обязанности:\\nВедение переговоров с тёплыми и квалифицированными лидами (входящие заявки + предоставленная база)\\nРабота в CRM-системах (Bitrix24, AmoCRM или аналог), мессенджерах и видеосвязи\\nВыполнение плана продаж и отчётность по результатам\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccpbv\",\"text\":\"Требования:\\nУверенный русский язык; английский на уровне Pre-Intermediate и выше будет преимуществом\\nНаличие ноутбука и стабильного интернета\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"t2u0\",\"text\":\"Условия:\\nОклад от 325 000 тенге\\nПолное обучение с нуля: скрипты продаж, продукт, CRM, сопровождение опытного наставника\\nПредоставляется вся необходимая база лидов и инструменты\\nВозможность карьерного роста до руководителя группы продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OWViNTZhNzk0YzllMDAzOWU5MDIyZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699eb56a794c9e0039e9022e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699eb56a794c9e0039e9022e",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjY5OWViNTZhNzk0YzllMDAzOWU5MDIyZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6929a013f97cfd00214ad4b3",
+    "description": "Обязанности:\nВедение переговоров с тёплыми и квалифицированными лидами (входящие заявки + предоставленная база)\nРабота в CRM-системах (Bitrix24, AmoCRM или аналог), мессенджерах и видеосвязи\nВыполнение плана продаж и отчётность по результатам\n\nТребования:\nУверенный русский язык; английский на уровне Pre-Intermediate и выше будет преимуществом\nНаличие ноутбука и стабильного интернета\n\nУсловия:\nОклад от 325 000 тенге\nПолное обучение с нуля: скрипты продаж, продукт, CRM, сопровождение опытного наставника\nПредоставляется вся необходимая база лидов и инструменты\nВозможность карьерного роста до руководителя группы продаж",
+    "createdAt": "2026-02-25T08:40:10.708Z",
+    "stats": {
+      "views": 161,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Обязанности:\nВедение переговоров с тёплыми и квалифицированными лидами (входящие заявки + предоставленная база)\nРабота в CRM-системах (Bitrix24, AmoCRM или аналог), мессенджерах и видеосвязи\nВыполнение плана продаж и отчётность по результатам\n\nТребования:\nУверенный русский язык; английский на уровне Pre-Intermediate и выше будет преимуществом\nНаличие ноутбука и стабильного интернета\n\nУсловия:\nОклад от 325 000 тенге\nПолное обучение с нуля: скрипты продаж, продукт, CRM, сопровождение опытного наставника\nПредоставляется вся необходимая база лидов и инструменты\nВозможность карьерного роста до руководителя группы продаж",
+    "datePosted": "2026-02-25",
+    "validThrough": "2026-03-25T08:40:10+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "NETKOM KAZAKHSTAN",
+      "sameAs": "https://rabota.kz/company/6929a013f97cfd00214ad4b3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 335000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC%20B2B%20/698b2c4128ada20111f40cd3",
+  "fetched_at": "2026-11-21T12:08:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OGIyYzQxMjhhZGEyMDExMWY0MGNkMw==",
+    "cabinetId": "698b25f328ada20111f40646",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-10T13:01:53.348Z",
+    "position": "Менеджер по продажам B2B ",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "698b278328ada20111f407ee",
+      "displayedName": "HEALTHY LIFE",
+      "name": "HEALTHY LIFE",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "698b25f328ada20111f40646",
+      "id": "Q29tcGFueTo2OThiMjc4MzI4YWRhMjAxMTFmNDA3ZWU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Навыки b2b продажа",
+      "Работа с CRM"
+    ],
+    "_id": "698b2c4128ada20111f40cd3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"82t2n\",\"text\":\"Менеджер по продажам B2B (БАДы оптом из США) - не сетевая компания.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9sicf\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r4k2\",\"text\":\"Обязанности\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2lh9d\",\"text\":\"Поиск и привлечение корпоративных клиентов (аптеки, магазины здорового питания, фитнес-клубы), ведение переговоров, презентация американских БАДов, заключение договоров, выполнение плана продаж, развитие клиентской базы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eqgdi\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ct0qt\",\"text\":\"Требования\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1s501\",\"text\":\"Опыт B2B продаж от 2 лет, навыки переговоров, знание специфики оптовых продаж, ориентация на результат, грамотная речь, владение CRM. Опыт в фарме/БАДах — преимущество.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k1qg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9m4im\",\"text\":\"Предлагаем\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bdun\",\"text\":\"Оклад + процент от продаж, готовая база клиентов, качественный сертифицированный продукт из США, обучение, карьерный рост, официальное трудоустройство.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kbrq\",\"text\":\"График: 5/2, 10:00–18:00\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OGIyYzQxMjhhZGEyMDExMWY0MGNkMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698b2c4128ada20111f40cd3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698b2c4128ada20111f40cd3",
+          "position": "Менеджер по продажам B2B ",
+          "id": "Sm9iOjY5OGIyYzQxMjhhZGEyMDExMWY0MGNkMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "698b278328ada20111f407ee",
+    "description": "Менеджер по продажам B2B (БАДы оптом из США) - не сетевая компания.\n\nОбязанности\nПоиск и привлечение корпоративных клиентов (аптеки, магазины здорового питания, фитнес-клубы), ведение переговоров, презентация американских БАДов, заключение договоров, выполнение плана продаж, развитие клиентской базы.\n\nТребования\nОпыт B2B продаж от 2 лет, навыки переговоров, знание специфики оптовых продаж, ориентация на результат, грамотная речь, владение CRM. Опыт в фарме/БАДах — преимущество.\n\nПредлагаем\nОклад + процент от продаж, готовая база клиентов, качественный сертифицированный продукт из США, обучение, карьерный рост, официальное трудоустройство.\nГрафик: 5/2, 10:00–18:00",
+    "createdAt": "2026-02-10T13:01:53.344Z",
+    "stats": {
+      "views": 73,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам B2B ",
+    "description": "Менеджер по продажам B2B (БАДы оптом из США) - не сетевая компания.\n\nОбязанности\nПоиск и привлечение корпоративных клиентов (аптеки, магазины здорового питания, фитнес-клубы), ведение переговоров, презентация американских БАДов, заключение договоров, выполнение плана продаж, развитие клиентской базы.\n\nТребования\nОпыт B2B продаж от 2 лет, навыки переговоров, знание специфики оптовых продаж, ориентация на результат, грамотная речь, владение CRM. Опыт в фарме/БАДах — преимущество.\n\nПредлагаем\nОклад + процент от продаж, готовая база клиентов, качественный сертифицированный продукт из США, обучение, карьерный рост, официальное трудоустройство.\nГрафик: 5/2, 10:00–18:00",
+    "datePosted": "2026-02-10",
+    "validThrough": "2026-03-10T13:01:53+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "HEALTHY LIFE",
+      "sameAs": "https://rabota.kz/company/698b278328ada20111f407ee"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

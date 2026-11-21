@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D1%8B%D0%B7%D1%8B%D0%BB%D0%BE%D1%80%D0%B4%D0%B0/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80/670cebe0d07bad011d8dc842",
+  "fetched_at": "2026-11-21T12:03:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY3MGNlYmUwZDA3YmFkMDExZDhkYzg0Mg==",
+    "cabinetId": "64ed83c60adfb60ab91ff359",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-16T10:17:52.041Z",
+    "position": "Кассир",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 180000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "64ed87c2f8613e05c10fb038",
+      "displayedName": "АЛТЫН ОРДА СТРОЙМАРКЕТ",
+      "name": "КУВАЛДА",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "64ed83c60adfb60ab91ff359",
+      "id": "Q29tcGFueTo2NGVkODdjMmY4NjEzZTA1YzEwZmIwMzg=",
+      "location": {
+        "name": "Кызылорда"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кызылорда"
+    },
+    "skills": [
+      "Пунктуальность ",
+      "Ответственность ",
+      "Умение работать в команде "
+    ],
+    "_id": "670cebe0d07bad011d8dc842",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2hbsm\",\"text\":\"В строительный магазин \\\"Алтын Орда\\\" на постоянную работу требуются кассиры\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":67,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8i06i\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8btl0\",\"text\":\"- Ведение кассовой отчетности;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"21k7a\",\"text\":\"- Учет и контроль денежной наличности;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3h0rd\",\"text\":\"- Контроль отпуска заказов;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mpgs\",\"text\":\"- Соблюдение и исполнение чистоты и порядка на рабочем месте и перед кассовой зоны;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjrth\",\"text\":\"- Соблюдение и исполнение всех стандартов компании;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vcqt\",\"text\":\"- Свободное владение русским и казахским языками;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cb1du\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b2p3s\",\"text\":\"- Отличное знание ПК;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cj5cn\",\"text\":\"- Пунктуальность, ответственное и добросовестное отношение к своим обязанностям;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cugi1\",\"text\":\"- Опыт работы приветствуется;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9uf5n\",\"text\":\"МЫ ПРЕДЛАГАЕМ НАШИМ СОТРУДНИКАМ:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":32,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ch53d\",\"text\":\"- Стабильную работу;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7h00k\",\"text\":\"- Достойную и конкурентоспособную заработную плату;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rest\",\"text\":\"- Карьерный рост;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"201vt\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"61ls2\",\"text\":\"- График работы 8:00-19:00; 5/2;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fpqa\",\"text\":\"- Полный соц пакет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c86ss\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY3MGNlYmUwZDA3YmFkMDExZDhkYzg0Mg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "670cebe0d07bad011d8dc842",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "670cebe0d07bad011d8dc842",
+          "position": "Кассир",
+          "id": "Sm9iOjY3MGNlYmUwZDA3YmFkMDExZDhkYzg0Mg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "64ed87c2f8613e05c10fb038",
+    "description": "В строительный магазин \"Алтын Орда\" на постоянную работу требуются кассиры\nОбязанности:\n- Ведение кассовой отчетности;\n- Учет и контроль денежной наличности;\n- Контроль отпуска заказов;\n- Соблюдение и исполнение чистоты и порядка на рабочем месте и перед кассовой зоны;\n- Соблюдение и исполнение всех стандартов компании;\n- Свободное владение русским и казахским языками;\nТребования:\n- Отличное знание ПК;\n- Пунктуальность, ответственное и добросовестное отношение к своим обязанностям;\n- Опыт работы приветствуется;\nМЫ ПРЕДЛАГАЕМ НАШИМ СОТРУДНИКАМ:\n- Стабильную работу;\n- Достойную и конкурентоспособную заработную плату;\n- Карьерный рост;\nУсловия работы:\n- График работы 8:00-19:00; 5/2;\n- Полный соц пакет\n",
+    "createdAt": "2024-10-14T10:01:04.549Z",
+    "stats": {
+      "views": 188,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир",
+    "description": "В строительный магазин \"Алтын Орда\" на постоянную работу требуются кассиры\nОбязанности:\n- Ведение кассовой отчетности;\n- Учет и контроль денежной наличности;\n- Контроль отпуска заказов;\n- Соблюдение и исполнение чистоты и порядка на рабочем месте и перед кассовой зоны;\n- Соблюдение и исполнение всех стандартов компании;\n- Свободное владение русским и казахским языками;\nТребования:\n- Отличное знание ПК;\n- Пунктуальность, ответственное и добросовестное отношение к своим обязанностям;\n- Опыт работы приветствуется;\nМЫ ПРЕДЛАГАЕМ НАШИМ СОТРУДНИКАМ:\n- Стабильную работу;\n- Достойную и конкурентоспособную заработную плату;\n- Карьерный рост;\nУсловия работы:\n- График работы 8:00-19:00; 5/2;\n- Полный соц пакет\n",
+    "datePosted": "2024-10-14",
+    "validThrough": "2024-11-14T10:01:04+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛТЫН ОРДА СТРОЙМАРКЕТ",
+      "sameAs": "https://rabota.kz/company/64ed87c2f8613e05c10fb038"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 180000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кызылорда"
+      }
+    }
+  }
+}

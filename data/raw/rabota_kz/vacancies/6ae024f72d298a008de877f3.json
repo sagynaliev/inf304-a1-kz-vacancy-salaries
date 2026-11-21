@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6ae024f72d298a008de877f3",
+  "fetched_at": "2026-11-21T11:41:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhZTAyNGY3MmQyOThhMDA4ZGU4NzdmMw==",
+    "cabinetId": "671790bd0ba1d6053d529dfe",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-27T04:13:43.053Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 800000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae02476a53d94004545fb17",
+      "displayedName": "BIGTRADE",
+      "name": "BIGTRADE KZ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-27T07:51:36.799Z",
+      "cabinetId": "671790bd0ba1d6053d529dfe",
+      "id": "Q29tcGFueTo2YWUwMjQ3NmE1M2Q5NDAwNDU0NWZiMTc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Консультация клиентов",
+      "Продажи в сегменте В2С В2В",
+      "Телефонные продажи "
+    ],
+    "_id": "6ae024f72d298a008de877f3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4pnge\",\"text\":\"Что нужно делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"83p8b\",\"text\":\"Обрабатывать теплую базу (В2С / В2В).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"66nj4\",\"text\":\"Выявлять потребности и консультировать по первичным вопросам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"db19l\",\"text\":\"Записывать на замер или приглашать в производственный цех, подтверждать встречи и контролировать явку.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dtas4\",\"text\":\"Передавать квалифицированного клиента специалисту на замер и дальнейшее сопровождение сделки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6rbo\",\"text\":\"Выполнять план по встречам и конверсии. Главный результат — состоявшийся замер или визит клиента в цех.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4j86\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvoeq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9g34c\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"d49ja\",\"text\":\"Оклад 150 000 ₸ + система мотивации. (Бонус за каждую проведённую встречу и процент от продаж — 3–5%) \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqm01\",\"text\":\"KPI — до 100 000 ₸ за выполнение показателей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jlbm\",\"text\":\"Средний доход около 500 000 ₸ в месяц при выполнении плана. \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7gbnm\",\"text\":\"Оплачиваемая адаптация — 5 дней (вы не теряете доход, пока вникаете в процессы).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"882fs\",\"text\":\"Офис в Алматы по адресу: ул. Райымбека, 312.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9h634\",\"text\":\"График 5/2, с 09:00 до 18:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTAyNGY3MmQyOThhMDA4ZGU4NzdmMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae024f72d298a008de877f3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae024f72d298a008de877f3",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhZTAyNGY3MmQyOThhMDA4ZGU4NzdmMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae02476a53d94004545fb17",
+    "description": "Что нужно делать:\nОбрабатывать теплую базу (В2С / В2В).\nВыявлять потребности и консультировать по первичным вопросам.\nЗаписывать на замер или приглашать в производственный цех, подтверждать встречи и контролировать явку.\nПередавать квалифицированного клиента специалисту на замер и дальнейшее сопровождение сделки.\nВыполнять план по встречам и конверсии. Главный результат — состоявшийся замер или визит клиента в цех.\n\n\nУсловия работы:\nОклад 150 000 ₸ + система мотивации. (Бонус за каждую проведённую встречу и процент от продаж — 3–5%) \nKPI — до 100 000 ₸ за выполнение показателей.\nСредний доход около 500 000 ₸ в месяц при выполнении плана. \nОплачиваемая адаптация — 5 дней (вы не теряете доход, пока вникаете в процессы).\nОфис в Алматы по адресу: ул. Райымбека, 312.\nГрафик 5/2, с 09:00 до 18:00",
+    "createdAt": "2026-10-27T04:13:43.039Z",
+    "stats": {
+      "views": 90,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "Что нужно делать:\nОбрабатывать теплую базу (В2С / В2В).\nВыявлять потребности и консультировать по первичным вопросам.\nЗаписывать на замер или приглашать в производственный цех, подтверждать встречи и контролировать явку.\nПередавать квалифицированного клиента специалисту на замер и дальнейшее сопровождение сделки.\nВыполнять план по встречам и конверсии. Главный результат — состоявшийся замер или визит клиента в цех.\n\n\nУсловия работы:\nОклад 150 000 ₸ + система мотивации. (Бонус за каждую проведённую встречу и процент от продаж — 3–5%) \nKPI — до 100 000 ₸ за выполнение показателей.\nСредний доход около 500 000 ₸ в месяц при выполнении плана. \nОплачиваемая адаптация — 5 дней (вы не теряете доход, пока вникаете в процессы).\nОфис в Алматы по адресу: ул. Райымбека, 312.\nГрафик 5/2, с 09:00 до 18:00",
+    "datePosted": "2026-10-27",
+    "validThrough": "2026-11-27T04:13:43+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "BIGTRADE",
+      "sameAs": "https://rabota.kz/company/6ae02476a53d94004545fb17"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 800000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

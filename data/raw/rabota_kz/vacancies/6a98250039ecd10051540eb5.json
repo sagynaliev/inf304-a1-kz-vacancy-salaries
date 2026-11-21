@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A2%D0%B0%D0%BB%D0%B4%D1%8B%D0%BA%D0%BE%D1%80%D0%B3%D0%B0%D0%BD/%D0%AE%D1%80%D0%B8%D1%81%D1%82/6a98250039ecd10051540eb5",
+  "fetched_at": "2026-11-21T11:48:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOTgyNTAwMzllY2QxMDA1MTU0MGViNQ==",
+    "cabinetId": "6a98239377a52c0069f6434d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-02T13:30:40.208Z",
+    "position": "Юрист",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 220000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a98247734953a003970a7f3",
+      "displayedName": "РЦКУ - Талдыкорган",
+      "name": "РЦКУ - Талдыкорган",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-03T12:37:37.051Z",
+      "cabinetId": "6a98239377a52c0069f6434d",
+      "id": "Q29tcGFueTo2YTk4MjQ3NzM0OTUzYTAwMzk3MGE3ZjM=",
+      "location": {
+        "name": "Талдыкорган"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Талдыкорган"
+    },
+    "skills": [
+      "Образование высшее юридическое"
+    ],
+    "_id": "6a98250039ecd10051540eb5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dvdj2\",\"text\":\"Работа с дебиторской задолженностью. Введение отчета ПИР.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8e6m1\",\"text\":\"Взаимодействие с нотариусом и частным судебным исполнителем.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTgyNTAwMzllY2QxMDA1MTU0MGViNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a98250039ecd10051540eb5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a98250039ecd10051540eb5",
+          "position": "Юрист",
+          "id": "Sm9iOjZhOTgyNTAwMzllY2QxMDA1MTU0MGViNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a98247734953a003970a7f3",
+    "description": "Работа с дебиторской задолженностью. Введение отчета ПИР.\nВзаимодействие с нотариусом и частным судебным исполнителем.",
+    "createdAt": "2026-09-02T13:30:40.207Z",
+    "stats": {
+      "views": 120,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Юрист",
+    "description": "Работа с дебиторской задолженностью. Введение отчета ПИР.\nВзаимодействие с нотариусом и частным судебным исполнителем.",
+    "datePosted": "2026-09-02",
+    "validThrough": "2026-10-02T13:30:40+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "РЦКУ - Талдыкорган",
+      "sameAs": "https://rabota.kz/company/6a98247734953a003970a7f3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Талдыкорган"
+      }
+    }
+  }
+}

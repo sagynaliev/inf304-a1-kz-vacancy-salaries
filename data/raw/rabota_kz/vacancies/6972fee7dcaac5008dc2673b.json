@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BC%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3/6972fee7dcaac5008dc2673b",
+  "fetched_at": "2026-11-21T12:10:14+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NzJmZWU3ZGNhYWM1MDA4ZGMyNjczYg==",
+    "cabinetId": "63ecae752d9725006b574fce",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-23T04:53:59.595Z",
+    "position": "Продуктовый маркетолог",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "63ee32bad00f5a009211ec6a",
+      "displayedName": "TOO Ocean Fresh Group ",
+      "name": "Ocean Fresh Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-22T12:37:01.463Z",
+      "cabinetId": "63ecae752d9725006b574fce",
+      "id": "Q29tcGFueTo2M2VlMzJiYWQwMGY1YTAwOTIxMWVjNmE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "B2C маркетинг",
+      "Интернет-реклама"
+    ],
+    "_id": "6972fee7dcaac5008dc2673b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"evg9v\",\"text\":\"Вас приветствует компания \\\"Ocean Fresh Group\\\".\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1uq1e\",\"text\":\"Миссией компании является обеспечение высокого качества и разнообразия свежих продуктов по честной и разумной цене при этом сохраняя и заботясь об окружающей нас среде.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4n9d\",\"text\":\"* Умеешь привлекать трафик через интернет-инструменты?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bf0t8\",\"text\":\"* Знаешь основы продвижение бизнеса?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"beuii\",\"text\":\"ТОГДА МЫ ТЕБЯ ЖДЁМ!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5onfj\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"31dvu\",\"text\":\"Поддержка и продвижение интернет-магазина\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"67pr3\",\"text\":\"SEO - оптимизация сайта\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5kt75\",\"text\":\"Web-аналитика: сбор и анализ данных (Google Analytics, Яндекс-Метрика)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d6od1\",\"text\":\"Организация и проведение видеосъемок, фотосессий, работа с видео и фото материалами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9m93b\",\"text\":\"Разработка маркетингового плана по продажам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"200s2\",\"text\":\"Мобильная съемка, при необходимости создания мобильного контента.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9e1ak\",\"text\":\"Подготовка отчетности по проведенным мероприятиям, рекламным кампаниям, отчетности.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2qhvd\",\"text\":\"Принимать участие в разработке и реализации маркетинговой стратегии, рекламных кампаний и акций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7b0hg\",\"text\":\"Продвижение программы лояльности для клиентов компания и партнеров, выстраивание эффективных коммуникаций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aosht\",\"text\":\"Поддержание и развитие бренда и фирменного стиля компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a4n23\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rhvo\",\"text\":\"- Опыт работы в сфере продаж не менее 2 лет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":1,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"jvfb\",\"text\":\"- Умение вести переговоры и убеждать.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fbkvp\",\"text\":\"- Дисциплинированность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hjbk\",\"text\":\"- Ответственность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ib4e\",\"text\":\"- Целеустремленность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7i4o1\",\"text\":\"- Знание офисных программ.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3isv2\",\"text\":\"- Знание программы 1С, уверенный пользователь ПК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drauk\",\"text\":\"- Опыт в продажах или в ресторанно-гостиничном бизнесе будет плюсом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"21jm6\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a9jik\",\"text\":\"Официальное трудоустройство согласно ТК РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ddfac\",\"text\":\"График работы пн-пт с 09:00 до 18:00 ч\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f2vk\",\"text\":\"Зарплата: оклад + %\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6jq5t\",\"text\":\"Возможность карьерного роста\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bogvt\",\"text\":\"Дружный молодой коллектив\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzJmZWU3ZGNhYWM1MDA4ZGMyNjczYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6972fee7dcaac5008dc2673b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6972fee7dcaac5008dc2673b",
+          "position": "Продуктовый маркетолог",
+          "id": "Sm9iOjY5NzJmZWU3ZGNhYWM1MDA4ZGMyNjczYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "63ee32bad00f5a009211ec6a",
+    "description": "Вас приветствует компания \"Ocean Fresh Group\".\nМиссией компании является обеспечение высокого качества и разнообразия свежих продуктов по честной и разумной цене при этом сохраняя и заботясь об окружающей нас среде.\n* Умеешь привлекать трафик через интернет-инструменты?\n* Знаешь основы продвижение бизнеса?\nТОГДА МЫ ТЕБЯ ЖДЁМ!\nОбязанности:\nПоддержка и продвижение интернет-магазина\nSEO - оптимизация сайта\nWeb-аналитика: сбор и анализ данных (Google Analytics, Яндекс-Метрика)\nОрганизация и проведение видеосъемок, фотосессий, работа с видео и фото материалами.\nРазработка маркетингового плана по продажам.\nМобильная съемка, при необходимости создания мобильного контента.\nПодготовка отчетности по проведенным мероприятиям, рекламным кампаниям, отчетности.\nПринимать участие в разработке и реализации маркетинговой стратегии, рекламных кампаний и акций.\nПродвижение программы лояльности для клиентов компания и партнеров, выстраивание эффективных коммуникаций.\nПоддержание и развитие бренда и фирменного стиля компании.\nТребования:\n- Опыт работы в сфере продаж не менее 2 лет.\n- Умение вести переговоры и убеждать.\n- Дисциплинированность.\n- Ответственность.\n- Целеустремленность.\n- Знание офисных программ.\n- Знание программы 1С, уверенный пользователь ПК.\n- Опыт в продажах или в ресторанно-гостиничном бизнесе будет плюсом.\nУсловия:\nОфициальное трудоустройство согласно ТК РК\nГрафик работы пн-пт с 09:00 до 18:00 ч\nЗарплата: оклад + %\nВозможность карьерного роста\nДружный молодой коллектив",
+    "createdAt": "2026-01-23T04:53:59.587Z",
+    "stats": {
+      "views": 79,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продуктовый маркетолог",
+    "description": "Вас приветствует компания \"Ocean Fresh Group\".\nМиссией компании является обеспечение высокого качества и разнообразия свежих продуктов по честной и разумной цене при этом сохраняя и заботясь об окружающей нас среде.\n* Умеешь привлекать трафик через интернет-инструменты?\n* Знаешь основы продвижение бизнеса?\nТОГДА МЫ ТЕБЯ ЖДЁМ!\nОбязанности:\nПоддержка и продвижение интернет-магазина\nSEO - оптимизация сайта\nWeb-аналитика: сбор и анализ данных (Google Analytics, Яндекс-Метрика)\nОрганизация и проведение видеосъемок, фотосессий, работа с видео и фото материалами.\nРазработка маркетингового плана по продажам.\nМобильная съемка, при необходимости создания мобильного контента.\nПодготовка отчетности по проведенным мероприятиям, рекламным кампаниям, отчетности.\nПринимать участие в разработке и реализации маркетинговой стратегии, рекламных кампаний и акций.\nПродвижение программы лояльности для клиентов компания и партнеров, выстраивание эффективных коммуникаций.\nПоддержание и развитие бренда и фирменного стиля компании.\nТребования:\n- Опыт работы в сфере продаж не менее 2 лет.\n- Умение вести переговоры и убеждать.\n- Дисциплинированность.\n- Ответственность.\n- Целеустремленность.\n- Знание офисных программ.\n- Знание программы 1С, уверенный пользователь ПК.\n- Опыт в продажах или в ресторанно-гостиничном бизнесе будет плюсом.\nУсловия:\nОфициальное трудоустройство согласно ТК РК\nГрафик работы пн-пт с 09:00 до 18:00 ч\nЗарплата: оклад + %\nВозможность карьерного роста\nДружный молодой коллектив",
+    "datePosted": "2026-01-23",
+    "validThrough": "2026-02-23T04:53:59+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "TOO Ocean Fresh Group ",
+      "sameAs": "https://rabota.kz/company/63ee32bad00f5a009211ec6a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

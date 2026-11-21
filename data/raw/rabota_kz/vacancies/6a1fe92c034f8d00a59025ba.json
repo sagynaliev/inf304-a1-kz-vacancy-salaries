@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%20%D1%86%D0%B5%D1%85%D0%B0/6a1fe92c034f8d00a59025ba",
+  "fetched_at": "2026-11-21T11:58:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMWZlOTJjMDM0ZjhkMDBhNTkwMjViYQ==",
+    "cabinetId": "6a1fda081f4bba00111f0c0a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-03T08:51:33.573Z",
+    "position": "Работник цеха",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a1fe0288e74b2002de50689",
+      "displayedName": "Батыс Байланыс",
+      "name": "Батыс Байланыс",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-03T12:04:44.480Z",
+      "cabinetId": "6a1fda081f4bba00111f0c0a",
+      "id": "Q29tcGFueTo2YTFmZTAyODhlNzRiMjAwMmRlNTA2ODk=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Легко обучаемость",
+      "Навыки монтажа и сборки конструкций",
+      "Точность и контроль качества"
+    ],
+    "_id": "6a1fe92c034f8d00a59025ba",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"atp6b\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"143eu\",\"text\":\"Должностные обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"61kjs\",\"text\":\"Изготовление и сборка оконных конструкций и москитных сеток.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fo636\",\"text\":\"Подготовка материалов и комплектующих к производству.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cr2gn\",\"text\":\"Работа с производственным оборудованием и ручным инструментом.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40kfu\",\"text\":\"Контроль качества выпускаемой продукции.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4k9c7\",\"text\":\"Соблюдение технологических процессов и производственных стандартов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4timm\",\"text\":\"Поддержание порядка на рабочем месте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5san8\",\"text\":\"Соблюдение требований техники безопасности и охраны труда.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87ffp\",\"text\":\"Требования к кандидату:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7e11b\",\"text\":\"Среднее специальное или среднее образование.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4subt\",\"text\":\"Опыт работы на производстве приветствуется.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a49kd\",\"text\":\"Ответственность, внимательность и дисциплинированность.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3339f\",\"text\":\"Умение работать в команде.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ji0m\",\"text\":\"Навыки работы с инструментами и оборудованием.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4uvbq\",\"text\":\"Готовность к обучению и освоению новых технологий.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8smmk\",\"text\":\"Условия работы:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a027h\",\"text\":\"Официальное трудоустройство согласно законодательству Республики Казахстан.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4t8f5\",\"text\":\"Стабильная заработная плата.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3hba8\",\"text\":\"Полная занятость, график работы 6/1.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kniu\",\"text\":\"Обеспечение необходимыми инструментами и средствами индивидуальной защиты.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4o244\",\"text\":\"Обучение и поддержка на этапе адаптации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dv5l3\",\"text\":\"Возможность профессионального роста и развития.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l3d1\",\"text\":\"Работа в дружном коллективе компании Comfort Technology.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1dtqj\",\"text\":\"оплата 10 000 тенге в день+ питание \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMWZlOTJjMDM0ZjhkMDBhNTkwMjViYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a1fe92c034f8d00a59025ba",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a1fe92c034f8d00a59025ba",
+          "position": "Работник цеха",
+          "id": "Sm9iOjZhMWZlOTJjMDM0ZjhkMDBhNTkwMjViYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a1fe0288e74b2002de50689",
+    "description": " \nДолжностные обязанности:\nИзготовление и сборка оконных конструкций и москитных сеток.\nПодготовка материалов и комплектующих к производству.\nРабота с производственным оборудованием и ручным инструментом.\nКонтроль качества выпускаемой продукции.\nСоблюдение технологических процессов и производственных стандартов.\nПоддержание порядка на рабочем месте.\nСоблюдение требований техники безопасности и охраны труда.\nТребования к кандидату:\nСреднее специальное или среднее образование.\nОпыт работы на производстве приветствуется.\nОтветственность, внимательность и дисциплинированность.\nУмение работать в команде.\nНавыки работы с инструментами и оборудованием.\nГотовность к обучению и освоению новых технологий.\nУсловия работы:\nОфициальное трудоустройство согласно законодательству Республики Казахстан.\nСтабильная заработная плата.\nПолная занятость, график работы 6/1.\nОбеспечение необходимыми инструментами и средствами индивидуальной защиты.\nОбучение и поддержка на этапе адаптации.\nВозможность профессионального роста и развития.\nРабота в дружном коллективе компании Comfort Technology.\nоплата 10 000 тенге в день+ питание ",
+    "createdAt": "2026-06-03T08:43:24.605Z",
+    "stats": {
+      "views": 182,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Работник цеха",
+    "description": " \nДолжностные обязанности:\nИзготовление и сборка оконных конструкций и москитных сеток.\nПодготовка материалов и комплектующих к производству.\nРабота с производственным оборудованием и ручным инструментом.\nКонтроль качества выпускаемой продукции.\nСоблюдение технологических процессов и производственных стандартов.\nПоддержание порядка на рабочем месте.\nСоблюдение требований техники безопасности и охраны труда.\nТребования к кандидату:\nСреднее специальное или среднее образование.\nОпыт работы на производстве приветствуется.\nОтветственность, внимательность и дисциплинированность.\nУмение работать в команде.\nНавыки работы с инструментами и оборудованием.\nГотовность к обучению и освоению новых технологий.\nУсловия работы:\nОфициальное трудоустройство согласно законодательству Республики Казахстан.\nСтабильная заработная плата.\nПолная занятость, график работы 6/1.\nОбеспечение необходимыми инструментами и средствами индивидуальной защиты.\nОбучение и поддержка на этапе адаптации.\nВозможность профессионального роста и развития.\nРабота в дружном коллективе компании Comfort Technology.\nоплата 10 000 тенге в день+ питание ",
+    "datePosted": "2026-06-03",
+    "validThrough": "2026-07-03T08:43:24+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Батыс Байланыс",
+      "sameAs": "https://rabota.kz/company/6a1fe0288e74b2002de50689"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

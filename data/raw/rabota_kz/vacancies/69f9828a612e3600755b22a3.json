@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%20%D0%9F%D0%A2%D0%9E/69f9828a612e3600755b22a3",
+  "fetched_at": "2026-11-21T12:01:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5Zjk4MjhhNjEyZTM2MDA3NTViMjJhMw==",
+    "cabinetId": "68e36d06acf1c4008d91535f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-05T05:40:14.955Z",
+    "position": "Инженер ПТО",
+    "status": "approved",
+    "salary": {
+      "from": 330000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68e36e09543e7100bd562e62",
+      "displayedName": null,
+      "name": "АЛТАЙПРОЕКТ",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-10-06T11:27:33.826Z",
+      "cabinetId": "68e36d06acf1c4008d91535f",
+      "id": "Q29tcGFueTo2OGUzNmUwOTU0M2U3MTAwYmQ1NjJlNjI=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [],
+    "_id": "69f9828a612e3600755b22a3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dpce6\",\"text\":\"В обязанности инженера ПТО входит: выезд на объекты заказчика для замеров с целью предварительного определения объёма работ, разработка проектов по производству систем вентиляции и кондиционирования воздуха, оформление проектно-сметных документов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9utjg\",\"text\":\"График 5/2, с 8:00 до 17:00. Обед с 12:00 до 13:00 (за счёт работодателя в столовой предприятия). Официальное трудоустройство, полный соцпакет.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Zjk4MjhhNjEyZTM2MDA3NTViMjJhMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f9828a612e3600755b22a3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f9828a612e3600755b22a3",
+          "position": "Инженер ПТО",
+          "id": "Sm9iOjY5Zjk4MjhhNjEyZTM2MDA3NTViMjJhMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68e36e09543e7100bd562e62",
+    "description": "В обязанности инженера ПТО входит: выезд на объекты заказчика для замеров с целью предварительного определения объёма работ, разработка проектов по производству систем вентиляции и кондиционирования воздуха, оформление проектно-сметных документов.\nГрафик 5/2, с 8:00 до 17:00. Обед с 12:00 до 13:00 (за счёт работодателя в столовой предприятия). Официальное трудоустройство, полный соцпакет.",
+    "createdAt": "2026-05-05T05:39:22.606Z",
+    "stats": {
+      "views": 73,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер ПТО",
+    "description": "В обязанности инженера ПТО входит: выезд на объекты заказчика для замеров с целью предварительного определения объёма работ, разработка проектов по производству систем вентиляции и кондиционирования воздуха, оформление проектно-сметных документов.\nГрафик 5/2, с 8:00 до 17:00. Обед с 12:00 до 13:00 (за счёт работодателя в столовой предприятия). Официальное трудоустройство, полный соцпакет.",
+    "datePosted": "2026-05-05",
+    "validThrough": "2026-06-05T05:39:22+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛТАЙПРОЕКТ",
+      "sameAs": "https://rabota.kz/company/68e36e09543e7100bd562e62"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 330000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

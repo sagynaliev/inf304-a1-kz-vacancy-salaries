@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D0%BA/69ef35b35787bd0069aceb1a",
+  "fetched_at": "2026-11-21T12:02:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZWYzNWIzNTc4N2JkMDA2OWFjZWIxYQ==",
+    "cabinetId": "699c8b996f6a0700212cfb77",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-27T10:11:05.349Z",
+    "position": "Техник",
+    "status": "approved",
+    "salary": {
+      "from": 220000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ef351e82ba5900513a2ee4",
+      "displayedName": "Республиканский спорт колледж ",
+      "name": "Республиканский спорт колледж",
+      "orgType": 47,
+      "bin": null,
+      "verified": "2026-04-27T11:36:53.528Z",
+      "cabinetId": "699c8b996f6a0700212cfb77",
+      "id": "Q29tcGFueTo2OWVmMzUxZTgyYmE1OTAwNTEzYTJlZTQ=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69ef35b35787bd0069aceb1a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"fos9n\",\"text\":\"Мелкосрочные ремонтные работы.\\nПодробно при собеседовании.\\nГрафик 5/2\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZWYzNWIzNTc4N2JkMDA2OWFjZWIxYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ef35b35787bd0069aceb1a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ef35b35787bd0069aceb1a",
+          "position": "Техник",
+          "id": "Sm9iOjY5ZWYzNWIzNTc4N2JkMDA2OWFjZWIxYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ef351e82ba5900513a2ee4",
+    "description": "Мелкосрочные ремонтные работы.\nПодробно при собеседовании.\nГрафик 5/2\n",
+    "createdAt": "2026-04-27T10:08:51.644Z",
+    "stats": {
+      "views": 78,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Техник",
+    "description": "Мелкосрочные ремонтные работы.\nПодробно при собеседовании.\nГрафик 5/2\n",
+    "datePosted": "2026-04-27",
+    "validThrough": "2026-05-27T10:08:51+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Республиканский спорт колледж ",
+      "sameAs": "https://rabota.kz/company/69ef351e82ba5900513a2ee4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

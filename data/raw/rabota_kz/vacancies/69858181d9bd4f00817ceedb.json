@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/Hr-%C2%A0%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/69858181d9bd4f00817ceedb",
+  "fetched_at": "2026-11-21T12:09:08+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5ODU4MTgxZDliZDRmMDA4MTdjZWVkYg==",
+    "cabinetId": "69858008f32f3a0075bf5234",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-06T08:11:56.420Z",
+    "position": "Hr- менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": 4000,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "6985811ea2fdb20011214886",
+      "displayedName": "Ultima Markets",
+      "name": "Ultima Markets",
+      "orgType": 27,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69858008f32f3a0075bf5234",
+      "id": "Q29tcGFueTo2OTg1ODExZWEyZmRiMjAwMTEyMTQ4ODY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Recruitment",
+      "Office Management",
+      "HR Policies"
+    ],
+    "_id": "69858181d9bd4f00817ceedb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"34u9r\",\"text\":\"Key Responsibilities\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"edpnj\",\"text\":\"Manage recruitment across Central Asia, including sales, IB managers, customer support, marketing, and operations roles\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"epjfh\",\"text\":\"Partner closely with Country Manager and business leaders to meet hiring needs\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qb90\",\"text\":\"Develop and maintain local recruitment channels\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2q4ku\",\"text\":\"Build and manage a regional talent pipeline\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2a1ap\",\"text\":\"Support onboarding processes and basic HR policies\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5cm9u\",\"text\":\"Act as the main HR contact between the region and headquarters\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5cs0g\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"46k3s\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d35al\",\"text\":\"Requirements\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7989g\",\"text\":\"3–5+ years of experience in HR or recruitment\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d061\",\"text\":\"FX / CFD / financial services recruitment experience is preferred\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eiqit\",\"text\":\"Overseas or cross-border recruitment experience is a plus\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODU4MTgxZDliZDRmMDA4MTdjZWVkYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69858181d9bd4f00817ceedb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69858181d9bd4f00817ceedb",
+          "position": "Hr- менеджер",
+          "id": "Sm9iOjY5ODU4MTgxZDliZDRmMDA4MTdjZWVkYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6985811ea2fdb20011214886",
+    "description": "Key Responsibilities\nManage recruitment across Central Asia, including sales, IB managers, customer support, marketing, and operations roles\nPartner closely with Country Manager and business leaders to meet hiring needs\nDevelop and maintain local recruitment channels\nBuild and manage a regional talent pipeline\nSupport onboarding processes and basic HR policies\nAct as the main HR contact between the region and headquarters\n\n \nRequirements\n3–5+ years of experience in HR or recruitment\nFX / CFD / financial services recruitment experience is preferred\nOverseas or cross-border recruitment experience is a plus",
+    "createdAt": "2026-02-06T05:52:01.774Z",
+    "stats": {
+      "views": 114,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Hr- менеджер",
+    "description": "Key Responsibilities\nManage recruitment across Central Asia, including sales, IB managers, customer support, marketing, and operations roles\nPartner closely with Country Manager and business leaders to meet hiring needs\nDevelop and maintain local recruitment channels\nBuild and manage a regional talent pipeline\nSupport onboarding processes and basic HR policies\nAct as the main HR contact between the region and headquarters\n\n \nRequirements\n3–5+ years of experience in HR or recruitment\nFX / CFD / financial services recruitment experience is preferred\nOverseas or cross-border recruitment experience is a plus",
+    "datePosted": "2026-02-06",
+    "validThrough": "2026-03-06T05:52:01+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Ultima Markets",
+      "sameAs": "https://rabota.kz/company/6985811ea2fdb20011214886"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 4000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

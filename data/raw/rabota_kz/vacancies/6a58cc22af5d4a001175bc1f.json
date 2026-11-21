@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%85%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/6a58cc22af5d4a001175bc1f",
+  "fetched_at": "2026-11-21T11:53:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNThjYzIyYWY1ZDRhMDAxMTc1YmMxZg==",
+    "cabinetId": "64c08b6f019fcb4bb1fc2d27",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-16T12:41:45.864Z",
+    "position": "Мастер по ремонту холодильного оборудования",
+    "status": "approved",
+    "salary": {
+      "from": 600000,
+      "to": 950000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "64c08f17a99fb46699909fa0",
+      "displayedName": null,
+      "name": "\"UBC Service Kazakhstan\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "64c08b6f019fcb4bb1fc2d27",
+      "id": "Q29tcGFueTo2NGMwOGYxN2E5OWZiNDY2OTk5MDlmYTA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Техническое обслуживание",
+      "Выездное обслуживание",
+      "Навыки составления отчетности"
+    ],
+    "_id": "6a58cc22af5d4a001175bc1f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"76spu\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"81hc3\",\"text\":\"Лидер Казахстанского рынка в сфере ремонта, монтажа и обслуживания торгового холодильного оборудования \\\"UBC Service\\\", на постоянную работу приглашает мастера по ремонту холодильного оборудования в г. Астана\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bl43r\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aekal\",\"text\":\"Личный автомобиль \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"14idb\",\"text\":\"Опыт ремонта электротехники, бытовой техники или холодильного оборудования желателен\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"57ml1\",\"text\":\"Пользователь ПК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ru4k\",\"text\":\"Коммуникабельность, порядочность, ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cruj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7mfqk\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"evett\",\"text\":\"Работа в международной компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ilss\",\"text\":\"Высокая и своевременная заработная плата (ставка + % от выполненных работ)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3g31a\",\"text\":\"Официальное оформление\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3cji9\",\"text\":\"Обучение\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3q7tc\",\"text\":\"Дополнительно оплачиваются мобильная связь\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"747mu\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecqp2\",\"text\":\"Своевременный и качественный ремонт холодильного оборудования на торговых точках и складах клиентов в г. Астана и области\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1e77k\",\"text\":\"Краткосрочные командировки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8i733\",\"text\":\"Отчетность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b64ea\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3hqfq\",\"text\":\"По всем вопросам и для записи на стажировку обращайтесь:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d277v\",\"text\":\"Владимир\\n 📞 +7 (700) 727-09-88 +7 (771) 775 57 06 \\n Также можно написать в WhatsApp на этот же номер.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"},{\"offset\":12,\"length\":18,\"style\":\"BOLD\"},{\"offset\":31,\"length\":19,\"style\":\"BOLD\"},{\"offset\":75,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNThjYzIyYWY1ZDRhMDAxMTc1YmMxZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a58cc22af5d4a001175bc1f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a58cc22af5d4a001175bc1f",
+          "position": "Мастер по ремонту холодильного оборудования",
+          "id": "Sm9iOjZhNThjYzIyYWY1ZDRhMDAxMTc1YmMxZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "64c08f17a99fb46699909fa0",
+    "description": " \nЛидер Казахстанского рынка в сфере ремонта, монтажа и обслуживания торгового холодильного оборудования \"UBC Service\", на постоянную работу приглашает мастера по ремонту холодильного оборудования в г. Астана\nТребования:\nЛичный автомобиль \nОпыт ремонта электротехники, бытовой техники или холодильного оборудования желателен\nПользователь ПК\nКоммуникабельность, порядочность, ответственность\n\nУсловия работы:\nРабота в международной компании\nВысокая и своевременная заработная плата (ставка + % от выполненных работ)\nОфициальное оформление\nОбучение\nДополнительно оплачиваются мобильная связь\nОбязанности:\nСвоевременный и качественный ремонт холодильного оборудования на торговых точках и складах клиентов в г. Астана и области\nКраткосрочные командировки\nОтчетность\n \nПо всем вопросам и для записи на стажировку обращайтесь:\nВладимир\n 📞 +7 (700) 727-09-88 +7 (771) 775 57 06 \n Также можно написать в WhatsApp на этот же номер.",
+    "createdAt": "2026-07-16T12:18:42.283Z",
+    "stats": {
+      "views": 151,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Мастер по ремонту холодильного оборудования",
+    "description": " \nЛидер Казахстанского рынка в сфере ремонта, монтажа и обслуживания торгового холодильного оборудования \"UBC Service\", на постоянную работу приглашает мастера по ремонту холодильного оборудования в г. Астана\nТребования:\nЛичный автомобиль \nОпыт ремонта электротехники, бытовой техники или холодильного оборудования желателен\nПользователь ПК\nКоммуникабельность, порядочность, ответственность\n\nУсловия работы:\nРабота в международной компании\nВысокая и своевременная заработная плата (ставка + % от выполненных работ)\nОфициальное оформление\nОбучение\nДополнительно оплачиваются мобильная связь\nОбязанности:\nСвоевременный и качественный ремонт холодильного оборудования на торговых точках и складах клиентов в г. Астана и области\nКраткосрочные командировки\nОтчетность\n \nПо всем вопросам и для записи на стажировку обращайтесь:\nВладимир\n 📞 +7 (700) 727-09-88 +7 (771) 775 57 06 \n Также можно написать в WhatsApp на этот же номер.",
+    "datePosted": "2026-07-16",
+    "validThrough": "2026-08-16T12:18:42+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "\"UBC Service Kazakhstan\"",
+      "sameAs": "https://rabota.kz/company/64c08f17a99fb46699909fa0"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 950000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

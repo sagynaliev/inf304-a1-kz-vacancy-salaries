@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%B5%D0%BA%D1%80%D0%B5%D1%82%D0%B0%D1%80%D1%8C/6a624770a0930700114e333f",
+  "fetched_at": "2026-11-21T11:53:14+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNjI0NzcwYTA5MzA3MDAxMTRlMzMzZg==",
+    "cabinetId": "6a62454b6624a500211ebf09",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-23T16:55:12.974Z",
+    "position": "Секретарь",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a6246389a9cd100c9be4435",
+      "displayedName": "Абая 143",
+      "name": "Государственное учреждение",
+      "orgType": 7,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a62454b6624a500211ebf09",
+      "id": "Q29tcGFueTo2YTYyNDYzODlhOWNkMTAwYzliZTQ0MzU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Порядочность",
+      "Честность",
+      "Чистоплотность"
+    ],
+    "_id": "6a624770a0930700114e333f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"a24g7\",\"text\":\"В государственное учреждение требуется секретарь руководителя. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjI0NzcwYTA5MzA3MDAxMTRlMzMzZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a624770a0930700114e333f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a624770a0930700114e333f",
+          "position": "Секретарь",
+          "id": "Sm9iOjZhNjI0NzcwYTA5MzA3MDAxMTRlMzMzZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a6246389a9cd100c9be4435",
+    "description": "В государственное учреждение требуется секретарь руководителя. ",
+    "createdAt": "2026-07-23T16:55:12.973Z",
+    "stats": {
+      "views": 129,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Секретарь",
+    "description": "В государственное учреждение требуется секретарь руководителя. ",
+    "datePosted": "2026-07-23",
+    "validThrough": "2026-08-23T16:55:12+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Абая 143",
+      "sameAs": "https://rabota.kz/company/6a6246389a9cd100c9be4435"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

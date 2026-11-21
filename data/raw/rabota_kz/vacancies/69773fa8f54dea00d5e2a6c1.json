@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A0%D1%83%D0%B4%D0%BD%D1%8B%D0%B9/%D0%AE%D1%80%D0%B8%D1%81%D1%82/69773fa8f54dea00d5e2a6c1",
+  "fetched_at": "2026-11-21T12:09:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NzczZmE4ZjU0ZGVhMDBkNWUyYTZjMQ==",
+    "cabinetId": "651d30df69d79f0aa175c3b8",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-26T10:19:20.422Z",
+    "position": "Юрист",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "651d316bf808280a95d7a910",
+      "displayedName": "РЦТV",
+      "name": "РЦТV",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-01-26T12:42:13.265Z",
+      "cabinetId": "651d30df69d79f0aa175c3b8",
+      "id": "Q29tcGFueTo2NTFkMzE2YmY4MDgyODBhOTVkN2E5MTA=",
+      "location": {
+        "name": "Рудный"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Рудный"
+    },
+    "skills": [
+      "Юридическое сопровождение ТОО",
+      "Представление интересов ТОО в судах",
+      "Подготовка юридических документов"
+    ],
+    "_id": "69773fa8f54dea00d5e2a6c1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9u9n2\",\"text\":\"Требования:· Высшее юридическое образование. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rl61\",\"text\":\"Опыт работы на аналогичной должности от 6 лет. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7adai\",\"text\":\"Глубокое знание гражданского, административного и трудового законодательства.·\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjq7o\",\"text\":\"Умение работать с правовыми документами и проводить их анализ. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4k363\",\"text\":\"Отличные коммуникативные навыки и способность к ведению переговоров \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzczZmE4ZjU0ZGVhMDBkNWUyYTZjMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69773fa8f54dea00d5e2a6c1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69773fa8f54dea00d5e2a6c1",
+          "position": "Юрист",
+          "id": "Sm9iOjY5NzczZmE4ZjU0ZGVhMDBkNWUyYTZjMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "651d316bf808280a95d7a910",
+    "description": "Требования:· Высшее юридическое образование. \nОпыт работы на аналогичной должности от 6 лет. \nГлубокое знание гражданского, административного и трудового законодательства.·\nУмение работать с правовыми документами и проводить их анализ. \nОтличные коммуникативные навыки и способность к ведению переговоров ",
+    "createdAt": "2026-01-26T10:19:20.421Z",
+    "stats": {
+      "views": 54,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Юрист",
+    "description": "Требования:· Высшее юридическое образование. \nОпыт работы на аналогичной должности от 6 лет. \nГлубокое знание гражданского, административного и трудового законодательства.·\nУмение работать с правовыми документами и проводить их анализ. \nОтличные коммуникативные навыки и способность к ведению переговоров ",
+    "datePosted": "2026-01-26",
+    "validThrough": "2026-02-26T10:19:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "РЦТV",
+      "sameAs": "https://rabota.kz/company/651d316bf808280a95d7a910"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Рудный"
+      }
+    }
+  }
+}

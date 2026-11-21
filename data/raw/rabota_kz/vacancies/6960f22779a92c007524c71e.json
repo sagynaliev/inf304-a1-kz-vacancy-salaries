@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D0%BE%D0%B2%D0%B0%D1%80%20%D0%B2%20%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D0%B2%D1%83%D1%8E/6960f22779a92c007524c71e",
+  "fetched_at": "2026-11-21T12:13:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5NjBmMjI3NzlhOTJjMDA3NTI0YzcxZQ==",
+    "cabinetId": "60484dd3476f1d000f8f823e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-09T12:21:32.581Z",
+    "position": "Повар в столовую",
+    "status": "approved",
+    "salary": {
+      "from": 187500,
+      "to": 220000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "604857a0476f1d000f8f95d2",
+      "displayedName": "Супермаркет Ак Жол",
+      "name": "Ак Жол",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "60484dd3476f1d000f8f823e",
+      "id": "Q29tcGFueTo2MDQ4NTdhMDQ3NmYxZDAwMGY4Zjk1ZDI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6960f22779a92c007524c71e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6l506\",\"text\":\"Срочно требуется!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9163a\",\"text\":\"Повар\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"djf4q\",\"text\":\"В супермаркет Ак Жол\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsjur\",\"text\":\"-график 7/7;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ie4k\",\"text\":\"Находимся по адресу Акан Серы, 17 А \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjBmMjI3NzlhOTJjMDA3NTI0YzcxZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6960f22779a92c007524c71e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6960f22779a92c007524c71e",
+          "position": "Повар в столовую",
+          "id": "Sm9iOjY5NjBmMjI3NzlhOTJjMDA3NTI0YzcxZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "604857a0476f1d000f8f95d2",
+    "description": "Срочно требуется!\nПовар\nВ супермаркет Ак Жол\n-график 7/7;\nНаходимся по адресу Акан Серы, 17 А ",
+    "createdAt": "2026-01-09T12:18:47.509Z",
+    "stats": {
+      "views": 57,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Повар в столовую",
+    "description": "Срочно требуется!\nПовар\nВ супермаркет Ак Жол\n-график 7/7;\nНаходимся по адресу Акан Серы, 17 А ",
+    "datePosted": "2026-01-09",
+    "validThrough": "2026-02-09T12:18:47+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Супермаркет Ак Жол",
+      "sameAs": "https://rabota.kz/company/604857a0476f1d000f8f95d2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 220000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

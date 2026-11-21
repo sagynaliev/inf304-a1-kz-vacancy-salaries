@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%BE%D0%B1%D0%B5/%D0%9B%D0%BE%D0%B3%D0%B8%D1%81%D1%82/6a2a837806fc70017df4755d",
+  "fetched_at": "2026-11-21T11:57:43+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhMmE4Mzc4MDZmYzcwMDE3ZGY0NzU1ZA==",
+    "cabinetId": "6a2a8231bf8c2400c97df624",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-11T09:44:24.468Z",
+    "position": "Логист",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 250000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2a82bf88cc650045868f0b",
+      "displayedName": null,
+      "name": "Rokos Logistics",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a2a8231bf8c2400c97df624",
+      "id": "Q29tcGFueTo2YTJhODJiZjg4Y2M2NTAwNDU4NjhmMGI=",
+      "location": {
+        "name": "Актобе"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Актобе"
+    },
+    "skills": [
+      "Транспортная логистика",
+      "Грузоперевозки",
+      "Документальное сопровождение "
+    ],
+    "_id": "6a2a837806fc70017df4755d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"57pk3\",\"text\":\" Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rau5\",\"text\":\"внедрять, налаживать деятельность логистических систем в организации, контролировать транспорт компании с помощью систем мониторинга (GPS, Volvo connect) и посредством связи;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7mp53\",\"text\":\"контролировать работу водителей на всех этапах грузоперевозок;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"49s9o\",\"text\":\"составлять маршрут поездки с учетом минимальных затрат;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eldki\",\"text\":\"контролировать своевременность доставки товаров и т. д.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e4mkj\",\"text\":\"Требования:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"p997\",\"text\":\"подходы к прогнозированию в логистике и планированию поставок;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1tc6b\",\"text\":\"основы транспортного, таможенного законодательства\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"97fr1\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p4s3\",\"text\":\"график работы 5/2\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c1q2t\",\"text\":\"полный соц. пакет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kcf3\",\"text\":\"заработная плата + KPI\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmE4Mzc4MDZmYzcwMDE3ZGY0NzU1ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2a837806fc70017df4755d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2a837806fc70017df4755d",
+          "position": "Логист",
+          "id": "Sm9iOjZhMmE4Mzc4MDZmYzcwMDE3ZGY0NzU1ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2a82bf88cc650045868f0b",
+    "description": " Обязанности:\nвнедрять, налаживать деятельность логистических систем в организации, контролировать транспорт компании с помощью систем мониторинга (GPS, Volvo connect) и посредством связи;\nконтролировать работу водителей на всех этапах грузоперевозок;\nсоставлять маршрут поездки с учетом минимальных затрат;\nконтролировать своевременность доставки товаров и т. д.\nТребования:\nподходы к прогнозированию в логистике и планированию поставок;\nосновы транспортного, таможенного законодательства\nУсловия:\nграфик работы 5/2\nполный соц. пакет\nзаработная плата + KPI",
+    "createdAt": "2026-06-11T09:44:24.462Z",
+    "stats": {
+      "views": 135,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Логист",
+    "description": " Обязанности:\nвнедрять, налаживать деятельность логистических систем в организации, контролировать транспорт компании с помощью систем мониторинга (GPS, Volvo connect) и посредством связи;\nконтролировать работу водителей на всех этапах грузоперевозок;\nсоставлять маршрут поездки с учетом минимальных затрат;\nконтролировать своевременность доставки товаров и т. д.\nТребования:\nподходы к прогнозированию в логистике и планированию поставок;\nосновы транспортного, таможенного законодательства\nУсловия:\nграфик работы 5/2\nполный соц. пакет\nзаработная плата + KPI",
+    "datePosted": "2026-06-11",
+    "validThrough": "2026-07-11T09:44:24+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Rokos Logistics",
+      "sameAs": "https://rabota.kz/company/6a2a82bf88cc650045868f0b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актобе"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%83/698492b7b98e800099e3142a",
+  "fetched_at": "2026-11-21T12:09:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ODQ5MmI3Yjk4ZTgwMDA5OWUzMTQyYQ==",
+    "cabinetId": "698484efd5f2e7002161b2fb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-05T13:01:36.247Z",
+    "position": "Менеджер по персоналу",
+    "status": "approved",
+    "salary": {
+      "from": 170000,
+      "to": 270000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6984861ed1e3b9005da8c7e8",
+      "displayedName": "EUROTRANSIT LOGISTIC",
+      "name": "\"EUROTRANSIT LOGISTIC\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-05T12:34:15.955Z",
+      "cabinetId": "698484efd5f2e7002161b2fb",
+      "id": "Q29tcGFueTo2OTg0ODYxZWQxZTNiOTAwNWRhOGM3ZTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "freelance",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Скорость печати",
+      "Владение компьютером",
+      "Ответственность"
+    ],
+    "_id": "698492b7b98e800099e3142a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1e03v\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40vn7\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6hnbf\",\"text\":\"- Вести переписку с клиентами в чатах на английском языке (международные платформы знакомств)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1lr4c\",\"text\":\"- Оперативно и грамотно отвечать на сообщения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6q74o\",\"text\":\"- Поддерживать вежливое, естественное и позитивное общение\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6rsl3\",\"text\":\"- Выполнять ежедневные планы по количеству и качеству переписки\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5dfra\",\"text\":\"- Работать по готовым инструкциям и скриптам (при необходимости адаптировать под ситуацию)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ghpf\",\"text\":\"- Фиксировать результаты в системе (отчёты, скриншоты)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1n39s\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1ean\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1pain\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ce13q\",\"text\":\"- Уверенный английский язык на уровне B1–B2 и выше (свободное письмо без переводчика)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"690n8\",\"text\":\"- Компьютер или ноутбук + стабильный интернет\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6shek\",\"text\":\"- Быстрая реакция, внимательность и умение поддерживать диалог\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aifuu\",\"text\":\"- Ответственность и дисциплина (соблюдение графика и планов)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cb5t3\",\"text\":\"- Опыт работы в чатах, поддержке или продажах — преимущество, но не обязателен\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"95js1\",\"text\":\"- Обучаем с нуля: предоставляем полное обучение + личного ментора на старте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"90uac\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bq7f8\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73jj2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1eva5\",\"text\":\"- Полностью удалённая работа из любой точки мира\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fh487\",\"text\":\"- Гибкий график (минимум 6–8 часов в день, 5–6 дней в неделю)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fm1m\",\"text\":\"- Заработная плата от 350 до 550 USD в месяц (зависит от объёма работы и результатов)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7vuvq\",\"text\":\"- Выплаты стабильно раз в месяц\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10ato\",\"text\":\"- Полное обучение с нуля и поддержка ментора до выхода на стабильный доход\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6tea\",\"text\":\"- Возможность карьерного роста внутри команды (старший чат-менеджер, тимлид)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6etvu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3s81v\",\"text\":\"Мы ценим ответственность, умение быстро учиться и желание зарабатывать. Если вы внимательны, любите общение и хотите стабильную удалённую работу — будем рады видеть вас в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODQ5MmI3Yjk4ZTgwMDA5OWUzMTQyYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698492b7b98e800099e3142a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698492b7b98e800099e3142a",
+          "position": "Менеджер по персоналу",
+          "id": "Sm9iOjY5ODQ5MmI3Yjk4ZTgwMDA5OWUzMTQyYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6984861ed1e3b9005da8c7e8",
+    "description": "Обязанности:\n\n- Вести переписку с клиентами в чатах на английском языке (международные платформы знакомств)\n- Оперативно и грамотно отвечать на сообщения\n- Поддерживать вежливое, естественное и позитивное общение\n- Выполнять ежедневные планы по количеству и качеству переписки\n- Работать по готовым инструкциям и скриптам (при необходимости адаптировать под ситуацию)\n- Фиксировать результаты в системе (отчёты, скриншоты)\n\nТребования:\n\n- Уверенный английский язык на уровне B1–B2 и выше (свободное письмо без переводчика)\n- Компьютер или ноутбук + стабильный интернет\n- Быстрая реакция, внимательность и умение поддерживать диалог\n- Ответственность и дисциплина (соблюдение графика и планов)\n- Опыт работы в чатах, поддержке или продажах — преимущество, но не обязателен\n- Обучаем с нуля: предоставляем полное обучение + личного ментора на старте\n\nУсловия:\n\n- Полностью удалённая работа из любой точки мира\n- Гибкий график (минимум 6–8 часов в день, 5–6 дней в неделю)\n- Заработная плата от 350 до 550 USD в месяц (зависит от объёма работы и результатов)\n- Выплаты стабильно раз в месяц\n- Полное обучение с нуля и поддержка ментора до выхода на стабильный доход\n- Возможность карьерного роста внутри команды (старший чат-менеджер, тимлид)\n\nМы ценим ответственность, умение быстро учиться и желание зарабатывать. Если вы внимательны, любите общение и хотите стабильную удалённую работу — будем рады видеть вас в нашей команде!",
+    "createdAt": "2026-02-05T12:53:11.639Z",
+    "stats": {
+      "views": 166,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по персоналу",
+    "description": "Обязанности:\n\n- Вести переписку с клиентами в чатах на английском языке (международные платформы знакомств)\n- Оперативно и грамотно отвечать на сообщения\n- Поддерживать вежливое, естественное и позитивное общение\n- Выполнять ежедневные планы по количеству и качеству переписки\n- Работать по готовым инструкциям и скриптам (при необходимости адаптировать под ситуацию)\n- Фиксировать результаты в системе (отчёты, скриншоты)\n\nТребования:\n\n- Уверенный английский язык на уровне B1–B2 и выше (свободное письмо без переводчика)\n- Компьютер или ноутбук + стабильный интернет\n- Быстрая реакция, внимательность и умение поддерживать диалог\n- Ответственность и дисциплина (соблюдение графика и планов)\n- Опыт работы в чатах, поддержке или продажах — преимущество, но не обязателен\n- Обучаем с нуля: предоставляем полное обучение + личного ментора на старте\n\nУсловия:\n\n- Полностью удалённая работа из любой точки мира\n- Гибкий график (минимум 6–8 часов в день, 5–6 дней в неделю)\n- Заработная плата от 350 до 550 USD в месяц (зависит от объёма работы и результатов)\n- Выплаты стабильно раз в месяц\n- Полное обучение с нуля и поддержка ментора до выхода на стабильный доход\n- Возможность карьерного роста внутри команды (старший чат-менеджер, тимлид)\n\nМы ценим ответственность, умение быстро учиться и желание зарабатывать. Если вы внимательны, любите общение и хотите стабильную удалённую работу — будем рады видеть вас в нашей команде!",
+    "datePosted": "2026-02-05",
+    "validThrough": "2026-03-05T12:53:11+00:00",
+    "employmentType": [
+      "full",
+      "freelance",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "EUROTRANSIT LOGISTIC",
+      "sameAs": "https://rabota.kz/company/6984861ed1e3b9005da8c7e8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 270000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

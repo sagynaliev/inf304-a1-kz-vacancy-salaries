@@ -1,0 +1,99 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%98%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%20%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D0%B2/6998361125f7aa0099a56e4e",
+  "fetched_at": "2026-11-21T12:07:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5OTgzNjExMjVmN2FhMDA5OWE1NmU0ZQ==",
+    "cabinetId": "69983352be034400b16321ed",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-20T10:23:13.673Z",
+    "position": "Инженер-проектировщик мостов",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699834cf8927fa005d8567ee",
+      "displayedName": "ТОО \"Каздорпроект\"",
+      "name": "Каздорпроект",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-02-20T13:01:15.847Z",
+      "cabinetId": "69983352be034400b16321ed",
+      "id": "Q29tcGFueTo2OTk4MzRjZjg5MjdmYTAwNWQ4NTY3ZWU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Midas Civil, AutoCAD, MS Excel, Опора Х "
+    ],
+    "_id": "6998361125f7aa0099a56e4e",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3dn5e\",\"text\":\"Обязанности:\\n- Проектирование мостовых сооружений различного назначения;\\n- Диагностика мостовых сооружений, расчет и испытания строительных конструкций;\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1it44\",\"text\":\"Требования:\\n- Грамотная устная и письменная речь;\\n- Работа с нормативно-техническими документами, законами и профессиональной литературой;\\n- Опытный пользователь ПК. Работа в программах: Midas Civil, AutoCAD, MS Excel, Опора Х и др.;\\n- Знание рынка мостовых строительных конструкций и материалов РК;\\n- Навыки проектирования автомобильных дорог;\\n- Ответственность, пунктуальность.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3dji6\",\"text\":\"Условия:\\nГрафик работы 5/2, с 8:30 до 17:30;\\nРабота в стабильной компании;\\nУдобное расположение офиса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTgzNjExMjVmN2FhMDA5OWE1NmU0ZQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6998361125f7aa0099a56e4e",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6998361125f7aa0099a56e4e",
+          "position": "Инженер-проектировщик мостов",
+          "id": "Sm9iOjY5OTgzNjExMjVmN2FhMDA5OWE1NmU0ZQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699834cf8927fa005d8567ee",
+    "description": "Обязанности:\n- Проектирование мостовых сооружений различного назначения;\n- Диагностика мостовых сооружений, расчет и испытания строительных конструкций;\n\nТребования:\n- Грамотная устная и письменная речь;\n- Работа с нормативно-техническими документами, законами и профессиональной литературой;\n- Опытный пользователь ПК. Работа в программах: Midas Civil, AutoCAD, MS Excel, Опора Х и др.;\n- Знание рынка мостовых строительных конструкций и материалов РК;\n- Навыки проектирования автомобильных дорог;\n- Ответственность, пунктуальность.\n\nУсловия:\nГрафик работы 5/2, с 8:30 до 17:30;\nРабота в стабильной компании;\nУдобное расположение офиса.",
+    "createdAt": "2026-02-20T10:23:13.673Z",
+    "stats": {
+      "views": 109,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Инженер-проектировщик мостов",
+    "description": "Обязанности:\n- Проектирование мостовых сооружений различного назначения;\n- Диагностика мостовых сооружений, расчет и испытания строительных конструкций;\n\nТребования:\n- Грамотная устная и письменная речь;\n- Работа с нормативно-техническими документами, законами и профессиональной литературой;\n- Опытный пользователь ПК. Работа в программах: Midas Civil, AutoCAD, MS Excel, Опора Х и др.;\n- Знание рынка мостовых строительных конструкций и материалов РК;\n- Навыки проектирования автомобильных дорог;\n- Ответственность, пунктуальность.\n\nУсловия:\nГрафик работы 5/2, с 8:30 до 17:30;\nРабота в стабильной компании;\nУдобное расположение офиса.",
+    "datePosted": "2026-02-20",
+    "validThrough": "2026-03-20T10:23:13+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Каздорпроект\"",
+      "sameAs": "https://rabota.kz/company/699834cf8927fa005d8567ee"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

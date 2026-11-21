@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82/65d9daca437a780da1d5432c",
+  "fetched_at": "2026-11-21T12:08:37+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY1ZDlkYWNhNDM3YTc4MGRhMWQ1NDMyYw==",
+    "cabinetId": "65d9d82f37f5501eed290824",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-10T15:46:23.305Z",
+    "position": "Продавец-консультант",
+    "status": "approved",
+    "salary": {
+      "from": 320000,
+      "to": 320000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "65d9d91537f5501eed2908be",
+      "displayedName": null,
+      "name": "Меруерт",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "65d9d82f37f5501eed290824",
+      "id": "Q29tcGFueTo2NWQ5ZDkxNTM3ZjU1MDFlZWQyOTA4YmU=",
+      "location": {
+        "name": "Кокшетау"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Вежливость",
+      "Внешний вид",
+      "Возраст от 18 до 55"
+    ],
+    "_id": "65d9daca437a780da1d5432c",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1kknn\",\"text\":\"Консультировать оптовых клиентов по товару и услугам компании, о наличии товара на складе, оформление заказов, заполнение накладных, ведение документации, выполнение плана продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY1ZDlkYWNhNDM3YTc4MGRhMWQ1NDMyYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "65d9daca437a780da1d5432c",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "65d9daca437a780da1d5432c",
+          "position": "Продавец-консультант",
+          "id": "Sm9iOjY1ZDlkYWNhNDM3YTc4MGRhMWQ1NDMyYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "65d9d91537f5501eed2908be",
+    "description": "Консультировать оптовых клиентов по товару и услугам компании, о наличии товара на складе, оформление заказов, заполнение накладных, ведение документации, выполнение плана продаж.",
+    "createdAt": "2024-02-24T12:02:18.851Z",
+    "stats": {
+      "views": 227,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-консультант",
+    "description": "Консультировать оптовых клиентов по товару и услугам компании, о наличии товара на складе, оформление заказов, заполнение накладных, ведение документации, выполнение плана продаж.",
+    "datePosted": "2024-02-24",
+    "validThrough": "2024-03-24T12:02:18+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Меруерт",
+      "sameAs": "https://rabota.kz/company/65d9d91537f5501eed2908be"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 320000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/Blogger%20%2F%20Content%20Creator%20English-speaking/6a846df700f9a20011dcdb51",
+  "fetched_at": "2026-11-21T11:49:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhODQ2ZGY3MDBmOWEyMDAxMWRjZGI1MQ==",
+    "cabinetId": "6a58e0082922670045383c1e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-18T14:36:39.861Z",
+    "position": "Blogger / Content Creator (English-speaking)",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a5a22deaf7f620011a60d03",
+      "displayedName": "РРСDB",
+      "name": "\"РРСDB\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-17T12:46:53.683Z",
+      "cabinetId": "6a58e0082922670045383c1e",
+      "id": "Q29tcGFueTo2YTVhMjJkZWFmN2Y2MjAwMTFhNjBkMDM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Английский С1+",
+      "Опыт ведения блога / создания контента ",
+      "Опыт с Instagram, TikTok, YouTube Shorts"
+    ],
+    "_id": "6a846df700f9a20011dcdb51",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ftfem\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a3cia\",\"text\":\"Ключевая цель: Создание и ведение англоязычного контента от лица бренда. Блогер выступает лицом компании, снимает и пишет контент только на английском языке, адаптирует тренды и работает в связке с контент-командой.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ckuj7\",\"text\":\"Чем предстоит заниматься:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"93am6\",\"text\":\"Снимать и выкладывать контент исключительно на английском языке;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"41vsp\",\"text\":\"Снимать себя на камеру (говорящий контент, тренды, экспертные ролики);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cnmlf\",\"text\":\"Работать со сторис, поддерживать комьюнити, общаться с подписчиками;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drof0\",\"text\":\"Искать, отбирать и адаптировать актуальные англоязычные (в первую очередь американские) тренды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3s9c1\",\"text\":\"Вести контент-план совместно с командой;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e6rfn\",\"text\":\"Взаимодействовать со сценаристами, монтажёрами и SMM-специалистами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9mokr\",\"text\":\"Анализировать результаты своего контента и корректировать подход;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emr3f\",\"text\":\"Поддерживать единый tone of voice бренда на английском языке.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"hkrk\",\"text\":\"Что мы ожидаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6temf\",\"text\":\"Свободный разговорный и письменный английский (C1 и выше);\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"},{\"offset\":35,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bg894\",\"text\":\"Опыт ведения блога / создания контента на английском языке;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5as8a\",\"text\":\"Умение снимать себя на камеру и чувствовать себя уверенно в кадре;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9jk9f\",\"text\":\"Понимание механик Instagram, TikTok, YouTube Shorts;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3391j\",\"text\":\"Умение быстро подхватывать и адаптировать тренды;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ke5h\",\"text\":\"Ответственность, инициативность, высокая скорость работы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj8ht\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"21ka6\",\"text\":\"Возможность удаленного или гибридного формата работы, частичной занятости;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d7k4a\",\"text\":\"Быстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c0nrv\",\"text\":\"Открытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"146mb\",\"text\":\"Обсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhODQ2ZGY3MDBmOWEyMDAxMWRjZGI1MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a846df700f9a20011dcdb51",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a846df700f9a20011dcdb51",
+          "position": "Blogger / Content Creator (English-speaking)",
+          "id": "Sm9iOjZhODQ2ZGY3MDBmOWEyMDAxMWRjZGI1MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a5a22deaf7f620011a60d03",
+    "description": " \nКлючевая цель: Создание и ведение англоязычного контента от лица бренда. Блогер выступает лицом компании, снимает и пишет контент только на английском языке, адаптирует тренды и работает в связке с контент-командой.\nЧем предстоит заниматься:\nСнимать и выкладывать контент исключительно на английском языке;\nСнимать себя на камеру (говорящий контент, тренды, экспертные ролики);\nРаботать со сторис, поддерживать комьюнити, общаться с подписчиками;\nИскать, отбирать и адаптировать актуальные англоязычные (в первую очередь американские) тренды;\nВести контент-план совместно с командой;\nВзаимодействовать со сценаристами, монтажёрами и SMM-специалистами;\nАнализировать результаты своего контента и корректировать подход;\nПоддерживать единый tone of voice бренда на английском языке.\nЧто мы ожидаем:\nСвободный разговорный и письменный английский (C1 и выше);\nОпыт ведения блога / создания контента на английском языке;\nУмение снимать себя на камеру и чувствовать себя уверенно в кадре;\nПонимание механик Instagram, TikTok, YouTube Shorts;\nУмение быстро подхватывать и адаптировать тренды;\nОтветственность, инициативность, высокая скорость работы.\nЧто мы предлагаем:\nВозможность удаленного или гибридного формата работы, частичной занятости;\nБыстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\nОткрытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\nОбсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.",
+    "createdAt": "2026-08-18T14:36:39.855Z",
+    "stats": {
+      "views": 105,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Blogger / Content Creator (English-speaking)",
+    "description": " \nКлючевая цель: Создание и ведение англоязычного контента от лица бренда. Блогер выступает лицом компании, снимает и пишет контент только на английском языке, адаптирует тренды и работает в связке с контент-командой.\nЧем предстоит заниматься:\nСнимать и выкладывать контент исключительно на английском языке;\nСнимать себя на камеру (говорящий контент, тренды, экспертные ролики);\nРаботать со сторис, поддерживать комьюнити, общаться с подписчиками;\nИскать, отбирать и адаптировать актуальные англоязычные (в первую очередь американские) тренды;\nВести контент-план совместно с командой;\nВзаимодействовать со сценаристами, монтажёрами и SMM-специалистами;\nАнализировать результаты своего контента и корректировать подход;\nПоддерживать единый tone of voice бренда на английском языке.\nЧто мы ожидаем:\nСвободный разговорный и письменный английский (C1 и выше);\nОпыт ведения блога / создания контента на английском языке;\nУмение снимать себя на камеру и чувствовать себя уверенно в кадре;\nПонимание механик Instagram, TikTok, YouTube Shorts;\nУмение быстро подхватывать и адаптировать тренды;\nОтветственность, инициативность, высокая скорость работы.\nЧто мы предлагаем:\nВозможность удаленного или гибридного формата работы, частичной занятости;\nБыстрый и понятный процесс найма — оперативно проводим собеседования и даем обратную связь;\nОткрытый стиль управления без микроменеджмента — доверяем профессионализму и инициативе;\nОбсуждение идей на равных — не боимся экспериментировать и вместе радуемся результатам.",
+    "datePosted": "2026-08-18",
+    "validThrough": "2026-09-18T14:36:39+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "РРСDB",
+      "sameAs": "https://rabota.kz/company/6a5a22deaf7f620011a60d03"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

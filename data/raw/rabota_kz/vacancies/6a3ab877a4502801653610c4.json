@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D0%BA%D1%88%D0%B5%D1%82%D0%B0%D1%83/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6/6a3ab877a4502801653610c4",
+  "fetched_at": "2026-11-21T11:56:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhM2FiODc3YTQ1MDI4MDE2NTM2MTBjNA==",
+    "cabinetId": "5d637190d30ae2000fdc82a9",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-23T16:46:47.759Z",
+    "position": "Руководитель отдела продаж",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d9ad36a7e1a87000fe8cd32",
+      "displayedName": "ТОО Alip Pharm",
+      "name": "Alip Pharm",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2019-10-07T10:12:23.256Z",
+      "cabinetId": "5d637190d30ae2000fdc82a9",
+      "id": "Q29tcGFueTo1ZDlhZDM2YTdlMWE4NzAwMGZlOGNkMzI=",
+      "location": {
+        "name": "Кокшетау"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Кокшетау"
+    },
+    "skills": [],
+    "_id": "6a3ab877a4502801653610c4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"srjl\",\"text\":\"В связи с расширением компании приглашаем в команду помощника руководителя отдела продаж.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7jor2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drtls\",\"text\":\"Рассматриваем кандидатов как с опытом работы, так и без опыта. Главное — желание обучаться, развиваться и расти вместе с компанией.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g607\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4bhp9\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"c7tm7\",\"text\":\"Помощь руководителю отдела продаж в ежедневной работе;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e2g3q\",\"text\":\"Оформление и сопровождение заявок;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eu90\",\"text\":\"Работа с товарным учетом;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3vmkt\",\"text\":\"Контроль корректности данных по ассортименту;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b6cnp\",\"text\":\"Участие в формировании ассортиментной матрицы;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7klh4\",\"text\":\"Контроль показателей KPI;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drvf9\",\"text\":\"Анализ дефектуры и остатков товара;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dp3kb\",\"text\":\"Подготовка отчетов и аналитической информации;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fs45v\",\"text\":\"Выполнение текущих операционных задач отдела.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"34gb5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"870d2\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3udog\",\"text\":\"Уверенный пользователь ПК;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpbhp\",\"text\":\"Умение пользоваться ИИ-инструментами (ChatGPT и др.);\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ltg8\",\"text\":\"Внимательность к деталям и ответственность;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f6bdh\",\"text\":\"Аналитический склад ума;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cqfl6\",\"text\":\"Желание обучаться и осваивать новые задачи;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8knvm\",\"text\":\"Умение работать с большим объемом информации;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6vln2\",\"text\":\"Опыт работы не обязателен — всему обучим.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c38c3\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"18oe5\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"73spi\",\"text\":\"Официальное трудоустройство;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r877\",\"text\":\"Стабильную заработную плату;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"78nm7\",\"text\":\"Обучение и наставничество;\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b9qhi\",\"text\":\"Возможность профессионального и карьерного роста.\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2FiODc3YTQ1MDI4MDE2NTM2MTBjNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3ab877a4502801653610c4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3ab877a4502801653610c4",
+          "position": "Руководитель отдела продаж",
+          "id": "Sm9iOjZhM2FiODc3YTQ1MDI4MDE2NTM2MTBjNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d9ad36a7e1a87000fe8cd32",
+    "description": "В связи с расширением компании приглашаем в команду помощника руководителя отдела продаж.\n\nРассматриваем кандидатов как с опытом работы, так и без опыта. Главное — желание обучаться, развиваться и расти вместе с компанией.\n\nОбязанности:\nПомощь руководителю отдела продаж в ежедневной работе;\nОформление и сопровождение заявок;\nРабота с товарным учетом;\nКонтроль корректности данных по ассортименту;\nУчастие в формировании ассортиментной матрицы;\nКонтроль показателей KPI;\nАнализ дефектуры и остатков товара;\nПодготовка отчетов и аналитической информации;\nВыполнение текущих операционных задач отдела.\n\nТребования:\nУверенный пользователь ПК;\nУмение пользоваться ИИ-инструментами (ChatGPT и др.);\nВнимательность к деталям и ответственность;\nАналитический склад ума;\nЖелание обучаться и осваивать новые задачи;\nУмение работать с большим объемом информации;\nОпыт работы не обязателен — всему обучим.\n\nМы предлагаем:\nОфициальное трудоустройство;\nСтабильную заработную плату;\nОбучение и наставничество;\nВозможность профессионального и карьерного роста.",
+    "createdAt": "2026-06-23T16:46:47.733Z",
+    "stats": {
+      "views": 67,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Руководитель отдела продаж",
+    "description": "В связи с расширением компании приглашаем в команду помощника руководителя отдела продаж.\n\nРассматриваем кандидатов как с опытом работы, так и без опыта. Главное — желание обучаться, развиваться и расти вместе с компанией.\n\nОбязанности:\nПомощь руководителю отдела продаж в ежедневной работе;\nОформление и сопровождение заявок;\nРабота с товарным учетом;\nКонтроль корректности данных по ассортименту;\nУчастие в формировании ассортиментной матрицы;\nКонтроль показателей KPI;\nАнализ дефектуры и остатков товара;\nПодготовка отчетов и аналитической информации;\nВыполнение текущих операционных задач отдела.\n\nТребования:\nУверенный пользователь ПК;\nУмение пользоваться ИИ-инструментами (ChatGPT и др.);\nВнимательность к деталям и ответственность;\nАналитический склад ума;\nЖелание обучаться и осваивать новые задачи;\nУмение работать с большим объемом информации;\nОпыт работы не обязателен — всему обучим.\n\nМы предлагаем:\nОфициальное трудоустройство;\nСтабильную заработную плату;\nОбучение и наставничество;\nВозможность профессионального и карьерного роста.",
+    "datePosted": "2026-06-23",
+    "validThrough": "2026-07-23T16:46:47+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Alip Pharm",
+      "sameAs": "https://rabota.kz/company/5d9ad36a7e1a87000fe8cd32"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 250000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Кокшетау"
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D1%86%D0%B0%2F%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%D0%BA%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D0%B0%20%D0%BD%D0%B0%20%D0%B2%D1%8B%D1%81%D0%BE%D1%82%D0%B5/6acdcc432b89460039dfef30",
+  "fetched_at": "2026-11-21T11:43:31+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhY2RjYzQzMmI4OTQ2MDAzOWRmZWYzMA==",
+    "cabinetId": "5d66084782eb41000fd39b22",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-13T06:14:27.026Z",
+    "position": "Уборщица/оператор клининга на высоте",
+    "status": "approved",
+    "salary": {
+      "from": 187000,
+      "to": 187000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d6610a2758052000fafeee6",
+      "displayedName": null,
+      "name": "ALG Company",
+      "orgType": 4,
+      "bin": null,
+      "verified": "2019-08-28T06:17:00.061Z",
+      "cabinetId": "5d66084782eb41000fd39b22",
+      "id": "Q29tcGFueTo1ZDY2MTBhMjc1ODA1MjAwMGZhZmVlZTY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Работа на высоте"
+    ],
+    "_id": "6acdcc432b89460039dfef30",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3e7vf\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bh5t8\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a6e3h\",\"text\":\"Работа с автовышки и с корзины для уборки на высоте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71sq8\",\"text\":\"Уборка воздуховодов, конструкций балок, конструкций стеллажного оборудования, расположенных на высоте помощью ручного инвентаря\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hiv5\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2sci6\",\"text\":\"Наличие санитарной книжки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eblie\",\"text\":\"Аккуратность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"740lf\",\"text\":\"Желательно наличие действующего удостоверения/допуска к работе на высоте, или прохождение обучения-сертификат\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2vjdj\",\"text\":\"Обязательно-отсутствие противопоказаний к работе на высоте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3iof4\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"abis0\",\"text\":\"Оформление по ТК РК\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a451j\",\"text\":\"Режим работы - пн-пт\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fpq3p\",\"text\":\"Рабочий день - 09.00 до 18.00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8m0v7\",\"text\":\"Премии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1r5fm\",\"text\":\"Развозка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ej6q\",\"text\":\"Обед\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eot65\",\"text\":\"работа в нижней части города, Турксибский район\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhY2RjYzQzMmI4OTQ2MDAzOWRmZWYzMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6acdcc432b89460039dfef30",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6acdcc432b89460039dfef30",
+          "position": "Уборщица/оператор клининга на высоте",
+          "id": "Sm9iOjZhY2RjYzQzMmI4OTQ2MDAzOWRmZWYzMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d6610a2758052000fafeee6",
+    "description": " \nОбязанности:\nРабота с автовышки и с корзины для уборки на высоте\nУборка воздуховодов, конструкций балок, конструкций стеллажного оборудования, расположенных на высоте помощью ручного инвентаря\nТребования:\nНаличие санитарной книжки\nАккуратность\nЖелательно наличие действующего удостоверения/допуска к работе на высоте, или прохождение обучения-сертификат\nОбязательно-отсутствие противопоказаний к работе на высоте\nУсловия:\nОформление по ТК РК\nРежим работы - пн-пт\nРабочий день - 09.00 до 18.00\nПремии\nРазвозка\nОбед\nработа в нижней части города, Турксибский район",
+    "createdAt": "2026-10-13T06:14:27.022Z",
+    "stats": {
+      "views": 64,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Уборщица/оператор клининга на высоте",
+    "description": " \nОбязанности:\nРабота с автовышки и с корзины для уборки на высоте\nУборка воздуховодов, конструкций балок, конструкций стеллажного оборудования, расположенных на высоте помощью ручного инвентаря\nТребования:\nНаличие санитарной книжки\nАккуратность\nЖелательно наличие действующего удостоверения/допуска к работе на высоте, или прохождение обучения-сертификат\nОбязательно-отсутствие противопоказаний к работе на высоте\nУсловия:\nОформление по ТК РК\nРежим работы - пн-пт\nРабочий день - 09.00 до 18.00\nПремии\nРазвозка\nОбед\nработа в нижней части города, Турксибский район",
+    "datePosted": "2026-10-13",
+    "validThrough": "2026-11-13T06:14:27+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ALG Company",
+      "sameAs": "https://rabota.kz/company/5d6610a2758052000fafeee6"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 187000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

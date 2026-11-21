@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%A1%D0%BD%D0%B0%D0%B1%D0%B6%D0%B5%D0%BD%D0%B5%D1%86/6aaa75c39d7b180011145eb8",
+  "fetched_at": "2026-11-21T11:46:13+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYWE3NWMzOWQ3YjE4MDAxMTE0NWViOA==",
+    "cabinetId": "6aaa73b7302f7a00218f0e00",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-16T10:56:03.399Z",
+    "position": "Снабженец",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aaa7432110fa40010225767",
+      "displayedName": "ТОО Казавтотрэйвл",
+      "name": "Казавтотрэйвл",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-16T12:41:05.475Z",
+      "cabinetId": "6aaa73b7302f7a00218f0e00",
+      "id": "Q29tcGFueTo2YWFhNzQzMjExMGZhNDAwMTAyMjU3Njc=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [
+      "Ответственность",
+      "Пунктуальность",
+      "Умение работать в коллективе"
+    ],
+    "_id": "6aaa75c39d7b180011145eb8",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eo2r4\",\"text\":\"Снабженец с личным автомобилем\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":30,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"579n\",\"text\":\"Организовывать закупку запчастей, расходных материалов и оборудования для автопарка.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"586fq\",\"text\":\"Вести переговоры с поставщиками, добиваясь лучших условий по цене и срокам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"pngt\",\"text\":\"Контролировать наличие и своевременное пополнение складских запасов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cv92k\",\"text\":\"Оформлять и сопровождать документацию по закупкам.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ackjd\",\"text\":\"Взаимодействовать с механиками, логистами и водителями для оперативного решения задач.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4a4k\",\"text\":\"Развозка офисных сотрудников\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":28,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b2ruj\",\"text\":\"Что мы ожидаем от вас\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ku6t\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f8ujn\",\"text\":\"Опыт работы в снабжении или закупках (желательно в транспортной или логистической сфере).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2g0s4\",\"text\":\"Знание рынка поставщиков и умение вести переговоры.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fk14m\",\"text\":\"Ответственность, внимательность к деталям и умение работать в сжатые сроки.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f30a2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pgln\",\"text\":\"\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYWE3NWMzOWQ3YjE4MDAxMTE0NWViOA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aaa75c39d7b180011145eb8",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aaa75c39d7b180011145eb8",
+          "position": "Снабженец",
+          "id": "Sm9iOjZhYWE3NWMzOWQ3YjE4MDAxMTE0NWViOA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aaa7432110fa40010225767",
+    "description": "Снабженец с личным автомобилем\nОрганизовывать закупку запчастей, расходных материалов и оборудования для автопарка.\nВести переговоры с поставщиками, добиваясь лучших условий по цене и срокам.\nКонтролировать наличие и своевременное пополнение складских запасов.\nОформлять и сопровождать документацию по закупкам.\nВзаимодействовать с механиками, логистами и водителями для оперативного решения задач.\nРазвозка офисных сотрудников\nЧто мы ожидаем от вас\n\nОпыт работы в снабжении или закупках (желательно в транспортной или логистической сфере).\nЗнание рынка поставщиков и умение вести переговоры.\nОтветственность, внимательность к деталям и умение работать в сжатые сроки.\n\n",
+    "createdAt": "2026-09-16T10:56:03.388Z",
+    "stats": {
+      "views": 134,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Снабженец",
+    "description": "Снабженец с личным автомобилем\nОрганизовывать закупку запчастей, расходных материалов и оборудования для автопарка.\nВести переговоры с поставщиками, добиваясь лучших условий по цене и срокам.\nКонтролировать наличие и своевременное пополнение складских запасов.\nОформлять и сопровождать документацию по закупкам.\nВзаимодействовать с механиками, логистами и водителями для оперативного решения задач.\nРазвозка офисных сотрудников\nЧто мы ожидаем от вас\n\nОпыт работы в снабжении или закупках (желательно в транспортной или логистической сфере).\nЗнание рынка поставщиков и умение вести переговоры.\nОтветственность, внимательность к деталям и умение работать в сжатые сроки.\n\n",
+    "datePosted": "2026-09-16",
+    "validThrough": "2026-10-16T10:56:03+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Казавтотрэйвл",
+      "sameAs": "https://rabota.kz/company/6aaa7432110fa40010225767"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

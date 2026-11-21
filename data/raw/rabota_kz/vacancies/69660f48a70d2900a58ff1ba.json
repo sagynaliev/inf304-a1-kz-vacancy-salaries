@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20Go%20%D0%95%D0%B4%D0%B0/69660f48a70d2900a58ff1ba",
+  "fetched_at": "2026-11-21T12:11:48+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5NjYwZjQ4YTcwZDI5MDBhNThmZjFiYQ==",
+    "cabinetId": "69660deba70d2900a58ff0d5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-13T09:24:24.914Z",
+    "position": "Курьер Яндекс Go Еда",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69660eb818ed5d002d860ec5",
+      "displayedName": "Высота",
+      "name": "Высота",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-01-13T12:29:59.205Z",
+      "cabinetId": "69660deba70d2900a58ff0d5",
+      "id": "Q29tcGFueTo2OTY2MGViODE4ZWQ1ZDAwMmQ4NjBlYzU=",
+      "location": {
+        "name": "Экибастуз"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Коммуникабельность",
+      "Ответственность",
+      "Порядочность"
+    ],
+    "_id": "69660f48a70d2900a58ff1ba",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"abc9h\",\"text\":\"Курьер работа/подработка. Пеший/авто/мото/вело. Яндекс Go Еда.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnukg\",\"text\":\"Что вы получите:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"djots\",\"text\":\"Высокий доход – зарабатывайте столько, сколько хотите!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1uk62\",\"text\":\"Гибкий график – выбирайте удобные смены прямо в приложении.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ah9s\",\"text\":\"Бесплатная термосумка.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9augd\",\"text\":\"Все чаевые остаются у вас.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"612qv\",\"text\":\"Работайте в удобном районе – заказы рядом с вами. Оформитесь и начните работать в тот же день! Без опыта!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4c88u\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fc3bh\",\"text\":\"Как работать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"61el5\",\"text\":\"Курьерские поручения можно выполнять любым способом передвижения.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dio5b\",\"text\":\"Лёгкие заказы: доставляйте еду из ресторанов и товары из магазинов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"el5fq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnrge\",\"text\":\"Что нужно для старта:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"41abg\",\"text\":\"• Смартфон с поддержкой приложений Яндекса.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ehio5\",\"text\":\"• Ответственность и желание зарабатывать.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ntls\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4iuqp\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"74ms7\",\"text\":\"• Выплаты еженедельно, доход и чаевые видны в приложении.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1ssp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4stop\",\"text\":\"• Оформление официально.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9sar9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1afrp\",\"text\":\"Пишите в WhаtsАрр – мы на связи 24/7! Номер для связи (Имеется в самой вакансии). Ждем ваших откликов. Если линия занята, пишите!!!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fn7q\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjYwZjQ4YTcwZDI5MDBhNThmZjFiYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69660f48a70d2900a58ff1ba",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69660f48a70d2900a58ff1ba",
+          "position": "Курьер Яндекс Go Еда",
+          "id": "Sm9iOjY5NjYwZjQ4YTcwZDI5MDBhNThmZjFiYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69660eb818ed5d002d860ec5",
+    "description": "Курьер работа/подработка. Пеший/авто/мото/вело. Яндекс Go Еда.\nЧто вы получите:\nВысокий доход – зарабатывайте столько, сколько хотите!\nГибкий график – выбирайте удобные смены прямо в приложении.\nБесплатная термосумка.\nВсе чаевые остаются у вас.\nРаботайте в удобном районе – заказы рядом с вами. Оформитесь и начните работать в тот же день! Без опыта!\n\nКак работать:\nКурьерские поручения можно выполнять любым способом передвижения.\nЛёгкие заказы: доставляйте еду из ресторанов и товары из магазинов.\n\nЧто нужно для старта:\n• Смартфон с поддержкой приложений Яндекса.\n• Ответственность и желание зарабатывать.\n\nУсловия:\n• Выплаты еженедельно, доход и чаевые видны в приложении.\n\n• Оформление официально.\n\nПишите в WhаtsАрр – мы на связи 24/7! Номер для связи (Имеется в самой вакансии). Ждем ваших откликов. Если линия занята, пишите!!!\n",
+    "createdAt": "2026-01-13T09:24:24.911Z",
+    "stats": {
+      "views": 93,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер Яндекс Go Еда",
+    "description": "Курьер работа/подработка. Пеший/авто/мото/вело. Яндекс Go Еда.\nЧто вы получите:\nВысокий доход – зарабатывайте столько, сколько хотите!\nГибкий график – выбирайте удобные смены прямо в приложении.\nБесплатная термосумка.\nВсе чаевые остаются у вас.\nРаботайте в удобном районе – заказы рядом с вами. Оформитесь и начните работать в тот же день! Без опыта!\n\nКак работать:\nКурьерские поручения можно выполнять любым способом передвижения.\nЛёгкие заказы: доставляйте еду из ресторанов и товары из магазинов.\n\nЧто нужно для старта:\n• Смартфон с поддержкой приложений Яндекса.\n• Ответственность и желание зарабатывать.\n\nУсловия:\n• Выплаты еженедельно, доход и чаевые видны в приложении.\n\n• Оформление официально.\n\nПишите в WhаtsАрр – мы на связи 24/7! Номер для связи (Имеется в самой вакансии). Ждем ваших откликов. Если линия занята, пишите!!!\n",
+    "datePosted": "2026-01-13",
+    "validThrough": "2026-02-13T09:24:24+00:00",
+    "employmentType": [
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Высота",
+      "sameAs": "https://rabota.kz/company/69660eb818ed5d002d860ec5"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

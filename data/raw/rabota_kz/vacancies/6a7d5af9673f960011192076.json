@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80/6a7d5af9673f960011192076",
+  "fetched_at": "2026-11-21T11:50:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhN2Q1YWY5NjczZjk2MDAxMTE5MjA3Ng==",
+    "cabinetId": "6a7d597e2561090011f33871",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-13T05:49:45.861Z",
+    "position": "Бухгалтер",
+    "status": "approved",
+    "salary": {
+      "from": 120000,
+      "to": 160000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a7d5a4f2561090011f338c8",
+      "displayedName": "РМЦФДиП",
+      "name": "РМФДиП",
+      "orgType": 47,
+      "bin": null,
+      "verified": "2026-08-13T12:18:03.065Z",
+      "cabinetId": "6a7d597e2561090011f33871",
+      "id": "Q29tcGFueTo2YTdkNWE0ZjI1NjEwOTAwMTFmMzM4Yzg=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [],
+    "_id": "6a7d5af9673f960011192076",
+    "jobVisibility": "published",
+    "descriptionRaw": "Филиал есепшісі Орталықтандырылға бухгалтерия Бюджет мекеме",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhN2Q1YWY5NjczZjk2MDAxMTE5MjA3Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a7d5af9673f960011192076",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a7d5af9673f960011192076",
+          "position": "Бухгалтер",
+          "id": "Sm9iOjZhN2Q1YWY5NjczZjk2MDAxMTE5MjA3Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a7d5a4f2561090011f338c8",
+    "description": "Филиал есепшісі Орталықтандырылға бухгалтерия Бюджет мекеме",
+    "createdAt": "2026-08-13T05:49:45.860Z",
+    "stats": {
+      "views": 118,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер",
+    "description": "Филиал есепшісі Орталықтандырылға бухгалтерия Бюджет мекеме",
+    "datePosted": "2026-08-13",
+    "validThrough": "2026-09-13T05:49:45+00:00",
+    "employmentType": [
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "РМЦФДиП",
+      "sameAs": "https://rabota.kz/company/6a7d5a4f2561090011f338c8"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 160000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

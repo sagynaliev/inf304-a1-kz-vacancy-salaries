@@ -1,0 +1,114 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/69ef3bf65787bd0069aceda7",
+  "fetched_at": "2026-11-21T12:02:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZWYzYmY2NTc4N2JkMDA2OWFjZWRhNw==",
+    "cabinetId": "69ef3722b47f8000116426fd",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-28T10:57:46.692Z",
+    "position": "Руководитель",
+    "status": "approved",
+    "salary": {
+      "from": 700000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ef3a3cb47f800011642845",
+      "displayedName": "Рослесэкспорт",
+      "name": "Рослесэкспорт",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69ef3722b47f8000116426fd",
+      "id": "Q29tcGFueTo2OWVmM2EzY2I0N2Y4MDAwMTE2NDI4NDU=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "full",
+      "freelance",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Хозяйственно-финансовая деятельность",
+      "Открытие ТОО и счетов в банках",
+      "Основы налогообложения РК"
+    ],
+    "_id": "69ef3bf65787bd0069aceda7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dmpct\",\"text\":\"Российский производитель ищет директора Казахстанского филиала. Направление деятельности реэкспорт продукции с России в страны ЕС. Требования к кандидатам знание основ хозяйственно-финансовой деятельности, регистрация ТОО, открытие банковских счетов, налогообложения в Казахстане и желание много зарабатывать. Зарплата от 700 000 тенге в месяц\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZWYzYmY2NTc4N2JkMDA2OWFjZWRhNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ef3bf65787bd0069aceda7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ef3bf65787bd0069aceda7",
+          "position": "Руководитель",
+          "id": "Sm9iOjY5ZWYzYmY2NTc4N2JkMDA2OWFjZWRhNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ef3a3cb47f800011642845",
+    "description": "Российский производитель ищет директора Казахстанского филиала. Направление деятельности реэкспорт продукции с России в страны ЕС. Требования к кандидатам знание основ хозяйственно-финансовой деятельности, регистрация ТОО, открытие банковских счетов, налогообложения в Казахстане и желание много зарабатывать. Зарплата от 700 000 тенге в месяц",
+    "createdAt": "2026-04-27T10:35:34.515Z",
+    "stats": {
+      "views": 338,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Руководитель",
+    "description": "Российский производитель ищет директора Казахстанского филиала. Направление деятельности реэкспорт продукции с России в страны ЕС. Требования к кандидатам знание основ хозяйственно-финансовой деятельности, регистрация ТОО, открытие банковских счетов, налогообложения в Казахстане и желание много зарабатывать. Зарплата от 700 000 тенге в месяц",
+    "datePosted": "2026-04-27",
+    "validThrough": "2026-05-27T10:35:34+00:00",
+    "employmentType": [
+      "partial",
+      "full",
+      "freelance",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Рослесэкспорт",
+      "sameAs": "https://rabota.kz/company/69ef3a3cb47f800011642845"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

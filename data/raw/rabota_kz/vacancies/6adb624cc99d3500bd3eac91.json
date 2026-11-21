@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80/6adb624cc99d3500bd3eac91",
+  "fetched_at": "2026-11-21T11:41:11+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhZGI2MjRjYzk5ZDM1MDBiZDNlYWM5MQ==",
+    "cabinetId": "6aa4eb65fe37e7005dbba6b7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-23T13:34:30.488Z",
+    "position": "Менеджер",
+    "status": "approved",
+    "salary": {
+      "from": 85000,
+      "to": 600000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa4ed4354728d0248ea5122",
+      "displayedName": "Кирпичный завод",
+      "name": "Kost.СтройИндустрия",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-09-14T09:06:18.747Z",
+      "cabinetId": "6aa4eb65fe37e7005dbba6b7",
+      "id": "Q29tcGFueTo2YWE0ZWQ0MzU0NzI4ZDAyNDhlYTUxMjI=",
+      "location": {
+        "name": "Костанай"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "remote",
+      "piecework",
+      "intern"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [],
+    "_id": "6adb624cc99d3500bd3eac91",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"arom1\",\"text\":\"Требуется менеджер по закупу зерна по Костанайской области.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"864mm\",\"text\":\"Знание КХ. Сельхозкультуры. Обязательное наличие авто. ГСМ, связь предоставляем. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"av8ps\",\"text\":\"Удаленная работа. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qq3d\",\"text\":\"План - 5000 тонн в месяц.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dtgjt\",\"text\":\"+77473707512, +77068667334\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZGI2MjRjYzk5ZDM1MDBiZDNlYWM5MQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6adb624cc99d3500bd3eac91",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6adb624cc99d3500bd3eac91",
+          "position": "Менеджер",
+          "id": "Sm9iOjZhZGI2MjRjYzk5ZDM1MDBiZDNlYWM5MQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa4ed4354728d0248ea5122",
+    "description": "Требуется менеджер по закупу зерна по Костанайской области.\nЗнание КХ. Сельхозкультуры. Обязательное наличие авто. ГСМ, связь предоставляем. \nУдаленная работа. \nПлан - 5000 тонн в месяц.\n+77473707512, +77068667334",
+    "createdAt": "2026-10-23T13:34:04.355Z",
+    "stats": {
+      "views": 131,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер",
+    "description": "Требуется менеджер по закупу зерна по Костанайской области.\nЗнание КХ. Сельхозкультуры. Обязательное наличие авто. ГСМ, связь предоставляем. \nУдаленная работа. \nПлан - 5000 тонн в месяц.\n+77473707512, +77068667334",
+    "datePosted": "2026-10-23",
+    "validThrough": "2026-11-23T13:34:04+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "remote",
+      "piecework",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Кирпичный завод",
+      "sameAs": "https://rabota.kz/company/6aa4ed4354728d0248ea5122"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 600000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

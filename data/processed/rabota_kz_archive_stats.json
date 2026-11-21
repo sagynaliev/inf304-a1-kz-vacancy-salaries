@@ -1,0 +1,121 @@
+{
+  "total": 1100,
+  "unique_ids": 1100,
+  "with_salary": 979,
+  "without_salary": 121,
+  "with_description": 1084,
+  "without_description": 16,
+  "with_description_snippet": 0,
+  "without_description_snippet": 1100,
+  "with_education": 124,
+  "with_english_mentioned": 77,
+  "with_english_not_mentioned": 0,
+  "education_counts": {
+    "высшее": 85,
+    "среднее специальное / послесреднее": 10,
+    "не обязательно / не требуется": 6,
+    "специальное / профильное": 21,
+    "среднее": 1,
+    "незаконченное высшее": 1
+  },
+  "english_level_counts": {
+    "свободный": 9,
+    "B2": 8,
+    "upper-intermediate": 3,
+    "C1": 5,
+    "intermediate": 3,
+    "разговорный": 4,
+    "fluent": 5,
+    "pre-intermediate": 2
+  },
+  "city_count": 39,
+  "top_cities": [
+    {
+      "city": "Алматы",
+      "count": 511
+    },
+    {
+      "city": "Астана",
+      "count": 222
+    },
+    {
+      "city": "Усть-Каменогорск",
+      "count": 54
+    },
+    {
+      "city": "Шымкент",
+      "count": 46
+    },
+    {
+      "city": "Актау",
+      "count": 35
+    },
+    {
+      "city": "Караганда",
+      "count": 31
+    },
+    {
+      "city": "Актобе",
+      "count": 27
+    },
+    {
+      "city": "Павлодар",
+      "count": 26
+    },
+    {
+      "city": "Атырау",
+      "count": 24
+    },
+    {
+      "city": "Уральск",
+      "count": 19
+    }
+  ],
+  "currencies": {
+    "USD": 34,
+    "KZT": 937,
+    "EUR": 5,
+    "RUB": 3
+  },
+  "experience_counts": {
+    "От 1 до 3 лет": 414,
+    "Не имеет значения": 425,
+    "Нет опыта": 78,
+    "От 3 до 6 лет": 151,
+    "Более 6 лет": 32
+  },
+  "salary_gross_counts": {
+    "unknown": 1100
+  },
+  "source_counts": {
+    "rabota_kz_sitemap": 1100
+  },
+  "data_source_counts": {
+    "rabota_kz": 1100
+  },
+  "target": 1100,
+  "target_reached": true,
+  "collected_this_run": 1019,
+  "error_count": 1,
+  "errors": [
+    {
+      "stage": "page",
+      "vacancy_id": "6a97bf683a0e1c00117c6fa4",
+      "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%D1%86%D0%B0%20/6a97bf683a0e1c00117c6fa4",
+      "error": "rabota.kz returned 404 for /job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A3%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%D1%86%D0%B0%20/6a97bf683a0e1c00117c6fa4 (request_id=None)"
+    }
+  ],
+  "started_at": "2026-11-21T11:42:39+00:00",
+  "finished_at": "2026-11-21T12:14:30+00:00",
+  "source": "rabota_kz",
+  "include_inactive": true,
+  "sitemap_url": "https://rabota.kz/sitemap/job.xml",
+  "area": "KZ",
+  "queries": [
+    "rabota_kz_sitemap"
+  ],
+  "per_page": null,
+  "max_pages": null,
+  "sitemap_candidates": 7459,
+  "skipped_inactive": 0
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80/6a059d2a455ceb00ed5b4ce7",
+  "fetched_at": "2026-11-21T12:00:55+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMDU5ZDJhNDU1Y2ViMDBlZDViNGNlNw==",
+    "cabinetId": "6a058f54e0297200b15103b5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-14T10:00:10.985Z",
+    "position": "Кассир",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a059711eccf6a001134e868",
+      "displayedName": "Kazakhstan QiLu Trading Co.,Ltd",
+      "name": "Чжоу Цюнь",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a058f54e0297200b15103b5",
+      "id": "Q29tcGFueTo2YTA1OTcxMWVjY2Y2YTAwMTEzNGU4Njg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "full",
+      "intern"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Говорит по-китайски"
+    ],
+    "_id": "6a059d2a455ceb00ed5b4ce7",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4neva\",\"text\":\"Осуществление продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDU5ZDJhNDU1Y2ViMDBlZDViNGNlNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a059d2a455ceb00ed5b4ce7",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a059d2a455ceb00ed5b4ce7",
+          "position": "Кассир",
+          "id": "Sm9iOjZhMDU5ZDJhNDU1Y2ViMDBlZDViNGNlNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a059711eccf6a001134e868",
+    "description": "Осуществление продаж",
+    "createdAt": "2026-05-14T10:00:10.984Z",
+    "stats": {
+      "views": 138,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир",
+    "description": "Осуществление продаж",
+    "datePosted": "2026-05-14",
+    "validThrough": "2026-06-14T10:00:10+00:00",
+    "employmentType": [
+      "partial",
+      "full",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Kazakhstan QiLu Trading Co.,Ltd",
+      "sameAs": "https://rabota.kz/company/6a059711eccf6a001134e868"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

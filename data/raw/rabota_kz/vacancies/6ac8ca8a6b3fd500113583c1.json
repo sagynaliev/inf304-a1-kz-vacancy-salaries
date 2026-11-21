@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%B9/%D0%90%D0%B3%D1%80%D0%BE%D0%BD%D0%BE%D0%BC/6ac8ca8a6b3fd500113583c1",
+  "fetched_at": "2026-11-21T11:43:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhYzhjYThhNmIzZmQ1MDAxMTM1ODNjMQ==",
+    "cabinetId": "6ac8c7ed3804e509e1d8eac6",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-09T11:05:46.863Z",
+    "position": "Агроном",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ac8c9267e557b091566d766",
+      "displayedName": "ТОО \"Арай-Холдинг\"",
+      "name": "Арай-Холдинг",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ac8c7ed3804e509e1d8eac6",
+      "id": "Q29tcGFueTo2YWM4YzkyNjdlNTU3YjA5MTU2NmQ3NjY=",
+      "location": {
+        "name": "Лисаковск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Костанай"
+    },
+    "skills": [
+      "Ведение учёта сельскохозяйственных культур",
+      "Контроль за соблюдением агромероприятий",
+      "Контроль выполнения работ на полях"
+    ],
+    "_id": "6ac8ca8a6b3fd500113583c1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3pem3\",\"text\":\"Образование среднее специальное, опыт работы от 1 года до 3 лет. Предоставление жилья\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYzhjYThhNmIzZmQ1MDAxMTM1ODNjMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ac8ca8a6b3fd500113583c1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ac8ca8a6b3fd500113583c1",
+          "position": "Агроном",
+          "id": "Sm9iOjZhYzhjYThhNmIzZmQ1MDAxMTM1ODNjMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ac8c9267e557b091566d766",
+    "description": "Образование среднее специальное, опыт работы от 1 года до 3 лет. Предоставление жилья",
+    "createdAt": "2026-10-09T11:05:46.861Z",
+    "stats": {
+      "views": 43,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Агроном",
+    "description": "Образование среднее специальное, опыт работы от 1 года до 3 лет. Предоставление жилья",
+    "datePosted": "2026-10-09",
+    "validThrough": "2026-11-09T11:05:46+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"Арай-Холдинг\"",
+      "sameAs": "https://rabota.kz/company/6ac8c9267e557b091566d766"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Костанай"
+      }
+    }
+  }
+}

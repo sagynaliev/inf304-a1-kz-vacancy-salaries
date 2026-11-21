@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%B8%D1%81%D1%82%20%D1%8D%D0%BA%D1%81%D0%BA%D0%B0%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20Hitachi/6a3e0736145b2f0105fb17e4",
+  "fetched_at": "2026-11-21T11:55:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhM2UwNzM2MTQ1YjJmMDEwNWZiMTdlNA==",
+    "cabinetId": "686e41372a7d93001132ccac",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-26T04:59:34.988Z",
+    "position": "Машинист экскаватора Hitachi",
+    "status": "approved",
+    "salary": {
+      "from": 400000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "686e42218edd6f001149f87c",
+      "displayedName": "ТОО Kazdrill Service",
+      "name": "Kazdrill Service",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2025-07-09T11:49:38.611Z",
+      "cabinetId": "686e41372a7d93001132ccac",
+      "id": "Q29tcGFueTo2ODZlNDIyMThlZGQ2ZjAwMTE0OWY4N2M=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Опыт работы на гидромолоте",
+      "Наличие удостоверения машиниста"
+    ],
+    "_id": "6a3e0736145b2f0105fb17e4",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"adamr\",\"text\":\"ТРЕБУЕТСЯ МАШИНИСТ ЭКСКАВАТОРА ( Hitachi) с навыком работы на гидромолоте.​ \",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f44la\",\"text\":\"Мы ищем ответственного и опытного специалиста, который станет частью нашей команды. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bjb4h\",\"text\":\"Если вы профессионал своего дела и цените качественную технику — мы ждем вас!​ \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3ghb\",\"text\":\"Что мы предлагаем:​ \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8rq5s\",\"text\":\"- стабильную работу в развивающейся компании.​\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dma0a\",\"text\":\"- современный парк техники в исправном состоянии.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"14kfg\",\"text\":\"​-официальное оформление и все социальные гарантии. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3neol\",\"text\":\"Место работы ВКО, Аягозский район. Месторождение Сарыбулак.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c3pse\",\"text\":\"​Условия оплаты труда и график работы обсуждаются индивидуально с кандидатом по результатам собеседования.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhM2UwNzM2MTQ1YjJmMDEwNWZiMTdlNA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a3e0736145b2f0105fb17e4",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a3e0736145b2f0105fb17e4",
+          "position": "Машинист экскаватора Hitachi",
+          "id": "Sm9iOjZhM2UwNzM2MTQ1YjJmMDEwNWZiMTdlNA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "686e42218edd6f001149f87c",
+    "description": "ТРЕБУЕТСЯ МАШИНИСТ ЭКСКАВАТОРА ( Hitachi) с навыком работы на гидромолоте.​ \nМы ищем ответственного и опытного специалиста, который станет частью нашей команды. \nЕсли вы профессионал своего дела и цените качественную технику — мы ждем вас!​ \nЧто мы предлагаем:​ \n- стабильную работу в развивающейся компании.​\n- современный парк техники в исправном состоянии.\n​-официальное оформление и все социальные гарантии. \nМесто работы ВКО, Аягозский район. Месторождение Сарыбулак.\n​Условия оплаты труда и график работы обсуждаются индивидуально с кандидатом по результатам собеседования.",
+    "createdAt": "2026-06-26T04:59:34.985Z",
+    "stats": {
+      "views": 52,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Машинист экскаватора Hitachi",
+    "description": "ТРЕБУЕТСЯ МАШИНИСТ ЭКСКАВАТОРА ( Hitachi) с навыком работы на гидромолоте.​ \nМы ищем ответственного и опытного специалиста, который станет частью нашей команды. \nЕсли вы профессионал своего дела и цените качественную технику — мы ждем вас!​ \nЧто мы предлагаем:​ \n- стабильную работу в развивающейся компании.​\n- современный парк техники в исправном состоянии.\n​-официальное оформление и все социальные гарантии. \nМесто работы ВКО, Аягозский район. Месторождение Сарыбулак.\n​Условия оплаты труда и график работы обсуждаются индивидуально с кандидатом по результатам собеседования.",
+    "datePosted": "2026-06-26",
+    "validThrough": "2026-07-26T04:59:34+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Kazdrill Service",
+      "sameAs": "https://rabota.kz/company/686e42218edd6f001149f87c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

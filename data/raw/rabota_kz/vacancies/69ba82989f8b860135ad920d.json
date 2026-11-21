@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9B%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%B0%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82/69ba82989f8b860135ad920d",
+  "fetched_at": "2026-11-21T12:05:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YmE4Mjk4OWY4Yjg2MDEzNWFkOTIwZA==",
+    "cabinetId": "69ba7dce0cb56100b1f7f5cc",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-18T10:46:48.519Z",
+    "position": "Личный ассистент",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 50000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ba8040209d760039773d90",
+      "displayedName": "PRO DENTAL CLINIC",
+      "name": "PRO DENTAL CLINIC",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69ba7dce0cb56100b1f7f5cc",
+      "id": "Q29tcGFueTo2OWJhODA0MDIwOWQ3NjAwMzk3NzNkOTA=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "remote"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Организация и управление задачами",
+      "Коммуникация и координация",
+      "Работа с информацией и конфиденциальностью"
+    ],
+    "_id": "69ba82989f8b860135ad920d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"78d8k\",\"text\":\"Личный ассистент\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2k8mv\",\"text\":\"Требуемый опыт работы: 1–2 года\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8id0g\",\"text\":\"Гибкий график, удаленная работа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cnr8r\",\"text\":\"Pro Dental Clinic— динамично развивающаяся стоматологическая клиника, ориентированная на высокий уровень сервиса и эффективности. В связи с ростом ищем надежного личного ассистента для руководителя.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":198,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5c4ke\",\"text\":\"Какие у Вас обязанности?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"gl6o\",\"text\":\"Ведение календаря руководителя (встречи, напоминания, планирование дня)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"am5m3\",\"text\":\"Организация встреч, переговоров и поездок\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f7r67\",\"text\":\"Контроль выполнения задач и поручений\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"n7fa\",\"text\":\"Ведение деловой переписки и коммуникации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fr4r9\",\"text\":\"Поиск и анализ информации по запросу\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c8omk\",\"text\":\"Личные поручения (бытовые, организационные)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"blv8k\",\"text\":\"Взаимодействие с командой и подрядчиками\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4vppf\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f4rtv\",\"text\":\"Опыт работы ассистентом будет преимуществом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9a0ao\",\"text\":\"Высокий уровень организованности и ответственности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ovms\",\"text\":\"Умение работать в режиме многозадачности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5g5hl\",\"text\":\"Грамотная устная и письменная речь\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dkjei\",\"text\":\"Уверенное владение ПК и мессенджерами\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7r9p5\",\"text\":\"Дискретность и умение работать с конфиденциальной информацией\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bhap9\",\"text\":\"Что Вы получите?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"f63db\",\"text\":\"Стабильный и конкурентный заработок\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bqe1b\",\"text\":\"Карьерный рост \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rgk3\",\"text\":\"Обучение и развитие — доступ к опыту руководителя, внутренние обучения и прокачка навыков\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1jq88\",\"text\":\"Удобный график работы с возможностью гибкости при необходимости\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4pen\",\"text\":\"Лояльное и адекватное руководство, открытое к диалогу и инициативам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9arv4\",\"text\":\"Работа в динамичной среде, где ценят результат и вклад каждого\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4n6kk\",\"text\":\"Как проходит отбор?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"csm4h\",\"text\":\"Отклик на вакансию\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6v6th\",\"text\":\"Вы отправляете резюме и краткое сопроводительное письмо\",\"type\":\"ordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3mlk2\",\"text\":\"2. Первичный отбор\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"btfuu\",\"text\":\"Мы внимательно изучаем отклики и связываемся с подходящими кандидатами\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jvqr\",\"text\":\"3. Онлайн/оффлайн собеседование\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2j03\",\"text\":\"Знакомство, оценка навыков, мышления и личных качеств\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fvc8e\",\"text\":\"Если Вы амбициозны, организованны и любите решать задачи — эта работа даст вам возможность расти и развиваться вместе с руководителем.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":134,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"608ql\",\"text\":\"Наличие ноутбука, гарнитуры, стабильного интернета обязательно.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"},{\"offset\":41,\"length\":10,\"style\":\"BOLD\"},{\"offset\":62,\"length\":1,\"style\":\"BOLD\"},{\"offset\":0,\"length\":16,\"style\":\"ITALIC\"},{\"offset\":41,\"length\":10,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"doooi\",\"text\":\"Будем рады видеть Вас частью нашего коллектива!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YmE4Mjk4OWY4Yjg2MDEzNWFkOTIwZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ba82989f8b860135ad920d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ba82989f8b860135ad920d",
+          "position": "Личный ассистент",
+          "id": "Sm9iOjY5YmE4Mjk4OWY4Yjg2MDEzNWFkOTIwZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ba8040209d760039773d90",
+    "description": "Личный ассистент\nТребуемый опыт работы: 1–2 года\nГибкий график, удаленная работа\nPro Dental Clinic— динамично развивающаяся стоматологическая клиника, ориентированная на высокий уровень сервиса и эффективности. В связи с ростом ищем надежного личного ассистента для руководителя.\nКакие у Вас обязанности?\nВедение календаря руководителя (встречи, напоминания, планирование дня)\nОрганизация встреч, переговоров и поездок\nКонтроль выполнения задач и поручений\nВедение деловой переписки и коммуникации\nПоиск и анализ информации по запросу\nЛичные поручения (бытовые, организационные)\nВзаимодействие с командой и подрядчиками\nТребования:\nОпыт работы ассистентом будет преимуществом\nВысокий уровень организованности и ответственности\nУмение работать в режиме многозадачности\nГрамотная устная и письменная речь\nУверенное владение ПК и мессенджерами\nДискретность и умение работать с конфиденциальной информацией\nЧто Вы получите?\nСтабильный и конкурентный заработок\nКарьерный рост \nОбучение и развитие — доступ к опыту руководителя, внутренние обучения и прокачка навыков\nУдобный график работы с возможностью гибкости при необходимости\nЛояльное и адекватное руководство, открытое к диалогу и инициативам\nРабота в динамичной среде, где ценят результат и вклад каждого\nКак проходит отбор?\nОтклик на вакансию\nВы отправляете резюме и краткое сопроводительное письмо\n2. Первичный отбор\nМы внимательно изучаем отклики и связываемся с подходящими кандидатами\n3. Онлайн/оффлайн собеседование\nЗнакомство, оценка навыков, мышления и личных качеств\nЕсли Вы амбициозны, организованны и любите решать задачи — эта работа даст вам возможность расти и развиваться вместе с руководителем.\nНаличие ноутбука, гарнитуры, стабильного интернета обязательно.\nБудем рады видеть Вас частью нашего коллектива!",
+    "createdAt": "2026-03-18T10:46:48.483Z",
+    "stats": {
+      "views": 112,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Личный ассистент",
+    "description": "Личный ассистент\nТребуемый опыт работы: 1–2 года\nГибкий график, удаленная работа\nPro Dental Clinic— динамично развивающаяся стоматологическая клиника, ориентированная на высокий уровень сервиса и эффективности. В связи с ростом ищем надежного личного ассистента для руководителя.\nКакие у Вас обязанности?\nВедение календаря руководителя (встречи, напоминания, планирование дня)\nОрганизация встреч, переговоров и поездок\nКонтроль выполнения задач и поручений\nВедение деловой переписки и коммуникации\nПоиск и анализ информации по запросу\nЛичные поручения (бытовые, организационные)\nВзаимодействие с командой и подрядчиками\nТребования:\nОпыт работы ассистентом будет преимуществом\nВысокий уровень организованности и ответственности\nУмение работать в режиме многозадачности\nГрамотная устная и письменная речь\nУверенное владение ПК и мессенджерами\nДискретность и умение работать с конфиденциальной информацией\nЧто Вы получите?\nСтабильный и конкурентный заработок\nКарьерный рост \nОбучение и развитие — доступ к опыту руководителя, внутренние обучения и прокачка навыков\nУдобный график работы с возможностью гибкости при необходимости\nЛояльное и адекватное руководство, открытое к диалогу и инициативам\nРабота в динамичной среде, где ценят результат и вклад каждого\nКак проходит отбор?\nОтклик на вакансию\nВы отправляете резюме и краткое сопроводительное письмо\n2. Первичный отбор\nМы внимательно изучаем отклики и связываемся с подходящими кандидатами\n3. Онлайн/оффлайн собеседование\nЗнакомство, оценка навыков, мышления и личных качеств\nЕсли Вы амбициозны, организованны и любите решать задачи — эта работа даст вам возможность расти и развиваться вместе с руководителем.\nНаличие ноутбука, гарнитуры, стабильного интернета обязательно.\nБудем рады видеть Вас частью нашего коллектива!",
+    "datePosted": "2026-03-18",
+    "validThrough": "2026-04-18T10:46:48+00:00",
+    "employmentType": [
+      "partial",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "PRO DENTAL CLINIC",
+      "sameAs": "https://rabota.kz/company/69ba8040209d760039773d90"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 50000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

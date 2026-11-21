@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20call-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0/6987556cb529c800b179b355",
+  "fetched_at": "2026-11-21T12:09:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ODc1NTZjYjUyOWM4MDBiMTc5YjM1NQ==",
+    "cabinetId": "68e69fdb97c6be008c96015a",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-07T15:23:53.273Z",
+    "position": "Оператор call-центра",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 180000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6987550ba7161f0135b8b253",
+      "displayedName": "Kaspi",
+      "name": "Kaspi",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "68e69fdb97c6be008c96015a",
+      "id": "Q29tcGFueTo2OTg3NTUwYmE3MTYxZjAxMzViOGIyNTM=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Всему обучим"
+    ],
+    "_id": "6987556cb529c800b179b355",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5j2rm\",\"text\":\"Немного подробнее о нас и условиях:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7cleq\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dokge\",\"text\":\"Мы работаем в рамках проекта Kaspi Pay — это направление, связанное с поддержкой и информированием действующих партнёров сервиса (ИП и ТОО). Работа ведётся на исходящей линии: звонки осуществляются по автодозвону, основная задача — информировать партнёров об обновлениях, условиях и акциях, в том числе по POS-терминалам, а также фиксировать результаты звонков в системе.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8uof\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ceing\",\"text\":\"График работы: 5/2, с понедельника по пятницу, с 9:00 до 18:30 (суббота и воскресенье — выходные).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c4nv3\",\"text\":\"В течение дня предусмотрены короткие перерывы по 5 минут каждый час и обед — 30 минут.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9qocg\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"amnc2\",\"text\":\"Оплата труда: оклад 150 000 тенге при графике 5/2 (8-часовой рабочий день).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b2ren\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"71ut1\",\"text\":\"Основные требования к кандидатам:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ialf\",\"text\":\"— возраст от 18 до 40 лет;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6infm\",\"text\":\"— свободное владение русским и казахским языками;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"srk5\",\"text\":\"— уверенность в общении, умение вести диалог, стрессоустойчивость;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5an4\",\"text\":\"— базовые навыки работы с ПК.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9ahsm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"611os\",\"text\":\"Если информация вам откликается, будем рады продолжить общение и рассказать о следующих этапах отбора\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"62pj2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODc1NTZjYjUyOWM4MDBiMTc5YjM1NQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6987556cb529c800b179b355",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6987556cb529c800b179b355",
+          "position": "Оператор call-центра",
+          "id": "Sm9iOjY5ODc1NTZjYjUyOWM4MDBiMTc5YjM1NQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6987550ba7161f0135b8b253",
+    "description": "Немного подробнее о нас и условиях:\n\nМы работаем в рамках проекта Kaspi Pay — это направление, связанное с поддержкой и информированием действующих партнёров сервиса (ИП и ТОО). Работа ведётся на исходящей линии: звонки осуществляются по автодозвону, основная задача — информировать партнёров об обновлениях, условиях и акциях, в том числе по POS-терминалам, а также фиксировать результаты звонков в системе.\n\nГрафик работы: 5/2, с понедельника по пятницу, с 9:00 до 18:30 (суббота и воскресенье — выходные).\nВ течение дня предусмотрены короткие перерывы по 5 минут каждый час и обед — 30 минут.\n\nОплата труда: оклад 150 000 тенге при графике 5/2 (8-часовой рабочий день).\n\nОсновные требования к кандидатам:\n— возраст от 18 до 40 лет;\n— свободное владение русским и казахским языками;\n— уверенность в общении, умение вести диалог, стрессоустойчивость;\n— базовые навыки работы с ПК.\n\nЕсли информация вам откликается, будем рады продолжить общение и рассказать о следующих этапах отбора\n",
+    "createdAt": "2026-02-07T15:08:28.739Z",
+    "stats": {
+      "views": 314,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор call-центра",
+    "description": "Немного подробнее о нас и условиях:\n\nМы работаем в рамках проекта Kaspi Pay — это направление, связанное с поддержкой и информированием действующих партнёров сервиса (ИП и ТОО). Работа ведётся на исходящей линии: звонки осуществляются по автодозвону, основная задача — информировать партнёров об обновлениях, условиях и акциях, в том числе по POS-терминалам, а также фиксировать результаты звонков в системе.\n\nГрафик работы: 5/2, с понедельника по пятницу, с 9:00 до 18:30 (суббота и воскресенье — выходные).\nВ течение дня предусмотрены короткие перерывы по 5 минут каждый час и обед — 30 минут.\n\nОплата труда: оклад 150 000 тенге при графике 5/2 (8-часовой рабочий день).\n\nОсновные требования к кандидатам:\n— возраст от 18 до 40 лет;\n— свободное владение русским и казахским языками;\n— уверенность в общении, умение вести диалог, стрессоустойчивость;\n— базовые навыки работы с ПК.\n\nЕсли информация вам откликается, будем рады продолжить общение и рассказать о следующих этапах отбора\n",
+    "datePosted": "2026-02-07",
+    "validThrough": "2026-03-07T15:08:28+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Kaspi",
+      "sameAs": "https://rabota.kz/company/6987550ba7161f0135b8b253"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 180000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

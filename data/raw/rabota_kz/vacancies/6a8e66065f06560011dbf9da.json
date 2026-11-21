@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%A1%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/6a8e66065f06560011dbf9da",
+  "fetched_at": "2026-11-21T11:49:02+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhOGU2NjA2NWYwNjU2MDAxMWRiZjlkYQ==",
+    "cabinetId": "6a55c69df2e1580081dc126d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-26T04:05:42.237Z",
+    "position": "Сварщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a55c70a52545c0011422ec3",
+      "displayedName": "НикшомаС",
+      "name": "НикшомаС",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-07-15T13:25:40.138Z",
+      "cabinetId": "6a55c69df2e1580081dc126d",
+      "id": "Q29tcGFueTo2YTU1YzcwYTUyNTQ1YzAwMTE0MjJlYzM=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [],
+    "_id": "6a8e66065f06560011dbf9da",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"5qrjl\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fqudr\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dadct\",\"text\":\"Ручная дуговая или полуавтоматическая.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"66cri\",\"text\":\"Выполнение сварочных работ\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l5q7\",\"text\":\"Сварка конструкций из стали\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d3m3u\",\"text\":\"Наплавка и резка металла.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4oika\",\"text\":\"Подбор режима сварки, электродов, присадочной проволоки, газа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7qc15\",\"text\":\"Поддержание исправности сварочных аппаратов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"clgqi\",\"text\":\"Подготовка деталей к сварке: резка, зачистка, подгонка, разметка.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fhr4k\",\"text\":\"Контроль качества сварных швов, устранение дефектов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9erj7\",\"text\":\"Соблюдение норм охраны труда, промышленной и пожарной безопасности. Работа с защитными средствами (маска, перчатки, спецодежда).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"565v1\",\"text\":\"Поддержание порядка на рабочем месте, бережное обращение с оборудованием.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vp8e\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tb1k\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f53tj\",\"text\":\"опыт работы от 3-х лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ejd3c\",\"text\":\"ответственность\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"da9rq\",\"text\":\"умение работать в коллективе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7smlp\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5hhv0\",\"text\":\"Условия:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"35ng2\",\"text\":\"дружный коллектив\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b8doe\",\"text\":\"официальное трудоустройство\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cbt6\",\"text\":\"социальный пакет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5vun\",\"text\":\"бонусы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGU2NjA2NWYwNjU2MDAxMWRiZjlkYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8e66065f06560011dbf9da",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8e66065f06560011dbf9da",
+          "position": "Сварщик",
+          "id": "Sm9iOjZhOGU2NjA2NWYwNjU2MDAxMWRiZjlkYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a55c70a52545c0011422ec3",
+    "description": " \nОбязанности:\nРучная дуговая или полуавтоматическая.\nВыполнение сварочных работ\nСварка конструкций из стали\nНаплавка и резка металла.\nПодбор режима сварки, электродов, присадочной проволоки, газа.\nПоддержание исправности сварочных аппаратов.\nПодготовка деталей к сварке: резка, зачистка, подгонка, разметка.\nКонтроль качества сварных швов, устранение дефектов.\nСоблюдение норм охраны труда, промышленной и пожарной безопасности. Работа с защитными средствами (маска, перчатки, спецодежда).\nПоддержание порядка на рабочем месте, бережное обращение с оборудованием.\n\nТребования:\nопыт работы от 3-х лет\nответственность\nумение работать в коллективе\n\nУсловия:\nдружный коллектив\nофициальное трудоустройство\nсоциальный пакет\nбонусы",
+    "createdAt": "2026-08-26T04:05:26.297Z",
+    "stats": {
+      "views": 96,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сварщик",
+    "description": " \nОбязанности:\nРучная дуговая или полуавтоматическая.\nВыполнение сварочных работ\nСварка конструкций из стали\nНаплавка и резка металла.\nПодбор режима сварки, электродов, присадочной проволоки, газа.\nПоддержание исправности сварочных аппаратов.\nПодготовка деталей к сварке: резка, зачистка, подгонка, разметка.\nКонтроль качества сварных швов, устранение дефектов.\nСоблюдение норм охраны труда, промышленной и пожарной безопасности. Работа с защитными средствами (маска, перчатки, спецодежда).\nПоддержание порядка на рабочем месте, бережное обращение с оборудованием.\n\nТребования:\nопыт работы от 3-х лет\nответственность\nумение работать в коллективе\n\nУсловия:\nдружный коллектив\nофициальное трудоустройство\nсоциальный пакет\nбонусы",
+    "datePosted": "2026-08-26",
+    "validThrough": "2026-09-26T04:05:26+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "НикшомаС",
+      "sameAs": "https://rabota.kz/company/6a55c70a52545c0011422ec3"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

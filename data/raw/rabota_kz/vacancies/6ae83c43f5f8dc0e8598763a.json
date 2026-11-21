@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6ae83c43f5f8dc0e8598763a",
+  "fetched_at": "2026-11-21T11:40:45+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhZTgzYzQzZjVmOGRjMGU4NTk4NzYzYQ==",
+    "cabinetId": "6ae83a761b3d3b0a7d44e24e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-11-02T07:31:15.258Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 300000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae83b83b7152a0add7b9331",
+      "displayedName": "ТОО \"VOSTOK SHER\"  (ВОСТОК ШЕР)",
+      "name": "VOSTOK SHER  (ВОСТОК ШЕР)",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-11-02T09:52:32.348Z",
+      "cabinetId": "6ae83a761b3d3b0a7d44e24e",
+      "id": "Q29tcGFueTo2YWU4M2I4M2I3MTUyYTBhZGQ3YjkzMzE=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Ответственность",
+      "Пунктуальность",
+      "Честность"
+    ],
+    "_id": "6ae83c43f5f8dc0e8598763a",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"d96c2\",\"text\":\"Требуется водитель грузового автомобиля категории CE на постоянную работу, связанную с поездками по странам СНГ и в зарубежье.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTgzYzQzZjVmOGRjMGU4NTk4NzYzYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae83c43f5f8dc0e8598763a",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae83c43f5f8dc0e8598763a",
+          "position": "Водитель",
+          "id": "Sm9iOjZhZTgzYzQzZjVmOGRjMGU4NTk4NzYzYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae83b83b7152a0add7b9331",
+    "description": "Требуется водитель грузового автомобиля категории CE на постоянную работу, связанную с поездками по странам СНГ и в зарубежье.",
+    "createdAt": "2026-11-02T07:31:15.257Z",
+    "stats": {
+      "views": 80,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "Требуется водитель грузового автомобиля категории CE на постоянную работу, связанную с поездками по странам СНГ и в зарубежье.",
+    "datePosted": "2026-11-02",
+    "validThrough": "2026-12-02T07:31:15+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"VOSTOK SHER\"  (ВОСТОК ШЕР)",
+      "sameAs": "https://rabota.kz/company/6ae83b83b7152a0add7b9331"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

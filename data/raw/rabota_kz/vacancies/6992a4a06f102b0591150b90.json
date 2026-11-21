@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA/%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%20%D0%B2%20%D0%B4%D0%BE%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D0%BE%D0%BC%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8/6992a4a06f102b0591150b90",
+  "fetched_at": "2026-11-21T12:08:24+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OTJhNGEwNmYxMDJiMDU5MTE1MGI5MA==",
+    "cabinetId": "6992a39f6f102b0591150acd",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-16T05:01:20.989Z",
+    "position": "Преподаватель в дошкольном образовании",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6992a41d6f102b0591150b25",
+      "displayedName": null,
+      "name": "Amakids&Smartum",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6992a39f6f102b0591150acd",
+      "id": "Q29tcGFueTo2OTkyYTQxZDZmMTAyYjA1OTExNTBiMjU=",
+      "location": {
+        "name": "Уральск"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Уральск"
+    },
+    "skills": [],
+    "_id": "6992a4a06f102b0591150b90",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"4fiuf\",\"text\":\"В учебный центр требуется преподаватель английского языка для работы с детьми 1–4 классов.\\nОбязанности:\\n— Выполнение домашнего задания\\n— Подготовка к Сор/Соч\\nТребования:\\n— Педагогическое образование\\n— Опыт работы с детьми\\n— Ответственность и любовь к детям\\nДружный коллектив\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":91,\"length\":12,\"style\":\"BOLD\"},{\"offset\":158,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTJhNGEwNmYxMDJiMDU5MTE1MGI5MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6992a4a06f102b0591150b90",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6992a4a06f102b0591150b90",
+          "position": "Преподаватель в дошкольном образовании",
+          "id": "Sm9iOjY5OTJhNGEwNmYxMDJiMDU5MTE1MGI5MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6992a41d6f102b0591150b25",
+    "description": "В учебный центр требуется преподаватель английского языка для работы с детьми 1–4 классов.\nОбязанности:\n— Выполнение домашнего задания\n— Подготовка к Сор/Соч\nТребования:\n— Педагогическое образование\n— Опыт работы с детьми\n— Ответственность и любовь к детям\nДружный коллектив\n",
+    "createdAt": "2026-02-16T05:01:20.989Z",
+    "stats": {
+      "views": 104,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Преподаватель в дошкольном образовании",
+    "description": "В учебный центр требуется преподаватель английского языка для работы с детьми 1–4 классов.\nОбязанности:\n— Выполнение домашнего задания\n— Подготовка к Сор/Соч\nТребования:\n— Педагогическое образование\n— Опыт работы с детьми\n— Ответственность и любовь к детям\nДружный коллектив\n",
+    "datePosted": "2026-02-16",
+    "validThrough": "2026-03-16T05:01:20+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Amakids&Smartum",
+      "sameAs": "https://rabota.kz/company/6992a41d6f102b0591150b25"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Уральск"
+      }
+    }
+  }
+}

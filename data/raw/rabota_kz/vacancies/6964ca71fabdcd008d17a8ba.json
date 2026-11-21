@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D0%B0%D1%81%D1%81%D0%B8%D1%80-%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86/6964ca71fabdcd008d17a8ba",
+  "fetched_at": "2026-11-21T12:12:25+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NjRjYTcxZmFiZGNkMDA4ZDE3YThiYQ==",
+    "cabinetId": "6964c79ce526150051d081f5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-12T10:19:06.992Z",
+    "position": "Кассир-продавец",
+    "status": "approved",
+    "salary": {
+      "from": 200000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6964c87d3cf043005d48d660",
+      "displayedName": "Lemonday",
+      "name": "Курабаев",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-01-12T12:21:18.373Z",
+      "cabinetId": "6964c79ce526150051d081f5",
+      "id": "Q29tcGFueTo2OTY0Yzg3ZDNjZjA0MzAwNWQ0OGQ2NjA=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Клиентоориентированность",
+      "Быстрое и точное обслуживание на кассе",
+      "Работа с товаром и контроль свежести"
+    ],
+    "_id": "6964ca71fabdcd008d17a8ba",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2l85e\",\"text\":\"Какие у Вас обязанности?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1bhmn\",\"text\":\"Обслуживать покупателей на кассе быстро и вежливо\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"427uu\",\"text\":\"Консультировать по ассортименту свежих овощей, фруктов и продуктов первой необходимости\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bc2o5\",\"text\":\"Принимать оплату наличными и банковской картой\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj5gu\",\"text\":\"Следить за корректной работой кассы и кассовой дисциплиной\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bhql9\",\"text\":\"Выкладывать товар, проверять наличие и актуальность ценников\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"buoph\",\"text\":\"Контролировать сроки годности и внешний вид продукции\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"312ng\",\"text\":\"Поддерживать чистоту и порядок в торговом зале и на рабочем месте\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"66n2f\",\"text\":\"Принимать, пересчитывать и размещать товар\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"40bhc\",\"text\":\"Участвовать в инвентаризациях\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9f22h\",\"text\":\"Соблюдать стандарты обслуживания магазина Lemonday\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fp82d\",\"text\":\"Что Вы получите?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3qlpk\",\"text\":\"Стабильную заработную плату 200 000 – 350 000 ₸ без задержек\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"g83b\",\"text\":\"Сменный график 2/2 с 09:00 до 21:00\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"lr1c\",\"text\":\"Заработная плата ВСЕГДА ВОВРЕМЯ до 5-го числа каждый месяц\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":17,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7uddq\",\"text\":\"Аванс 15-го числа каждый месяц\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"drpaj\",\"text\":\"Работу рядом с домом в п. Панфилова, Талгарский район\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"d4jtc\",\"text\":\"Обучение и поддержка в первые дни работы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6bt7i\",\"text\":\"Дружный и спокойный коллектив без конфликтов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"actp\",\"text\":\"Чёткие обязанности без лишней нагрузки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7p2ae\",\"text\":\"Возможность карьерного роста (старший кассир, администратор)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"16kec\",\"text\":\"Обед за счет компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cg6rv\",\"text\":\"Как проходит отбор?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":19,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"s29v\",\"text\":\"На данную позицию мы подходим ответственно, поэтому проводим честный и понятный отбор.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvs0k\",\"text\":\"• После отклика мы связываемся с вами по телефону или WhatsApp\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"davi2\",\"text\":\"• Приглашаем в магазин для личного знакомства\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlqjv\",\"text\":\"• Проводим обучение в течение 2-3 рабочих дней\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bl9sd\",\"text\":\"• За это время вы знакомитесь с кассой, товаром и коллективом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"61lco\",\"text\":\"• После успешной стажировки вы выходите на постоянную работу\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dltfk\",\"text\":\"Мы будем рады, если вы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":23,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"estmg\",\"text\":\"• Не боитесь общения с покупателями\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c2qht\",\"text\":\"• Ответственно относитесь к работе\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7uad0\",\"text\":\"• Хотите работать в стабильной компании рядом с домом\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NjRjYTcxZmFiZGNkMDA4ZDE3YThiYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6964ca71fabdcd008d17a8ba",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6964ca71fabdcd008d17a8ba",
+          "position": "Кассир-продавец",
+          "id": "Sm9iOjY5NjRjYTcxZmFiZGNkMDA4ZDE3YThiYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6964c87d3cf043005d48d660",
+    "description": "Какие у Вас обязанности?\nОбслуживать покупателей на кассе быстро и вежливо\nКонсультировать по ассортименту свежих овощей, фруктов и продуктов первой необходимости\nПринимать оплату наличными и банковской картой\nСледить за корректной работой кассы и кассовой дисциплиной\nВыкладывать товар, проверять наличие и актуальность ценников\nКонтролировать сроки годности и внешний вид продукции\nПоддерживать чистоту и порядок в торговом зале и на рабочем месте\nПринимать, пересчитывать и размещать товар\nУчаствовать в инвентаризациях\nСоблюдать стандарты обслуживания магазина Lemonday\nЧто Вы получите?\nСтабильную заработную плату 200 000 – 350 000 ₸ без задержек\nСменный график 2/2 с 09:00 до 21:00\nЗаработная плата ВСЕГДА ВОВРЕМЯ до 5-го числа каждый месяц\nАванс 15-го числа каждый месяц\nРаботу рядом с домом в п. Панфилова, Талгарский район\nОбучение и поддержка в первые дни работы\nДружный и спокойный коллектив без конфликтов\nЧёткие обязанности без лишней нагрузки\nВозможность карьерного роста (старший кассир, администратор)\nОбед за счет компании\nКак проходит отбор?\nНа данную позицию мы подходим ответственно, поэтому проводим честный и понятный отбор.\n• После отклика мы связываемся с вами по телефону или WhatsApp\n• Приглашаем в магазин для личного знакомства\n• Проводим обучение в течение 2-3 рабочих дней\n• За это время вы знакомитесь с кассой, товаром и коллективом\n• После успешной стажировки вы выходите на постоянную работу\nМы будем рады, если вы:\n• Не боитесь общения с покупателями\n• Ответственно относитесь к работе\n• Хотите работать в стабильной компании рядом с домом",
+    "createdAt": "2026-01-12T10:18:25.805Z",
+    "stats": {
+      "views": 132,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Кассир-продавец",
+    "description": "Какие у Вас обязанности?\nОбслуживать покупателей на кассе быстро и вежливо\nКонсультировать по ассортименту свежих овощей, фруктов и продуктов первой необходимости\nПринимать оплату наличными и банковской картой\nСледить за корректной работой кассы и кассовой дисциплиной\nВыкладывать товар, проверять наличие и актуальность ценников\nКонтролировать сроки годности и внешний вид продукции\nПоддерживать чистоту и порядок в торговом зале и на рабочем месте\nПринимать, пересчитывать и размещать товар\nУчаствовать в инвентаризациях\nСоблюдать стандарты обслуживания магазина Lemonday\nЧто Вы получите?\nСтабильную заработную плату 200 000 – 350 000 ₸ без задержек\nСменный график 2/2 с 09:00 до 21:00\nЗаработная плата ВСЕГДА ВОВРЕМЯ до 5-го числа каждый месяц\nАванс 15-го числа каждый месяц\nРаботу рядом с домом в п. Панфилова, Талгарский район\nОбучение и поддержка в первые дни работы\nДружный и спокойный коллектив без конфликтов\nЧёткие обязанности без лишней нагрузки\nВозможность карьерного роста (старший кассир, администратор)\nОбед за счет компании\nКак проходит отбор?\nНа данную позицию мы подходим ответственно, поэтому проводим честный и понятный отбор.\n• После отклика мы связываемся с вами по телефону или WhatsApp\n• Приглашаем в магазин для личного знакомства\n• Проводим обучение в течение 2-3 рабочих дней\n• За это время вы знакомитесь с кассой, товаром и коллективом\n• После успешной стажировки вы выходите на постоянную работу\nМы будем рады, если вы:\n• Не боитесь общения с покупателями\n• Ответственно относитесь к работе\n• Хотите работать в стабильной компании рядом с домом",
+    "datePosted": "2026-01-12",
+    "validThrough": "2026-02-12T10:18:25+00:00",
+    "employmentType": [
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Lemonday",
+      "sameAs": "https://rabota.kz/company/6964c87d3cf043005d48d660"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

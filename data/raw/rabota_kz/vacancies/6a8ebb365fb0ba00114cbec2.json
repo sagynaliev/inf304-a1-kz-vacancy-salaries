@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A3%D1%81%D1%82%D1%8C-%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86/6a8ebb365fb0ba00114cbec2",
+  "fetched_at": "2026-11-21T11:48:59+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhOGViYjM2NWZiMGJhMDAxMTRjYmVjMg==",
+    "cabinetId": "6a8eb7945fb0ba00114cbc5f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-26T10:11:25.073Z",
+    "position": "Продавец",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a8eb9e50a14e50045870c47",
+      "displayedName": "Скрепка",
+      "name": "Канц Снаб Сервис",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a8eb7945fb0ba00114cbc5f",
+      "id": "Q29tcGFueTo2YThlYjllNTBhMTRlNTAwNDU4NzBjNDc=",
+      "location": {
+        "name": "Усть-Каменогорск"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Усть-Каменогорск"
+    },
+    "skills": [
+      "Знание 1С приветствуется",
+      "Внимательность",
+      "Ответственность"
+    ],
+    "_id": "6a8ebb365fb0ba00114cbec2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"cp42i\",\"text\":\"На постоянную работу в магазин канцелярских товаров «Скрепка»\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dkdg\",\"text\":\"\\nГрафик работы: — с 9:00 до 18:00 — суббота по графику — воскресенье выходной\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"chqnc\",\"text\":\"\\nУсловия: — полный соцпакет — стабильная работа\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4vv3g\",\"text\":\"\\nТребования: — городская прописка — без вредных привычек — опыт работы приветствуется\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2rg2e\",\"text\":\"\\nЗарплата: от 180 000 до 200 000 тенге.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"diatm\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6694a\",\"text\":\"Тел +7-701-6659-850 Олег Владимирович (директор)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOGViYjM2NWZiMGJhMDAxMTRjYmVjMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a8ebb365fb0ba00114cbec2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a8ebb365fb0ba00114cbec2",
+          "position": "Продавец",
+          "id": "Sm9iOjZhOGViYjM2NWZiMGJhMDAxMTRjYmVjMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a8eb9e50a14e50045870c47",
+    "description": "На постоянную работу в магазин канцелярских товаров «Скрепка»\n\nГрафик работы: — с 9:00 до 18:00 — суббота по графику — воскресенье выходной\n\nУсловия: — полный соцпакет — стабильная работа\n\nТребования: — городская прописка — без вредных привычек — опыт работы приветствуется\n\nЗарплата: от 180 000 до 200 000 тенге.\n\nТел +7-701-6659-850 Олег Владимирович (директор)",
+    "createdAt": "2026-08-26T10:08:54.600Z",
+    "stats": {
+      "views": 134,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец",
+    "description": "На постоянную работу в магазин канцелярских товаров «Скрепка»\n\nГрафик работы: — с 9:00 до 18:00 — суббота по графику — воскресенье выходной\n\nУсловия: — полный соцпакет — стабильная работа\n\nТребования: — городская прописка — без вредных привычек — опыт работы приветствуется\n\nЗарплата: от 180 000 до 200 000 тенге.\n\nТел +7-701-6659-850 Олег Владимирович (директор)",
+    "datePosted": "2026-08-26",
+    "validThrough": "2026-09-26T10:08:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Скрепка",
+      "sameAs": "https://rabota.kz/company/6a8eb9e50a14e50045870c47"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Усть-Каменогорск"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6a0fe13637024a00212b25c5",
+  "fetched_at": "2026-11-21T11:59:54+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMGZlMTM2MzcwMjRhMDAyMTJiMjVjNQ==",
+    "cabinetId": "6a0fe04208ad630011c2d16d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-22T04:53:44.713Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 1000000,
+      "to": 1200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0fe09808ad630011c2d193",
+      "displayedName": "ТОО Примавто",
+      "name": "Примавто",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-22T12:54:48.423Z",
+      "cabinetId": "6a0fe04208ad630011c2d16d",
+      "id": "Q29tcGFueTo2YTBmZTA5ODA4YWQ2MzAwMTFjMmQxOTM=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "watch"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Права СЕ",
+      "Грузоперевозки",
+      "Ответственность"
+    ],
+    "_id": "6a0fe13637024a00212b25c5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"2fkbv\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f65hj\",\"text\":\"Международная транспортная компания - лидер на рынке в области международных перевозок автомобильным транспортом, приглашает водителей категории СЕ на собственные автомобили.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":37,\"style\":\"BOLD\"},{\"offset\":125,\"length\":9,\"style\":\"BOLD\"},{\"offset\":135,\"length\":39,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4d96g\",\"text\":\"Основные направления перевозок: СНГ, Азия, Европа.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":31,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4es6e\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a0is7\",\"text\":\"Опыт работы водителем-международником от 6 месяцев.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"sk93\",\"text\":\"Умение работать с сопроводительными документами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c62fg\",\"text\":\"Мы гарантируем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4mor\",\"text\":\"Высокую и своевременную оплату труда.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e660v\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ko3q\",\"text\":\"Наши преимущества:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ae0tn\",\"text\":\"Сопровождение водителя в рейсе 24 часа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7k753\",\"text\":\"Своя ремонтная база.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1rf49\",\"text\":\"Корпоративная мобильная связь за счёт компании.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fim1u\",\"text\":\"Социальные программы для водителей и их семей.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGZlMTM2MzcwMjRhMDAyMTJiMjVjNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0fe13637024a00212b25c5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0fe13637024a00212b25c5",
+          "position": "Водитель",
+          "id": "Sm9iOjZhMGZlMTM2MzcwMjRhMDAyMTJiMjVjNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0fe09808ad630011c2d193",
+    "description": " \nМеждународная транспортная компания - лидер на рынке в области международных перевозок автомобильным транспортом, приглашает водителей категории СЕ на собственные автомобили.\nОсновные направления перевозок: СНГ, Азия, Европа.\nТребования:\nОпыт работы водителем-международником от 6 месяцев.\nУмение работать с сопроводительными документами.\nМы гарантируем:\nВысокую и своевременную оплату труда.\nОфициальное трудоустройство.\nНаши преимущества:\nСопровождение водителя в рейсе 24 часа.\nСвоя ремонтная база.\nКорпоративная мобильная связь за счёт компании.\nСоциальные программы для водителей и их семей.",
+    "createdAt": "2026-05-22T04:53:10.432Z",
+    "stats": {
+      "views": 322,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": " \nМеждународная транспортная компания - лидер на рынке в области международных перевозок автомобильным транспортом, приглашает водителей категории СЕ на собственные автомобили.\nОсновные направления перевозок: СНГ, Азия, Европа.\nТребования:\nОпыт работы водителем-международником от 6 месяцев.\nУмение работать с сопроводительными документами.\nМы гарантируем:\nВысокую и своевременную оплату труда.\nОфициальное трудоустройство.\nНаши преимущества:\nСопровождение водителя в рейсе 24 часа.\nСвоя ремонтная база.\nКорпоративная мобильная связь за счёт компании.\nСоциальные программы для водителей и их семей.",
+    "datePosted": "2026-05-22",
+    "validThrough": "2026-06-22T04:53:10+00:00",
+    "employmentType": [
+      "full",
+      "watch"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Примавто",
+      "sameAs": "https://rabota.kz/company/6a0fe09808ad630011c2d193"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

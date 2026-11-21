@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D0%B1%D0%BE%D1%80%D1%89%D0%B8%D0%BA/6975cac97dfde7003944150d",
+  "fetched_at": "2026-11-21T12:09:53+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NzVjYWM5N2RmZGU3MDAzOTQ0MTUwZA==",
+    "cabinetId": "6975c99392fead0051cc9259",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-01-25T07:49:04.526Z",
+    "position": "Сборщик",
+    "status": "approved",
+    "salary": {
+      "from": 1,
+      "to": 20000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6975ca37264d62001156b87a",
+      "displayedName": "Зиновьева ",
+      "name": "Зиновьева",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6975c99392fead0051cc9259",
+      "id": "Q29tcGFueTo2OTc1Y2EzNzI2NGQ2MjAwMTE1NmI4N2E=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Знать весь цикл производства мягкой мебели ",
+      "Ответственность ",
+      "Исполнительность"
+    ],
+    "_id": "6975cac97dfde7003944150d",
+    "jobVisibility": "published",
+    "descriptionRaw": "Знать весь цикл производства мягкой мебели, ответственность, исполнительность, умение работать в команде, оплата за сдельная, за объем выполненных работ ",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NzVjYWM5N2RmZGU3MDAzOTQ0MTUwZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6975cac97dfde7003944150d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6975cac97dfde7003944150d",
+          "position": "Сборщик",
+          "id": "Sm9iOjY5NzVjYWM5N2RmZGU3MDAzOTQ0MTUwZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6975ca37264d62001156b87a",
+    "description": "Знать весь цикл производства мягкой мебели, ответственность, исполнительность, умение работать в команде, оплата за сдельная, за объем выполненных работ ",
+    "createdAt": "2026-01-25T07:48:25.236Z",
+    "stats": {
+      "views": 107,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сборщик",
+    "description": "Знать весь цикл производства мягкой мебели, ответственность, исполнительность, умение работать в команде, оплата за сдельная, за объем выполненных работ ",
+    "datePosted": "2026-01-25",
+    "validThrough": "2026-02-25T07:48:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Зиновьева ",
+      "sameAs": "https://rabota.kz/company/6975ca37264d62001156b87a"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 20000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

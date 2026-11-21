@@ -1,0 +1,111 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B5%D0%B4%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B0/6a460d21b82d270011b46fea",
+  "fetched_at": "2026-11-21T11:54:44+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhNDYwZDIxYjgyZDI3MDAxMWI0NmZlYQ==",
+    "cabinetId": "5f4e1f8a83e8d6000ff55ab5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-06T05:10:25.452Z",
+    "position": "Медсестра",
+    "status": "approved",
+    "salary": {
+      "from": 10000,
+      "to": 20000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "68e353523a315300a516eb18",
+      "displayedName": "Лечебный центр ИФС",
+      "name": "Лечебный центр ИФС",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5f4e1f8a83e8d6000ff55ab5",
+      "id": "Q29tcGFueTo2OGUzNTM1MjNhMzE1MzAwYTUxNmViMTg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial",
+      "piecework",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Медицинское образование",
+      "Стаж более 2 лет"
+    ],
+    "_id": "6a460d21b82d270011b46fea",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"dsbv5\",\"text\":\"Введение внутримышечных и внутривенных инъекций.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"265h2\",\"text\":\"Уборка/содержание кабинета в в чистоте.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"45kkk\",\"text\":\"Оплата 50/50 ежедневно. На руки выходит 10-15 тыс. тг/ в день.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"53ht2\",\"text\":\"Официальное оформление.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3kc13\",\"text\":\"Медицинское образование обязательно.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6101e\",\"text\":\"ПН-ПТ с 8:00 - 16:00, СБ-ВС с 9:00 - 13:00.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"831ps\",\"text\":\"8 777 178 34 40 Людмила Александровна\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b73gd\",\"text\":\"302 02 59\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c569j\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"at2i6\",\"text\":\"ТОО Лечебный центр ИФС\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"73tkg\",\"text\":\"ул. Прокофьева д.16. Тастак-2.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"90oik\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNDYwZDIxYjgyZDI3MDAxMWI0NmZlYQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a460d21b82d270011b46fea",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a460d21b82d270011b46fea",
+          "position": "Медсестра",
+          "id": "Sm9iOjZhNDYwZDIxYjgyZDI3MDAxMWI0NmZlYQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "68e353523a315300a516eb18",
+    "description": "Введение внутримышечных и внутривенных инъекций.\nУборка/содержание кабинета в в чистоте.\nОплата 50/50 ежедневно. На руки выходит 10-15 тыс. тг/ в день.\nОфициальное оформление.\nМедицинское образование обязательно.\nПН-ПТ с 8:00 - 16:00, СБ-ВС с 9:00 - 13:00.\n8 777 178 34 40 Людмила Александровна\n302 02 59\n\nТОО Лечебный центр ИФС\nул. Прокофьева д.16. Тастак-2.\n",
+    "createdAt": "2026-07-02T07:02:57.786Z",
+    "stats": {
+      "views": 164,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Медсестра",
+    "description": "Введение внутримышечных и внутривенных инъекций.\nУборка/содержание кабинета в в чистоте.\nОплата 50/50 ежедневно. На руки выходит 10-15 тыс. тг/ в день.\nОфициальное оформление.\nМедицинское образование обязательно.\nПН-ПТ с 8:00 - 16:00, СБ-ВС с 9:00 - 13:00.\n8 777 178 34 40 Людмила Александровна\n302 02 59\n\nТОО Лечебный центр ИФС\nул. Прокофьева д.16. Тастак-2.\n",
+    "datePosted": "2026-07-02",
+    "validThrough": "2026-08-02T07:02:57+00:00",
+    "employmentType": [
+      "partial",
+      "piecework",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Лечебный центр ИФС",
+      "sameAs": "https://rabota.kz/company/68e353523a315300a516eb18"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 20000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

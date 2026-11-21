@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D0%B9%D0%B7%D0%B5%D1%80/6a644237e4f7c600a571323d",
+  "fetched_at": "2026-11-21T11:53:04+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNjQ0MjM3ZTRmN2M2MDBhNTcxMzIzZA==",
+    "cabinetId": "6a64409e5588f50081dfbb28",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-25T04:57:27.994Z",
+    "position": "Супервайзер",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a644134c2abe5002d567674",
+      "displayedName": null,
+      "name": "Global Cleaning Astana",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a64409e5588f50081dfbb28",
+      "id": "Q29tcGFueTo2YTY0NDEzNGMyYWJlNTAwMmQ1Njc2NzQ=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [],
+    "_id": "6a644237e4f7c600a571323d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7hdsc\",\"text\":\"Требуется супервайзер\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"22j3q\",\"text\":\"В клининговую компанию требуется супервайзер.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvors\",\"text\":\"Условия:\\nЗаработная плата: 300 000 ₸\\nГрафик работы:\\nПонедельник – пятница: с 08:00 до 17:00\\nСуббота: с 08:00 до 14:00\\nВоскресенье – выходной\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"321f7\",\"text\":\"Требования:\\nОтветственность и организованность.\\nУмение работать с персоналом.\\nУмение ставить задачи и контролировать их выполнение.\\nЗнание русского и казахского языков обязательно.\\nКоммуникабельность, стрессоустойчивость и умение решать конфликтные ситуации.\\nГотовность к разъездному характеру работы. \\nОпыт работы на аналогичной должности приветствуется.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"coer9\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNjQ0MjM3ZTRmN2M2MDBhNTcxMzIzZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a644237e4f7c600a571323d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a644237e4f7c600a571323d",
+          "position": "Супервайзер",
+          "id": "Sm9iOjZhNjQ0MjM3ZTRmN2M2MDBhNTcxMzIzZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a644134c2abe5002d567674",
+    "description": "Требуется супервайзер\n\nВ клининговую компанию требуется супервайзер.\n\nУсловия:\nЗаработная плата: 300 000 ₸\nГрафик работы:\nПонедельник – пятница: с 08:00 до 17:00\nСуббота: с 08:00 до 14:00\nВоскресенье – выходной\n\nТребования:\nОтветственность и организованность.\nУмение работать с персоналом.\nУмение ставить задачи и контролировать их выполнение.\nЗнание русского и казахского языков обязательно.\nКоммуникабельность, стрессоустойчивость и умение решать конфликтные ситуации.\nГотовность к разъездному характеру работы. \nОпыт работы на аналогичной должности приветствуется.\n\n",
+    "createdAt": "2026-07-25T04:57:27.993Z",
+    "stats": {
+      "views": 146,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Супервайзер",
+    "description": "Требуется супервайзер\n\nВ клининговую компанию требуется супервайзер.\n\nУсловия:\nЗаработная плата: 300 000 ₸\nГрафик работы:\nПонедельник – пятница: с 08:00 до 17:00\nСуббота: с 08:00 до 14:00\nВоскресенье – выходной\n\nТребования:\nОтветственность и организованность.\nУмение работать с персоналом.\nУмение ставить задачи и контролировать их выполнение.\nЗнание русского и казахского языков обязательно.\nКоммуникабельность, стрессоустойчивость и умение решать конфликтные ситуации.\nГотовность к разъездному характеру работы. \nОпыт работы на аналогичной должности приветствуется.\n\n",
+    "datePosted": "2026-07-25",
+    "validThrough": "2026-08-25T04:57:27+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Global Cleaning Astana",
+      "sameAs": "https://rabota.kz/company/6a644134c2abe5002d567674"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

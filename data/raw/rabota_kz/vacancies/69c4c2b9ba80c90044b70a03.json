@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%20%D0%BE%D0%BF%D1%82%D0%B8%D0%BA%D0%B8/69c4c2b9ba80c90044b70a03",
+  "fetched_at": "2026-11-21T12:05:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5YzRjMmI5YmE4MGM5MDA0NGI3MGEwMw==",
+    "cabinetId": "5b0e3ebf83419100016ed6be",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-26T05:23:05.072Z",
+    "position": "Мастер оптики",
+    "status": "approved",
+    "salary": {
+      "from": 500000,
+      "to": 750000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5b0e3ebf83419100016ed6c1",
+      "displayedName": null,
+      "name": "ESOptical",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2018-05-30T06:03:43.392Z",
+      "cabinetId": "5b0e3ebf83419100016ed6be",
+      "id": "Q29tcGFueTo1YjBlM2ViZjgzNDE5MTAwMDE2ZWQ2YzE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Изготовление сложных очков",
+      "Ремонт оправ"
+    ],
+    "_id": "69c4c2b9ba80c90044b70a03",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"56t3n\",\"text\":\"Требуется мастер по изготовлению очков любой сложности, мелкий ремонт. График 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YzRjMmI5YmE4MGM5MDA0NGI3MGEwMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69c4c2b9ba80c90044b70a03",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69c4c2b9ba80c90044b70a03",
+          "position": "Мастер оптики",
+          "id": "Sm9iOjY5YzRjMmI5YmE4MGM5MDA0NGI3MGEwMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5b0e3ebf83419100016ed6c1",
+    "description": "Требуется мастер по изготовлению очков любой сложности, мелкий ремонт. График 5/2",
+    "createdAt": "2026-03-26T05:23:05.071Z",
+    "stats": {
+      "views": 103,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Мастер оптики",
+    "description": "Требуется мастер по изготовлению очков любой сложности, мелкий ремонт. График 5/2",
+    "datePosted": "2026-03-26",
+    "validThrough": "2026-04-26T05:23:05+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ESOptical",
+      "sameAs": "https://rabota.kz/company/5b0e3ebf83419100016ed6c1"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 750000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

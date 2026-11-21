@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82%201%D0%A1%20/69e86a8ebede79005dcb8857",
+  "fetched_at": "2026-11-21T12:02:56+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZTg2YThlYmVkZTc5MDA1ZGNiODg1Nw==",
+    "cabinetId": "69e1b7f56cb3e10135b92fd4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-22T06:28:30.811Z",
+    "position": "Консультант 1С ",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 300000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69e70a1e3d9ce30351054929",
+      "displayedName": "POSCENTER.KZ",
+      "name": "\"SMART COMMERCE KAZAKHSTAN\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-21T12:35:35.444Z",
+      "cabinetId": "69e1b7f56cb3e10135b92fd4",
+      "id": "Q29tcGFueTo2OWU3MGExZTNkOWNlMzAzNTEwNTQ5Mjk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "1С",
+      "Консультирование клиентов",
+      "Самостоятельность"
+    ],
+    "_id": "69e86a8ebede79005dcb8857",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"b7t57\",\"text\":\" Ищем консультанта 1С в POSCENTER (Астана)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8ou6r\",\"text\":\"Хочешь работать с 1С не только в базе, а реально помогать магазинам, кафе и аптекам зарабатывать больше? Тогда тебе к нам!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p45u\",\"text\":\"Что ты будешь делать:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fv6h\",\"text\":\"Консультировать клиентов по нашим программам 1С (ONE, Retail, Pro, Cash)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fnesc\",\"text\":\"Настраивать интеграции с Kaspi QR, Telegram, маркетплейсами и эквайрингом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ffn33\",\"text\":\"Настраивать 1С под нужды клиента (средний уровень), права интерфейсы и прочие не сложные настройки\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2n79b\",\"text\":\"Выезжать к клиентам или помогать удалённо при запуске магазина\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9i5fa\",\"text\":\"Обучать продавцов и владельцев бизнеса, консультировать\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7m89l\",\"text\":\"Участвовать в интересных проектах «под ключ»\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9v2j8\",\"text\":\"Кого мы ищем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p4ml\",\"text\":\"Опыт работы консультантом 1С от 1–3 лет\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6373v\",\"text\":\"Хорошо знаешь розничную торговлю (приход, продажа, инвентаризация, базовая торговый маркетинг)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4p4h\",\"text\":\"Опыт интеграций 1С с POS-системами, банками или сервисами — большой плюс\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahj61\",\"text\":\"Умеешь просто и понятно объяснять даже неспециалистам\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"atjb6\",\"text\":\"Самостоятельный, быстро учишься и доводить задачи до конца\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ukqk\",\"text\":\"Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"78dhj\",\"text\":\"Зарплата от 300 000 тенге на руки (фикс + KPI, можно зарабатывать больше)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":12,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6c6ol\",\"text\":\"График 6/1 (будни 9:00–18:00, суббота 10:00–15:00)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dkqbj\",\"text\":\"Такси на все выезды — за счёт компании (редки, в основном удаленка энидеск)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fsheh\",\"text\":\"Техника и все необходимые доступы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cbb1g\",\"text\":\"Обучение, современные проекты и возможность расти до ведущего консультанта или руководителя проектов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ahkha\",\"text\":\"Дружная команда и стабильная компания\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b738h\",\"text\":\"Если устал от скучной рутины и хочешь живую, полезную работу с 1С — присылай резюме!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fb106\",\"text\":\"Напиши 1–2 предложения про самый интересный проект с 1С, который ты делал(а). Ответим быстро! \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cr0f6\",\"text\":\"POSCENTER — лидер автоматизации торговли в Казахстане уже больше 16 лет. Ждём в свою команду! \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZTg2YThlYmVkZTc5MDA1ZGNiODg1Nw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69e86a8ebede79005dcb8857",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69e86a8ebede79005dcb8857",
+          "position": "Консультант 1С ",
+          "id": "Sm9iOjY5ZTg2YThlYmVkZTc5MDA1ZGNiODg1Nw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69e70a1e3d9ce30351054929",
+    "description": " Ищем консультанта 1С в POSCENTER (Астана)\nХочешь работать с 1С не только в базе, а реально помогать магазинам, кафе и аптекам зарабатывать больше? Тогда тебе к нам!\nЧто ты будешь делать:\nКонсультировать клиентов по нашим программам 1С (ONE, Retail, Pro, Cash)\nНастраивать интеграции с Kaspi QR, Telegram, маркетплейсами и эквайрингом\nНастраивать 1С под нужды клиента (средний уровень), права интерфейсы и прочие не сложные настройки\nВыезжать к клиентам или помогать удалённо при запуске магазина\nОбучать продавцов и владельцев бизнеса, консультировать\nУчаствовать в интересных проектах «под ключ»\nКого мы ищем:\nОпыт работы консультантом 1С от 1–3 лет\nХорошо знаешь розничную торговлю (приход, продажа, инвентаризация, базовая торговый маркетинг)\nОпыт интеграций 1С с POS-системами, банками или сервисами — большой плюс\nУмеешь просто и понятно объяснять даже неспециалистам\nСамостоятельный, быстро учишься и доводить задачи до конца\nЧто мы предлагаем:\nЗарплата от 300 000 тенге на руки (фикс + KPI, можно зарабатывать больше)\nГрафик 6/1 (будни 9:00–18:00, суббота 10:00–15:00)\nТакси на все выезды — за счёт компании (редки, в основном удаленка энидеск)\nТехника и все необходимые доступы\nОбучение, современные проекты и возможность расти до ведущего консультанта или руководителя проектов\nДружная команда и стабильная компания\nЕсли устал от скучной рутины и хочешь живую, полезную работу с 1С — присылай резюме!\nНапиши 1–2 предложения про самый интересный проект с 1С, который ты делал(а). Ответим быстро! \nPOSCENTER — лидер автоматизации торговли в Казахстане уже больше 16 лет. Ждём в свою команду! ",
+    "createdAt": "2026-04-22T06:28:30.797Z",
+    "stats": {
+      "views": 69,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Консультант 1С ",
+    "description": " Ищем консультанта 1С в POSCENTER (Астана)\nХочешь работать с 1С не только в базе, а реально помогать магазинам, кафе и аптекам зарабатывать больше? Тогда тебе к нам!\nЧто ты будешь делать:\nКонсультировать клиентов по нашим программам 1С (ONE, Retail, Pro, Cash)\nНастраивать интеграции с Kaspi QR, Telegram, маркетплейсами и эквайрингом\nНастраивать 1С под нужды клиента (средний уровень), права интерфейсы и прочие не сложные настройки\nВыезжать к клиентам или помогать удалённо при запуске магазина\nОбучать продавцов и владельцев бизнеса, консультировать\nУчаствовать в интересных проектах «под ключ»\nКого мы ищем:\nОпыт работы консультантом 1С от 1–3 лет\nХорошо знаешь розничную торговлю (приход, продажа, инвентаризация, базовая торговый маркетинг)\nОпыт интеграций 1С с POS-системами, банками или сервисами — большой плюс\nУмеешь просто и понятно объяснять даже неспециалистам\nСамостоятельный, быстро учишься и доводить задачи до конца\nЧто мы предлагаем:\nЗарплата от 300 000 тенге на руки (фикс + KPI, можно зарабатывать больше)\nГрафик 6/1 (будни 9:00–18:00, суббота 10:00–15:00)\nТакси на все выезды — за счёт компании (редки, в основном удаленка энидеск)\nТехника и все необходимые доступы\nОбучение, современные проекты и возможность расти до ведущего консультанта или руководителя проектов\nДружная команда и стабильная компания\nЕсли устал от скучной рутины и хочешь живую, полезную работу с 1С — присылай резюме!\nНапиши 1–2 предложения про самый интересный проект с 1С, который ты делал(а). Ответим быстро! \nPOSCENTER — лидер автоматизации торговли в Казахстане уже больше 16 лет. Ждём в свою команду! ",
+    "datePosted": "2026-04-22",
+    "validThrough": "2026-05-22T06:28:30+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "POSCENTER.KZ",
+      "sameAs": "https://rabota.kz/company/69e70a1e3d9ce30351054929"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 300000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

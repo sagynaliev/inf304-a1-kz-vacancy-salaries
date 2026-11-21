@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%81%D0%BA%D0%B5%D0%BB%D0%B5%D0%BD/%D0%A1%D0%B2%D0%B0%D1%80%D1%89%D0%B8%D0%BA/6a2fa04986c0d10039487ee9",
+  "fetched_at": "2026-11-21T11:57:10+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMmZhMDQ5ODZjMGQxMDAzOTQ4N2VlOQ==",
+    "cabinetId": "6a2f9eb286c0d10039487df4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-15T06:50:05.675Z",
+    "position": "Сварщик",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 450000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2f9fe11fe002002d687193",
+      "displayedName": null,
+      "name": "NurTech",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-06-15T09:25:33.900Z",
+      "cabinetId": "6a2f9eb286c0d10039487df4",
+      "id": "Q29tcGFueTo2YTJmOWZlMTFmZTAwMjAwMmQ2ODcxOTM=",
+      "location": {
+        "name": "Каскелен"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Каскелен"
+    },
+    "skills": [],
+    "_id": "6a2fa04986c0d10039487ee9",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"c303n\",\"text\":\"Требуется сварщик на производство нестандартного промышленного оборудования в г. Каскелен\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmZhMDQ5ODZjMGQxMDAzOTQ4N2VlOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2fa04986c0d10039487ee9",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2fa04986c0d10039487ee9",
+          "position": "Сварщик",
+          "id": "Sm9iOjZhMmZhMDQ5ODZjMGQxMDAzOTQ4N2VlOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2f9fe11fe002002d687193",
+    "description": "Требуется сварщик на производство нестандартного промышленного оборудования в г. Каскелен",
+    "createdAt": "2026-06-15T06:48:41.367Z",
+    "stats": {
+      "views": 48,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Сварщик",
+    "description": "Требуется сварщик на производство нестандартного промышленного оборудования в г. Каскелен",
+    "datePosted": "2026-06-15",
+    "validThrough": "2026-07-15T06:48:41+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "NurTech",
+      "sameAs": "https://rabota.kz/company/6a2f9fe11fe002002d687193"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 450000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Каскелен"
+      }
+    }
+  }
+}

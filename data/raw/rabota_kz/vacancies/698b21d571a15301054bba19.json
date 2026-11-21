@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9C%D0%BE%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D1%80/698b21d571a15301054bba19",
+  "fetched_at": "2026-11-21T12:08:49+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5OGIyMWQ1NzFhMTUzMDEwNTRiYmExOQ==",
+    "cabinetId": "698b1ef062395900e170738e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-10T12:17:40.044Z",
+    "position": "Монтажер",
+    "status": "approved",
+    "salary": {
+      "from": 1000,
+      "to": 2000,
+      "currency": "USD"
+    },
+    "info": [],
+    "company": {
+      "_id": "698b20b9befb4200ed44cad2",
+      "displayedName": "Konexta.agency",
+      "name": "Панфилов О.Е",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "698b1ef062395900e170738e",
+      "id": "Q29tcGFueTo2OThiMjBiOWJlZmI0MjAwZWQ0NGNhZDI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Adobe Premiere ",
+      "Video Editing "
+    ],
+    "_id": "698b21d571a15301054bba19",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9gnmi\",\"text\":\"Роль сосредоточена на монтаже промо-видео,\\nсоздании эффектного и вовлекающего контента для наших проектов. (shortical - приложение есть в app store и google play market).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8cefg\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"9728c\",\"text\":\"Минимум 1 года подтверждённого опыта профессионального видеомонтажа в сфере промо и/или телесериалов и/или рекламы и/или короткометражных драм.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c5c12\",\"text\":\"Уверенное владение Adobe Premiere (предпочтительно) или другим профессиональным программным обеспечением для видеомонтажа.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3g92a\",\"text\":\"Хорошее знание английского языка - способность понимать и монтировать контент на английском языке, а также работать с брифами на английском (письменными и устными).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4ggik\",\"text\":\"Полная занятость\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2l9lh\",\"text\":\"График: 5/2\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7s03\",\"text\":\"Рабочие часы: 8\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7oj2m\",\"text\":\"Формат работы: удалённо\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OGIyMWQ1NzFhMTUzMDEwNTRiYmExOQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "698b21d571a15301054bba19",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "698b21d571a15301054bba19",
+          "position": "Монтажер",
+          "id": "Sm9iOjY5OGIyMWQ1NzFhMTUzMDEwNTRiYmExOQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "698b20b9befb4200ed44cad2",
+    "description": "Роль сосредоточена на монтаже промо-видео,\nсоздании эффектного и вовлекающего контента для наших проектов. (shortical - приложение есть в app store и google play market).\nТребования:\nМинимум 1 года подтверждённого опыта профессионального видеомонтажа в сфере промо и/или телесериалов и/или рекламы и/или короткометражных драм.\nУверенное владение Adobe Premiere (предпочтительно) или другим профессиональным программным обеспечением для видеомонтажа.\nХорошее знание английского языка - способность понимать и монтировать контент на английском языке, а также работать с брифами на английском (письменными и устными).\nПолная занятость\nГрафик: 5/2\nРабочие часы: 8\nФормат работы: удалённо",
+    "createdAt": "2026-02-10T12:17:25.716Z",
+    "stats": {
+      "views": 155,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Монтажер",
+    "description": "Роль сосредоточена на монтаже промо-видео,\nсоздании эффектного и вовлекающего контента для наших проектов. (shortical - приложение есть в app store и google play market).\nТребования:\nМинимум 1 года подтверждённого опыта профессионального видеомонтажа в сфере промо и/или телесериалов и/или рекламы и/или короткометражных драм.\nУверенное владение Adobe Premiere (предпочтительно) или другим профессиональным программным обеспечением для видеомонтажа.\nХорошее знание английского языка - способность понимать и монтировать контент на английском языке, а также работать с брифами на английском (письменными и устными).\nПолная занятость\nГрафик: 5/2\nРабочие часы: 8\nФормат работы: удалённо",
+    "datePosted": "2026-02-10",
+    "validThrough": "2026-03-10T12:17:25+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Konexta.agency",
+      "sameAs": "https://rabota.kz/company/698b20b9befb4200ed44cad2"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "USD",
+      "value": 2000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

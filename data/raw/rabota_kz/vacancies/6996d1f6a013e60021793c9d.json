@@ -1,0 +1,107 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BB%D0%BE%D0%B3%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B5/6996d1f6a013e60021793c9d",
+  "fetched_at": "2026-11-21T12:08:00+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OTZkMWY2YTAxM2U2MDAyMTc5M2M5ZA==",
+    "cabinetId": "6996d0c2d7e7350099603040",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-19T09:03:50.222Z",
+    "position": "Менеджер по логистике",
+    "status": "approved",
+    "salary": {
+      "from": 50000,
+      "to": null,
+      "currency": "RUB"
+    },
+    "info": [],
+    "company": {
+      "_id": "6996d140a013e60021793be9",
+      "displayedName": "ООО Шипфаст-карго",
+      "name": "Шипфаст-карго",
+      "orgType": 14,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6996d0c2d7e7350099603040",
+      "id": "Q29tcGFueTo2OTk2ZDE0MGEwMTNlNjAwMjE3OTNiZTk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Адекватность",
+      "Умение вести переговоры по телефону"
+    ],
+    "_id": "6996d1f6a013e60021793c9d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"934fg\",\"text\":\"Ищем сотрудника, на поиск перевозчиков по актуальным грузам. Желательно человек с опытом, у которого уже есть наработанные контакты перевозчиков. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ao9u\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5d4nc\",\"text\":\"Основные направления это Европа, Беларусь - Казахстан, Узбекистан. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6pjt4\",\"text\":\"Китай - Россия, Беларусь\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTZkMWY2YTAxM2U2MDAyMTc5M2M5ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6996d1f6a013e60021793c9d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6996d1f6a013e60021793c9d",
+          "position": "Менеджер по логистике",
+          "id": "Sm9iOjY5OTZkMWY2YTAxM2U2MDAyMTc5M2M5ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6996d140a013e60021793be9",
+    "description": "Ищем сотрудника, на поиск перевозчиков по актуальным грузам. Желательно человек с опытом, у которого уже есть наработанные контакты перевозчиков. \n\nОсновные направления это Европа, Беларусь - Казахстан, Узбекистан. \nКитай - Россия, Беларусь",
+    "createdAt": "2026-02-19T09:03:50.220Z",
+    "stats": {
+      "views": 173,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по логистике",
+    "description": "Ищем сотрудника, на поиск перевозчиков по актуальным грузам. Желательно человек с опытом, у которого уже есть наработанные контакты перевозчиков. \n\nОсновные направления это Европа, Беларусь - Казахстан, Узбекистан. \nКитай - Россия, Беларусь",
+    "datePosted": "2026-02-19",
+    "validThrough": "2026-03-19T09:03:50+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ООО Шипфаст-карго",
+      "sameAs": "https://rabota.kz/company/6996d140a013e60021793be9"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "RUB",
+      "value": 50000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

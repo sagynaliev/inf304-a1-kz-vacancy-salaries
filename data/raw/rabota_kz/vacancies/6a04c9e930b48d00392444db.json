@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D0%B5%D1%86-%D0%BA%D0%B0%D1%81%D1%81%D0%B8%D1%80/6a04c9e930b48d00392444db",
+  "fetched_at": "2026-11-21T12:01:06+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhMDRjOWU5MzBiNDhkMDAzOTI0NDRkYg==",
+    "cabinetId": "6a04c8f44fc33c0011c3a82d",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-13T18:58:49.410Z",
+    "position": "Продавец-кассир",
+    "status": "approved",
+    "salary": {
+      "from": 180000,
+      "to": 230000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a04c97c4fc33c0011c3a87c",
+      "displayedName": "Магазин канц товаров ",
+      "name": "Тен",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2026-05-14T12:42:35.797Z",
+      "cabinetId": "6a04c8f44fc33c0011c3a82d",
+      "id": "Q29tcGFueTo2YTA0Yzk3YzRmYzMzYzAwMTFjM2E4N2M=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Опыт в 1С; шустрость и легкообучаемость"
+    ],
+    "_id": "6a04c9e930b48d00392444db",
+    "jobVisibility": "published",
+    "descriptionRaw": null,
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMDRjOWU5MzBiNDhkMDAzOTI0NDRkYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a04c9e930b48d00392444db",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a04c9e930b48d00392444db",
+          "position": "Продавец-кассир",
+          "id": "Sm9iOjZhMDRjOWU5MzBiNDhkMDAzOTI0NDRkYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a04c97c4fc33c0011c3a87c",
+    "description": null,
+    "createdAt": "2026-05-13T18:58:49.409Z",
+    "stats": {
+      "views": 175,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Продавец-кассир",
+    "description": null,
+    "datePosted": "2026-05-13",
+    "validThrough": "2026-06-13T18:58:49+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Магазин канц товаров ",
+      "sameAs": "https://rabota.kz/company/6a04c97c4fc33c0011c3a87c"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 230000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

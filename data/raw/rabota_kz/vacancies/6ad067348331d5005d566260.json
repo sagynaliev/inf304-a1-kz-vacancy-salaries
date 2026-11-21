@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6ad067348331d5005d566260",
+  "fetched_at": "2026-11-21T11:43:21+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhZDA2NzM0ODMzMWQ1MDA1ZDU2NjI2MA==",
+    "cabinetId": "6aaa2b0fcc78be01d150e779",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-15T05:40:04.947Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 310000,
+      "to": 330000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ad066d28331d5005d566211",
+      "displayedName": "ТОО Asian Paints",
+      "name": "Asian Paints",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aaa2b0fcc78be01d150e779",
+      "id": "Q29tcGFueTo2YWQwNjZkMjgzMzFkNTAwNWQ1NjYyMTE=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [],
+    "_id": "6ad067348331d5005d566260",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"eu29e\",\"text\":\"На производственную фирму требуется водитель с категорией С, Е и опытом работы. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6g2ev\",\"text\":\"График работы 5/2, официальное трудоустройство\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b7pht\",\"text\":\"Обязанности:\\nОбеспечение целостной и своевременной перевозки требуемых грузов.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"et2eh\",\"text\":\"Обеспечение правильности размещения грузов в кузове или прицепе, а также проверка их надлежащего крепления.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmjvu\",\"text\":\"Обеспечение своевременной заправки машины топливом и другими ингредиентами.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4enh0\",\"text\":\"Оперативная починка грузовика в пределах своей компетенции.\\n\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ofka\",\"text\":\"- зарплата от 310.000 до 330.000 тенге на руки\\nЗвонить по телефону: +7 777 937 4895 \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZDA2NzM0ODMzMWQ1MDA1ZDU2NjI2MA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ad067348331d5005d566260",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ad067348331d5005d566260",
+          "position": "Водитель",
+          "id": "Sm9iOjZhZDA2NzM0ODMzMWQ1MDA1ZDU2NjI2MA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ad066d28331d5005d566211",
+    "description": "На производственную фирму требуется водитель с категорией С, Е и опытом работы. \nГрафик работы 5/2, официальное трудоустройство\n\nОбязанности:\nОбеспечение целостной и своевременной перевозки требуемых грузов.\nОбеспечение правильности размещения грузов в кузове или прицепе, а также проверка их надлежащего крепления.\nОбеспечение своевременной заправки машины топливом и другими ингредиентами.\nОперативная починка грузовика в пределах своей компетенции.\n\n- зарплата от 310.000 до 330.000 тенге на руки\nЗвонить по телефону: +7 777 937 4895 ",
+    "createdAt": "2026-10-15T05:40:04.943Z",
+    "stats": {
+      "views": 52,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "На производственную фирму требуется водитель с категорией С, Е и опытом работы. \nГрафик работы 5/2, официальное трудоустройство\n\nОбязанности:\nОбеспечение целостной и своевременной перевозки требуемых грузов.\nОбеспечение правильности размещения грузов в кузове или прицепе, а также проверка их надлежащего крепления.\nОбеспечение своевременной заправки машины топливом и другими ингредиентами.\nОперативная починка грузовика в пределах своей компетенции.\n\n- зарплата от 310.000 до 330.000 тенге на руки\nЗвонить по телефону: +7 777 937 4895 ",
+    "datePosted": "2026-10-15",
+    "validThrough": "2026-11-15T05:40:04+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Asian Paints",
+      "sameAs": "https://rabota.kz/company/6ad066d28331d5005d566211"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 330000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

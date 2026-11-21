@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%B4%D0%B0/%D0%A4%D0%BB%D0%BE%D1%80%D0%B8%D1%81%D1%82/6a58adc046b321002d5bc896",
+  "fetched_at": "2026-11-21T11:53:52+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjZhNThhZGMwNDZiMzIxMDAyZDViYzg5Ng==",
+    "cabinetId": "5e254dde70a4e0000fc099ea",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-16T10:10:26.587Z",
+    "position": "Флорист",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5e254de070a4e0000fc099ef",
+      "displayedName": null,
+      "name": "РОСБЕЛКАР",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2020-01-20T08:52:49.949Z",
+      "cabinetId": "5e254dde70a4e0000fc099ea",
+      "id": "Q29tcGFueTo1ZTI1NGRlMDcwYTRlMDAwMGZjMDk5ZWY=",
+      "location": {
+        "name": "Караганда"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Караганда"
+    },
+    "skills": [],
+    "_id": "6a58adc046b321002d5bc896",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"bd6u4\",\"text\":\"Ищем флориста в нашу команду!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":29,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"a8gh\",\"text\":\"Обязанности:\\n Составление букетов и цветочных композиций.\\n Уход за цветами и поддержание их свежести.\\n Консультирование покупателей.\\n Приём товара и оформление витрины.\\n Поддержание чистоты и порядка на рабочем месте.\\n Работа с заказами и подготовка букетов к выдаче и доставке.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"37vkb\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ddaj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhNThhZGMwNDZiMzIxMDAyZDViYzg5Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a58adc046b321002d5bc896",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a58adc046b321002d5bc896",
+          "position": "Флорист",
+          "id": "Sm9iOjZhNThhZGMwNDZiMzIxMDAyZDViYzg5Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5e254de070a4e0000fc099ef",
+    "description": "Ищем флориста в нашу команду!\nОбязанности:\n Составление букетов и цветочных композиций.\n Уход за цветами и поддержание их свежести.\n Консультирование покупателей.\n Приём товара и оформление витрины.\n Поддержание чистоты и порядка на рабочем месте.\n Работа с заказами и подготовка букетов к выдаче и доставке.\n\n",
+    "createdAt": "2026-07-16T10:09:04.480Z",
+    "stats": {
+      "views": 95,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Флорист",
+    "description": "Ищем флориста в нашу команду!\nОбязанности:\n Составление букетов и цветочных композиций.\n Уход за цветами и поддержание их свежести.\n Консультирование покупателей.\n Приём товара и оформление витрины.\n Поддержание чистоты и порядка на рабочем месте.\n Работа с заказами и подготовка букетов к выдаче и доставке.\n\n",
+    "datePosted": "2026-07-16",
+    "validThrough": "2026-08-16T10:09:04+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "РОСБЕЛКАР",
+      "sameAs": "https://rabota.kz/company/5e254de070a4e0000fc099ef"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Караганда"
+      }
+    }
+  }
+}

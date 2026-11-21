@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BA%D1%82%D0%B0%D1%83/%D0%A5%D0%BE%D1%81%D1%82%D0%B5%D1%81/6945049c0e1ea900397ac4b1",
+  "fetched_at": "2026-11-21T11:53:19+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5NDUwNDljMGUxZWE5MDAzOTdhYzRiMQ==",
+    "cabinetId": "6943ce192f934700996c71c4",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-07-22T08:01:18.102Z",
+    "position": "Хостес",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6943cf548bee2100117eadb4",
+      "displayedName": "The Menu",
+      "name": "\"Атчибаев Нуржан\"",
+      "orgType": 2,
+      "bin": null,
+      "verified": "2025-12-19T07:11:19.700Z",
+      "cabinetId": "6943ce192f934700996c71c4",
+      "id": "Q29tcGFueTo2OTQzY2Y1NDhiZWUyMTAwMTE3ZWFkYjQ=",
+      "location": {
+        "name": "Актау"
+      }
+    },
+    "jobEmployment": [
+      "shift",
+      "intern"
+    ],
+    "location": {
+      "name": "Актау"
+    },
+    "skills": [
+      "Ответственность",
+      "Коммуникабельность",
+      "Стрессоустойчивость"
+    ],
+    "_id": "6945049c0e1ea900397ac4b1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3sb0d\",\"text\":\"В связи с открытием нового ресторана \\\"The Menu\\\" требуется Хостес\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":37,\"length\":11,\"style\":\"BOLD\"},{\"offset\":58,\"length\":6,\"style\":\"BOLD\"},{\"offset\":58,\"length\":6,\"style\":\"ITALIC\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5ab63\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ijlh\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6d3u6\",\"text\":\"- встреча гостей;\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4tmsi\",\"text\":\" - отвечать на звонки и принимать брони; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"rhtl\",\"text\":\" - проводить гостей к их столу \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6cuse\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3odpm\",\"text\":\"Опыт работы администратором, менеджером зала или старшим официантом (от 1–2 лет). \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5qpme\",\"text\":\"Отличные коммуникативные навыки, клиент-ориентированность.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"74cf4\",\"text\":\"Ответственность, стрессоустойчивость, коммуникабельность. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fru4h\",\"text\":\"Знание кассовых программ будет плюсом.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3qfm\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0j1d\",\"text\":\"График работы 2/2 (с 17:00ч до 05:00ч);\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"33ef8\",\"text\":\"Заработная плата от 150 000 тг и выше (до 250 000)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"al3ns\",\"text\":\"Мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"79vbd\",\"text\":\"Работа в современном, караоке ресторане \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2amle\",\"text\":\"Возможность карьерного роста внутри компании. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5vrqa\",\"text\":\"Дружный коллектив и поддержку руководства. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9blcd\",\"text\":\"тел 8 775 172 30 60\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5NDUwNDljMGUxZWE5MDAzOTdhYzRiMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6945049c0e1ea900397ac4b1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6945049c0e1ea900397ac4b1",
+          "position": "Хостес",
+          "id": "Sm9iOjY5NDUwNDljMGUxZWE5MDAzOTdhYzRiMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6943cf548bee2100117eadb4",
+    "description": "В связи с открытием нового ресторана \"The Menu\" требуется Хостес\n \nОбязанности:\n- встреча гостей;\n - отвечать на звонки и принимать брони; \n - проводить гостей к их столу \nТребования:\nОпыт работы администратором, менеджером зала или старшим официантом (от 1–2 лет). \nОтличные коммуникативные навыки, клиент-ориентированность.\nОтветственность, стрессоустойчивость, коммуникабельность. \nЗнание кассовых программ будет плюсом.\nУсловия работы:\nГрафик работы 2/2 (с 17:00ч до 05:00ч);\nЗаработная плата от 150 000 тг и выше (до 250 000)\nМы предлагаем:\nРабота в современном, караоке ресторане \nВозможность карьерного роста внутри компании. \nДружный коллектив и поддержку руководства. \nтел 8 775 172 30 60",
+    "createdAt": "2025-12-19T07:54:04.731Z",
+    "stats": {
+      "views": 155,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Хостес",
+    "description": "В связи с открытием нового ресторана \"The Menu\" требуется Хостес\n \nОбязанности:\n- встреча гостей;\n - отвечать на звонки и принимать брони; \n - проводить гостей к их столу \nТребования:\nОпыт работы администратором, менеджером зала или старшим официантом (от 1–2 лет). \nОтличные коммуникативные навыки, клиент-ориентированность.\nОтветственность, стрессоустойчивость, коммуникабельность. \nЗнание кассовых программ будет плюсом.\nУсловия работы:\nГрафик работы 2/2 (с 17:00ч до 05:00ч);\nЗаработная плата от 150 000 тг и выше (до 250 000)\nМы предлагаем:\nРабота в современном, караоке ресторане \nВозможность карьерного роста внутри компании. \nДружный коллектив и поддержку руководства. \nтел 8 775 172 30 60",
+    "datePosted": "2025-12-19",
+    "validThrough": "2026-01-19T07:54:04+00:00",
+    "employmentType": [
+      "shift",
+      "intern"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "The Menu",
+      "sameAs": "https://rabota.kz/company/6943cf548bee2100117eadb4"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Актау"
+      }
+    }
+  }
+}

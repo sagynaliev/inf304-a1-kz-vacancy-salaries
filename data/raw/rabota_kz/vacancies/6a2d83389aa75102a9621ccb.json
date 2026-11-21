@@ -1,0 +1,112 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BA%D0%B0%D1%82%D0%B5%2F%D0%B2%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%B5%20-%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%20%2C%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D1%8B%20%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C/6a2d83389aa75102a9621ccb",
+  "fetched_at": "2026-11-21T11:57:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMmQ4MzM4OWFhNzUxMDJhOTYyMWNjYg==",
+    "cabinetId": "6a22f6baadc03401d17f918f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-14T11:59:58.381Z",
+    "position": "Курьер на самокате/велосипеде -Шымкент , выплаты каждый день",
+    "status": "approved",
+    "salary": {
+      "from": 120000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a231587d8c20001b9336672",
+      "displayedName": "HR Жұмыс",
+      "name": "Миллер А.И.",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a22f6baadc03401d17f918f",
+      "id": "Q29tcGFueTo2YTIzMTU4N2Q4YzIwMDAxYjkzMzY2NzI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Свободный график",
+      "Рядом с домом",
+      " Быстрый старт за один день"
+    ],
+    "_id": "6a2d83389aa75102a9621ccb",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6hbr9\",\"text\":\"Курьер на самокате/велосипеде — Шымкент, выплаты каждый день \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":60,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"etf35\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a5616\",\"text\":\"Полная смена ≈от 17 000 ₸/день. Можно 2–3 часа после учёбы/работы. Деньги на карту каждый день. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dsaa6\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8o86n\",\"text\":\"Что даём: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"akk11\",\"text\":\"Свободный график — сам выбираешь время \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7doop\",\"text\":\"Быстрый старт за 1 день \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8tops\",\"text\":\"Опыт не нужен \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"291sr\",\"text\":\"Бесплатная фирменная термосумка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"18ku1\",\"text\":\"Нужно: 18+, смартфон. Свой велик/самокат — плюс, но можно начать без.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":7,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7hh26\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMmQ4MzM4OWFhNzUxMDJhOTYyMWNjYg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a2d83389aa75102a9621ccb",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a2d83389aa75102a9621ccb",
+          "position": "Курьер на самокате/велосипеде -Шымкент , выплаты каждый день",
+          "id": "Sm9iOjZhMmQ4MzM4OWFhNzUxMDJhOTYyMWNjYg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a231587d8c20001b9336672",
+    "description": "Курьер на самокате/велосипеде — Шымкент, выплаты каждый день \n\nПолная смена ≈от 17 000 ₸/день. Можно 2–3 часа после учёбы/работы. Деньги на карту каждый день. \n\nЧто даём: \nСвободный график — сам выбираешь время \nБыстрый старт за 1 день \nОпыт не нужен \nБесплатная фирменная термосумка\nНужно: 18+, смартфон. Свой велик/самокат — плюс, но можно начать без.\n",
+    "createdAt": "2026-06-13T16:20:08.426Z",
+    "stats": {
+      "views": 119,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер на самокате/велосипеде -Шымкент , выплаты каждый день",
+    "description": "Курьер на самокате/велосипеде — Шымкент, выплаты каждый день \n\nПолная смена ≈от 17 000 ₸/день. Можно 2–3 часа после учёбы/работы. Деньги на карту каждый день. \n\nЧто даём: \nСвободный график — сам выбираешь время \nБыстрый старт за 1 день \nОпыт не нужен \nБесплатная фирменная термосумка\nНужно: 18+, смартфон. Свой велик/самокат — плюс, но можно начать без.\n",
+    "datePosted": "2026-06-13",
+    "validThrough": "2026-07-13T16:20:08+00:00",
+    "employmentType": [
+      "full",
+      "partial",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "HR Жұмыс",
+      "sameAs": "https://rabota.kz/company/6a231587d8c20001b9336672"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 120000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

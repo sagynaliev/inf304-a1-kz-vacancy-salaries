@@ -1,0 +1,104 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%20call-%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0/69842712b92b710081816994",
+  "fetched_at": "2026-11-21T12:09:17+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5ODQyNzEyYjkyYjcxMDA4MTgxNjk5NA==",
+    "cabinetId": "6984196338f4f30011057f67",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-05T05:13:54.980Z",
+    "position": "Оператор call-центра",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 120000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6984243973408b0021d67a87",
+      "displayedName": null,
+      "name": "Call-центр",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6984196338f4f30011057f67",
+      "id": "Q29tcGFueTo2OTg0MjQzOTczNDA4YjAwMjFkNjdhODc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69842712b92b710081816994",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9o1tv\",\"text\":\"Требуются операторы call-центра.\\nKaspi Bank\\n Основные обязанности: \\n• Совершать исходящие звонки клиентам банка с просроченной задолженностью. \\n• Работать через специальную программу на ПК\\n. • Вести переговоры, мотивировать клиентов на оплату. \\n• Применять техники «эффективных переговоров». • Выполнять плановые показатели по звонкам и сборам.\\nУсловия оплаты: \\n• Оклад: 120 000 тг (фикс). \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":44,\"length\":23,\"style\":\"BOLD\"},{\"offset\":345,\"length\":16,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2q8ov\",\"text\":\"• Бонусы за каждый сбор (от 100 до 800 тг). \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e56uu\",\"text\":\"• Премии (KPI): до 40 000 тг.\\n • Общий доход формируется из оклада + бонусов + KPI. • Налоги оплачивает компания при выполнении норматива (700 сборов/мес).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cc3ae\",\"text\":\"График работы:\\n • Удалённо, 6/1, с плавающим выходным (ВТ или СР).\\n • Рабочий день: с 9:00 до 19:00 (обед и перерывы включены).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ODQyNzEyYjkyYjcxMDA4MTgxNjk5NA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69842712b92b710081816994",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69842712b92b710081816994",
+          "position": "Оператор call-центра",
+          "id": "Sm9iOjY5ODQyNzEyYjkyYjcxMDA4MTgxNjk5NA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6984243973408b0021d67a87",
+    "description": "Требуются операторы call-центра.\nKaspi Bank\n Основные обязанности: \n• Совершать исходящие звонки клиентам банка с просроченной задолженностью. \n• Работать через специальную программу на ПК\n. • Вести переговоры, мотивировать клиентов на оплату. \n• Применять техники «эффективных переговоров». • Выполнять плановые показатели по звонкам и сборам.\nУсловия оплаты: \n• Оклад: 120 000 тг (фикс). \n• Бонусы за каждый сбор (от 100 до 800 тг). \n• Премии (KPI): до 40 000 тг.\n • Общий доход формируется из оклада + бонусов + KPI. • Налоги оплачивает компания при выполнении норматива (700 сборов/мес).\nГрафик работы:\n • Удалённо, 6/1, с плавающим выходным (ВТ или СР).\n • Рабочий день: с 9:00 до 19:00 (обед и перерывы включены).",
+    "createdAt": "2026-02-05T05:13:54.980Z",
+    "stats": {
+      "views": 267,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Оператор call-центра",
+    "description": "Требуются операторы call-центра.\nKaspi Bank\n Основные обязанности: \n• Совершать исходящие звонки клиентам банка с просроченной задолженностью. \n• Работать через специальную программу на ПК\n. • Вести переговоры, мотивировать клиентов на оплату. \n• Применять техники «эффективных переговоров». • Выполнять плановые показатели по звонкам и сборам.\nУсловия оплаты: \n• Оклад: 120 000 тг (фикс). \n• Бонусы за каждый сбор (от 100 до 800 тг). \n• Премии (KPI): до 40 000 тг.\n • Общий доход формируется из оклада + бонусов + KPI. • Налоги оплачивает компания при выполнении норматива (700 сборов/мес).\nГрафик работы:\n • Удалённо, 6/1, с плавающим выходным (ВТ или СР).\n • Рабочий день: с 9:00 до 19:00 (обед и перерывы включены).",
+    "datePosted": "2026-02-05",
+    "validThrough": "2026-03-05T05:13:54+00:00",
+    "employmentType": [
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Call-центр",
+      "sameAs": "https://rabota.kz/company/6984243973408b0021d67a87"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 120000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

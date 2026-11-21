@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B5/69dc75e3603dc600216cd4a1",
+  "fetched_at": "2026-11-21T12:04:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5ZGM3NWUzNjAzZGM2MDAyMTZjZDRhMQ==",
+    "cabinetId": "69d74d742688bc0011298d15",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-13T04:49:39.041Z",
+    "position": "Специалист по технической поддержке",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": 200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69d74e340d76df0021283923",
+      "displayedName": "ТОО Artisoft",
+      "name": "Artisoft",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-04-09T12:55:26.469Z",
+      "cabinetId": "69d74d742688bc0011298d15",
+      "id": "Q29tcGFueTo2OWQ3NGUzNDBkNzZkZjAwMjEyODM5MjM=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [
+      "Установка оборудования",
+      "Сервисное обслуживание",
+      "Выезд в командировки"
+    ],
+    "_id": "69dc75e3603dc600216cd4a1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"7b8ca\",\"text\":\"В компанию ТОО Artisoft открыта вакансия техник установщик График 5/2,зарплата от 150 000 тенге на руки, Обязанности установка оборудования выезд в командировки Условия график 5/2 с 09.00-18.00. питание, соц пакет, отпуск 24 календарных дня\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGM3NWUzNjAzZGM2MDAyMTZjZDRhMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69dc75e3603dc600216cd4a1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69dc75e3603dc600216cd4a1",
+          "position": "Специалист по технической поддержке",
+          "id": "Sm9iOjY5ZGM3NWUzNjAzZGM2MDAyMTZjZDRhMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69d74e340d76df0021283923",
+    "description": "В компанию ТОО Artisoft открыта вакансия техник установщик График 5/2,зарплата от 150 000 тенге на руки, Обязанности установка оборудования выезд в командировки Условия график 5/2 с 09.00-18.00. питание, соц пакет, отпуск 24 календарных дня",
+    "createdAt": "2026-04-13T04:49:39.040Z",
+    "stats": {
+      "views": 58,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по технической поддержке",
+    "description": "В компанию ТОО Artisoft открыта вакансия техник установщик График 5/2,зарплата от 150 000 тенге на руки, Обязанности установка оборудования выезд в командировки Условия график 5/2 с 09.00-18.00. питание, соц пакет, отпуск 24 календарных дня",
+    "datePosted": "2026-04-13",
+    "validThrough": "2026-05-13T04:49:39+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Artisoft",
+      "sameAs": "https://rabota.kz/company/69d74e340d76df0021283923"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

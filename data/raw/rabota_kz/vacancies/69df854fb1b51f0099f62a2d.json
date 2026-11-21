@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%20%D0%B2%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%92%D0%98%D0%AD%2C%20%D0%93%D0%98%D0%9F%2C%20%D1%81%D0%BC%D0%B5%D1%82%D1%87%D0%B8%D0%BA/69df854fb1b51f0099f62a2d",
+  "fetched_at": "2026-11-21T12:03:30+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZGY4NTRmYjFiNTFmMDA5OWY2MmEyZA==",
+    "cabinetId": "69df23317a8d9c00751e89ca",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-15T12:32:15.986Z",
+    "position": "Проектировщик в области ВИЭ, ГИП, сметчик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": 700000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69df72bd68635f00119d475b",
+      "displayedName": "ТОО \"ANKA Global Group (АНКА Глобал Групп)\"",
+      "name": "Анка Глобал Групп",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69df23317a8d9c00751e89ca",
+      "id": "Q29tcGFueTo2OWRmNzJiZDY4NjM1ZjAwMTE5ZDQ3NWI=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Создание чертежей, схем и расчетов",
+      "В CAD-программах (AutoCAD, Revit). Владение",
+      "Специализированным ПО для моделирования ВИЭ."
+    ],
+    "_id": "69df854fb1b51f0099f62a2d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"1i5pv\",\"text\":\"Сбор и анализ данных: Изучение площадки, метеоусловий (инсоляция, скорость ветра) и технических условий.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":21,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aabvj\",\"text\":\"Разработка документации: Создание чертежей, схем и расчетов в CAD-программах (AutoCAD, Revit).\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8iv2h\",\"text\":\"Подбор оборудования: Определение оптимальных типов панелей, турбин, инверторов и систем хранения энергии.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"es9ai\",\"text\":\"Технические расчеты: Вычисление прочности конструкций и прогнозируемой выработки энергии.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8anuo\",\"text\":\"Согласование: Взаимодействие с государственными органами и соблюдение строительных норм (СНиП, ГОСТ). \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":13,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cjm2a\",\"text\":\"Понимание рынка технологий ВИЭ и нормативно-технической документации.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jlmo\",\"text\":\"Высшее техническое образование (строительство, энергетика). \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2ap8k\",\"text\":\"Знание английского языка \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGY4NTRmYjFiNTFmMDA5OWY2MmEyZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69df854fb1b51f0099f62a2d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69df854fb1b51f0099f62a2d",
+          "position": "Проектировщик в области ВИЭ, ГИП, сметчик",
+          "id": "Sm9iOjY5ZGY4NTRmYjFiNTFmMDA5OWY2MmEyZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69df72bd68635f00119d475b",
+    "description": "Сбор и анализ данных: Изучение площадки, метеоусловий (инсоляция, скорость ветра) и технических условий.\nРазработка документации: Создание чертежей, схем и расчетов в CAD-программах (AutoCAD, Revit).\nПодбор оборудования: Определение оптимальных типов панелей, турбин, инверторов и систем хранения энергии.\nТехнические расчеты: Вычисление прочности конструкций и прогнозируемой выработки энергии.\nСогласование: Взаимодействие с государственными органами и соблюдение строительных норм (СНиП, ГОСТ). \nПонимание рынка технологий ВИЭ и нормативно-технической документации.\nВысшее техническое образование (строительство, энергетика). \nЗнание английского языка ",
+    "createdAt": "2026-04-15T12:32:15.981Z",
+    "stats": {
+      "views": 66,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Проектировщик в области ВИЭ, ГИП, сметчик",
+    "description": "Сбор и анализ данных: Изучение площадки, метеоусловий (инсоляция, скорость ветра) и технических условий.\nРазработка документации: Создание чертежей, схем и расчетов в CAD-программах (AutoCAD, Revit).\nПодбор оборудования: Определение оптимальных типов панелей, турбин, инверторов и систем хранения энергии.\nТехнические расчеты: Вычисление прочности конструкций и прогнозируемой выработки энергии.\nСогласование: Взаимодействие с государственными органами и соблюдение строительных норм (СНиП, ГОСТ). \nПонимание рынка технологий ВИЭ и нормативно-технической документации.\nВысшее техническое образование (строительство, энергетика). \nЗнание английского языка ",
+    "datePosted": "2026-04-15",
+    "validThrough": "2026-05-15T12:32:15+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО \"ANKA Global Group (АНКА Глобал Групп)\"",
+      "sameAs": "https://rabota.kz/company/69df72bd68635f00119d475b"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 700000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

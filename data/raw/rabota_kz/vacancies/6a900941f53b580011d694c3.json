@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B4%D0%B0%D1%80/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%81%D1%82/6a900941f53b580011d694c3",
+  "fetched_at": "2026-11-21T11:48:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhOTAwOTQxZjUzYjU4MDAxMWQ2OTRjMw==",
+    "cabinetId": "5d723d7601d4a6000f0368f7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-08-27T09:54:09.885Z",
+    "position": "Финансист",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "5d723d7701d4a6000f0368f9",
+      "displayedName": null,
+      "name": "A.R.S. - Ойл",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "5d723d7601d4a6000f0368f7",
+      "id": "Q29tcGFueTo1ZDcyM2Q3NzAxZDRhNjAwMGYwMzY4Zjk=",
+      "location": {
+        "name": "Павлодар"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Павлодар"
+    },
+    "skills": [
+      "Опыт работы в МСБ не менее 4 лет",
+      "Опыт в коммерческих структурах",
+      "Бюджетирование и фин. анализ"
+    ],
+    "_id": "6a900941f53b580011d694c3",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6jad\",\"text\":\" Обязанности: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":1,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"6ls86\",\"text\":\"Оценка и анализ деятельности группы компаний;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8arkb\",\"text\":\"Анализ и прогнозирование экономических условий для принятия инвестиционных решений;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"du6f0\",\"text\":\"Работа с банками второго уровня, привлечение заемных средств;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bj22v\",\"text\":\"Построение финансовой и экономической моделей;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"emifn\",\"text\":\"моделирование: текущей деятельности для принятия оперативных решений: инвестиционной деятельности для принятия стратегических решений;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2p8tu\",\"text\":\"Оценка уровня финансового риска, анализ целесообразности заключения договоров;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"gtga\",\"text\":\"Формирование: БДДС, ОПиУ, управленческого баланса;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2sn6p\",\"text\":\"Анализ отклонений и поиск возможностей оптимизации расходов;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bef9l\",\"text\":\"Подготовка годового закрытия и финансовой аналитики;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7ou2h\",\"text\":\"Участие в операционных совещаниях и стратегических сессиях;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4j5tr\",\"text\":\"Оцифровка финансовых показателей компании;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ek7bd\",\"text\":\"Подготовка аналитики для собственника и исполнительного директора;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"808q1\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cs4e0\",\"text\":\"Обязателен опыт работы с МСБ в банках второго уровня не менее 5 лет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"egamg\",\"text\":\"Высшее экономическое или финансовое образование;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1vist\",\"text\":\"Опыт работы финансистом / финансовым аналитиком от 5 лет;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cvkl2\",\"text\":\"Практический опыт в коммерческих структурах;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"demi9\",\"text\":\"Опыт работы с банками по кредитованию;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7e6q4\",\"text\":\"Уверенные навыки бюджетирования и финансового анализа;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4gsec\",\"text\":\"Отличное владение: Excel, интернет банкинг;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8jr00\",\"text\":\"Умение работать самостоятельно и брать ответственность за результат;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jet2\",\"text\":\"Системное мышление.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ab7sj\",\"text\":\"Условия: \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"40q7o\",\"text\":\"Конкурентная заработная плата\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bf9sq\",\"text\":\"Премии\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhOTAwOTQxZjUzYjU4MDAxMWQ2OTRjMw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a900941f53b580011d694c3",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a900941f53b580011d694c3",
+          "position": "Финансист",
+          "id": "Sm9iOjZhOTAwOTQxZjUzYjU4MDAxMWQ2OTRjMw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "5d723d7701d4a6000f0368f9",
+    "description": " Обязанности: \nОценка и анализ деятельности группы компаний;\nАнализ и прогнозирование экономических условий для принятия инвестиционных решений;\nРабота с банками второго уровня, привлечение заемных средств;\nПостроение финансовой и экономической моделей;\nмоделирование: текущей деятельности для принятия оперативных решений: инвестиционной деятельности для принятия стратегических решений;\nОценка уровня финансового риска, анализ целесообразности заключения договоров;\nФормирование: БДДС, ОПиУ, управленческого баланса;\nАнализ отклонений и поиск возможностей оптимизации расходов;\nПодготовка годового закрытия и финансовой аналитики;\nУчастие в операционных совещаниях и стратегических сессиях;\nОцифровка финансовых показателей компании;\nПодготовка аналитики для собственника и исполнительного директора;\nТребования:\nОбязателен опыт работы с МСБ в банках второго уровня не менее 5 лет;\nВысшее экономическое или финансовое образование;\nОпыт работы финансистом / финансовым аналитиком от 5 лет;\nПрактический опыт в коммерческих структурах;\nОпыт работы с банками по кредитованию;\nУверенные навыки бюджетирования и финансового анализа;\nОтличное владение: Excel, интернет банкинг;\nУмение работать самостоятельно и брать ответственность за результат;\nСистемное мышление.\nУсловия: \nКонкурентная заработная плата\nПремии",
+    "createdAt": "2026-08-27T09:54:09.875Z",
+    "stats": {
+      "views": 88,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Финансист",
+    "description": " Обязанности: \nОценка и анализ деятельности группы компаний;\nАнализ и прогнозирование экономических условий для принятия инвестиционных решений;\nРабота с банками второго уровня, привлечение заемных средств;\nПостроение финансовой и экономической моделей;\nмоделирование: текущей деятельности для принятия оперативных решений: инвестиционной деятельности для принятия стратегических решений;\nОценка уровня финансового риска, анализ целесообразности заключения договоров;\nФормирование: БДДС, ОПиУ, управленческого баланса;\nАнализ отклонений и поиск возможностей оптимизации расходов;\nПодготовка годового закрытия и финансовой аналитики;\nУчастие в операционных совещаниях и стратегических сессиях;\nОцифровка финансовых показателей компании;\nПодготовка аналитики для собственника и исполнительного директора;\nТребования:\nОбязателен опыт работы с МСБ в банках второго уровня не менее 5 лет;\nВысшее экономическое или финансовое образование;\nОпыт работы финансистом / финансовым аналитиком от 5 лет;\nПрактический опыт в коммерческих структурах;\nОпыт работы с банками по кредитованию;\nУверенные навыки бюджетирования и финансового анализа;\nОтличное владение: Excel, интернет банкинг;\nУмение работать самостоятельно и брать ответственность за результат;\nСистемное мышление.\nУсловия: \nКонкурентная заработная плата\nПремии",
+    "datePosted": "2026-08-27",
+    "validThrough": "2026-09-27T09:54:09+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "A.R.S. - Ойл",
+      "sameAs": "https://rabota.kz/company/5d723d7701d4a6000f0368f9"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Павлодар"
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%9A%D0%B0%D1%81%D0%BA%D0%B5%D0%BB%D0%B5%D0%BD/%D0%9C%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B0%D0%BC/6a291700482bb10011269fc2",
+  "fetched_at": "2026-11-21T11:56:42+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjZhMjkxNzAwNDgyYmIxMDAxMTI2OWZjMg==",
+    "cabinetId": "6a2915219049cc0045dd9b9f",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-06-18T15:18:19.673Z",
+    "position": "Менеджер по продажам",
+    "status": "approved",
+    "salary": {
+      "from": 150000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a2915839e54c6004554f616",
+      "displayedName": null,
+      "name": "Samgau group",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a2915219049cc0045dd9b9f",
+      "id": "Q29tcGFueTo2YTI5MTU4MzllNTRjNjAwNDU1NGY2MTY=",
+      "location": {
+        "name": "Каскелен"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Каскелен"
+    },
+    "skills": [],
+    "_id": "6a291700482bb10011269fc2",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"co08f\",\"text\":\"ТРЕБУЮТСЯ МЕНЕДЖЕРЫ ПО ПРОДАЖАМ!!!! г. КАСКЕЛЕН\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8bla0\",\"text\":\" Возраст от 16-40 лет!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8j9j3\",\"text\":\"1.\\tБыстрый старт без опыта (обучение с нуля)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dap1e\",\"text\":\"2.\\tМолодой, дружелюбный коллектив\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9r2mu\",\"text\":\"3.\\tРеальный, карьерный рост\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9set0\",\"text\":\"4.\\tОклад + высокий процент от продаж\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bi4mi\",\"text\":\"5.\\tДополнительные бонусы и премии\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a3jes\",\"text\":\"6.\\tГибкий график работы (возможность заработка студентам)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5btkv\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4e9v5\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8nrn8\",\"text\":\"САТУ МАМАНДАРЫ ҚАЖЕТ!!!!!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccor\",\"text\":\" 16-40 жас аралығы. Жақсы еңбек жағдайлары қарастырылған:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e50h8\",\"text\":\"1.\\tТұрақты оклад+ сатылымнан жоғары пайыз \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7n275\",\"text\":\"2.\\tҚосымша бонустар мен сыйақылар\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8541o\",\"text\":\"3.\\tКарьералық өсі мүмкіндігі\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ls2v\",\"text\":\"4.\\tЖастарға арналған заманауи және тату ұжым\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"aa8ta\",\"text\":\"5.\\tИкемді жұмыс кестесі (студенттерге жұмыс істеуге мүмкіншілік)\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6fue8\",\"text\":\"6.\\tКомпания есебінен САЯХАТТАР!!!!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2o847\",\"text\":\"Толығырақ ақпарат сұхбаттасу барысында беріледі. \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMjkxNzAwNDgyYmIxMDAxMTI2OWZjMg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a291700482bb10011269fc2",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a291700482bb10011269fc2",
+          "position": "Менеджер по продажам",
+          "id": "Sm9iOjZhMjkxNzAwNDgyYmIxMDAxMTI2OWZjMg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a2915839e54c6004554f616",
+    "description": "ТРЕБУЮТСЯ МЕНЕДЖЕРЫ ПО ПРОДАЖАМ!!!! г. КАСКЕЛЕН\n Возраст от 16-40 лет!\n1.\tБыстрый старт без опыта (обучение с нуля)\n2.\tМолодой, дружелюбный коллектив\n3.\tРеальный, карьерный рост\n4.\tОклад + высокий процент от продаж\n5.\tДополнительные бонусы и премии\n6.\tГибкий график работы (возможность заработка студентам)\n\n\nСАТУ МАМАНДАРЫ ҚАЖЕТ!!!!!\n 16-40 жас аралығы. Жақсы еңбек жағдайлары қарастырылған:\n1.\tТұрақты оклад+ сатылымнан жоғары пайыз \n2.\tҚосымша бонустар мен сыйақылар\n3.\tКарьералық өсі мүмкіндігі\n4.\tЖастарға арналған заманауи және тату ұжым\n5.\tИкемді жұмыс кестесі (студенттерге жұмыс істеуге мүмкіншілік)\n6.\tКомпания есебінен САЯХАТТАР!!!!\nТолығырақ ақпарат сұхбаттасу барысында беріледі. ",
+    "createdAt": "2026-06-10T07:49:20.906Z",
+    "stats": {
+      "views": 225,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Менеджер по продажам",
+    "description": "ТРЕБУЮТСЯ МЕНЕДЖЕРЫ ПО ПРОДАЖАМ!!!! г. КАСКЕЛЕН\n Возраст от 16-40 лет!\n1.\tБыстрый старт без опыта (обучение с нуля)\n2.\tМолодой, дружелюбный коллектив\n3.\tРеальный, карьерный рост\n4.\tОклад + высокий процент от продаж\n5.\tДополнительные бонусы и премии\n6.\tГибкий график работы (возможность заработка студентам)\n\n\nСАТУ МАМАНДАРЫ ҚАЖЕТ!!!!!\n 16-40 жас аралығы. Жақсы еңбек жағдайлары қарастырылған:\n1.\tТұрақты оклад+ сатылымнан жоғары пайыз \n2.\tҚосымша бонустар мен сыйақылар\n3.\tКарьералық өсі мүмкіндігі\n4.\tЖастарға арналған заманауи және тату ұжым\n5.\tИкемді жұмыс кестесі (студенттерге жұмыс істеуге мүмкіншілік)\n6.\tКомпания есебінен САЯХАТТАР!!!!\nТолығырақ ақпарат сұхбаттасу барысында беріледі. ",
+    "datePosted": "2026-06-10",
+    "validThrough": "2026-07-10T07:49:20+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Samgau group",
+      "sameAs": "https://rabota.kz/company/6a2915839e54c6004554f616"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 150000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Каскелен"
+      }
+    }
+  }
+}

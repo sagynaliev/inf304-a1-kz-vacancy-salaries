@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B3%D0%B5%D0%BD%D1%82%20%D0%BF%D0%BE%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/6ae052c06997d0074d6a6a46",
+  "fetched_at": "2026-11-21T11:41:05+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhZTA1MmMwNjk5N2QwMDc0ZDZhNmE0Ng==",
+    "cabinetId": "6ae04f064694ca00116041bb",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-27T07:29:19.168Z",
+    "position": "Агент по недвижимости",
+    "status": "approved",
+    "salary": {
+      "from": 700000,
+      "to": 1500000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae05234ccec00001172eb37",
+      "displayedName": "Vernao Group",
+      "name": "Vernao Group",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-27T07:50:45.837Z",
+      "cabinetId": "6ae04f064694ca00116041bb",
+      "id": "Q29tcGFueTo2YWUwNTIzNGNjZWMwMDAwMTE3MmViMzc=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Навыки продаж",
+      "Деловое общение ",
+      "Сопровождение сделок"
+    ],
+    "_id": "6ae052c06997d0074d6a6a46",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"emi3s\",\"text\":\" \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3gn5j\",\"text\":\"Vernao Group приглашает в команду специалистов по продаже недвижимости!\\nЕсли вы хотите работать в динамичной, успешной компании, где ценят инициативу, профессиональный рост и достойный доход — мы будем рады видеть вас в нашей команде!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":71,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"575nu\",\"text\":\"✨ Что мы предлагаем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"95n3t\",\"text\":\"Высокий доход: от 750 000 ₸ — высокий процент от сделок, что открывает вам путь к неограниченному заработку.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"},{\"offset\":30,\"length\":25,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"16luj\",\"text\":\"График работы: с 10:00 до 18:00.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ecgg4\",\"text\":\"Обучение: авторские тренинги от ведущих экспертов Vernao Group, основанные на реальной практике и более чем 7-летнем опыте успешных сделок.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":9,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2dk1\",\"text\":\"Наставничество: поддержка опытных риэлторов на каждом этапе становления.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":15,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3uqg7\",\"text\":\"Атмосфера: дружный, сплочённый коллектив, который вдохновляет на результат.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l8mq\",\"text\":\"Офис: стильное и удобное пространство в центре Алматы.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":5,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"b2vb5\",\"text\":\"✨ Мы ищем:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"4pn67\",\"text\":\"Отличные коммуникативные навыки и умение слушать.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fkcaa\",\"text\":\"Опрятный внешний вид и грамотная речь.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"djrl6\",\"text\":\"Активная жизненная позиция, желание развиваться и зарабатывать.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b0mod\",\"text\":\"Опыт в недвижимости не обязателен — всему научим!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"al43t\",\"text\":\"✨ Почему Vernao Group:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":2,\"length\":20,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ar0ar\",\"text\":\"Вы будете работать с сильным брендом и в компании с безупречной репутацией.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7aq8o\",\"text\":\"Ваш доход зависит только от вас — \\\"потолка\\\" нет!\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":48,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5b2pf\",\"text\":\"Мы обеспечим вас инструментами, знаниями и поддержкой для быстрого старта.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fv6op\",\"text\":\"Партнерство с 2ГИС и ведущими застройщиками\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":14,\"length\":4,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"eljeq\",\"text\":\"Вы станете частью команды, где каждый ценится и вдохновляется успехами коллег.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTA1MmMwNjk5N2QwMDc0ZDZhNmE0Ng==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae052c06997d0074d6a6a46",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae052c06997d0074d6a6a46",
+          "position": "Агент по недвижимости",
+          "id": "Sm9iOjZhZTA1MmMwNjk5N2QwMDc0ZDZhNmE0Ng=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae05234ccec00001172eb37",
+    "description": " \nVernao Group приглашает в команду специалистов по продаже недвижимости!\nЕсли вы хотите работать в динамичной, успешной компании, где ценят инициативу, профессиональный рост и достойный доход — мы будем рады видеть вас в нашей команде!\n✨ Что мы предлагаем:\nВысокий доход: от 750 000 ₸ — высокий процент от сделок, что открывает вам путь к неограниченному заработку.\nГрафик работы: с 10:00 до 18:00.\nОбучение: авторские тренинги от ведущих экспертов Vernao Group, основанные на реальной практике и более чем 7-летнем опыте успешных сделок.\nНаставничество: поддержка опытных риэлторов на каждом этапе становления.\nАтмосфера: дружный, сплочённый коллектив, который вдохновляет на результат.\nОфис: стильное и удобное пространство в центре Алматы.\n✨ Мы ищем:\nОтличные коммуникативные навыки и умение слушать.\nОпрятный внешний вид и грамотная речь.\nАктивная жизненная позиция, желание развиваться и зарабатывать.\nОпыт в недвижимости не обязателен — всему научим!\n✨ Почему Vernao Group:\nВы будете работать с сильным брендом и в компании с безупречной репутацией.\nВаш доход зависит только от вас — \"потолка\" нет!\nМы обеспечим вас инструментами, знаниями и поддержкой для быстрого старта.\nПартнерство с 2ГИС и ведущими застройщиками\nВы станете частью команды, где каждый ценится и вдохновляется успехами коллег.",
+    "createdAt": "2026-10-27T07:29:04.940Z",
+    "stats": {
+      "views": 104,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Агент по недвижимости",
+    "description": " \nVernao Group приглашает в команду специалистов по продаже недвижимости!\nЕсли вы хотите работать в динамичной, успешной компании, где ценят инициативу, профессиональный рост и достойный доход — мы будем рады видеть вас в нашей команде!\n✨ Что мы предлагаем:\nВысокий доход: от 750 000 ₸ — высокий процент от сделок, что открывает вам путь к неограниченному заработку.\nГрафик работы: с 10:00 до 18:00.\nОбучение: авторские тренинги от ведущих экспертов Vernao Group, основанные на реальной практике и более чем 7-летнем опыте успешных сделок.\nНаставничество: поддержка опытных риэлторов на каждом этапе становления.\nАтмосфера: дружный, сплочённый коллектив, который вдохновляет на результат.\nОфис: стильное и удобное пространство в центре Алматы.\n✨ Мы ищем:\nОтличные коммуникативные навыки и умение слушать.\nОпрятный внешний вид и грамотная речь.\nАктивная жизненная позиция, желание развиваться и зарабатывать.\nОпыт в недвижимости не обязателен — всему научим!\n✨ Почему Vernao Group:\nВы будете работать с сильным брендом и в компании с безупречной репутацией.\nВаш доход зависит только от вас — \"потолка\" нет!\nМы обеспечим вас инструментами, знаниями и поддержкой для быстрого старта.\nПартнерство с 2ГИС и ведущими застройщиками\nВы станете частью команды, где каждый ценится и вдохновляется успехами коллег.",
+    "datePosted": "2026-10-27",
+    "validThrough": "2026-11-27T07:29:04+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Vernao Group",
+      "sameAs": "https://rabota.kz/company/6ae05234ccec00001172eb37"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1500000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

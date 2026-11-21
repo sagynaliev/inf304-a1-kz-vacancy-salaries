@@ -1,0 +1,102 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%92%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C/6ae5d95df095450375b34615",
+  "fetched_at": "2026-11-21T11:40:47+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhZTVkOTVkZjA5NTQ1MDM3NWIzNDYxNQ==",
+    "cabinetId": "6ae5d7d9928af9029d60ce56",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-10-31T12:07:05.318Z",
+    "position": "Водитель",
+    "status": "approved",
+    "salary": {
+      "from": 700000,
+      "to": 1200000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6ae5d90e928af9029d60d011",
+      "displayedName": "Green SM",
+      "name": "Green Smart Mobility Kazakhstan",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6ae5d7d9928af9029d60ce56",
+      "id": "Q29tcGFueTo2YWU1ZDkwZTkyOGFmOTAyOWQ2MGQwMTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "6ae5d95df095450375b34615",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3qokv\",\"text\":\"GREEN SM ПРИГЛАШАЕТ ВОДИТЕЛЕЙ В АЛМАТЫ!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"apfp2\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dfn3n\",\"text\":\"Зарабатывайте до 1 100 000 ₸ в месяц!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1p9hu\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f8fqp\",\"text\":\"Условия работы:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"al744\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8k4ab\",\"text\":\"* До 250 000 ₸ в неделю\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dlur\",\"text\":\"* Автомобиль предоставляем в аренду\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"6os4k\",\"text\":\"* Еженедельные бонусы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"fijvj\",\"text\":\"* Компенсация за обучение\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"b4ddj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3p8bj\",\"text\":\"НОВЫМ ВОДИТЕЛЯМ — БОНУС 82 400 ₸!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9d9go\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"di6qd\",\"text\":\"* 32 400 ₸ — за прохождение обучения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"i9n8\",\"text\":\"* 50 000 ₸ — гарантированный бонус после успешного обучения\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"718al\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"df9e2\",\"text\":\"ХОТИТЕ ПРИСОЕДИНИТЬСЯ?\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3sjoj\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bcmqu\",\"text\":\"Для записи на обучение отправьте ваше полное ФИО и номер телефона.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1hvll\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"e3v8t\",\"text\":\"WhatsApp / Телефон: +7 700 961 90 49\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ec0ph\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65u8u\",\"text\":\"Green SM — начните зарабатывать уже сейчас!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"eaoec\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"bmvcj\",\"text\":\"Доход зависит от количества поездок и бонусов.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhZTVkOTVkZjA5NTQ1MDM3NWIzNDYxNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6ae5d95df095450375b34615",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6ae5d95df095450375b34615",
+          "position": "Водитель",
+          "id": "Sm9iOjZhZTVkOTVkZjA5NTQ1MDM3NWIzNDYxNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6ae5d90e928af9029d60d011",
+    "description": "GREEN SM ПРИГЛАШАЕТ ВОДИТЕЛЕЙ В АЛМАТЫ!\n\nЗарабатывайте до 1 100 000 ₸ в месяц!\n\nУсловия работы:\n\n* До 250 000 ₸ в неделю\n* Автомобиль предоставляем в аренду\n* Еженедельные бонусы\n* Компенсация за обучение\n\nНОВЫМ ВОДИТЕЛЯМ — БОНУС 82 400 ₸!\n\n* 32 400 ₸ — за прохождение обучения\n* 50 000 ₸ — гарантированный бонус после успешного обучения\n\nХОТИТЕ ПРИСОЕДИНИТЬСЯ?\n\nДля записи на обучение отправьте ваше полное ФИО и номер телефона.\n\nWhatsApp / Телефон: +7 700 961 90 49\n\nGreen SM — начните зарабатывать уже сейчас!\n\nДоход зависит от количества поездок и бонусов.",
+    "createdAt": "2026-10-31T12:04:45.207Z",
+    "stats": {
+      "views": 212,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Водитель",
+    "description": "GREEN SM ПРИГЛАШАЕТ ВОДИТЕЛЕЙ В АЛМАТЫ!\n\nЗарабатывайте до 1 100 000 ₸ в месяц!\n\nУсловия работы:\n\n* До 250 000 ₸ в неделю\n* Автомобиль предоставляем в аренду\n* Еженедельные бонусы\n* Компенсация за обучение\n\nНОВЫМ ВОДИТЕЛЯМ — БОНУС 82 400 ₸!\n\n* 32 400 ₸ — за прохождение обучения\n* 50 000 ₸ — гарантированный бонус после успешного обучения\n\nХОТИТЕ ПРИСОЕДИНИТЬСЯ?\n\nДля записи на обучение отправьте ваше полное ФИО и номер телефона.\n\nWhatsApp / Телефон: +7 700 961 90 49\n\nGreen SM — начните зарабатывать уже сейчас!\n\nДоход зависит от количества поездок и бонусов.",
+    "datePosted": "2026-10-31",
+    "validThrough": "2026-11-30T12:04:45+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Green SM",
+      "sameAs": "https://rabota.kz/company/6ae5d90e928af9029d60d011"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 1200000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

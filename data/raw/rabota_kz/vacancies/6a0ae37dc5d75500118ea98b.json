@@ -1,0 +1,110 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D0%B3%D0%B5%D0%BD%D1%82%20%D0%BF%D0%BE%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8/6a0ae37dc5d75500118ea98b",
+  "fetched_at": "2026-11-21T12:00:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjZhMGFlMzdkYzVkNzU1MDAxMThlYTk4Yg==",
+    "cabinetId": "6a0ae1bdccb69d00111d12c2",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-18T10:01:57.395Z",
+    "position": "Агент по недвижимости",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 2000000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6a0ae2988efb440011610669",
+      "displayedName": "Senim real estate agency",
+      "name": "Senim real estate agency",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6a0ae1bdccb69d00111d12c2",
+      "id": "Q29tcGFueTo2YTBhZTI5ODhlZmI0NDAwMTE2MTA2Njk=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Коммуникабельность ",
+      "Ответственность ",
+      "Знание казахского языка "
+    ],
+    "_id": "6a0ae37dc5d75500118ea98b",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"9iunu\",\"text\":\"SENIM GROUP ищет сотрудников в команду. Рассматриваем кандидатов без опыта — есть обучение и поддержка на старте\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":112,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"7kous\",\"text\":\"Что нужно делать:\\n* Общаться с клиентами\\n* Подбирать объекты недвижимости\\n* Организовывать показы\\n* Сопровождать клиентов на этапах сделки\\n* Работать с базой объектов\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":17,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"1o0nj\",\"text\":\"Что мы предлагаем:\\n* Обучение с нуля\\n* График 5/2 с 10:00 до 18:00\\n* Команду и наставничество\\n* Возможность высокого дохода с процентов от сделок\\n* Офис в центре Алматы\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":18,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"cr05c\",\"text\":\"Кого ищем:\\n* Коммуникабельных людей\\n* Тех, кто не боится общения и звонков\\n* Ответственных и активных кандидатов\\n* Готовых обучаться и развиваться\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":10,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"ftim\",\"text\":\"\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5aevl\",\"text\":\"Опыт не обязателен — обучаем!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2jdq7\",\"text\":\"Откликайтесь и станьте частью SENIM GROUP!\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhMGFlMzdkYzVkNzU1MDAxMThlYTk4Yg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6a0ae37dc5d75500118ea98b",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6a0ae37dc5d75500118ea98b",
+          "position": "Агент по недвижимости",
+          "id": "Sm9iOjZhMGFlMzdkYzVkNzU1MDAxMThlYTk4Yg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6a0ae2988efb440011610669",
+    "description": "SENIM GROUP ищет сотрудников в команду. Рассматриваем кандидатов без опыта — есть обучение и поддержка на старте\nЧто нужно делать:\n* Общаться с клиентами\n* Подбирать объекты недвижимости\n* Организовывать показы\n* Сопровождать клиентов на этапах сделки\n* Работать с базой объектов\nЧто мы предлагаем:\n* Обучение с нуля\n* График 5/2 с 10:00 до 18:00\n* Команду и наставничество\n* Возможность высокого дохода с процентов от сделок\n* Офис в центре Алматы\nКого ищем:\n* Коммуникабельных людей\n* Тех, кто не боится общения и звонков\n* Ответственных и активных кандидатов\n* Готовых обучаться и развиваться\n\nОпыт не обязателен — обучаем!\nОткликайтесь и станьте частью SENIM GROUP!",
+    "createdAt": "2026-05-18T10:01:33.881Z",
+    "stats": {
+      "views": 97,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Агент по недвижимости",
+    "description": "SENIM GROUP ищет сотрудников в команду. Рассматриваем кандидатов без опыта — есть обучение и поддержка на старте\nЧто нужно делать:\n* Общаться с клиентами\n* Подбирать объекты недвижимости\n* Организовывать показы\n* Сопровождать клиентов на этапах сделки\n* Работать с базой объектов\nЧто мы предлагаем:\n* Обучение с нуля\n* График 5/2 с 10:00 до 18:00\n* Команду и наставничество\n* Возможность высокого дохода с процентов от сделок\n* Офис в центре Алматы\nКого ищем:\n* Коммуникабельных людей\n* Тех, кто не боится общения и звонков\n* Ответственных и активных кандидатов\n* Готовых обучаться и развиваться\n\nОпыт не обязателен — обучаем!\nОткликайтесь и станьте частью SENIM GROUP!",
+    "datePosted": "2026-05-18",
+    "validThrough": "2026-06-18T10:01:33+00:00",
+    "employmentType": [
+      "full",
+      "partial"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Senim real estate agency",
+      "sameAs": "https://rabota.kz/company/6a0ae2988efb440011610669"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 2000000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

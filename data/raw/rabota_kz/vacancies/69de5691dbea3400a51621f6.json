@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9E%D1%85%D1%80%D0%B0%D0%BD%D0%BD%D0%B8%D0%BA/69de5691dbea3400a51621f6",
+  "fetched_at": "2026-11-21T12:03:51+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZGU1NjkxZGJlYTM0MDBhNTE2MjFmNg==",
+    "cabinetId": "69de3e16ffccb1008dd10256",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-04-14T15:23:09.137Z",
+    "position": "Охранник",
+    "status": "approved",
+    "salary": {
+      "from": 140000,
+      "to": 210000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69de414845579e0471c0e46e",
+      "displayedName": "KBI SECURITY",
+      "name": "KBI Security",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "69de3e16ffccb1008dd10256",
+      "id": "Q29tcGFueTo2OWRlNDE0ODQ1NTc5ZTA0NzFjMGU0NmU=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [],
+    "_id": "69de5691dbea3400a51621f6",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"e0kvm\",\"text\":\"Требуются охранники на ТЭЦ-3 в поселке Отеген Батыра. Охрана на территории строительной площадки.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZGU1NjkxZGJlYTM0MDBhNTE2MjFmNg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69de5691dbea3400a51621f6",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69de5691dbea3400a51621f6",
+          "position": "Охранник",
+          "id": "Sm9iOjY5ZGU1NjkxZGJlYTM0MDBhNTE2MjFmNg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69de414845579e0471c0e46e",
+    "description": "Требуются охранники на ТЭЦ-3 в поселке Отеген Батыра. Охрана на территории строительной площадки.",
+    "createdAt": "2026-04-14T15:00:33.640Z",
+    "stats": {
+      "views": 155,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Охранник",
+    "description": "Требуются охранники на ТЭЦ-3 в поселке Отеген Батыра. Охрана на территории строительной площадки.",
+    "datePosted": "2026-04-14",
+    "validThrough": "2026-05-14T15:00:33+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "KBI SECURITY",
+      "sameAs": "https://rabota.kz/company/69de414845579e0471c0e46e"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 210000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%91%D1%83%D1%85%D0%B3%D0%B0%D0%BB%D1%82%D0%B5%D1%80%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D0%BE%D0%BB%D0%B0/69f82a9a3ea30b003971d9c5",
+  "fetched_at": "2026-11-21T12:01:50+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5ZjgyYTlhM2VhMzBiMDAzOTcxZDljNQ==",
+    "cabinetId": "69f81125541a950021ab3204",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-04T05:11:54.718Z",
+    "position": "Бухгалтер материального стола",
+    "status": "approved",
+    "salary": {
+      "from": 350000,
+      "to": 400000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69f82922bc1d6b001141d088",
+      "displayedName": null,
+      "name": "SD Trade in",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-05-04T12:33:50.958Z",
+      "cabinetId": "69f81125541a950021ab3204",
+      "id": "Q29tcGFueTo2OWY4MjkyMmJjMWQ2YjAwMTE0MWQwODg=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "ЭСФ, СНТ, акты сверок",
+      "1С 8.3",
+      "Внимательность, оперативность"
+    ],
+    "_id": "69f82a9a3ea30b003971d9c5",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"ep1jt\",\"text\":\"Обязанности:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":12,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"bg54v\",\"text\":\"Прием, обработка, контроль первоначальной документации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4loaj\",\"text\":\"Ведение и учет ТМЗ;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2scio\",\"text\":\"Работа с кредиторами и дебиторами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9uhuf\",\"text\":\"Работа с ЭСФ и СНТ;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"8pj0n\",\"text\":\"Работа с авансовыми отчетами;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"65ec5\",\"text\":\"Требования:\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"aef4e\",\"text\":\"Знание бухгалтерского учета;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7otp\",\"text\":\"Знание 1С 8.3;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"47jb6\",\"text\":\"Высшее или среднее образование;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"67usu\",\"text\":\"Знание первичной документации;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"at56v\",\"text\":\"Условия:\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":8,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"5fe43\",\"text\":\"График работы - 5/2, 6/1 с 8:00 до 17:00;\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":41,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"qjgb\",\"text\":\"Имеется развозка\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"915fc\",\"text\":\"Официальное трудоустройство.\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZjgyYTlhM2VhMzBiMDAzOTcxZDljNQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69f82a9a3ea30b003971d9c5",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69f82a9a3ea30b003971d9c5",
+          "position": "Бухгалтер материального стола",
+          "id": "Sm9iOjY5ZjgyYTlhM2VhMzBiMDAzOTcxZDljNQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69f82922bc1d6b001141d088",
+    "description": "Обязанности:\nПрием, обработка, контроль первоначальной документации;\nВедение и учет ТМЗ;\nРабота с кредиторами и дебиторами;\nРабота с ЭСФ и СНТ;\nРабота с авансовыми отчетами;\nТребования:\nЗнание бухгалтерского учета;\nЗнание 1С 8.3;\nВысшее или среднее образование;\nЗнание первичной документации;\nУсловия:\nГрафик работы - 5/2, 6/1 с 8:00 до 17:00;\nИмеется развозка\nОфициальное трудоустройство.",
+    "createdAt": "2026-05-04T05:11:54.703Z",
+    "stats": {
+      "views": 82,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Бухгалтер материального стола",
+    "description": "Обязанности:\nПрием, обработка, контроль первоначальной документации;\nВедение и учет ТМЗ;\nРабота с кредиторами и дебиторами;\nРабота с ЭСФ и СНТ;\nРабота с авансовыми отчетами;\nТребования:\nЗнание бухгалтерского учета;\nЗнание 1С 8.3;\nВысшее или среднее образование;\nЗнание первичной документации;\nУсловия:\nГрафик работы - 5/2, 6/1 с 8:00 до 17:00;\nИмеется развозка\nОфициальное трудоустройство.",
+    "datePosted": "2026-05-04",
+    "validThrough": "2026-06-04T05:11:54+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "SD Trade in",
+      "sameAs": "https://rabota.kz/company/69f82922bc1d6b001141d088"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 400000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

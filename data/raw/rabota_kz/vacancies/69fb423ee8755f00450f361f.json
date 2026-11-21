@@ -1,0 +1,108 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%20%D0%BF%D0%BE%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%BE%D0%B2%20%D1%83%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE/69fb423ee8755f00450f361f",
+  "fetched_at": "2026-11-21T12:01:38+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5ZmI0MjNlZTg3NTVmMDA0NTBmMzYxZg==",
+    "cabinetId": "69fb18d1a3443700210cf0f7",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-05-06T13:29:34.168Z",
+    "position": "Специалист по обработке заказов (удалённо)",
+    "status": "approved",
+    "salary": {
+      "from": 250000,
+      "to": 350000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69fb1d24bd155100bd78963d",
+      "displayedName": "АЛСИ ",
+      "name": "АЛСИ Торговая Сеть",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-10-02T12:27:55.756Z",
+      "cabinetId": "69fb18d1a3443700210cf0f7",
+      "id": "Q29tcGFueTo2OWZiMWQyNGJkMTU1MTAwYmQ3ODk2M2Q=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "remote"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Знание русского языка"
+    ],
+    "_id": "69fb423ee8755f00450f361f",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"991j5\",\"text\":\"ТОО «АЛСИ Торговая Сеть» — крупный поставщик компьютерной техники и офисного оборудования в Казахстане — приглашает в свою команду специалиста по обработке заказов на полностью удалённую работу.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":24,\"style\":\"BOLD\"},{\"offset\":167,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"atvrc\",\"text\":\"Обязанности:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"cnfc2\",\"text\":\"Приём и обработка заказов с сайта alsi.kz и других каналов\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4nk5v\",\"text\":\"Консультация клиентов по товарам \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ei70a\",\"text\":\"Оформление заказов в CRM-системе\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ft93s\",\"text\":\"Координация с отделом логистики и склада\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ei8hf\",\"text\":\"Ведение клиентской базы\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"dmskg\",\"text\":\"Требования:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a1eud\",\"text\":\"Опыт работы в обработке заказов / call-центре / онлайн-продажах (желательно. но не обязательно)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"v6m7\",\"text\":\"Уверенное владение ПК и интернетом\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1m9oa\",\"text\":\"Грамотная речь и высокий уровень ответственности\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"3rouo\",\"text\":\"Внимательность к деталям и умение работать с большим потоком информации\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7bvgn\",\"text\":\"Знание русского языков \",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"87tfn\",\"text\":\"Условия:\",\"type\":\"header-three\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"7dn2c\",\"text\":\"Полностью удалённая работа (можно работать из любой страны)\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":26,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2c430\",\"text\":\"Стабильная заработная плата + процент от продаж\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"710ct\",\"text\":\"Обучение за счёт компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4l42d\",\"text\":\"Возможность карьерного роста внутри компании\",\"type\":\"unordered-list-item\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"60vod\",\"text\":\"Готовы рассмотреть как опытных специалистов, так и начинающих (с обучением).\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5ZmI0MjNlZTg3NTVmMDA0NTBmMzYxZg==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69fb423ee8755f00450f361f",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69fb423ee8755f00450f361f",
+          "position": "Специалист по обработке заказов (удалённо)",
+          "id": "Sm9iOjY5ZmI0MjNlZTg3NTVmMDA0NTBmMzYxZg=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69fb1d24bd155100bd78963d",
+    "description": "ТОО «АЛСИ Торговая Сеть» — крупный поставщик компьютерной техники и офисного оборудования в Казахстане — приглашает в свою команду специалиста по обработке заказов на полностью удалённую работу.\nОбязанности:\nПриём и обработка заказов с сайта alsi.kz и других каналов\nКонсультация клиентов по товарам \nОформление заказов в CRM-системе\nКоординация с отделом логистики и склада\nВедение клиентской базы\nТребования:\nОпыт работы в обработке заказов / call-центре / онлайн-продажах (желательно. но не обязательно)\nУверенное владение ПК и интернетом\nГрамотная речь и высокий уровень ответственности\nВнимательность к деталям и умение работать с большим потоком информации\nЗнание русского языков \nУсловия:\nПолностью удалённая работа (можно работать из любой страны)\nСтабильная заработная плата + процент от продаж\nОбучение за счёт компании\nВозможность карьерного роста внутри компании\nГотовы рассмотреть как опытных специалистов, так и начинающих (с обучением).",
+    "createdAt": "2026-05-06T13:29:34.164Z",
+    "stats": {
+      "views": 519,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Специалист по обработке заказов (удалённо)",
+    "description": "ТОО «АЛСИ Торговая Сеть» — крупный поставщик компьютерной техники и офисного оборудования в Казахстане — приглашает в свою команду специалиста по обработке заказов на полностью удалённую работу.\nОбязанности:\nПриём и обработка заказов с сайта alsi.kz и других каналов\nКонсультация клиентов по товарам \nОформление заказов в CRM-системе\nКоординация с отделом логистики и склада\nВедение клиентской базы\nТребования:\nОпыт работы в обработке заказов / call-центре / онлайн-продажах (желательно. но не обязательно)\nУверенное владение ПК и интернетом\nГрамотная речь и высокий уровень ответственности\nВнимательность к деталям и умение работать с большим потоком информации\nЗнание русского языков \nУсловия:\nПолностью удалённая работа (можно работать из любой страны)\nСтабильная заработная плата + процент от продаж\nОбучение за счёт компании\nВозможность карьерного роста внутри компании\nГотовы рассмотреть как опытных специалистов, так и начинающих (с обучением).",
+    "datePosted": "2026-05-06",
+    "validThrough": "2026-06-06T13:29:34+00:00",
+    "employmentType": [
+      "full",
+      "remote"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "АЛСИ ",
+      "sameAs": "https://rabota.kz/company/69fb1d24bd155100bd78963d"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 350000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0/%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D1%81%D1%82/6aa3aea205dc1c00bc0494d1",
+  "fetched_at": "2026-11-21T11:46:46+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjZhYTNhZWEyMDVkYzFjMDBiYzA0OTRkMQ==",
+    "cabinetId": "6aa3931dba42b30045251b20",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-09-11T07:32:50.441Z",
+    "position": "Экономист",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "6aa3ada0342a860171f206b9",
+      "displayedName": "ТОО Central Asian Educаtional Solutions",
+      "name": "\"Central Asian Educational Solutions\"",
+      "orgType": 1,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "6aa3931dba42b30045251b20",
+      "id": "Q29tcGFueTo2YWEzYWRhMDM0MmE4NjAxNzFmMjA2Yjk=",
+      "location": {
+        "name": "Астана"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Астана"
+    },
+    "skills": [
+      "Экономический анализ",
+      "Расчет себестоимости",
+      "1С: Бухгалтерия"
+    ],
+    "_id": "6aa3aea205dc1c00bc0494d1",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"3iu0n\",\"text\":\"Приглашаем в команду экономиста, который умеет анализировать финансовые показатели и эффективно управлять экономикой проектов в сфере оснащения образовательных учреждений.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"4f94b\",\"text\":\"Задачи: расчет себестоимости товаров и проектов, подготовка финансово-экономических расчетов и тендерных калькуляций, формирование и контроль бюджетов, подготовка управленческой отчетности. Взаимодействие с отделами продаж, закупок и бухгалтерией, работа в 1С и Excel.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":6,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"8n4uf\",\"text\":\"Мы ожидаем: высшее экономическое образование, сильные аналитические навыки, уверенную работу с данными, ответственность, коммуникабельность и системный подход.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":11,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"3ob84\",\"text\":\"Мы предлагаем: официальное трудоустройство, график 5/2, обучение и профессиональный рост, комфортные условия работы.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":14,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}},{\"key\":\"2b6r9\",\"text\":\"Уровень заработной платы обсуждается индивидуально по итогам собеседования.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[{\"offset\":0,\"length\":75,\"style\":\"BOLD\"}],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjZhYTNhZWEyMDVkYzFjMDBiYzA0OTRkMQ==",
+      "noteCount": 0,
+      "refer": {
+        "i": "6aa3aea205dc1c00bc0494d1",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "6aa3aea205dc1c00bc0494d1",
+          "position": "Экономист",
+          "id": "Sm9iOjZhYTNhZWEyMDVkYzFjMDBiYzA0OTRkMQ=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "6aa3ada0342a860171f206b9",
+    "description": "Приглашаем в команду экономиста, который умеет анализировать финансовые показатели и эффективно управлять экономикой проектов в сфере оснащения образовательных учреждений.\nЗадачи: расчет себестоимости товаров и проектов, подготовка финансово-экономических расчетов и тендерных калькуляций, формирование и контроль бюджетов, подготовка управленческой отчетности. Взаимодействие с отделами продаж, закупок и бухгалтерией, работа в 1С и Excel.\nМы ожидаем: высшее экономическое образование, сильные аналитические навыки, уверенную работу с данными, ответственность, коммуникабельность и системный подход.\nМы предлагаем: официальное трудоустройство, график 5/2, обучение и профессиональный рост, комфортные условия работы.\nУровень заработной платы обсуждается индивидуально по итогам собеседования.",
+    "createdAt": "2026-09-11T07:32:50.435Z",
+    "stats": {
+      "views": 374,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Экономист",
+    "description": "Приглашаем в команду экономиста, который умеет анализировать финансовые показатели и эффективно управлять экономикой проектов в сфере оснащения образовательных учреждений.\nЗадачи: расчет себестоимости товаров и проектов, подготовка финансово-экономических расчетов и тендерных калькуляций, формирование и контроль бюджетов, подготовка управленческой отчетности. Взаимодействие с отделами продаж, закупок и бухгалтерией, работа в 1С и Excel.\nМы ожидаем: высшее экономическое образование, сильные аналитические навыки, уверенную работу с данными, ответственность, коммуникабельность и системный подход.\nМы предлагаем: официальное трудоустройство, график 5/2, обучение и профессиональный рост, комфортные условия работы.\nУровень заработной платы обсуждается индивидуально по итогам собеседования.",
+    "datePosted": "2026-09-11",
+    "validThrough": "2026-10-11T07:32:50+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "ТОО Central Asian Educаtional Solutions",
+      "sameAs": "https://rabota.kz/company/6aa3ada0342a860171f206b9"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Астана"
+      }
+    }
+  }
+}

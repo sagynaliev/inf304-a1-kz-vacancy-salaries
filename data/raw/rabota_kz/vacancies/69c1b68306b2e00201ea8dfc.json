@@ -1,0 +1,105 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%94%D0%BE%D0%BD%D0%B5%D1%80%D1%89%D0%B8%D0%BA/69c1b68306b2e00201ea8dfc",
+  "fetched_at": "2026-11-21T12:05:35+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between1And3",
+    "id": "Sm9iOjY5YzFiNjgzMDZiMmUwMDIwMWVhOGRmYw==",
+    "cabinetId": "69ba065a471cf00021d7316e",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-23T21:54:11.474Z",
+    "position": "Донерщик",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ba07740a118e0075342ba1",
+      "displayedName": "Express Doner",
+      "name": "Grand Life Food",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-18T12:48:34.119Z",
+      "cabinetId": "69ba065a471cf00021d7316e",
+      "id": "Q29tcGFueTo2OWJhMDc3NDBhMTE4ZTAwNzUzNDJiYTE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "full",
+      "shift"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственность ",
+      "Профессионализм ",
+      "Порядочность"
+    ],
+    "_id": "69c1b68306b2e00201ea8dfc",
+    "jobVisibility": "published",
+    "descriptionRaw": "Требуется донерщик с опытом работы.",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5YzFiNjgzMDZiMmUwMDIwMWVhOGRmYw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69c1b68306b2e00201ea8dfc",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69c1b68306b2e00201ea8dfc",
+          "position": "Донерщик",
+          "id": "Sm9iOjY5YzFiNjgzMDZiMmUwMDIwMWVhOGRmYw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ba07740a118e0075342ba1",
+    "description": "Требуется донерщик с опытом работы.",
+    "createdAt": "2026-03-23T21:54:11.474Z",
+    "stats": {
+      "views": 62,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Донерщик",
+    "description": "Требуется донерщик с опытом работы.",
+    "datePosted": "2026-03-23",
+    "validThrough": "2026-04-23T21:54:11+00:00",
+    "employmentType": [
+      "full",
+      "shift"
+    ],
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Express Doner",
+      "sameAs": "https://rabota.kz/company/69ba07740a118e0075342ba1"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

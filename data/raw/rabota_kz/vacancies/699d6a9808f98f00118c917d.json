@@ -1,0 +1,97 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D1%81%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%D0%B0/699d6a9808f98f00118c917d",
+  "fetched_at": "2026-11-21T12:07:27+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "between3And6",
+    "id": "Sm9iOjY5OWQ2YTk4MDhmOThmMDAxMThjOTE3ZA==",
+    "cabinetId": "699d61be58414400ed446811",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-24T09:08:40.354Z",
+    "position": "Ассистент стоматолога",
+    "status": "approved",
+    "salary": {
+      "from": null,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699d636aaf85780011040419",
+      "displayedName": "NR stom",
+      "name": "Батырбеков",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "699d61be58414400ed446811",
+      "id": "Q29tcGFueTo2OTlkNjM2YWFmODU3ODAwMTEwNDA0MTk=",
+      "location": {
+        "name": "Шымкент"
+      }
+    },
+    "jobEmployment": [
+      "full"
+    ],
+    "location": {
+      "name": "Шымкент"
+    },
+    "skills": [],
+    "_id": "699d6a9808f98f00118c917d",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"foskd\",\"text\":\"Понимание принципов асептики и антисептики, правил стерилизации инструментов, знание стоматологического оборудования, материалов и зубной формулы.\\nЛичностные качества: Высокая ответственность, аккуратность, внимательность, коммуникабельность, стрессоустойчивость и умение работать в команде.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OWQ2YTk4MDhmOThmMDAxMThjOTE3ZA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699d6a9808f98f00118c917d",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699d6a9808f98f00118c917d",
+          "position": "Ассистент стоматолога",
+          "id": "Sm9iOjY5OWQ2YTk4MDhmOThmMDAxMThjOTE3ZA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699d636aaf85780011040419",
+    "description": "Понимание принципов асептики и антисептики, правил стерилизации инструментов, знание стоматологического оборудования, материалов и зубной формулы.\nЛичностные качества: Высокая ответственность, аккуратность, внимательность, коммуникабельность, стрессоустойчивость и умение работать в команде.",
+    "createdAt": "2026-02-24T09:08:40.354Z",
+    "stats": {
+      "views": 107,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент стоматолога",
+    "description": "Понимание принципов асептики и антисептики, правил стерилизации инструментов, знание стоматологического оборудования, материалов и зубной формулы.\nЛичностные качества: Высокая ответственность, аккуратность, внимательность, коммуникабельность, стрессоустойчивость и умение работать в команде.",
+    "datePosted": "2026-02-24",
+    "validThrough": "2026-03-24T09:08:40+00:00",
+    "employmentType": "full-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "NR stom",
+      "sameAs": "https://rabota.kz/company/699d636aaf85780011040419"
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Шымкент"
+      }
+    }
+  }
+}

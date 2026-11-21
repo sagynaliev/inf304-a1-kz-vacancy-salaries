@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%90%D1%81%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BD%D1%82%20%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B0/69ca7a7392bf5d00756bff27",
+  "fetched_at": "2026-11-21T12:05:09+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noExperience",
+    "id": "Sm9iOjY5Y2E3YTczOTJiZjVkMDA3NTZiZmYyNw==",
+    "cabinetId": "69ca71493b060700d5ec60f5",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-03-30T13:28:19.121Z",
+    "position": "Ассистент директора",
+    "status": "approved",
+    "salary": {
+      "from": 100000,
+      "to": null,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "69ca79343b060700d5ec6536",
+      "displayedName": "Daryn Pro",
+      "name": "Daryn Pro",
+      "orgType": 1,
+      "bin": null,
+      "verified": "2026-03-31T11:58:21.689Z",
+      "cabinetId": "69ca71493b060700d5ec60f5",
+      "id": "Q29tcGFueTo2OWNhNzkzNDNiMDYwNzAwZDVlYzY1MzY=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Организация и контроль задач",
+      "Работа с документами и таблицами",
+      "Коммуникация и координация"
+    ],
+    "_id": "69ca7a7392bf5d00756bff27",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"6dauh\",\"text\":\"Контроль задач руководителя и команды; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"c62mg\",\"text\":\"Ведение таблиц, отчетов; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"9j6i0\",\"text\":\"Помощь в тендерах (документы, контроль этапов); Коммуникация с поставщиками и подрядчиками; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ekata\",\"text\":\"Контроль логистики и процессов; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"10qgi\",\"text\":\"Выполнение поручений руководителя; \",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"f24jf\",\"text\":\"Наведение порядка в задачах и процессах.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5Y2E3YTczOTJiZjVkMDA3NTZiZmYyNw==",
+      "noteCount": 0,
+      "refer": {
+        "i": "69ca7a7392bf5d00756bff27",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "69ca7a7392bf5d00756bff27",
+          "position": "Ассистент директора",
+          "id": "Sm9iOjY5Y2E3YTczOTJiZjVkMDA3NTZiZmYyNw=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "69ca79343b060700d5ec6536",
+    "description": "Контроль задач руководителя и команды; \nВедение таблиц, отчетов; \nПомощь в тендерах (документы, контроль этапов); Коммуникация с поставщиками и подрядчиками; \nКонтроль логистики и процессов; \nВыполнение поручений руководителя; \nНаведение порядка в задачах и процессах.",
+    "createdAt": "2026-03-30T13:28:19.120Z",
+    "stats": {
+      "views": 203,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Ассистент директора",
+    "description": "Контроль задач руководителя и команды; \nВедение таблиц, отчетов; \nПомощь в тендерах (документы, контроль этапов); Коммуникация с поставщиками и подрядчиками; \nКонтроль логистики и процессов; \nВыполнение поручений руководителя; \nНаведение порядка в задачах и процессах.",
+    "datePosted": "2026-03-30",
+    "validThrough": "2026-04-30T13:28:19+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Daryn Pro",
+      "sameAs": "https://rabota.kz/company/69ca79343b060700d5ec6536"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 100000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}

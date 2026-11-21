@@ -1,0 +1,106 @@
+{
+  "source": "rabota_kz",
+  "url": "https://rabota.kz/job/%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B/%D0%9A%D1%83%D1%80%D1%8C%D0%B5%D1%80/699457abeaee9f00f95f59d0",
+  "fetched_at": "2026-11-21T12:08:15+00:00",
+  "job": {
+    "__typename": "Job",
+    "jobExperience": "noMatter",
+    "id": "Sm9iOjY5OTQ1N2FiZWFlZTlmMDBmOTVmNTlkMA==",
+    "cabinetId": "699455bdfff0910045e0d117",
+    "permission": {
+      "update": false,
+      "owner": false
+    },
+    "userTouchedAt": "2026-02-17T11:57:31.268Z",
+    "position": "Курьер",
+    "status": "approved",
+    "salary": {
+      "from": 7000,
+      "to": 15000,
+      "currency": "KZT"
+    },
+    "info": [],
+    "company": {
+      "_id": "699456d1ed4c2300e13ab1aa",
+      "displayedName": "Yandex ",
+      "name": "Assima",
+      "orgType": 2,
+      "bin": null,
+      "verified": null,
+      "cabinetId": "699455bdfff0910045e0d117",
+      "id": "Q29tcGFueTo2OTk0NTZkMWVkNGMyMzAwZTEzYWIxYWE=",
+      "location": {
+        "name": "Алматы"
+      }
+    },
+    "jobEmployment": [
+      "partial"
+    ],
+    "location": {
+      "name": "Алматы"
+    },
+    "skills": [
+      "Ответственный ",
+      "Телефон",
+      "Опыт не требуется "
+    ],
+    "_id": "699457abeaee9f00f95f59d0",
+    "jobVisibility": "published",
+    "descriptionRaw": "{\"blocks\":[{\"key\":\"39sd5\",\"text\":\"Курьеры в Яндекс Еду (Алматы / Астана / Шымкент)\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"1a2rb\",\"text\":\"Приглашаем курьеров на авто, мото, вело и пеших.\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"11ab4\",\"text\":\"Что нужно делать:\\n– забирать заказы из ресторанов\\n– доставлять клиентам\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"724dm\",\"text\":\"Доход:\\n– в среднем от 15 000 тг в день (пешие)\\n– авто/мото — выше\\n– выплаты без задержек\\n– можно работать как СМЗ / ИП / по договору\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"2enbo\",\"text\":\"Условия:\\n– свободный график\\n– можно совмещать с учёбой или другой работой\\n– заказы есть постоянно\\n– термосумка предоставляется\\n\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"5dt24\",\"text\":\"Требования:\\n– телефон (Android или iOS)\\n– ответственность\\n– опыт не требуется\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+    "cabinetData": {
+      "id": "Q2FiaW5ldERhdGE6Sm9iLjY5OTQ1N2FiZWFlZTlmMDBmOTVmNTlkMA==",
+      "noteCount": 0,
+      "refer": {
+        "i": "699457abeaee9f00f95f59d0",
+        "t": "Job",
+        "node": {
+          "__typename": "Job",
+          "_id": "699457abeaee9f00f95f59d0",
+          "position": "Курьер",
+          "id": "Sm9iOjY5OTQ1N2FiZWFlZTlmMDBmOTVmNTlkMA=="
+        }
+      },
+      "noteConnection": {
+        "edges": []
+      },
+      "hiddenAt": null,
+      "fav": null,
+      "jobApply": null
+    },
+    "companyId": "699456d1ed4c2300e13ab1aa",
+    "description": "Курьеры в Яндекс Еду (Алматы / Астана / Шымкент)\n\nПриглашаем курьеров на авто, мото, вело и пеших.\n\nЧто нужно делать:\n– забирать заказы из ресторанов\n– доставлять клиентам\n\nДоход:\n– в среднем от 15 000 тг в день (пешие)\n– авто/мото — выше\n– выплаты без задержек\n– можно работать как СМЗ / ИП / по договору\n\nУсловия:\n– свободный график\n– можно совмещать с учёбой или другой работой\n– заказы есть постоянно\n– термосумка предоставляется\n\nТребования:\n– телефон (Android или iOS)\n– ответственность\n– опыт не требуется",
+    "createdAt": "2026-02-17T11:57:31.267Z",
+    "stats": {
+      "views": 155,
+      "applicants": null
+    },
+    "expiredAt": null
+  },
+  "json_ld": {
+    "@context": "http://schema.org",
+    "@type": "JobPosting",
+    "title": "Курьер",
+    "description": "Курьеры в Яндекс Еду (Алматы / Астана / Шымкент)\n\nПриглашаем курьеров на авто, мото, вело и пеших.\n\nЧто нужно делать:\n– забирать заказы из ресторанов\n– доставлять клиентам\n\nДоход:\n– в среднем от 15 000 тг в день (пешие)\n– авто/мото — выше\n– выплаты без задержек\n– можно работать как СМЗ / ИП / по договору\n\nУсловия:\n– свободный график\n– можно совмещать с учёбой или другой работой\n– заказы есть постоянно\n– термосумка предоставляется\n\nТребования:\n– телефон (Android или iOS)\n– ответственность\n– опыт не требуется",
+    "datePosted": "2026-02-17",
+    "validThrough": "2026-03-17T11:57:31+00:00",
+    "employmentType": "part-time",
+    "hiringOrganization": {
+      "@type": "Organization",
+      "name": "Yandex ",
+      "sameAs": "https://rabota.kz/company/699456d1ed4c2300e13ab1aa"
+    },
+    "baseSalary": {
+      "@type": "MonetaryAmount",
+      "currency": "KZT",
+      "value": 15000
+    },
+    "jobLocation": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KZ",
+        "addressLocality": "Алматы"
+      }
+    }
+  }
+}
