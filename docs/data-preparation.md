@@ -64,8 +64,10 @@ and may overrepresent some cities, periods and occupations.
    amounts retain the source currency and pay schedule where known. Missing
    salary amounts leave the vacancy in the sample.
 5. Join city labels to official regions using the same HeadHunter directory
-   as the hh.kz pilot. Unmatched or ambiguous labels stay in the output with
-   empty regional statistics. The label is the geography supplied by the
+   as the hh.kz pilot. When a rabota.kz label lacks an exact match, try the
+   name without the directory's parenthesized disambiguator if that short
+   label identifies only one region. Unmatched or ambiguous labels stay in the output
+   with empty regional statistics. The label is the geography supplied by the
    source, which may differ from the actual workplace.
 
 The [data dictionary](data-dictionary.md) describes each output field. The

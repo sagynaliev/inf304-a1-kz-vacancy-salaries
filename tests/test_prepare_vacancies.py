@@ -33,3 +33,24 @@ def test_preparation_preserves_unmapped_rows_and_audits_removals():
     assert merged.region.notna().tolist() == [True, False]
     assert audit.rows_removed.sum() == 2
     assert audit.loc[audit.step.str.startswith("Clear"), "rows_updated"].item() == 2
+
+
+def test_preparation_matches_unique_short_city_but_leaves_ambiguous_city():
+    base = {
+        "source": "rabota_kz", "title": "Role", "url": "https://rabota.kz/job",
+        "published_at": "2026-11-17", "description": "Some duties",
+    }
+    raw = pd.DataFrame([
+        {**base, "vacancy_id": "1", "city": "Шемонаиха"},
+        {**base, "vacancy_id": "2", "city": "Аксай"},
+        {**base, "vacancy_id": "3", "city": "Актау"},
+    ], columns=CSV_FIELDS, dtype="string")
+    metadata = pd.DataFrame({
+        "vacancy_id": ["1", "2", "3"],
+        "advertised_country": ["KZ"] * 3,
+        "active_at_fetch": [True] * 3,
+    })
+    areas = pd.read_csv(DATA / "hh_city_regions.csv", dtype={"area_id": "string"})
+    wages = pd.read_csv(DATA / "regional_wages.csv")
+    merged, _ = prepare(raw, areas, wages, metadata)
+    assert merged.region.fillna("unknown").tolist() == ["Shygys Kazakhstan", "unknown", "Mangystau"]

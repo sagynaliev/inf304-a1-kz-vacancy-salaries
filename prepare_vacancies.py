@@ -83,7 +83,7 @@ def prepare(raw, areas, wages, page_metadata):
     changed = invalid.any(axis=1) | reversed_bounds
     record("Clear invalid or reversed salary amounts", before, len(clean), int(changed.sum()))
 
-    merged = integrate(clean, areas, wages)
+    merged = integrate(clean, areas, wages, allow_unqualified_cities=True)
     record("Append region, official wage and disclosure flag", len(clean), len(merged), len(merged))
     return merged, pd.DataFrame(audit)
 
