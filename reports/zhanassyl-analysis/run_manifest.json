@@ -1,0 +1,29 @@
+{
+  "input": "reports\\alikhans-analysis\\model_input.csv",
+  "input_sha256": "6e11e298240eed186e77e49387b0dfdcf5c705e14c9b96f53d27e181d72b34a8",
+  "split_sha256": "2f11a0ef13905545719bdd55c5587616c5bf977cf671c7da61cf244e80afd906",
+  "split_method": "Saved ID assignment; default is sorted IDs, random 80/20, seed 42",
+  "team_split_status": "Proposed handoff; not confirmed with Aibek",
+  "seed": 42,
+  "n": 918,
+  "n_train": 734,
+  "n_test": 184,
+  "features": [
+    "experience_id",
+    "education_signal",
+    "english_signal",
+    "region",
+    "publication_year"
+  ],
+  "target": "advertised_pay_kzt",
+  "baseline_train_median_kzt": 306250.0,
+  "best_alpha": 100.0,
+  "cv": "5 shuffled training-only folds, seed 42; minimize MAE on original KZT scale",
+  "versions": {
+    "python": "3.12.14",
+    "pandas": "2.3.3",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

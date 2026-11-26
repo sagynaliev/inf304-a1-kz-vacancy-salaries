@@ -26,12 +26,14 @@ The cleaned dataset includes historical advertisements. Of the 1,076 listings, 1
 
 ## Run locally
 
-From the repository root, install the dependencies, regenerate both analyses from the saved inputs, and run the tests.
+From the repository root, install the dependencies, regenerate the analyses from the saved inputs, and run the tests.
 
 ```sh
 python -m pip install -r requirements.txt
 python prepare_vacancies.py
 python regional_analysis.py
+python analyze_regional_pay.py
+python salary_regression.py
 python -m pytest -q
 ```
 
@@ -45,3 +47,17 @@ python -m pytest -q
 | [Data dictionary](docs/data-dictionary.md) | Field definitions, types, units, and missing values |
 | [Data preparation](docs/data-preparation.md) | Pilot checks, collection method, cleaning rules, and source workbooks |
 | [Regional wage integration](docs/regional-wages.md) | City matching, wage benchmark, and disclosure methodology |
+| [Requirements and regression report](docs/requirements-regression-report.md) | Zhanassyl's education, experience and English analysis, model evaluation and limitations |
+| [Experience scatter plot](reports/zhanassyl-analysis/experience_pay_scatter.png) | All 918 KZT advertisements, group medians and English signals |
+| [Education/experience heatmap](reports/zhanassyl-analysis/education_experience_heatmap.png) | Median advertised amounts with cell counts |
+| [Shared train/test split](reports/zhanassyl-analysis/shared_split.csv) | Proposed common 734/184 ID split for regression and median baseline |
+| [Model metrics](reports/zhanassyl-analysis/metrics.csv) | Train and test MAE, RMSE and R² for both models |
+| [Baseline handoff](docs/baseline-handoff.md) | Independent reproduction instructions for Aibek |
+| [Defense notes](docs/zhanassyl-defense-notes.md) | Short presentation script and likely questions |
+| [Presentation section](docs/zhanassyl-slides.md) | Seven-slide content with figures and model results for team integration |
+
+The regression reduces test MAE by 1.32% versus the training-median baseline,
+but slightly worsens RMSE. Both test R² values are negative. These results
+describe advertised KZT amounts with mixed or unknown pay periods and do not
+establish a causal return to education. The shared split is proposed for team
+coordination and has not yet been confirmed with Aibek.
