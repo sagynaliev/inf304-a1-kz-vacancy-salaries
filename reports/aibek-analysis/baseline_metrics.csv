@@ -1,0 +1,2 @@
+model,n_train,n_test,prediction_kzt,mae_kzt,rmse_kzt,r2,medae_kzt
+median_baseline,734,184,300000.0,187512.41847826086,306217.7187221128,-0.06865695123292603,110000.0

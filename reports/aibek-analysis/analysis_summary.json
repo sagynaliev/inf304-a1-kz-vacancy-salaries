@@ -1,0 +1,84 @@
+{
+  "rows": {
+    "total": 1076,
+    "unique_identity": 1076,
+    "duplicate_rows": 0,
+    "missing_title": 0,
+    "missing_city": 0,
+    "missing_url": 0,
+    "missing_description": 0,
+    "missing_published_at": 0,
+    "missing_region": 1
+  },
+  "salary": {
+    "disclosed": 959,
+    "disclosed_share": 0.8912639405204461,
+    "missing": 117,
+    "missing_share": 0.1087360594795539,
+    "kzt_disclosed": 918,
+    "other_currency_disclosed": 41,
+    "both_bounds": 631,
+    "lower_bound_only": 275,
+    "upper_bound_only": 53,
+    "reversed_bounds": 0,
+    "flag_mismatches": 0
+  },
+  "currencies": {
+    "counts": {
+      "KZT": 918,
+      "USD": 34,
+      "EUR": 4,
+      "RUB": 3
+    },
+    "kzt_share_of_disclosed": 0.9572471324296142
+  },
+  "pay_period": {
+    "structured_field_available": false,
+    "cue_counts": {
+      "unknown": 873,
+      "monthly": 113,
+      "daily": 33,
+      "weekly": 28,
+      "shift": 15,
+      "hourly": 14
+    },
+    "unknown_cue": 873,
+    "known_cue": 203,
+    "known_cue_share": 0.18866171003717472
+  },
+  "dates": {
+    "valid": 1076,
+    "missing": 0,
+    "min": "2018-08-25T09:37:03.705000+00:00",
+    "max": "2026-11-20T07:00:32.009000+00:00",
+    "year_counts": {
+      "2018": 2,
+      "2019": 6,
+      "2020": 1,
+      "2021": 3,
+      "2022": 6,
+      "2023": 4,
+      "2024": 9,
+      "2025": 41,
+      "2026": 1004
+    },
+    "rows_2026": 1004,
+    "share_2026": 0.9330855018587361,
+    "active_at_fetch": 79
+  },
+  "requirements": {
+    "education_known": 122,
+    "education_unknown": 954,
+    "education_known_share": 0.11338289962825279,
+    "english_known": 74,
+    "english_unknown": 1002,
+    "english_known_share": 0.0687732342007435
+  },
+  "analysis_readiness": {
+    "salary_visibility": 959,
+    "salary_level_kzt": 918,
+    "date_trend": 1076,
+    "education_signal": 122,
+    "english_signal": 74
+  }
+}
