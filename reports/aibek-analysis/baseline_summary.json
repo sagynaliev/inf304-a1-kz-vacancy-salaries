@@ -17,10 +17,25 @@
     "medae_kzt": 110000.0,
     "mean_error_kzt": 77616.38586956522
   },
-  "model": null,
+  "model": {
+    "model": "log_ridge",
+    "n": 184,
+    "mae_kzt": 179866.93469624055,
+    "rmse_kzt": 302790.543377242,
+    "r2": -0.04487008715614316,
+    "medae_kzt": 102416.29665170974,
+    "mean_error_kzt": 87375.93220533131
+  },
   "comparison": {
-    "status": "blocked_model_predictions_not_available",
-    "note": "Provide a CSV with vacancy_id and predicted_pay_kzt for exactly the test IDs in baseline_split.csv."
+    "status": "compared_on_identical_test_set",
+    "model": "log_ridge",
+    "baseline_mae_kzt": 187512.41847826086,
+    "model_mae_kzt": 179866.93469624055,
+    "mae_improvement_kzt": 7645.48378202031,
+    "mae_improvement_share": 0.040773213017391084,
+    "beats_baseline_mae": true,
+    "beats_baseline_rmse": true,
+    "test_ids_match": true
   },
   "leakage": {
     "duplicate_vacancy_ids": 0,

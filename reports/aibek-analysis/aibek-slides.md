@@ -38,9 +38,9 @@
 - Currency is consistent inside the KZT subset, but **pay period is not normalized**: 873 of 1,076 ads have no period cue, and 14 model targets are below 10,000 KZT.
 - Median baseline: predicts **300,000 KZT**; test **MAE = 187,512 KZT**, RMSE = 306,218 KZT, R² = −0.069.
 - Leakage checks passed: the fixed split has **0 overlapping IDs**, and the baseline uses the training target only.
-- Regression comparison is **blocked** until Zhanassyl exports predictions for the same 184 test IDs; the comparison script is ready.
+- Zhanassyl's regression uses the same 184 test IDs: **MAE = 179,867 KZT**, RMSE = 302,791 KZT, R² = −0.045. MAE improves by 4.08% over the baseline.
 
-**Speaker notes (40–50 seconds):** “I checked identity, missing values, currencies and dates. The main limitation is pay period: the source does not give us a monthly period for every ad, so the model predicts advertised amounts, not monthly salaries. I built a median baseline on a fixed train/test split. It has an MAE of about 187,500 tenge. Any regression must beat that number on the same test rows. We could not compare yet because the regression predictions are not in the repository. The interface is ready, so this is the next step.”
+**Speaker notes (40–50 seconds):** “I checked identity, missing values, currencies and dates. The main limitation is pay period: the source does not give us a monthly period for every ad, so the model predicts advertised amounts, not monthly salaries. I built a median baseline on a fixed train/test split. It has an MAE of about 187,500 tenge. Zhanassyl used the same test IDs; his regression MAE is about 179,900 tenge. The improvement is modest and both models have negative R².”
 
 ---
 

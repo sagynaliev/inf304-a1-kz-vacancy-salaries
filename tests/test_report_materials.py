@@ -20,7 +20,8 @@ def test_report_contains_all_required_sections():
     assert positions == sorted(positions)
     assert "89.1%" in text
     assert "187,512" in text
-    assert "BLOCKED" in text
+    assert "179,867" in text
+    assert "model_comparison.csv" in text
 
 
 def test_report_figures_exist():

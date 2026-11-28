@@ -122,7 +122,7 @@ The full monthly table, including zero months, is in `reports/aibek-analysis/pub
 
 ## 6. Baseline Comparison
 
-The regression target is `advertised_pay_kzt` from `reports/alikhans-analysis/model_input.csv`: **918 unique KZT advertisements** with a positive finite target. Zhanassyl's regression code was not present in the repository or in any open pull request when this analysis was completed. The `requirements-model` branch contains only an initial README. I therefore did **not** invent or rewrite the team model. I built the required independent baseline and a strict comparison interface.
+The regression target is `advertised_pay_kzt` from `reports/alikhans-analysis/model_input.csv`: **918 unique KZT advertisements** with a positive finite target. I built the independent baseline and strict comparison interface. Zhanassyl's regression now uses my saved split and exports predictions for the same test IDs.
 
 **Baseline definition.** The baseline predicts the **median salary of the training set** for every test vacancy. The split is 80/20 by unique `vacancy_id`, with `random_state=42`; it is written to `reports/aibek-analysis/baseline_split.csv` so the model owner can use exactly the same test rows.
 
@@ -140,17 +140,17 @@ The negative R² is expected for a constant median predictor on a skewed target:
 
 **Leakage checks.** The split has 0 overlapping IDs, every row is assigned exactly once, the target is not among the predictors, and the baseline is fitted on the training target only. The test target is used only after predictions are fixed. Changing test salaries does not change the baseline prediction (covered by a test).
 
-**Regression comparison: BLOCKED.** No model predictions were available, so I cannot claim that the regression beats or loses to the baseline. To complete the comparison, Zhanassyl only needs to export a CSV with `vacancy_id` and `predicted_pay_kzt` for the 184 test IDs and run:
+**Regression comparison: completed in the integration branch.** Zhanassyl's model now exports `vacancy_id` and `predicted_pay_kzt` for these exact 184 test IDs. The strict comparison is reproduced with:
 
 ```bash
 python evaluate_baseline.py \
-  --model-predictions reports/aibek-analysis/model_predictions.csv \
-  --model-name zhanassyl_regression
+  --model-predictions reports/zhanassyl-analysis/model_test_predictions.csv \
+  --model-name log_ridge
 ```
 
 The script rejects missing, extra, duplicate or non-positive predictions, so the comparison is always on the identical test set. It writes `model_comparison.csv` with MAE, RMSE, R² and the absolute/relative improvement over the baseline.
 
-**Current interpretation.** Until the model is evaluated, the median baseline is the reference: **187,512 KZT MAE** on the fixed test set. A model that does not beat this number has no demonstrated value for this target. The comparison is also limited by the pay-period problem in Section 3: both the baseline and the model predict advertised amounts, not monthly salaries.
+**Current interpretation.** The median baseline has **187,512 KZT MAE** and the regression **179,867 KZT MAE** on the fixed test set, an improvement of **7,645 KZT (4.08%)**. RMSE improves from **306,218** to **302,791 KZT**, while both R² values remain negative. The comparison is limited by the pay-period problem in Section 3: both models predict advertised amounts, not monthly salaries.
 
 ## 7. Ethics and Limitations
 
@@ -169,7 +169,8 @@ The script rejects missing, extra, duplicate or non-positive predictions, so the
 ```bash
 python -m pip install -r requirements.txt
 python analyze_vacancies.py
-python evaluate_baseline.py
+python salary_regression.py
+python evaluate_baseline.py --model-predictions reports/zhanassyl-analysis/model_test_predictions.csv --model-name log_ridge
 python -m pytest -q
 ```
 
