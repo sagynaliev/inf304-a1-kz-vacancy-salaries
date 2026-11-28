@@ -98,5 +98,5 @@ published in 2026. Publication dates range from 25 August 2018 to
 `published_at` to the 2026 calendar year. For analysis of activity at capture
 time, filter `active_at_fetch` separately.
 
-All 139 tests pass. Two local runs from the same snapshot produce identical
+All 180 tests pass. Two local runs from the same snapshot produce identical
 cleaned CSV, audit and unmatched-city output.

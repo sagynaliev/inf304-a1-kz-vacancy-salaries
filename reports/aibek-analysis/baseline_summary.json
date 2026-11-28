@@ -1,0 +1,36 @@
+{
+  "dataset": {
+    "rows": 918,
+    "target": "advertised_pay_kzt",
+    "seed": 42,
+    "test_size": 0.2,
+    "n_train": 734,
+    "n_test": 184
+  },
+  "baseline": {
+    "model": "median_baseline",
+    "prediction_kzt": 300000.0,
+    "n": 184,
+    "mae_kzt": 187512.41847826086,
+    "rmse_kzt": 306217.7187221128,
+    "r2": -0.06865695123292603,
+    "medae_kzt": 110000.0,
+    "mean_error_kzt": 77616.38586956522
+  },
+  "model": null,
+  "comparison": {
+    "status": "blocked_model_predictions_not_available",
+    "note": "Provide a CSV with vacancy_id and predicted_pay_kzt for exactly the test IDs in baseline_split.csv."
+  },
+  "leakage": {
+    "duplicate_vacancy_ids": 0,
+    "split_overlap": 0,
+    "all_rows_assigned_once": true,
+    "train_rows": 734,
+    "test_rows": 184,
+    "target_in_predictors": false,
+    "predictors_used_by_baseline": [],
+    "baseline_fitted_on": "training target only",
+    "status": "passed"
+  }
+}
