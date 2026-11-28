@@ -1,0 +1,29 @@
+{
+  "input": "reports/alikhans-analysis/model_input.csv",
+  "input_sha256": "1ccca910fc68fdface6fede94680452e9d207eea61f39f57715f087c895bf1b6",
+  "split_sha256": "b38fb5c7ab9837d3aa5e04ccdb2262e3f83247018afb37cb7ccb426e1c6901ac",
+  "split_method": "Aibek's saved vacancy_id assignment, 80/20, seed 42",
+  "team_split_status": "Confirmed: uses Aibek's baseline_split.csv",
+  "seed": 42,
+  "n": 918,
+  "n_train": 734,
+  "n_test": 184,
+  "features": [
+    "experience_id",
+    "education_signal",
+    "english_signal",
+    "region",
+    "publication_year"
+  ],
+  "target": "advertised_pay_kzt",
+  "baseline_train_median_kzt": 300000.0,
+  "best_alpha": 100.0,
+  "cv": "5 shuffled training-only folds, seed 42; minimize MAE on original KZT scale",
+  "versions": {
+    "python": "3.13.14",
+    "pandas": "2.3.3",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}

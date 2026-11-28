@@ -1,0 +1,51 @@
+{
+  "dataset": {
+    "rows": 918,
+    "target": "advertised_pay_kzt",
+    "seed": 42,
+    "test_size": 0.2,
+    "n_train": 734,
+    "n_test": 184
+  },
+  "baseline": {
+    "model": "median_baseline",
+    "prediction_kzt": 300000.0,
+    "n": 184,
+    "mae_kzt": 187512.41847826086,
+    "rmse_kzt": 306217.7187221128,
+    "r2": -0.06865695123292603,
+    "medae_kzt": 110000.0,
+    "mean_error_kzt": 77616.38586956522
+  },
+  "model": {
+    "model": "log_ridge",
+    "n": 184,
+    "mae_kzt": 179866.93469624055,
+    "rmse_kzt": 302790.543377242,
+    "r2": -0.04487008715614316,
+    "medae_kzt": 102416.29665170974,
+    "mean_error_kzt": 87375.93220533131
+  },
+  "comparison": {
+    "status": "compared_on_identical_test_set",
+    "model": "log_ridge",
+    "baseline_mae_kzt": 187512.41847826086,
+    "model_mae_kzt": 179866.93469624055,
+    "mae_improvement_kzt": 7645.48378202031,
+    "mae_improvement_share": 0.040773213017391084,
+    "beats_baseline_mae": true,
+    "beats_baseline_rmse": true,
+    "test_ids_match": true
+  },
+  "leakage": {
+    "duplicate_vacancy_ids": 0,
+    "split_overlap": 0,
+    "all_rows_assigned_once": true,
+    "train_rows": 734,
+    "test_rows": 184,
+    "target_in_predictors": false,
+    "predictors_used_by_baseline": [],
+    "baseline_fitted_on": "training target only",
+    "status": "passed"
+  }
+}
