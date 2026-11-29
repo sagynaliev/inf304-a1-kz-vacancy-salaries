@@ -10,7 +10,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.enums import TA_LEFT
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image, PageBreak
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 WIDTH = A4[0] - 88
 STYLES = {
     "title": ParagraphStyle("Title", fontName="Helvetica-Bold", fontSize=24, leading=29, spaceAfter=18, textColor=colors.black),
@@ -188,7 +188,7 @@ def main():
         p('[3] HeadHunter. Public hh.kz RSS pilot and saved city-region directory. Evidence: data/regional/hh_city_regions.csv, pilot CSV and raw RSS records. <link href="https://hh.kz/" color="#155A7C">Source platform</link>. Pilot collection: 18 November 2026.', "small"),
         p('[4] scikit-learn. <i>Common pitfalls and recommended practices</i>, and <i>TransformedTargetRegressor</i> documentation. <link href="https://scikit-learn.org/stable/common_pitfalls.html" color="#155A7C">Pipeline and leakage guidance</link>; <link href="https://scikit-learn.org/stable/modules/generated/sklearn.compose.TransformedTargetRegressor.html" color="#155A7C">target transformation</link>. Checked 29 November 2026.', "small"),
         p('[5] Project GitHub history. <link href="https://github.com/sagynaliev/inf304-a1-kz-vacancy-salaries/blob/1496317/README.md" color="#155A7C">Recorded vacancy-source decision</link>. The team selected rabota.kz for full vacancy records and kept hh.kz RSS as a separate pilot.', "small"),
-        "Reproduction: install requirements-submission.txt, run analysis.ipynb from top to bottom, then run build_report.py. Exact package versions, feature names and input/split fingerprints are recorded in reports/zhanassyl-analysis/run_manifest.json. The required raw evidence is retained separately from data/clean/vacancies.csv.",
+        "Reproduction: install requirements-submission.txt, run analysis.ipynb from top to bottom, then run scripts/build_report.py. Exact package versions, feature names and input/split fingerprints are recorded in reports/zhanassyl-analysis/run_manifest.json. The required raw evidence is retained separately from data/clean/vacancies.csv.",
     ])
     for number, frame in enumerate([dictionary.iloc[:9], dictionary.iloc[9:]], 1):
         rows = [["Field / type / unit", "Definition and source"]]
