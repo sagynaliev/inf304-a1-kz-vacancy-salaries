@@ -2,7 +2,46 @@
 
 This INF304 final project studies how education, work experience, and English-language requirements relate to advertised pay in Kazakhstan. It combines vacancy listings with official regional wage statistics.
 
-## Team
+## Final submission
+
+The combined submission uses the merged team's shared 734/184 split and the same
+918 KZT targets throughout. All authored deliverables are in English. Original
+source records remain in their original language as collection evidence.
+
+| File | Purpose |
+|---|---|
+| [report.pdf](report.pdf) | 12 report pages plus a two-page data dictionary appendix |
+| [slides.pdf](slides.pdf) | 12-slide combined team defense |
+| [analysis.ipynb](analysis.ipynb) | Executed notebook with six charts and independent metric checks |
+| [Analysis table](data/clean/vacancies.csv) | 1,076 rows with free text and contact-bearing fields omitted |
+| [Collection entry point](collection/README.md) | Evidence locations and a separate, policy-dependent live demonstration |
+| [Final integration audit](docs/final-audit.md) | Requirement coverage, verification and remaining team actions |
+| [Team defense guide](docs/team-defense.md) | Speaker allocation, timing and questions |
+
+Before submission, each team member must review the report and personally sign
+the contribution table on page 12. Keep the repository and original source
+evidence private. The minimized table retains linkable source IDs. The repository
+does not contain dated historical terms/robots evidence; the team must retain any
+available evidence and recheck access rules before a live collection demo.
+
+For the complete notebook and report environment:
+
+```sh
+python -m pip install -r requirements-submission.txt
+python execute_notebook.py
+python build_report.py
+python -m pytest -q
+```
+
+Run these commands from the repository root with a registered Python kernel using
+that environment. Alternatively, open `analysis.ipynb` in Jupyter or VS Code,
+select the environment, and run all cells. `execute_notebook.py --kernel NAME`
+selects an existing named kernel. `build_notebook.py` resets the notebook to its
+source cells; execute it afterward to restore outputs. Slides are a reviewed
+presentation snapshot; after changes to data or models, update the deck and export
+`slides.pdf` again before submission.
+
+## Team members
 
 - Alikhan Sagyn
 - Aibek Zharylkassyn

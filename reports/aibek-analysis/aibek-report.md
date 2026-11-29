@@ -154,7 +154,7 @@ The script rejects missing, extra, duplicate or non-positive predictions, so the
 
 ## 7. Ethics and Limitations
 
-**Access and privacy.** The analysis uses public vacancy pages and public feeds. The collector does not access résumés, personal profiles, contacts or authenticated areas. It respects rate limits, identifies itself, and stops on access errors. Enbek.kz was not scraped because its terms and `robots.txt` prohibit automatic access. No tokens, passwords, `.env` files or personal data are stored in this repository.
+**Access and privacy.** The analysis uses public vacancy pages and public feeds. The collector does not request resumes or authenticated contact endpoints. It uses a one-second default request interval and stops on access errors. However, public job descriptions can themselves contain contact details: the final audit detected email patterns in 9 cleaned descriptions and Kazakhstan-format phone patterns in 78. These are pattern counts, not verified counts of people. The original and intermediate evidence therefore remains private. The minimized `data/clean/vacancies.csv` excludes descriptions, names, employers, cities, URLs and evidence excerpts, while retaining source IDs for reproducibility; it is not an anonymous dataset. Historical terms/robots checks are reported in team notes, but no dated policy snapshot is committed. The team must verify current permission before a live collection demonstration.
 
 **Source limitations.** rabota.kz is one platform, not the whole Kazakh labour market. The archive follows sitemap order and includes expired advertisements; it over-represents some cities, periods and occupations. Almaty and Astana dominate the sample. The 1,076 rows are a large convenience sample, not a probability sample. The hh.kz RSS pilot is a separate 50-row sample with no full descriptions.
 
@@ -174,4 +174,4 @@ python evaluate_baseline.py --model-predictions reports/zhanassyl-analysis/model
 python -m pytest -q
 ```
 
-The first command regenerates the quality tables and both charts in `reports/aibek-analysis/`; the second regenerates the fixed split and baseline metrics. The test suite covers the quality checks, both figures, the split, the metrics, the leakage checks and the model-comparison interface.
+After dependency installation, `analyze_vacancies.py` regenerates the quality tables and both charts. `salary_regression.py` fits the regression using the committed split, and `evaluate_baseline.py` independently verifies the shared test predictions and writes baseline/comparison metrics. The test suite covers these outputs and their integration.
