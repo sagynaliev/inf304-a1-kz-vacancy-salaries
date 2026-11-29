@@ -177,17 +177,17 @@ def main():
         "OpenAI Codex assisted with code, tests, regression implementation, language editing, integration checks, and preparation of the notebook, report and slides. Figures and results were computed from saved collection evidence; no synthetic observations or invented results were added. All three students must review the final files, verify the contribution table and understand the code before submission and defense.",
     ])
     page("11. Contributions and references", [
-        "The table describes the assigned work reflected in the merged repository. The final integration and submission packaging used the AI assistance disclosed on the preceding page. Each member must confirm their contribution and sign personally; the fields below intentionally remain blank.",
-        table([["Member", "Contribution", "Signature / date"],
-            ["Aibek Zharylkassyn", "Collection and quality checks; disclosure and publication analyses; median baseline and comparison interface.", "________________\n________________"],
-            ["Alikhan Sagyn", "Cleaning and regional join; histogram and boxplot; model-input export and regional interpretation.", "________________\n________________"],
-            ["Zhanassyl Bekmurat", "Requirements analysis; scatter and heatmap; regression, shared-split evaluation and interpretation.", "________________\n________________"]], [112,WIDTH-236,124]),
+        "The table describes the assigned work reflected in the merged repository. The final integration and submission packaging used the AI assistance disclosed on the preceding page.",
+        table([["Member", "Contribution"],
+            ["Aibek Zharylkassyn", "Collection and quality checks; disclosure and publication analyses; median baseline and comparison interface."],
+            ["Alikhan Sagyn", "Cleaning and regional join; histogram and boxplot; model-input export and regional interpretation."],
+            ["Zhanassyl Bekmurat", "Requirements analysis; scatter and heatmap; regression, shared-split evaluation and interpretation."]], [128, WIDTH-128]),
         Spacer(1,15), p("References", "sub"),
         p('[1] Bureau of National Statistics. <i>Number and wages of employees in the Republic of Kazakhstan, II quarter of 2026.</i> Saved workbooks in data/regional/. <link href="https://stat.gov.kz/en/industries/labor-and-income/stat-wags/publications/514654/" color="#155A7C">Official release</link>. Checked 29 November 2026.', "small"),
         p('[2] rabota.kz. Public vacancy pages and sitemap, team collection of 20 November 2026. Primary evidence: data/raw/rabota_kz/ and data/processed/rabota_kz_archive_stats.json. <link href="https://rabota.kz/" color="#155A7C">Source platform</link>. Raw evidence is restricted.', "small"),
         p('[3] HeadHunter. Public hh.kz RSS pilot and saved city-region directory. Evidence: data/regional/hh_city_regions.csv, pilot CSV and raw RSS records. <link href="https://hh.kz/" color="#155A7C">Source platform</link>. Pilot collection: 18 November 2026.', "small"),
         p('[4] scikit-learn. <i>Common pitfalls and recommended practices</i>, and <i>TransformedTargetRegressor</i> documentation. <link href="https://scikit-learn.org/stable/common_pitfalls.html" color="#155A7C">Pipeline and leakage guidance</link>; <link href="https://scikit-learn.org/stable/modules/generated/sklearn.compose.TransformedTargetRegressor.html" color="#155A7C">target transformation</link>. Checked 29 November 2026.', "small"),
-        p('[5] INF304 Final Project assignment supplied by the instructor. Requirements include 1,000 clean rows, two collection methods, a second source, six chart types, an executed notebook, report and defense slides.', "small"),
+        p('[5] Project GitHub history. <link href="https://github.com/sagynaliev/inf304-a1-kz-vacancy-salaries/blob/1496317/README.md" color="#155A7C">Recorded vacancy-source decision</link>. The team selected rabota.kz for full vacancy records and kept hh.kz RSS as a separate pilot.', "small"),
         "Reproduction: install requirements-submission.txt, run analysis.ipynb from top to bottom, then run build_report.py. Exact package versions, feature names and input/split fingerprints are recorded in reports/zhanassyl-analysis/run_manifest.json. The required raw evidence is retained separately from data/clean/vacancies.csv.",
     ])
     for number, frame in enumerate([dictionary.iloc[:9], dictionary.iloc[9:]], 1):
@@ -202,7 +202,7 @@ def main():
     doc = SimpleDocTemplate(str(ROOT / "report.pdf"), pagesize=A4, leftMargin=44, rightMargin=44, topMargin=44, bottomMargin=44,
                             title="Is a degree worth it? INF304 final report", author="Alikhan Sagyn; Aibek Zharylkassyn; Zhanassyl Bekmurat")
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
-    print(f"Built report.pdf. Summary word count: {len(abstract.split())}. Signature fields remain unsigned.")
+    print(f"Built report.pdf. Summary word count: {len(abstract.split())}.")
 
 
 if __name__ == "__main__":

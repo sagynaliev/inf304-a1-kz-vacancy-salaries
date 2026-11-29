@@ -18,11 +18,10 @@ source records remain in their original language as collection evidence.
 | [Final integration audit](docs/final-audit.md) | Requirement coverage, verification and remaining team actions |
 | [Team defense guide](docs/team-defense.md) | Speaker allocation, timing and questions |
 
-Before submission, each team member must review the report and personally sign
-the contribution table on page 12. Keep the repository and original source
+The contribution table is on report page 12. Keep the repository and original source
 evidence private. The minimized table retains linkable source IDs. The repository retains a [29 November robots snapshot](docs/collection-policy/README.md).
 Historical rules and permission remain unverified. See the
-[submission checklist](docs/submission-checklist.md) for instructor confirmation and upload details.
+[submission checklist](docs/submission-checklist.md) for source history and submission files.
 
 For the complete notebook and report environment:
 
