@@ -79,3 +79,19 @@ python -m pytest -q
 The script reuses Aibek's saved ID split and fails if IDs no longer match. The baseline command independently verifies exact prediction coverage and saves [model_comparison.csv](../reports/aibek-analysis/model_comparison.csv). A supplied alternative split must contain exactly `vacancy_id,split`, all 918 IDs once, and labels `train`/`test`. Report any alternative split separately; do not choose splits based on favorable test scores.
 
 [predictions.csv](../reports/zhanassyl-analysis/predictions.csv) contains both models' row-level predictions. [run_manifest.json](../reports/zhanassyl-analysis/run_manifest.json) records inputs, file hashes, package versions and split parameters. [ridge_coefficients.csv](../reports/zhanassyl-analysis/ridge_coefficients.csv) records fitted log-target coefficients for inspection; these are penalized associations, not causal estimates or simple reference-category premiums. File-byte hashes can differ across Git newline settings even when CSV values are identical.
+
+
+## Employer holdout sensitivity check
+
+The original vacancy-ID split includes one pair with identical employer, title
+and description across train and test. The supplementary evaluation groups by
+employer name after normalizing case and whitespace. Two ads with missing employer
+names are assigned individual groups. Employer labels are used only to form the
+split and folds. Employer names can still have aliases.
+
+Run `python evaluate_employer_holdout.py` from the repository root. Both models
+use the same 727 training and 191 test ads, and ridge is tuned using five
+employer-grouped training folds. MAE falls from 148,890 to 147,384 KZT (1.01%).
+RMSE rises from 215,085 to 215,102 KZT, and both test R² values remain negative.
+This is one supplementary split and gives weaker evidence of a predictive gain
+for new employers. [Machine-readable metrics](../reports/zhanassyl-analysis/employer_holdout_metrics.csv)

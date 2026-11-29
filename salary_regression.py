@@ -22,7 +22,7 @@ from sklearn.dummy import DummyRegressor
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
-from sklearn.model_selection import GridSearchCV, KFold, train_test_split
+from sklearn.model_selection import GridSearchCV, GroupKFold, KFold, train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
@@ -88,14 +88,15 @@ def make_model():
     return TransformedTargetRegressor(regressor=ridge, func=np.log1p, inverse_func=np.expm1)
 
 
-def fit_models(train):
+def fit_models(train, groups=None):
     """This function receives training rows only; neither tuning nor median sees test."""
+    folds = KFold(5, shuffle=True, random_state=SEED) if groups is None else GroupKFold(5)
     search = GridSearchCV(
         make_model(), {"regressor__ridge__alpha": [0.1, 1.0, 10.0, 100.0, 1000.0]},
-        scoring="neg_mean_absolute_error", cv=KFold(5, shuffle=True, random_state=SEED),
+        scoring="neg_mean_absolute_error", cv=folds,
         n_jobs=1, refit=True, error_score="raise",
     )
-    search.fit(train[FEATURES], train[TARGET])
+    search.fit(train[FEATURES], train[TARGET], groups=groups)
     baseline = DummyRegressor(strategy="median").fit(train[FEATURES], train[TARGET])
     return search, baseline
 

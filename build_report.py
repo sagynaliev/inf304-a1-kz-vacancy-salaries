@@ -57,6 +57,9 @@ def footer(canvas, doc):
 def main():
     metrics = pd.read_csv(ROOT / "reports/zhanassyl-analysis/metrics.csv")
     comparison = pd.read_csv(ROOT / "reports/aibek-analysis/model_comparison.csv").iloc[0]
+    employer_holdout = pd.read_csv(ROOT / "reports/zhanassyl-analysis/employer_holdout_metrics.csv").set_index("model")
+    grouped_baseline = employer_holdout.loc["median_baseline"]
+    grouped_ridge = employer_holdout.loc["log_ridge"]
     audit = pd.read_csv(ROOT / "reports/preparation/cleaning_audit.csv")
     manifest = json.loads((ROOT / "reports/zhanassyl-analysis/run_manifest.json").read_text())
     export = json.loads((ROOT / "data/clean/export_audit.json").read_text())
@@ -159,11 +162,12 @@ def main():
         table(metric_rows, [110,58,110,120,WIDTH-398]), Spacer(1,12),
         f"Finding: test MAE falls by {comparison.mae_improvement_kzt:,.0f} KZT ({comparison.mae_improvement_share:.2%}), from 187,512 to 179,867 KZT. RMSE falls from 306,218 to 302,791 KZT. MAE averages absolute errors; RMSE gives larger errors more weight. All errors use original KZT amounts, not logarithms.",
         "Both test R2 values are negative. Their squared errors exceed the reference formed by the test-set mean; that reference is part of the metric, not a deployable baseline trained on test data. The improvement is modest, and a single held-out split does not establish significance or stability. No split was chosen to obtain a favorable score.",
+        f"Employer holdout: one pair with identical employer, title and description crosses the original split. A supplementary split grouped by normalized employer name, with employer-grouped training folds, uses {int(grouped_ridge.n_test)} test ads. Ridge MAE is {grouped_ridge.mae_kzt:,.0f} KZT versus {grouped_baseline.mae_kzt:,.0f} KZT for the median. Ridge RMSE is {grouped_ridge.rmse_kzt:,.0f} KZT versus {grouped_baseline.rmse_kzt:,.0f} KZT, and both R2 values remain negative. Two ads have no employer label and are grouped by vacancy ID.",
         "Inverse log transformation has no smearing correction, so predictions are not claimed to be unbiased arithmetic mean salaries. This is a simple exploratory regression on advertised amounts, not a reliable wage-pricing system.",
     ])
     page("10. Ethics, limitations and conclusion", [
         p("Collection and privacy", "sub"),
-        "The collector uses public listings, a project User-Agent and a one-second default request interval, and stops on access errors. It does not bypass login or CAPTCHA. Team notes report earlier checks of site policies, but the repository has no dated terms/robots snapshot. The final audit could not retrieve rabota.kz robots.txt through its web tool. The team must retain permission evidence and recheck policies before a live demo; this report does not certify historical permission.",
+        "The collector uses public listings, a project User-Agent and a one-second default request interval, and stops on access errors. It does not bypass login or CAPTCHA. The repository retains a 29 November 2026 robots.txt response under docs/collection-policy/. This snapshot postdates collection. Historical rules and permission remain unverified. Recheck current rules and applicable terms before any live demo.",
         f"Public text can contain contacts without a dedicated contact endpoint. The audit detected email-like strings in {export['working_description_rows_with_email_pattern']} cleaned descriptions and phone-like strings in {export['working_description_rows_with_phone_pattern']}. The minimized analysis table excludes free text, employer, city, URLs and evidence excerpts. Raw and intermediate evidence remains private, and source IDs remain linkable. No claim of complete repository anonymization is made.",
         p("Limits of the answer", "sub"),
         "This is a single-platform convenience archive with expired ads and uneven coverage. Selective salary disclosure changes the model population. Heuristic labels can miss or misclassify requirements. Mixed pay periods, uncertain gross/net status and unmeasured occupations reduce comparability. A random row split does not test forecasting future ads or performance for new employers; related roles may occur on both sides.",

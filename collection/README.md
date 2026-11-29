@@ -10,7 +10,7 @@ python collection/collect.py --help
 
 The submitted notebook reproduces analysis offline from saved evidence. The original main archive has 1,100 distinct source IDs, with JSON snapshots under `data/raw/rabota_kz/vacancies/` and its saved sitemap under `data/raw/rabota_kz/sitemap/`. The second collection method is reading official BNS workbook files from `data/regional/`. The separate hh.kz RSS pilot is additional source evidence.
 
-Before any live network demonstration, the team must recheck the current site's terms and robots.txt and retain that dated evidence. A current automated robots.txt fetch was unavailable during the final audit, and the repository has no historical policy snapshot. Do not describe this audit as verification of historical permission. The HTTP client enforces a default interval of one second, identifies itself, and stops on access errors.
+Before any live network demonstration, the team must recheck the current site's terms and robots.txt and retain that dated evidence. The [29 November 2026 robots.txt snapshot](../docs/collection-policy/README.md) postdates the original collection. Historical rules and permission remain unverified. The HTTP client enforces a default interval of one second, identifies itself, and stops on access errors.
 
 If access is permitted, a small demonstration can be run into a new directory so it cannot change the submitted archive:
 

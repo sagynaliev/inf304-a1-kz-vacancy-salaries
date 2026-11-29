@@ -107,6 +107,7 @@ run_script('evaluate_baseline.py', '--model-predictions',
 metrics = pd.read_csv(ROOT / 'reports/zhanassyl-analysis/metrics.csv')
 display(metrics)
 display(pd.read_csv(ROOT / 'reports/zhanassyl-analysis/training_cv.csv'))
+run_script('evaluate_employer_holdout.py')
 """)
     for title, path, finding in charts:
         md(f"## Chart {title}\n\n{finding}")
@@ -134,7 +135,7 @@ display(comparison)
 print('All four metric rows independently verified. No train/test ID overlap.')
 """)
     md("""## 12. Answer, ethics and limitations
-The model modestly improves MAE and RMSE over the training median on the shared split; both R-squared values remain negative. Detected higher education and English mentions have higher sample medians, but those comparisons are confounded by occupations, locations, experience and pay periods. The dataset cannot establish the causal financial return to a degree.
+The model modestly improves MAE and RMSE over the training median on the shared split; both R-squared values remain negative. Detected higher education and English mentions have higher sample medians, but those comparisons are confounded by occupations, locations, experience and pay periods. The dataset cannot establish the causal financial return to a degree. One pair of ads on the committed split shares the same employer, title and description. The supplementary employer holdout shows a smaller MAE gain, slightly higher RMSE for ridge, and negative R-squared for both models. The two evaluations use different test sets.
 
 The main sample is a sitemap convenience archive, not a representative labour-market survey. Missing pay and sparse requirement signals introduce selection and measurement limitations. The official BNS monthly wage is regional context, not a unit-compatible substitute for each advertisement's unknown pay period. No synthetic observations were added.
 
