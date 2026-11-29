@@ -8,7 +8,7 @@ The PDF is an image-based presentation export, not an editable PowerPoint file.
 Download PowerPoint from the editable presentation viewer if needed.
 
 The preview source is `reports/final-slides/slide-1.png` through `slide-12.png`.
-Run `python build_slides_pdf.py` to package those same reviewed previews. After
+Run `python scripts/build_slides_pdf.py` to package those same reviewed previews. After
 editing the deck, replace affected previews and regenerate the PDF. The report
 contains all six original analytical figures and exact source paths.
 

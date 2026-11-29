@@ -1,8 +1,9 @@
+import re
 from pathlib import Path
 
 REPORT = Path("reports/aibek-analysis/aibek-report.md")
-SLIDES = Path("reports/aibek-analysis/aibek-slides.md")
-SPEECH = Path("reports/aibek-analysis/aibek-speech-en.md")
+SLIDES = Path("reports/final-slides")
+DEFENSE = Path("docs/team-defense.md")
 
 
 def test_report_contains_all_required_sections():
@@ -31,8 +32,11 @@ def test_report_figures_exist():
         assert (REPORT.parent / name).stat().st_size > 1000
 
 
-def test_slides_cover_three_parts_and_speech_fits_time():
-    slides = SLIDES.read_text(encoding="utf-8")
-    assert slides.count("## Slide ") == 3
-    speech_words = len(SPEECH.read_text(encoding="utf-8").split())
-    assert 350 <= speech_words <= 500
+def test_final_deck_has_twelve_previews_and_a_ten_minute_team_plan():
+    assert {p.name for p in SLIDES.glob("*.png")} == {f"slide-{i}.png" for i in range(1, 13)}
+    assert all(p.stat().st_size > 1000 for p in SLIDES.glob("*.png"))
+    assert Path("slides.pdf").read_bytes().startswith(b"%PDF-")
+    rows = re.findall(r"^\| (\d+) \| (.+?) \| (\d+) \|", DEFENSE.read_text(encoding="utf-8"), re.M)
+    assert [int(slide) for slide, _, _ in rows] == list(range(1, 13))
+    assert sum(int(seconds) for _, _, seconds in rows) == 600
+    assert {"Alikhan", "Aibek", "Zhanassyl"} <= {speaker for _, speaker, _ in rows}
