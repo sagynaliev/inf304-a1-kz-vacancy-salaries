@@ -46,13 +46,13 @@ distinction between the full dataset and the KZT model sample.
   the required join; the units are not comparable to every advertised amount.
 - **How are models comparable?** Both predict the exact same 184 test IDs. The
   median comes from 734 training rows, and ridge tuning uses training folds only.
+- **Could related ads affect the comparison?** The supplementary employer holdout gives 1.01% lower MAE for ridge, slightly higher RMSE, and negative test R² for both models. The original and supplementary scores describe different held-out sets.
 - **Does negative R-squared mean the code failed?** No. The model has weak
   predictive performance. The baseline and ridge metrics are independently
   recomputed in the notebook; the held-out errors remain large.
 - **Where are collection and privacy evidence?** See `collection/README.md` and
   the raw snapshots. Raw text can contain contacts and stays private. The
-  minimized table removes free text; source IDs remain linkable. Dated policy
-  evidence is missing, so the team must not claim this audit verified it.
+  minimized table removes free text; source IDs remain linkable. The saved 29 November robots snapshot postdates collection. Historical rules and permission remain unverified.
 - **Was AI used?** Yes. Explain the disclosure in the report and notebook.
   Members must review the outputs, understand the code, and sign personally.
 

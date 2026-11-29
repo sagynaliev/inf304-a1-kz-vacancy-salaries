@@ -18,17 +18,17 @@ source records remain in their original language as collection evidence.
 | [Final integration audit](docs/final-audit.md) | Requirement coverage, verification and remaining team actions |
 | [Team defense guide](docs/team-defense.md) | Speaker allocation, timing and questions |
 
-Before submission, each team member must review the report and personally sign
-the contribution table on page 12. Keep the repository and original source
-evidence private. The minimized table retains linkable source IDs. The repository
-does not contain dated historical terms/robots evidence; the team must retain any
-available evidence and recheck access rules before a live collection demo.
+The contribution table is on report page 12. Keep the repository and original source
+evidence private. The minimized table retains linkable source IDs. The repository retains a [29 November robots snapshot](docs/collection-policy/README.md).
+Historical rules and permission remain unverified. See the
+[submission checklist](docs/submission-checklist.md) for source history and submission files.
 
 For the complete notebook and report environment:
 
 ```sh
 python -m pip install -r requirements-submission.txt
 python execute_notebook.py
+python evaluate_employer_holdout.py
 python build_report.py
 python -m pytest -q
 ```
@@ -75,6 +75,7 @@ python analyze_regional_pay.py
 python regional_analysis.py
 python analyze_vacancies.py
 python salary_regression.py
+python evaluate_employer_holdout.py
 python evaluate_baseline.py --model-predictions reports/zhanassyl-analysis/model_test_predictions.csv --model-name log_ridge
 python -m pytest -q
 ```

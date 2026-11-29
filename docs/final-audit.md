@@ -47,13 +47,12 @@ Earlier individual presentation drafts are superseded by the combined slides.
 
 ## Remaining team actions
 
-Each member must review and personally sign the contribution table on report
-page 12. No signatures were fabricated. Retain any historical permission evidence:
-the repository has no dated terms/robots snapshot, and this audit does not certify
-historical permission. Recheck current access rules before a live collection
+The contribution table is on report page 12. Retain any historical permission evidence:
+the 29 November robots snapshot postdates original collection and historical
+permission remains unverified. Recheck current access rules before a live collection
 demonstration. Keep contact-bearing raw/intermediate evidence private and use
-the restricted course submission channel. Rehearse the defense and verify the
-submission portal's upload requirements.
+the restricted course submission channel. Rehearse the defense and verify instructor access to the private GitHub repository.
+The [submission checklist](submission-checklist.md) links to the recorded source decision.
 
 The project is an exploratory analysis, not evidence that earning a diploma
 causes higher pay. Missing requirement signals, selective disclosure and mixed
