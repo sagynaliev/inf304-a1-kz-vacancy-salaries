@@ -28,7 +28,7 @@ No new split was chosen to improve the result.
 | Regression and baseline | Identical held-out IDs, training-only tuning and independently checked metrics |
 | Report | `report.pdf`: 12 main pages plus two dictionary appendix pages |
 | Slides | `slides.pdf`: 12 slides, with a ten-minute team speaking guide |
-| Reproduction | Executed notebook, scripts and requirements-submission.txt |
+| Reproduction | Executed notebook, scripts and requirements/requirements-submission.txt |
 | Ethics and AI disclosure | Report and notebook explicitly document assistance, privacy and limitations |
 
 ## Corrections made

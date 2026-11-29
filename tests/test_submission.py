@@ -2,7 +2,7 @@ import re
 
 import pandas as pd
 
-from prepare_submission import minimized_table
+from scripts.analysis.prepare_submission import minimized_table
 from src.salary_analysis import publication_by_month
 
 

@@ -1,6 +1,6 @@
 # Combined team defense
 
-Use the root `slides.pdf` for the final defense. It supersedes the earlier
+Use the [combined slide deck](../submission/slides.pdf) for the final defense. It supersedes the earlier
 individual decks. The PDF contains reviewed slide previews; editable native
 charts, tables and speaker notes remain in the Spaces presentation
 **INF304 A1 — Final Team Defense** (page `page_dfc72c331f6481918d91039501a2d067`).

@@ -1,6 +1,6 @@
 """Reproducible requirement analysis and train-only salary regression.
 
-Run from any directory: python salary_regression.py
+Run from the repository root: python -m scripts.analysis.salary_regression
 The saved ID split is the contract shared with the median baseline.
 """
 
@@ -26,7 +26,7 @@ from sklearn.model_selection import GridSearchCV, GroupKFold, KFold, train_test_
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_INPUT = ROOT / "reports/alikhans-analysis/model_input.csv"
 DEFAULT_OUTPUT = ROOT / "reports/zhanassyl-analysis"
 DEFAULT_SPLIT = ROOT / "reports/aibek-analysis/baseline_split.csv"

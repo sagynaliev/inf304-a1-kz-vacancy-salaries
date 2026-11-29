@@ -70,9 +70,9 @@ Experience, higher-education signals and English mentions show descriptive assoc
 From the repository root:
 
 ```sh
-python -m pip install -r requirements.txt
-python salary_regression.py
-python evaluate_baseline.py --model-predictions reports/zhanassyl-analysis/model_test_predictions.csv --model-name log_ridge
+python -m pip install -r requirements/requirements.txt
+python -m scripts.analysis.salary_regression
+python -m scripts.analysis.evaluate_baseline --model-predictions reports/zhanassyl-analysis/model_test_predictions.csv --model-name log_ridge
 python -m pytest -q
 ```
 
@@ -89,7 +89,7 @@ employer name after normalizing case and whitespace. Two ads with missing employ
 names are assigned individual groups. Employer labels are used only to form the
 split and folds. Employer names can still have aliases.
 
-Run `python evaluate_employer_holdout.py` from the repository root. Both models
+Run `python -m scripts.analysis.evaluate_employer_holdout` from the repository root. Both models
 use the same 727 training and 191 test ads, and ridge is tuned using five
 employer-grouped training folds. MAE falls from 148,890 to 147,384 KZT (1.01%).
 RMSE rises from 215,085 to 215,102 KZT, and both test R² values remain negative.

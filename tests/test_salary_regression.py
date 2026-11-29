@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from salary_regression import DEFAULT_SPLIT, FEATURES, ROOT, TARGET, fit_models, get_split, load_data, score
+from scripts.analysis.salary_regression import DEFAULT_SPLIT, FEATURES, ROOT, TARGET, fit_models, get_split, load_data, score
 
 
 def sample_data(n=30):

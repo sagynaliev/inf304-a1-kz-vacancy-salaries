@@ -34,8 +34,8 @@ from multiple dates and does not estimate a wage series at each publication date
 At the repository root:
 
 ```bash
-python -m pip install -r requirements.txt
-python prepare_vacancies.py
+python -m pip install -r requirements/requirements.txt
+python -m scripts.analysis.prepare_vacancies
 python -m pytest -q
 ```
 
@@ -103,7 +103,7 @@ the same snapshot preserve cleaned values, audit counts and unmatched-city outpu
 
 ## Final analysis export
 
-`python prepare_submission.py` produces `data/clean/vacancies.csv`, with all
+`python -m scripts.analysis.prepare_submission` produces `data/clean/vacancies.csv`, with all
 1,076 rows, English-labelled analytical fields and `is_generated=False`.
 It omits free-text and contact-bearing columns. Its complete field dictionary
 is `data/clean/data_dictionary.csv`. Raw and intermediate source evidence still

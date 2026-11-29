@@ -8,7 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-DATA_ROOT = Path(__file__).resolve().parent / "data"
+DATA_ROOT = Path(__file__).resolve().parents[2] / "data"
 DATA = DATA_ROOT / "regional"
 COLLECTOR_PILOT = DATA_ROOT / "processed" / "vacancies.csv"
 REQUIRED = {"vacancy_id", "area_id", "salary_from", "salary_to"}

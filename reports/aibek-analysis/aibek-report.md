@@ -143,7 +143,7 @@ The negative R² is expected for a constant median predictor on a skewed target:
 **Regression comparison: completed in the integration branch.** Zhanassyl's model now exports `vacancy_id` and `predicted_pay_kzt` for these exact 184 test IDs. The strict comparison is reproduced with:
 
 ```bash
-python evaluate_baseline.py \
+python -m scripts.analysis.evaluate_baseline \
   --model-predictions reports/zhanassyl-analysis/model_test_predictions.csv \
   --model-name log_ridge
 ```
@@ -167,10 +167,10 @@ The script rejects missing, extra, duplicate or non-positive predictions, so the
 ## Reproduce
 
 ```bash
-python -m pip install -r requirements.txt
-python analyze_vacancies.py
-python salary_regression.py
-python evaluate_baseline.py --model-predictions reports/zhanassyl-analysis/model_test_predictions.csv --model-name log_ridge
+python -m pip install -r requirements/requirements.txt
+python -m scripts.analysis.analyze_vacancies
+python -m scripts.analysis.salary_regression
+python -m scripts.analysis.evaluate_baseline --model-predictions reports/zhanassyl-analysis/model_test_predictions.csv --model-name log_ridge
 python -m pytest -q
 ```
 
