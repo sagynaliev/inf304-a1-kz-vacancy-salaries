@@ -12,7 +12,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--kernel", default="python3")
     args = parser.parse_args()
-    path = ROOT / "analysis.ipynb"
+    path = ROOT / "submission/analysis.ipynb"
     notebook = nbformat.read(path, as_version=4)
     print(f"Starting notebook with kernel {args.kernel}", flush=True)
     def progress(cell, cell_index, **kwargs):

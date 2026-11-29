@@ -1,7 +1,7 @@
 import pandas as pd
 
-from prepare_vacancies import CSV_FIELDS, prepare
-from regional_analysis import DATA
+from scripts.analysis.prepare_vacancies import CSV_FIELDS, prepare
+from scripts.analysis.regional_analysis import DATA
 
 
 def test_preparation_preserves_unmapped_rows_and_audits_removals():

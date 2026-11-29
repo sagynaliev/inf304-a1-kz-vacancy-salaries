@@ -20,4 +20,4 @@ The [model input](../reports/alikhans-analysis/model_input.csv) contains 918 uni
 
 Use `vacancy_id` and `published_at` as metadata for joins and split auditing. The export omits the source pay bounds and disclosure flag to avoid leaking the target. Use the same held-out rows as the median baseline and fit encoding and imputation on training rows only. The regression target is an advertised amount in KZT with mixed or unknown pay periods.
 
-Run `python analyze_regional_pay.py` from the repository root to regenerate the analytical tables and figures.
+Run `python -m scripts.analysis.analyze_regional_pay` from the repository root to regenerate the analytical tables and figures.

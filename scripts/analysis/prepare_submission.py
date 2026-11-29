@@ -10,9 +10,9 @@ import re
 import numpy as np
 import pandas as pd
 
-from analyze_regional_pay import EDUCATION
+from scripts.analysis.analyze_regional_pay import EDUCATION
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 FIELDS = {
     "vacancy_id": ("text", "identifier", "rabota.kz", "Stable advertisement ID; linkable to the original source, not anonymous."),
     "source": ("category", "none", "collector", "Source platform, rabota_kz."),

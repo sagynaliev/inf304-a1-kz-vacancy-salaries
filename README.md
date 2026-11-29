@@ -6,9 +6,9 @@ An exploratory study of how education, experience, and English-language requirem
 
 | File | Contents |
 |---|---|
-| [Report](report.pdf) | Methods, six figures, model evaluation, limitations, and data dictionary |
-| [Defense slides](slides.pdf) | 12 slides for the combined presentation |
-| [Executed notebook](analysis.ipynb) | Data preparation, analysis, and independently checked metrics |
+| [Report](submission/report.pdf) | Methods, six figures, model evaluation, limitations, and data dictionary |
+| [Defense slides](submission/slides.pdf) | 12 slides for the combined presentation |
+| [Executed notebook](submission/analysis.ipynb) | Data preparation, analysis, and independently checked metrics |
 | [Clean data](data/clean/vacancies.csv) | 1,076 vacancies and [field definitions](data/clean/data_dictionary.csv) |
 | [Defense guide](docs/team-defense.md) | Speaking order, timing, and questions |
 | [Submission checklist](docs/submission-checklist.md) | Source decision, files, and repository access |
@@ -26,7 +26,7 @@ On the same 184 held-out ads, log ridge reduced mean absolute error from **187,5
 Run from the repository root in a Python 3.12 environment. Register the kernel in that environment so the notebook uses the same dependencies.
 
 ```sh
-python -m pip install -r requirements-submission.txt
+python -m pip install -r requirements/requirements-submission.txt
 python -m ipykernel install --sys-prefix --name inf304-a1
 python scripts/execute_notebook.py --kernel inf304-a1
 python scripts/build_report.py
@@ -34,7 +34,7 @@ python scripts/build_slides_pdf.py
 python -m pytest -q
 ```
 
-The notebook runs the Python analysis entry points against the saved data. To regenerate its source cells, run `python scripts/build_notebook.py` before executing it. The slides build packages the reviewed previews. See the [defense guide](docs/team-defense.md) for editing the deck.
+The notebook runs the analysis modules in `scripts/analysis/` against the saved data. To regenerate its source cells, run `python scripts/build_notebook.py` before executing it. The slides build packages the reviewed previews. See the [defense guide](docs/team-defense.md) for editing the deck.
 
 ## Repository layout
 
@@ -43,7 +43,9 @@ The notebook runs the Python analysis entry points against the saved data. To re
 | [collection/](collection/) and [src/](src/) | Collection entry point and reusable Python code |
 | [data/](data/) | Raw snapshots, pilot datasets, regional workbooks, and minimized final export |
 | [reports/](reports/) | Cleaning audit, analysis tables and figures, predictions, and slide previews |
-| [scripts/](scripts/) | Build and execute the submission artifacts |
+| [scripts/](scripts/) | Analysis commands and submission builders |
+| [submission/](submission/) | Final report, slides, and executed notebook |
+| [requirements/](requirements/) | Python dependency lists |
 | [docs/](docs/) | Methods, audit, and defense preparation |
 | [tests/](tests/) | Automated checks and fixtures |
 

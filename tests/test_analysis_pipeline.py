@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from analyze_vacancies import build_quality_outputs
+from scripts.analysis.analyze_vacancies import build_quality_outputs
 from src.vacancy_quality import load_clean_vacancies
 
 

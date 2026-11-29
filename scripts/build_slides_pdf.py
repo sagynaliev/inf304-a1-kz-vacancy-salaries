@@ -15,7 +15,7 @@ def main():
     missing = [str(path) for path in pages if not path.is_file()]
     if missing:
         raise FileNotFoundError(f"Missing reviewed slide previews: {missing}")
-    output = ROOT / "slides.pdf"
+    output = ROOT / "submission/slides.pdf"
     pdf = canvas.Canvas(str(output), pagesize=(960, 540))
     pdf.setTitle("INF304 A1: Is a Degree Worth It? Final Team Defense")
     pdf.setAuthor("Aibek Zharylkassyn; Alikhan Sagyn; Zhanassyl Bekmurat")

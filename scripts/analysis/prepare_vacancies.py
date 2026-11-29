@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from regional_analysis import DATA, DATA_ROOT, integrate
+from scripts.analysis.regional_analysis import DATA, DATA_ROOT, integrate
 from src.storage import CSV_FIELDS
 
 INPUT = DATA_ROOT / "processed" / "rabota_kz_archive.csv"

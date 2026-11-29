@@ -1,6 +1,6 @@
 # Analysis outputs
 
-The final PDF report, defense slides, and executed notebook are at the repository root.
+The final PDF report, defense slides, and executed notebook are in [submission/](../submission/).
 
 | Folder | Outputs |
 |---|---|

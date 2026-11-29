@@ -2,7 +2,7 @@ import unittest
 
 import pandas as pd
 
-from regional_analysis import COLLECTOR_PILOT, DATA, integrate, summarize
+from scripts.analysis.regional_analysis import COLLECTOR_PILOT, DATA, integrate, summarize
 
 
 class RegionalAnalysisTests(unittest.TestCase):

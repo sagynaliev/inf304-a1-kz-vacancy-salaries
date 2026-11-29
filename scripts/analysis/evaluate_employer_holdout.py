@@ -3,7 +3,7 @@
 import pandas as pd
 from sklearn.model_selection import GroupShuffleSplit
 
-from salary_regression import DEFAULT_INPUT, DEFAULT_OUTPUT, FEATURES, ROOT, SEED, TARGET, fit_models, load_data, score
+from scripts.analysis.salary_regression import DEFAULT_INPUT, DEFAULT_OUTPUT, FEATURES, ROOT, SEED, TARGET, fit_models, load_data, score
 
 
 def main():

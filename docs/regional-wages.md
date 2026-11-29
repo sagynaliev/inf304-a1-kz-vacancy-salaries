@@ -1,8 +1,8 @@
 ## Regional salary integration
 
 ```sh
-python -m pip install -r requirements.txt
-python regional_analysis.py
+python -m pip install -r requirements/requirements.txt
+python -m scripts.analysis.regional_analysis
 python -m pytest -q
 ```
 

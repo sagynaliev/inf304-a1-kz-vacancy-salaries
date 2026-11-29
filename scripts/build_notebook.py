@@ -18,7 +18,7 @@ def main():
 
 Research question: how do advertised requirements relate to advertised KZT amounts, and can they improve prediction over a training-median baseline?
 
-This notebook runs offline from the team's saved collection evidence. Install `requirements-submission.txt`, open it from the repository root, and run all cells in order. It regenerates the analytical outputs. No synthetic rows are used. The target has mixed or unknown pay periods and is not a standardized monthly salary.
+This notebook runs offline from the team's saved collection evidence. Install `requirements/requirements-submission.txt`, open `submission/analysis.ipynb`, and run all cells in order. It regenerates the analytical outputs. No synthetic rows are used. The target has mixed or unknown pay periods and is not a standardized monthly salary.
 
 The source text is retained privately in its original language. All authored explanations, analytical labels, displays and the minimized main table are in English.""")
     code("""from pathlib import Path
@@ -30,11 +30,13 @@ import pandas as pd
 from IPython.display import display, Image
 
 ROOT = Path.cwd().resolve()
-if not (ROOT / 'prepare_vacancies.py').is_file():
-    raise RuntimeError('Start the notebook in the repository root.')
+if ROOT.name == 'submission':
+    ROOT = ROOT.parent
+if not (ROOT / 'scripts/analysis/prepare_vacancies.py').is_file():
+    raise RuntimeError('Start the notebook in the repository root or the submission folder.')
 sys.path.insert(0, str(ROOT))
 def run_script(name, *args):
-    result = subprocess.run([sys.executable, str(ROOT / name), *args], cwd=ROOT,
+    result = subprocess.run([sys.executable, '-m', f'scripts.analysis.{name}', *args], cwd=ROOT,
                             check=True, capture_output=True, text=True, encoding='utf-8')
     print(result.stdout)
 """)
@@ -55,11 +57,11 @@ print('Source JSON snapshots cover every main-archive ID.')
 The preparation pipeline trims required text, removes incomplete records and duplicates, excludes documented foreign jobs, validates dates and pay bounds, and joins city labels to official regions. Original descriptions are used for source verification and text extraction only. The final analysis export omits free text and contact-bearing columns and marks every row `is_generated=False`.
 
 The working text is not anonymous: the export audit reports contact-pattern counts without printing any contact details. Retain raw and intermediate evidence privately.""")
-    code("""run_script('prepare_vacancies.py')
-run_script('analyze_regional_pay.py')
-run_script('regional_analysis.py')
-run_script('analyze_vacancies.py')
-run_script('prepare_submission.py')
+    code("""run_script('prepare_vacancies')
+run_script('analyze_regional_pay')
+run_script('regional_analysis')
+run_script('analyze_vacancies')
+run_script('prepare_submission')
 clean = pd.read_csv(ROOT / 'data/clean/vacancies.csv', dtype={'vacancy_id': 'string'})
 audit = pd.read_csv(ROOT / 'reports/preparation/cleaning_audit.csv')
 assert len(clean) == 1076 and clean.vacancy_id.is_unique
@@ -101,13 +103,13 @@ display(monthly.loc['2026-01':'2026-11'])
 The model uses experience, education, English, region and publication year. A ridge model fits `log(1 + advertised_pay_kzt)` and converts predictions back to KZT. Alpha is selected from 0.1, 1, 10, 100 and 1000 using five training-only folds scored by KZT MAE. Encoding, imputation and scaling are fitted inside those folds.
 
 The committed Aibek split assigns 734 rows to training and 184 to test. The baseline median comes from training only. No test-based model or split selection occurs in this notebook.""")
-    code("""run_script('salary_regression.py')
-run_script('evaluate_baseline.py', '--model-predictions',
+    code("""run_script('salary_regression')
+run_script('evaluate_baseline', '--model-predictions',
            'reports/zhanassyl-analysis/model_test_predictions.csv', '--model-name', 'log_ridge')
 metrics = pd.read_csv(ROOT / 'reports/zhanassyl-analysis/metrics.csv')
 display(metrics)
 display(pd.read_csv(ROOT / 'reports/zhanassyl-analysis/training_cv.csv'))
-run_script('evaluate_employer_holdout.py')
+run_script('evaluate_employer_holdout')
 """)
     for title, path, finding in charts:
         md(f"## Chart {title}\n\n{finding}")
@@ -151,7 +153,7 @@ AI assistance: OpenAI Codex assisted with code, tests, model evaluation, languag
 
 Aibek: collection/QA, disclosure and publication analyses, median baseline. Alikhan: cleaning, regional integration, histogram/boxplot and model-input preparation. Zhanassyl: requirement analysis, scatter/heatmap, regression and comparison. Final report preparation and integration used AI assistance and require all three members' review. The contribution table appears on page 12 of the report.""")
     nb = nbf.v4.new_notebook(cells=cells, metadata={"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"}, "language_info": {"name": "python", "version": "3"}})
-    nbf.write(nb, ROOT / "analysis.ipynb")
+    nbf.write(nb, ROOT / "submission/analysis.ipynb")
     print(f"Built analysis.ipynb with {len(cells)} cells")
 
 
