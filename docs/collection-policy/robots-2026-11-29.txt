@@ -1,0 +1,12 @@
+# This robots.txt generated in 'src/server/robots.txt' module
+User-agent: *
+Disallow: /auth
+Disallow: /fav
+Disallow: /note
+Disallow: /my
+Disallow: /cv/*?after=
+Disallow: /cv/*&after=
+Disallow: /job/*?after=
+Disallow: /job/*&after=
+Sitemap: https://rabota.kz/sitemap/index.xml
+  
