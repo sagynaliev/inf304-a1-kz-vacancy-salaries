@@ -52,12 +52,10 @@ def publication_by_month(df: pd.DataFrame) -> pd.DataFrame:
     valid = dates.dropna()
     if valid.empty:
         return pd.DataFrame(columns=["month", "vacancies"])
-    months = valid.dt.tz_convert("UTC").dt.tz_localize(None).dt.to_period("M")
-    counts = months.value_counts().sort_index()
-    full_range = pd.period_range(counts.index.min(), counts.index.max(), freq="M")
-    counts = counts.reindex(full_range, fill_value=0)
+    observations = pd.Series(1, index=pd.DatetimeIndex(valid), dtype="int64")
+    counts = observations.resample("MS").sum()
     return pd.DataFrame({
-        "month": [str(period) for period in counts.index],
+        "month": counts.index.strftime("%Y-%m"),
         "vacancies": counts.to_numpy(dtype=int),
     })
 
@@ -76,7 +74,10 @@ def publication_by_month_2026(df: pd.DataFrame) -> pd.DataFrame:
     counts = counts.reindex(range(1, 12), fill_value=0)
     return pd.DataFrame({
         "month": [f"2026-{month:02d}" for month in counts.index],
-        "month_label": [pd.Timestamp(2026, month, 1).strftime("%b") for month in counts.index],
+        "month_label": [
+            ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov")[month - 1]
+            for month in counts.index
+        ],
         "vacancies": counts.to_numpy(dtype=int),
     })
 

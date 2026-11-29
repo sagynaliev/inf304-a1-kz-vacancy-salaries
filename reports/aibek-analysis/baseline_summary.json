@@ -20,19 +20,19 @@
   "model": {
     "model": "log_ridge",
     "n": 184,
-    "mae_kzt": 179866.93469624055,
-    "rmse_kzt": 302790.543377242,
-    "r2": -0.04487008715614316,
-    "medae_kzt": 102416.29665170974,
-    "mean_error_kzt": 87375.93220533131
+    "mae_kzt": 179866.93469624053,
+    "rmse_kzt": 302790.54337724193,
+    "r2": -0.044870087156142935,
+    "medae_kzt": 102416.29665171,
+    "mean_error_kzt": 87375.9322053312
   },
   "comparison": {
     "status": "compared_on_identical_test_set",
     "model": "log_ridge",
     "baseline_mae_kzt": 187512.41847826086,
-    "model_mae_kzt": 179866.93469624055,
-    "mae_improvement_kzt": 7645.48378202031,
-    "mae_improvement_share": 0.040773213017391084,
+    "model_mae_kzt": 179866.93469624053,
+    "mae_improvement_kzt": 7645.483782020339,
+    "mae_improvement_share": 0.04077321301739124,
     "beats_baseline_mae": true,
     "beats_baseline_rmse": true,
     "test_ids_match": true

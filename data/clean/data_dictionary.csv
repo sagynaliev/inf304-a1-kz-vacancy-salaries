@@ -1,0 +1,18 @@
+field,type,unit,source,definition
+vacancy_id,text,identifier,rabota.kz,"Stable advertisement ID; linkable to the original source, not anonymous."
+source,category,none,collector,"Source platform, rabota_kz."
+published_at,timestamp,UTC,rabota.kz,Normalized publication timestamp.
+publication_year,integer,year,derived,Calendar year from the UTC publication timestamp.
+region,category,none,HH directory and BNS,Matched official region; blank for ambiguous Aksai.
+avg_monthly_wage_kzt,number,KZT/month,BNS 2026-Q2,Fixed regional average monthly nominal wage; not the model target.
+wage_period,category,quarter,BNS,2026-Q2 where the regional join succeeds.
+salary_from,number,source currency,rabota.kz,Valid lower pay bound; blank when unavailable.
+salary_to,number,source currency,rabota.kz,Valid upper pay bound; blank when unavailable.
+currency,category,currency code,rabota.kz,"KZT, USD, EUR or RUB; blank without a known currency."
+salary_disclosed,boolean,none,derived,At least one valid numerical bound in any currency.
+advertised_pay_kzt,number,KZT amount,derived,Mean of available bounds for KZT only; blank otherwise. Pay periods are mixed or unknown.
+experience_id,category,none,rabota.kz,Experience category; noMatter is separate from noExperience.
+education_signal,category,none,text heuristic,English education label; unknown means no detected signal.
+english_signal,category,none,text heuristic,"mentioned, explicitly_not_required or unknown; a mention need not be a requirement."
+active_at_fetch,boolean,none,source snapshot,Source visibility and expiration indicated activity at collection time.
+is_generated,boolean,none,collection provenance,False for every row; no synthetic observations were added.

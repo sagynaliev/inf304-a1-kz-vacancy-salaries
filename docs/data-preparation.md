@@ -98,5 +98,14 @@ published in 2026. Publication dates range from 25 August 2018 to
 `published_at` to the 2026 calendar year. For analysis of activity at capture
 time, filter `active_at_fetch` separately.
 
-All 180 tests pass. Two local runs from the same snapshot produce identical
-cleaned CSV, audit and unmatched-city output.
+Run the full current test suite with `python -m pytest -q`. Repeated runs from
+the same snapshot preserve cleaned values, audit counts and unmatched-city output.
+
+## Final analysis export
+
+`python prepare_submission.py` produces `data/clean/vacancies.csv`, with all
+1,076 rows, English-labelled analytical fields and `is_generated=False`.
+It omits free-text and contact-bearing columns. Its complete field dictionary
+is `data/clean/data_dictionary.csv`. Raw and intermediate source evidence still
+contains original text and must remain private. This export does not anonymize
+source IDs or remove historical files from Git.

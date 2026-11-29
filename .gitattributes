@@ -1,0 +1,5 @@
+# Preserve binary document bytes on Windows checkouts.
+*.pdf binary
+*.png binary
+*.pptx binary
+*.xlsx binary
