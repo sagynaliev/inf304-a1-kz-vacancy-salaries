@@ -10,7 +10,8 @@ Download PowerPoint from the editable presentation viewer if needed.
 The preview source is `reports/final-slides/slide-1.png` through `slide-12.png`.
 Run `python scripts/build_slides_pdf.py` to package those same reviewed previews. After
 editing the deck, replace affected previews and regenerate the PDF. The report
-contains all six original analytical figures and exact source paths.
+contains all six original analytical figures and exact source paths. Slide 8
+uses the same experience-pay scatter source as the report.
 
 ## Ten-minute speaking plan
 
@@ -27,7 +28,7 @@ contains all six original analytical figures and exact source paths.
 | 9 | Zhanassyl | 60 | Cell counts, unknown education and confounding |
 | 10 | Zhanassyl | 55 | Shared split and training-only preprocessing/tuning |
 | 11 | Zhanassyl | 60 | 4.08% lower test MAE, negative R-squared |
-| 12 | All three | 50 | Bounded answer, limitations, next study and AI disclosure |
+| 12 | All three | 50 | Bounded answer, limitations and next study |
 
 Total: 600 seconds. Rehearse transitions and leave the additional five minutes
 for questions. Each member should be able to explain the common split and the
@@ -53,8 +54,8 @@ distinction between the full dataset and the KZT model sample.
 - **Where are collection and privacy evidence?** See `collection/README.md` and
   the raw snapshots. Raw text can contain contacts and stays private. The
   minimized table removes free text; source IDs remain linkable. The saved 29 November robots snapshot postdates collection. Historical rules and permission remain unverified.
-- **Was AI used?** Yes. Explain the disclosure in the report and notebook.
-  Members must review the outputs, understand the code, and sign personally.
+- **Was AI used?** Yes. The report appendix contains the disclosure. Members
+  should review the outputs, understand the code, and sign personally.
 
 ## Figure details
 
@@ -62,6 +63,6 @@ Slides use native editable evidence in the Spaces source. The histogram uses
 fixed half-unit log10 bins, whereas the report uses finer logarithmic amount
 bins; both retain all 918 amounts. The slide boxplot selects Almaty, Astana and
 Mangystau to fit a projector; the report shows all regions with at least 15
-observations. The slide scatter uses a linear axis in thousand KZT and the
-report uses a logarithmic KZT axis. Both retain all 918 observations. Heatmap
+observations. Slide 8 and the report scatter both use a logarithmic KZT axis
+and retain all 918 observations. Heatmap
 medians on the slide retain half-thousand precision where applicable.

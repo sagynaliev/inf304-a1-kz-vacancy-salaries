@@ -54,7 +54,7 @@ display(pd.DataFrame({'Evidence': ['Main archive', 'Unique main IDs', 'Official 
 print('Source JSON snapshots cover every main-archive ID.')
 """)
     md("""## 2. Cleaning, joining and the minimized analysis table
-The preparation pipeline trims required text, removes incomplete records and duplicates, excludes documented foreign jobs, validates dates and pay bounds, and joins city labels to official regions. Original descriptions are used for source verification and text extraction only. The final analysis export omits free text and contact-bearing columns and marks every row `is_generated=False`.
+The preparation pipeline trims required text, removes incomplete records and duplicates, excludes documented foreign jobs, validates dates and pay bounds, and joins city labels to official regions. Original descriptions are used for source verification and text extraction only. The research dataset contains 1,076 cleaned real vacancies and zero synthetic records; every row is marked `is_generated=False`. The final analysis export omits free text and contact-bearing columns.
 
 The working text is not anonymous: the export audit reports contact-pattern counts without printing any contact details. Retain raw and intermediate evidence privately.""")
     code("""run_script('prepare_vacancies')
@@ -66,7 +66,8 @@ clean = pd.read_csv(ROOT / 'data/clean/vacancies.csv', dtype={'vacancy_id': 'str
 audit = pd.read_csv(ROOT / 'reports/preparation/cleaning_audit.csv')
 assert len(clean) == 1076 and clean.vacancy_id.is_unique
 assert clean.region.notna().sum() == 1075
-assert not clean.is_generated.any()
+assert clean.is_generated.eq(False).all()
+print(f"Research dataset: {len(clean):,} cleaned real vacancies; {int(clean.is_generated.sum())} synthetic records (all is_generated=False).")
 display(audit)
 display(pd.read_csv(ROOT / 'data/clean/data_dictionary.csv'))
 """)
@@ -143,15 +144,13 @@ The main sample is a sitemap convenience archive, not a representative labour-ma
 
 Privacy: use the minimized table for analysis and keep the raw/intermediate evidence restricted. Stable vacancy IDs remain linkable. Before live collection, the team must recheck the site's policies; a historical policy-check claim is not independently evidenced by the repository.
 
-AI assistance: OpenAI Codex assisted with code, tests, model evaluation, language editing, integration checks and preparation of this notebook and the submission files. The numerical results were computed from the saved source data. The team should review the outputs and contribution descriptions before the defense.
-
 ## References and team contribution
 - BNS, *Number and wages of employees, II quarter of 2026*: https://stat.gov.kz/en/industries/labor-and-income/stat-wags/publications/514654/
 - Source collection: `collection/README.md`, saved raw evidence and `docs/data-preparation.md`.
 - Model implementation: `salary_regression.py` and https://scikit-learn.org/stable/common_pitfalls.html
 - Data dictionary: `data/clean/data_dictionary.csv` and `docs/data-dictionary.md`.
 
-Aibek: collection/QA, disclosure and publication analyses, median baseline. Alikhan: cleaning, regional integration, histogram/boxplot and model-input preparation. Zhanassyl: requirement analysis, scatter/heatmap, regression and comparison. Final report preparation and integration used AI assistance and require all three members' review. The contribution table appears on page 12 of the report.""")
+Aibek: collection/QA, disclosure and publication analyses, median baseline. Alikhan: cleaning, regional integration, histogram/boxplot and model-input preparation. Zhanassyl: requirement analysis, scatter/heatmap, regression and comparison. The contribution table appears on page 12 of the report.""")
     nb = nbf.v4.new_notebook(cells=cells, metadata={"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"}, "language_info": {"name": "python", "version": "3"}})
     nbf.write(nb, ROOT / "submission/analysis.ipynb")
     print(f"Built analysis.ipynb with {len(cells)} cells")

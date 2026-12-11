@@ -80,7 +80,7 @@ The shared split had one train/test pair with the same employer, title, and desc
 | Alikhan Sagyn | Data cleaning, official regional wage integration, regional analysis, model-input preparation |
 | Zhanassyl Bekmurat | Requirement extraction analysis, regression, shared-split evaluation, interpretation |
 
-The raw snapshots and working files are restricted because vacancy descriptions can include contact information. The [clean export](data/clean/vacancies.csv) excludes free text and keeps linkable vacancy IDs. The recorded robots snapshot postdates collection. The report discloses AI assistance with code, checks, writing, and packaging. [Collection policy](docs/collection-policy/README.md) · [Privacy and collection notes](collection/README.md) · [Final report](submission/report.pdf)
+The raw snapshots and working files are restricted because vacancy descriptions can include contact information. The [clean export](data/clean/vacancies.csv) excludes free text and keeps linkable vacancy IDs. The recorded robots snapshot postdates collection. See the report appendix for the single AI Assistance Disclosure. [Collection policy](docs/collection-policy/README.md) · [Privacy and collection notes](collection/README.md) · [Final report](submission/report.pdf)
 
 ## 7. Reproduce the project
 

@@ -173,11 +173,9 @@ def main():
         "This is a single-platform convenience archive with expired ads and uneven coverage. Selective salary disclosure changes the model population. Heuristic labels can miss or misclassify requirements. Mixed pay periods, uncertain gross/net status and unmeasured occupations reduce comparability. A random row split does not test forecasting future ads or performance for new employers; related roles may occur on both sides.",
         p("Conclusion and recommendations", "sub"),
         "Experience and detected education/English signals are associated with different advertised amounts in this sample. The model adds modest predictive value over the median, but the data cannot establish the causal financial return to a degree. Job seekers should verify pay period and requirement context with employers. A stronger study would manually validate signals, standardize pay periods, collect occupation/employer features and evaluate the next model on fresh or time/employer-separated data.",
-        p("AI assistance disclosure", "sub"),
-        "OpenAI Codex assisted with code, tests, regression implementation, language editing, integration checks, and preparation of the notebook, report and slides. Figures and results were computed from saved collection evidence; no synthetic observations or invented results were added. All three students must review the final files, verify the contribution table and understand the code before submission and defense.",
     ])
     page("11. Contributions and references", [
-        "The table describes the assigned work reflected in the merged repository. The final integration and submission packaging used the AI assistance disclosed on the preceding page.",
+        "The table describes the assigned work reflected in the merged repository.",
         table([["Member", "Contribution"],
             ["Aibek Zharylkassyn", "Collection and quality checks; disclosure and publication analyses; median baseline and comparison interface."],
             ["Alikhan Sagyn", "Cleaning and regional join; histogram and boxplot; model-input export and regional interpretation."],
@@ -199,6 +197,9 @@ def main():
             table(rows, [170, WIDTH-170]), Spacer(1,12),
             "Units are part of the variable definitions. Advertised amounts retain mixed or unknown pay periods, while the official benchmark is monthly. No automatic currency or period conversion is applied. Original extraction fields are documented in docs/data-dictionary.md and remain part of restricted source evidence.",
         ])
+    page("Appendix B. AI Assistance Disclosure", [
+        "OpenAI Codex provided coding assistance, debugging and checks, model-evaluation integration, language editing, and submission preparation. Numerical results were calculated from saved source records. The research dataset contains 1,076 cleaned real vacancies and zero synthetic records; every row is marked is_generated=False.",
+    ])
     doc = SimpleDocTemplate(str(ROOT / "submission/report.pdf"), pagesize=A4, leftMargin=44, rightMargin=44, topMargin=44, bottomMargin=44,
                             title="Is a degree worth it? INF304 final report", author="Alikhan Sagyn; Aibek Zharylkassyn; Zhanassyl Bekmurat")
     doc.build(story, onFirstPage=footer, onLaterPages=footer)

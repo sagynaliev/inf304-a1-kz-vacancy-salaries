@@ -26,10 +26,10 @@ No new split was chosen to improve the result.
 | Time operations | UTC parsing, monthly resample and trailing three-month average |
 | Six chart types | Bar, line, histogram, boxplot, scatter and heatmap in notebook and report |
 | Regression and baseline | Identical held-out IDs, training-only tuning and independently checked metrics |
-| Report | `report.pdf`: 12 main pages plus two dictionary appendix pages |
+| Report | `report.pdf`: 12 main pages, two data-dictionary appendices, and AI disclosure Appendix B (15 pages total) |
 | Slides | `slides.pdf`: 12 slides, with a ten-minute team speaking guide |
 | Reproduction | Executed notebook, scripts and requirements/requirements-submission.txt |
-| Ethics and AI disclosure | Report and notebook explicitly document assistance, privacy and limitations |
+| Ethics and AI disclosure | One concise AI Assistance Disclosure in report Appendix B; privacy and limitations remain documented across the report and notebook |
 
 ## Corrections made
 
@@ -58,3 +58,8 @@ The project is an exploratory analysis, not evidence that earning a diploma
 causes higher pay. Missing requirement signals, selective disclosure and mixed
 pay periods materially limit the answer. These limitations are disclosed across
 the final deliverables.
+
+The official INF304 Final Project handout and any separate AI-use policy were
+not present in the repository or available in the connected course files during
+this cleanup. Confirm whether the instructor requires disclosure outside the
+report appendix before submission.
